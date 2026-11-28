@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-11-28 14:42",
+ "when_utc": "2026-11-28 16:23",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -17,9 +17,9 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "742",
-  "views_total_text": "189,746",
-  "views_sum_of_videos": 193049,
+  "subscribers_text": "745",
+  "views_total_text": "192,826",
+  "views_sum_of_videos": 90860,
   "videos": 52,
   "list": [
    {
@@ -206,10 +206,10 @@
     "id": "cSz2RWeW-xM",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
-    "published": "2026-11-17",
-    "views": 3,
+    "published": "",
+    "views": 4,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -413,7 +413,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 25735,
+    "views": 25748,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -422,9 +422,9 @@
     "id": "Y9JkCvIlXLk",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "What is La Canasta? Argentina's supermarket price index, measured every day",
-    "published": "2026-11-04",
+    "published": "",
     "views": 50,
     "views_exact": true,
     "likes": 2,
@@ -432,14 +432,14 @@
    },
    {
     "id": "JjtoCbpvaQg",
-    "debug": null,
+    "debug": " - YouTube",
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
-    "published": "2026-11-04",
-    "views": 2509,
-    "views_exact": true,
-    "likes": 11,
+    "published": "",
+    "views": null,
+    "views_exact": false,
+    "likes": 12,
     "comments": null
    },
    {
@@ -485,7 +485,7 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 1352,
+    "views": 1347,
     "views_exact": true,
     "likes": 144,
     "comments": null
@@ -533,9 +533,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 21506,
+    "views": 21527,
     "views_exact": true,
-    "likes": 171,
+    "likes": 174,
     "comments": 1
    },
    {
@@ -569,9 +569,9 @@
     "player_status": null,
     "title": "Armé un programa y 6 agentes de IA que miden la inflación del súper.. #argentina #precios  #economía",
     "published": "2026-10-29",
-    "views": 10451,
+    "views": 10452,
     "views_exact": true,
-    "likes": 702,
+    "likes": 701,
     "comments": 2
    },
    {
@@ -602,9 +602,9 @@
     "id": "Sg7xwPm2cvA",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
-    "published": "2026-10-28",
+    "published": "",
     "views": 44,
     "views_exact": true,
     "likes": 3,
@@ -612,13 +612,13 @@
    },
    {
     "id": "fKmu-LsOw64",
-    "debug": null,
+    "debug": " - YouTube",
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: medimos los precios del súper en Argentina todos los días - (Supermarket Inflation)",
-    "published": "2026-10-28",
-    "views": 99710,
-    "views_exact": true,
+    "published": "",
+    "views": null,
+    "views_exact": false,
     "likes": 8,
     "comments": 1
    },
@@ -641,7 +641,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 20314,
+    "views": 20313,
     "views_exact": true,
     "likes": 5,
     "comments": 2

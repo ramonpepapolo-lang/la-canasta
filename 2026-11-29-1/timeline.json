@@ -1,0 +1,80 @@
+{
+ "total": 34.304,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo almacén. 80 productos.",
+   "say": "El mismo almacén. Ochenta productos.",
+   "start": 0.12,
+   "end": 2.209,
+   "dur": 2.089,
+   "ps": "el mˈismo ˌalmasˈen. oʧˈɛnta pɾoðˈuktos."
+  },
+  {
+   "k": "h2",
+   "sub": "$252.033 en ChangoMás, o $287.727 en Jumbo.",
+   "say": "Doscientos cincuenta y dos mil en ChangoMás, o casi doscientos ochenta y ocho mil en Jumbo.",
+   "gap": 0.3,
+   "start": 2.429,
+   "end": 7.524,
+   "dur": 5.095,
+   "ps": "dosjˈɛntos sinkwˈɛnta i ðˈos mˈil en ʧˈaŋɡo mˈas, o kˈasi ðosjˈɛntos oʧˈɛnta i ˈoʧo mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Aceite, harina, fideos, arroz, caldos y snacks.",
+   "say": "Aceite, harina, fideos, arroz, caldos y snacks.",
+   "start": 7.824,
+   "end": 10.552,
+   "dur": 2.728,
+   "ps": "asˈAte, aɾˈina, fiðˈeos, arˈos, kˈalðos i snˈaks."
+  },
+  {
+   "k": "w2",
+   "sub": "Día $254.467. Carrefour $266.735.",
+   "say": "En Día, doscientos cincuenta y cuatro mil. En Carrefour, casi doscientos sesenta y siete mil.",
+   "start": 10.772,
+   "end": 15.586,
+   "dur": 4.814,
+   "ps": "en dˈia, dosjˈɛntos sinkwˈɛnta i kwˈatɾo mˈil. en kˌarefˈowɾ, kˈasi ðosjˈɛntos sesˈɛnta i sjˈete mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ChangoMás le gana a Día por apenas $2.434.",
+   "say": "Pero ojo: ChangoMás le gana a Día por apenas dos mil cuatrocientos pesos.",
+   "gap": 0.3,
+   "start": 15.806,
+   "end": 19.91,
+   "dur": 4.104,
+   "ps": "pˌeɾo ˈoxo: ʧˈaŋɡo mˈas le ɣˈana a ðˈia poɾ apˈenas ðˈos mˈil kwˌatɾosjˈɛntos pˈesos."
+  },
+  {
+   "k": "b2",
+   "sub": "Y 20 de sus 80 precios son ofertas.",
+   "say": "Y veinte de sus ochenta precios son ofertas.",
+   "start": 20.21,
+   "end": 22.614,
+   "dur": 2.404,
+   "ps": "i βˈAnte ðe sus oʧˈɛnta pɾˈesjos sˈon ofˈeɾtas."
+  },
+  {
+   "k": "b3",
+   "sub": "Como el aceite de oliva Cocinero: 25% menos desde el viernes.",
+   "say": "Como el aceite de oliva Cocinero: veinticinco por ciento menos desde el viernes.",
+   "start": 22.834,
+   "end": 27.138,
+   "dur": 4.304,
+   "ps": "kˌomo el asˈAte ðe olˈiβa kˌosinˈeɾo: bˌAntisˈinko poɾ sjˈɛnto mˈenos ðˌesðe el βjˈeɾnes."
+  },
+  {
+   "k": "p1",
+   "sub": "Una vez por mes, son $35.694. Al año, $428.328.",
+   "say": "Una vez por mes, son treinta y cinco mil setecientos pesos. Al año, cuatrocientos veintiocho mil.",
+   "start": 27.358,
+   "end": 32.784,
+   "dur": 5.426,
+   "ps": "ˈuna βˈes poɾ mˈes, sˈon tɾˈAnta i sˈinko mˈil sˌetesjˈɛntos pˈesos. al ˈaɲo, kwˌatɾosjˈɛntos βAntjˈoʧo mˈil."
+  }
+ ]
+}

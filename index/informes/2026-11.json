@@ -7,7 +7,7 @@
  "main_kind": "regular",
  "other_kind": "paid",
  "inflation_other": -1.78,
- "inflation_core": 0.83,
+ "inflation_core": 0.84,
  "base_date": "2026-10-31",
  "end_date": "2026-11-28",
  "days_of_data": 28,
@@ -20,7 +20,7 @@
   "week_paid": -1.78,
   "week_regular": -0.4,
   "week_paid_core": 0.18,
-  "week_regular_core": 0.83,
+  "week_regular_core": 0.84,
   "week_now": [
    "2026-11-22",
    "2026-11-28"
@@ -57,7 +57,7 @@
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.0
+   "pct": 2.11
   },
   {
    "group": "aguas_gaseosas",
@@ -431,16 +431,16 @@
   {
    "date": "2026-11-27",
    "paid": 97.413,
-   "regular": 99.108,
+   "regular": 99.137,
    "paid7": 98.506,
-   "regular7": 99.477
+   "regular7": 99.481
   },
   {
    "date": "2026-11-28",
    "paid": 96.903,
    "regular": 98.729,
    "paid7": 98.363,
-   "regular7": 99.396
+   "regular7": 99.4
   }
  ]
 }

@@ -1,0 +1,199 @@
+{
+ "lang": "en",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Weekly report. Week of 22 to 28 November.",
+   "say": "Weekly report. The week of November twenty second to twenty eighth.",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "For the first time since we started the ranking, Día was not the cheapest supermarket.",
+   "say": "For the first time since we started our ranking, Dee-ah was not the cheapest supermarket."
+  },
+  {
+   "k": "i3",
+   "sub": "ChangoMás won, by just 0.74%.",
+   "say": "Chango Mas won, by just zero point seven four percent.",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "And it was almost all decided on a single day. Which one? Let's go step by step.",
+   "say": "And it was almost all decided on a single day. Which one? Let's take it step by step.",
+   "gap": 0.7
+  },
+  {
+   "k": "n1",
+   "sub": "Every product, against its price the week before (15 to 21 November).",
+   "say": "Every product, against its price the week before, November fifteenth to twenty first."
+  },
+  {
+   "k": "n2",
+   "sub": "921 products compared.",
+   "say": "Nine hundred and twenty one products."
+  },
+  {
+   "k": "n3",
+   "sub": "Result: −0.75%. The price paid went down.",
+   "say": "The result: down zero point seven five percent. What people pay went down."
+  },
+  {
+   "k": "n4",
+   "sub": "But the list price went up: +0.19%. The fall came from deals.",
+   "say": "But careful: the list price went up, zero point one nine. The fall came from deals."
+  },
+  {
+   "k": "n5",
+   "sub": "220 went up. 247 went down. 454 stayed the same.",
+   "say": "Two hundred and twenty went up. Two hundred and forty seven went down. And four hundred and fifty four stayed the same."
+  },
+  {
+   "k": "n6",
+   "sub": "Fourth week in a row going down. And on Saturday the 28th, the index hit 96.9: the lowest since we started, on 24 October.",
+   "say": "It's the fourth week in a row going down. And on Saturday the twenty eighth, the index hit ninety six point nine. The lowest value since we started, on October twenty fourth.",
+   "gap": 0.7
+  },
+  {
+   "k": "g1",
+   "sub": "What fell? Chicken, −4.6%. Vegetables, −3.7%. Dairy and eggs, −1.6%.",
+   "say": "So what fell? Chicken, four point six percent. Vegetables, three point seven. And dairy and eggs, one point six."
+  },
+  {
+   "k": "g2",
+   "sub": "What rose? Alcoholic drinks, +3%. Fruit, +1.2%.",
+   "say": "And what rose? Alcoholic drinks, three percent. And fruit, one point two."
+  },
+  {
+   "k": "g3",
+   "sub": "Beef, the biggest part of the basket: almost unchanged (+0.06%).",
+   "say": "Beef, the biggest part of the basket, barely moved.",
+   "gap": 0.7
+  },
+  {
+   "k": "u1",
+   "sub": "What happened with alcohol? One example: Warsteiner beer 473 ml, at Día. +35% on average.",
+   "say": "What happened with alcoholic drinks? One example. Warsteiner beer, the four hundred and seventy three milliliter can, at Dee-ah. Thirty five percent more expensive, on average."
+  },
+  {
+   "k": "u2",
+   "sub": "Its list price didn't change. On Tuesday the 24th the deal ended: from $2,398.50 back to $3,690.",
+   "say": "But its list price didn't change. On Tuesday the twenty fourth, the deal ended. From two thousand three hundred and ninety eight pesos, back to three thousand six hundred and ninety."
+  },
+  {
+   "k": "u3",
+   "sub": "Cif Bioactive dish soap at Día: all four sizes, +28.6%. Same Tuesday, same reason.",
+   "say": "Same with Cif Bioactive dish soap, at Dee-ah. All four sizes, twenty eight point six percent. Same Tuesday, same reason."
+  },
+  {
+   "k": "d1",
+   "sub": "On the other side: Coca-Cola 1.75 litres at Carrefour. $3,699 since Saturday the 21st, instead of $5,400: −28%.",
+   "say": "On the other side, Coca-Cola, one point seven five litres, at Carrefour. Since Saturday the twenty first, three thousand six hundred and ninety nine pesos, instead of five thousand four hundred. Twenty eight percent less.",
+   "gap": 0.7
+  },
+  {
+   "k": "f1",
+   "sub": "Can a deal move from one supermarket to another? Felpita toilet paper, 4 rolls of 30 metres. Same barcode.",
+   "say": "Can a deal move from one supermarket to another? Felpita toilet paper, four rolls of thirty metres. Same barcode."
+  },
+  {
+   "k": "f2",
+   "sub": "At Carrefour it cost $1,959.30 until Tuesday the 17th. From Wednesday the 18th: $2,799.",
+   "say": "At Carrefour it cost one thousand nine hundred and fifty nine pesos, until Tuesday the seventeenth. From Wednesday the eighteenth, two thousand seven hundred and ninety nine."
+  },
+  {
+   "k": "f3",
+   "sub": "At ChangoMás, the other way round: $2,799, then $2,099.25 from Friday the 20th, and $1,959.30 from Tuesday the 24th.",
+   "say": "At Chango Mas, it went the other way. Two thousand seven hundred and ninety nine. Then two thousand and ninety nine from Friday the twentieth. And one thousand nine hundred and fifty nine from Tuesday the twenty fourth."
+  },
+  {
+   "k": "f4",
+   "sub": "The same deal price, to the cent, moved from one supermarket to the other.",
+   "say": "The same deal price, to the cent, moved from one supermarket to the other."
+  },
+  {
+   "k": "f5",
+   "sub": "Weekly average: Carrefour +15%, ChangoMás −23%. Same list price at both: $2,799.",
+   "say": "On the weekly average, Carrefour fifteen percent more, and Chango Mas twenty three percent less. With the same list price at both.",
+   "gap": 0.7
+  },
+  {
+   "k": "m1",
+   "sub": "Now, the key day: Tuesday the 24th.",
+   "say": "Now, the key day. Tuesday the twenty fourth."
+  },
+  {
+   "k": "m2",
+   "sub": "That day, ChangoMás had 168 basket products on offer. On Monday it had 49.",
+   "say": "That day, Chango Mas had one hundred and sixty eight basket products on offer. On Monday, it had forty nine."
+  },
+  {
+   "k": "m3",
+   "sub": "At Día, the opposite: from 75 deals on Monday to 18 on Tuesday. Just like the Tuesday before.",
+   "say": "At Dee-ah, the opposite. From seventy five deals on Monday, to eighteen on Tuesday. Just like the Tuesday before."
+  },
+  {
+   "k": "m4",
+   "sub": "That Tuesday, the ChangoMás index fell to 89.9. The Día index rose to 103.6.",
+   "say": "That Tuesday, the Chango Mas index fell to eighty nine point nine. And the Dee-ah index rose to one hundred and three point six."
+  },
+  {
+   "k": "m5",
+   "sub": "On Wednesday, almost everything went back to normal: ChangoMás 42 deals, Día 70.",
+   "say": "And on Wednesday, almost everything went back to normal. Chango Mas, forty two deals. Dee-ah, seventy.",
+   "gap": 0.7
+  },
+  {
+   "k": "s1",
+   "sub": "And each chain over the whole week? ChangoMás −2.17%. Jumbo −1.01%. Carrefour −0.73%.",
+   "say": "And each chain, over the whole week? Chango Mas, down two point one seven percent. Jumbo, down one. Carrefour, down zero point seven three."
+  },
+  {
+   "k": "s2",
+   "sub": "Día was the only one that went up: +0.83%.",
+   "say": "Dee-ah was the only one that went up. Zero point eight three."
+  },
+  {
+   "k": "s3",
+   "sub": "Ranking: the same 290 products, same barcode. ChangoMás, the cheapest.",
+   "say": "And the ranking. For the same two hundred and ninety products, with the same barcode, Chango Mas was the cheapest."
+  },
+  {
+   "k": "s4",
+   "sub": "Día, 0.74% more. Carrefour, 1.38% more. Jumbo, 15.8% more for the same.",
+   "say": "Dee-ah, zero point seven four percent more. Carrefour, one point three eight. And Jumbo, fifteen point eight percent more, for exactly the same products."
+  },
+  {
+   "k": "s5",
+   "sub": "And without Tuesday the 24th? Same calculation: Día wins again and ChangoMás comes third.",
+   "say": "And if we take out Tuesday the twenty fourth? With the same calculation, Dee-ah wins again, and Chango Mas comes third."
+  },
+  {
+   "k": "s6",
+   "sub": "Bottom line: it depends a lot on the day you shop.",
+   "say": "Bottom line: it depends a lot on the day you do your shopping.",
+   "gap": 0.7
+  },
+  {
+   "k": "e1",
+   "sub": "In short: fourth week down, cheaper chicken and vegetables, and a Tuesday that changed the ranking.",
+   "say": "In short. A fourth week going down, cheaper chicken and vegetables, and a Tuesday that changed the ranking."
+  },
+  {
+   "k": "e2",
+   "sub": "On 1 December: supermarket inflation for November.",
+   "say": "On December first, the November report comes out. Supermarket inflation for the month."
+  },
+  {
+   "k": "e3",
+   "sub": "A new report every Sunday. Subscribe. Data at lacanastaindex.com",
+   "say": "And every Sunday, a new weekly report. Subscribe. All the data is at la canasta index dot com."
+  }
+ ]
+}

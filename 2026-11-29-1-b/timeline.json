@@ -1,0 +1,53 @@
+{
+ "total": 28.205,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo almacén: $252.033 en ChangoMás, o $287.727 en Jumbo.",
+   "say": "El mismo almacén: doscientos cincuenta y dos mil en ChangoMás, o casi doscientos ochenta y ocho mil en Jumbo.",
+   "gap": 0.3,
+   "start": 0.12,
+   "end": 6.19,
+   "dur": 6.07,
+   "ps": "el mˈismo ˌalmasˈen: dosjˈɛntos sinkwˈɛnta i ðˈos mˈil en ʧˈaŋɡo mˈas, o kˈasi ðosjˈɛntos oʧˈɛnta i ˈoʧo mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día $254.467. Carrefour $266.735.",
+   "say": "En Día, doscientos cincuenta y cuatro mil. En Carrefour, casi doscientos sesenta y siete mil.",
+   "start": 6.49,
+   "end": 11.304,
+   "dur": 4.814,
+   "ps": "en dˈia, dosjˈɛntos sinkwˈɛnta i kwˈatɾo mˈil. en kˌarefˈowɾ, kˈasi ðosjˈɛntos sesˈɛnta i sjˈete mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ChangoMás le gana a Día por apenas $2.434.",
+   "say": "Pero ojo: ChangoMás le gana a Día por apenas dos mil cuatrocientos pesos.",
+   "gap": 0.3,
+   "start": 11.524,
+   "end": 15.628,
+   "dur": 4.104,
+   "ps": "pˌeɾo ˈoxo: ʧˈaŋɡo mˈas le ɣˈana a ðˈia poɾ apˈenas ðˈos mˈil kwˌatɾosjˈɛntos pˈesos."
+  },
+  {
+   "k": "b2",
+   "sub": "Y 20 de sus 80 precios son ofertas, como el aceite de oliva Cocinero, desde el viernes.",
+   "say": "Y veinte de sus ochenta precios son ofertas, como el aceite de oliva Cocinero, desde el viernes.",
+   "start": 15.928,
+   "end": 21.032,
+   "dur": 5.104,
+   "ps": "i βˈAnte ðe sus oʧˈɛnta pɾˈesjos sˈon ofˈeɾtas, kˌomo el asˈAte ðe olˈiβa kˌosinˈeɾo, dˌesðe el βjˈeɾnes."
+  },
+  {
+   "k": "p1",
+   "sub": "Una vez por mes, son $35.694. Al año, $428.328.",
+   "say": "Una vez por mes, son treinta y cinco mil setecientos pesos. Al año, cuatrocientos veintiocho mil.",
+   "start": 21.252,
+   "end": 26.685,
+   "dur": 5.433,
+   "ps": "ˈuna βˈes poɾ mˈes, sˈon tɾˈAnta i sˈinko mˈil sˌetesjˈɛntos pˈesos. al ˈaɲo, kwˌatɾosjˈɛntos βAntjˈoʧo mˈil."
+  }
+ ]
+}

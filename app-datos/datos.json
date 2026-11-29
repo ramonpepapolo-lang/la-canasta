@@ -1,12 +1,12 @@
 {
- "date": "2026-11-28",
- "previous": "2026-11-27",
+ "date": "2026-11-29",
+ "previous": "2026-11-28",
  "index": {
-  "date": "2026-11-28",
-  "paid": 96.903,
-  "regular": 98.729,
-  "day_change": -0.52,
-  "days_of_data": 36,
+  "date": "2026-11-29",
+  "paid": 97.453,
+  "regular": 99.559,
+  "day_change": 0.57,
+  "days_of_data": 37,
   "series": [
    [
     "2026-10-24",
@@ -181,178 +181,156 @@
    [
     "2026-11-27",
     97.413,
-    99.108
+    99.137
    ],
    [
     "2026-11-28",
     96.903,
     98.729
+   ],
+   [
+    "2026-11-29",
+    97.453,
+    99.559
    ]
   ],
   "mode": "week",
-  "week_paid": -0.75,
-  "week_regular": 0.19,
+  "week_paid": -0.7,
+  "week_regular": 0.22,
   "now": [
-   "2026-11-22",
-   "2026-11-28"
+   "2026-11-23",
+   "2026-11-29"
   ],
   "before": [
-   "2026-11-15",
-   "2026-11-21"
+   "2026-11-16",
+   "2026-11-22"
   ]
  },
  "ranking": {
-  "label_es": "Semana del 22 al 28 de noviembre de 2026",
-  "label_en": "Week of 22 to 28 November 2026",
+  "label_es": "Semana del 29 al 30 de noviembre de 2026",
+  "label_en": "Week of 29 to 30 November 2026",
   "days": [
-   "2026-11-22",
-   "2026-11-28"
+   "2026-11-29",
+   "2026-11-29"
   ],
-  "n_products": 290,
+  "n_products": 287,
   "shops": [
    {
-    "shop": "ChangoMas",
-    "total": 1167466.24,
+    "shop": "Dia",
+    "total": 1199209.75,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1176057.36,
-    "pct": 0.74
+    "shop": "ChangoMas",
+    "total": 1246000.8,
+    "pct": 3.9
    },
    {
     "shop": "Carrefour",
-    "total": 1183564.35,
-    "pct": 1.38
+    "total": 1249436.02,
+    "pct": 4.19
    },
    {
     "shop": "Jumbo",
-    "total": 1351803.71,
-    "pct": 15.79
+    "total": 1419912.0,
+    "pct": 18.4
    }
   ]
  },
  "down": [
   {
-   "shop": "ChangoMas",
-   "name": "Cerveza Clasica Quilmes Retornable 1 L",
-   "type": "cerveza",
-   "before": 4769.0,
-   "now": 3099.85,
-   "pct": -35.0,
-   "why": "promo_start"
+   "shop": "Dia",
+   "name": "Vacío Envasado al Vacío x Kg.",
+   "type": "vacio",
+   "before": 16990.0,
+   "now": 19900.0,
+   "pct": 17.1,
+   "why": "list_up"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cerveza Clásica Quilmes 473ml",
-   "type": "cerveza",
-   "before": 2799.0,
-   "now": 1819.35,
-   "pct": -35.0,
-   "why": "promo_start"
+   "shop": "Dia",
+   "name": "Vacio de Novillo X Kg.",
+   "type": "vacio",
+   "before": 16990.0,
+   "now": 19990.0,
+   "pct": 17.7,
+   "why": "list_up"
   },
   {
-   "shop": "Jumbo",
-   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
-   "type": "tomate",
-   "before": 5599.0,
-   "now": 3999.0,
-   "pct": -28.6,
-   "why": "price"
+   "shop": "Dia",
+   "name": "Limón x Kg.",
+   "type": "limon",
+   "before": 1890.0,
+   "now": 2690.0,
+   "pct": 42.3,
+   "why": "list_up"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cerveza En Lata Brahma 354ml",
-   "type": "cerveza",
-   "before": 2209.0,
-   "now": 1656.75,
-   "pct": -25.0,
-   "why": "promo_start"
+   "shop": "Dia",
+   "name": "Pollo Entero x Kg.",
+   "type": "pollo_entero",
+   "before": 2990.0,
+   "now": 4390.0,
+   "pct": 46.8,
+   "why": "list_up"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Zapallo Coreano 500g Zapallo Coreano 1kg",
-   "type": "zapallo",
-   "before": 4490.0,
-   "now": 3499.0,
-   "pct": -22.1,
-   "why": "list_down"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Zapallo Delica",
-   "type": "zapallo",
-   "before": 5999.0,
-   "now": 4699.0,
-   "pct": -21.7,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Tomate Redondo 500 G",
-   "type": "tomate",
-   "before": 5399.0,
-   "now": 4299.0,
-   "pct": -20.4,
-   "why": "list_down"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Suprema de pollo al vacio Que Rico x kg",
-   "type": "suprema",
-   "before": 22500.0,
-   "now": 17999.0,
-   "pct": -20.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Zanahoria 250 G",
-   "type": "zanahoria",
-   "before": 1899.0,
-   "now": 1599.0,
-   "pct": -15.8,
-   "why": "list_down"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Cebolla Morada Por Kg",
-   "type": "cebolla",
-   "before": 4999.0,
-   "now": 4499.0,
-   "pct": -10.0,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Zapallo Coreano Por Kg",
-   "type": "zapallo",
-   "before": 3999.0,
-   "now": 3699.0,
-   "pct": -7.5,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Azúcar Común Tipo A Cuisine  Co",
-   "type": "azucar",
-   "before": 1750.0,
-   "now": 1650.0,
-   "pct": -5.7,
-   "why": "price"
+   "shop": "Dia",
+   "name": "Pollo Fresco x Kg.",
+   "type": "pollo_entero",
+   "before": 2990.0,
+   "now": 4390.0,
+   "pct": 46.8,
+   "why": "list_up"
   }
  ],
  "up": [
   {
-   "shop": "ChangoMas",
-   "name": "Choclo 500 G",
-   "type": "choclo",
-   "before": 2299.0,
-   "now": 3999.0,
-   "pct": 73.9,
+   "shop": "Dia",
+   "name": "Pollo Entero x Kg.",
+   "type": "pollo_entero",
+   "before": 2990.0,
+   "now": 4390.0,
+   "pct": 46.8,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pollo Fresco x Kg.",
+   "type": "pollo_entero",
+   "before": 2990.0,
+   "now": 4390.0,
+   "pct": 46.8,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Limón x Kg.",
+   "type": "limon",
+   "before": 1890.0,
+   "now": 2690.0,
+   "pct": 42.3,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Vacio de Novillo X Kg.",
+   "type": "vacio",
+   "before": 16990.0,
+   "now": 19990.0,
+   "pct": 17.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Vacío Envasado al Vacío x Kg.",
+   "type": "vacio",
+   "before": 16990.0,
+   "now": 19900.0,
+   "pct": 17.1,
    "why": "list_up"
   }
  ],
- "n_down": 12,
- "n_up": 1
+ "n_down": 0,
+ "n_up": 5
 }

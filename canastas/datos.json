@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17385.36,
+     "total": 16658.36,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -122,10 +122,10 @@
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 10900.0,
-       "cost": 1308.0,
-       "name": "Chorizo fresco en gancho x kg",
-       "sku_id": "250077",
+       "unit_price": 10500.0,
+       "cost": 1260.0,
+       "name": "Chorizo de cerdo al gancho x kg",
+       "sku_id": "50037",
        "promo": false
       },
       {
@@ -152,20 +152,20 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 1574.75,
-       "cost": 944.85,
-       "name": "Carbon vegetal asados x 4 kg",
-       "sku_id": "123760",
+       "unit_price": 1249.75,
+       "cost": 749.85,
+       "name": "Carbón vegetal 4 kg.",
+       "sku_id": "19873",
        "promo": false
       },
       {
        "ing": "provoleta",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 24950.0,
-       "cost": 1996.0,
-       "name": "Queso provolone en trozo Bulnez 200 grs",
-       "sku_id": "281136",
+       "unit_price": 18900.0,
+       "cost": 1512.0,
+       "name": "Queso provolone hilado Lucrecia x kg.",
+       "sku_id": "120927",
        "promo": true
       },
       {
@@ -192,10 +192,10 @@
        "ing": "lechuga",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 5490.0,
-       "cost": 1372.5,
-       "name": "Lechuga mantecosa Huella Natural 200 grs",
-       "sku_id": "228298",
+       "unit_price": 5890.0,
+       "cost": 1472.5,
+       "name": "Lechuga mantecosa Rocky 200 grs",
+       "sku_id": "79776",
        "promo": false
       },
       {
@@ -253,7 +253,7 @@
      "fixed_total": 2840.0
     },
     "Jumbo": {
-     "total": 19141.27,
+     "total": 18898.66,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -274,8 +274,8 @@
        "fixed": false,
        "unit_price": 17999.0,
        "cost": 2699.85,
-       "name": "Vacio Novillito",
-       "sku_id": "330346",
+       "name": "Vacio De Novillito Ca-cong.",
+       "sku_id": "311326",
        "promo": false
       },
       {
@@ -372,10 +372,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 5535.21,
-       "cost": 2767.61,
-       "name": "Cerveza Rubia 710 Cc Schneider",
-       "sku_id": "272150",
+       "unit_price": 5050.0,
+       "cost": 2525.0,
+       "name": "Cerveza Rubia 1000 Ml Schneider",
+       "sku_id": "26673",
        "promo": false
       },
       {
@@ -457,8 +457,8 @@
        "fixed": false,
        "unit_price": 11089.0,
        "cost": 665.34,
-       "name": "Morcilla Rosca Campo Austral Al Vacío 400 Gr",
-       "sku_id": "161135",
+       "name": "Morcilla Tradicional Campo Austral Al Vacío 400 Gr",
+       "sku_id": "161131",
        "promo": false
       },
       {
@@ -571,7 +571,7 @@
      "fixed_total": 2773.25
     },
     "Dia": {
-     "total": 17235.63,
+     "total": 17505.47,
      "complete": false,
      "missing": [
       "pan"
@@ -592,10 +592,10 @@
        "ing": "vacio",
        "qty": 0.15,
        "fixed": false,
-       "unit_price": 16990.0,
-       "cost": 2548.5,
-       "name": "Vacio de Novillo X Kg.",
-       "sku_id": "162846",
+       "unit_price": 19900.0,
+       "cost": 2985.0,
+       "name": "Vacío Envasado al Vacío x Kg.",
+       "sku_id": "279533",
        "promo": false
       },
       {
@@ -678,10 +678,10 @@
        "ing": "vino",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 4653.33,
-       "cost": 1163.33,
-       "name": "Vino Tinto Vasco Viejo 750 Ml.",
-       "sku_id": "180719",
+       "unit_price": 3986.67,
+       "cost": 996.67,
+       "name": "Vino Tinto Clasico Finca Norte 750 Ml.",
+       "sku_id": "260650",
        "promo": true
       },
       {
@@ -734,8 +734,8 @@
    "ranking": [
     "Carrefour",
     "Dia",
-    "ChangoMas",
-    "Jumbo"
+    "Jumbo",
+    "ChangoMas"
    ],
    "cheapest": "Carrefour",
    "common": [
@@ -862,12 +862,13 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 35620.95,
+     "total": 32922.45,
      "complete": false,
      "missing": [
-      "pollo"
+      "pollo",
+      "naranja"
      ],
-     "kcal": 16792,
+     "kcal": 16087,
      "items": [
       {
        "ing": "avena",
@@ -895,8 +896,8 @@
        "fixed": false,
        "unit_price": 5111.11,
        "cost": 5111.11,
-       "name": "Yogur entero Milkaut vainilla sachet 900 g.",
-       "sku_id": "78123",
+       "name": "Yogur entero Milkaut frutilla sachet 900 g.",
+       "sku_id": "78118",
        "promo": false
       },
       {
@@ -979,11 +980,7 @@
        "ing": "naranja",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 1799.0,
-       "cost": 2698.5,
-       "name": "Naranja ombligo premiun x kg.",
-       "sku_id": "95664",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "tomate",
@@ -1057,12 +1054,13 @@
       }
      ],
      "lacks": [
-      "pollo"
+      "pollo",
+      "naranja"
      ],
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 41869.63,
+     "total": 38871.13,
      "complete": false,
      "missing": [
       "leche"
@@ -1179,10 +1177,10 @@
        "ing": "naranja",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 2998.5,
-       "name": "Naranja Ombligo Elegida Por Kg",
-       "sku_id": "10252",
+       "unit_price": 1499.0,
+       "cost": 2248.5,
+       "name": "Naranja Ombligo X Kg",
+       "sku_id": "167706",
        "promo": false
       },
       {
@@ -1262,7 +1260,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 31867.77,
+     "total": 30519.27,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1462,7 +1460,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 37503.1,
+     "total": 33768.1,
      "complete": false,
      "missing": [
       "yogur"
@@ -1509,8 +1507,8 @@
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 2990.0,
-       "cost": 4485.0,
+       "unit_price": 4390.0,
+       "cost": 6585.0,
        "name": "Pollo Fresco x Kg.",
        "sku_id": "90150",
        "promo": false
@@ -1678,7 +1676,6 @@
     "pan_lactal",
     "banana",
     "manzana",
-    "naranja",
     "tomate",
     "zanahoria",
     "cebolla",
@@ -1927,8 +1924,8 @@
        "fixed": false,
        "unit_price": 902.85,
        "cost": 2708.55,
-       "name": "Galletitas de limón Maná livianas 136 g.",
-       "sku_id": "107106",
+       "name": "Galletitas Maná de vainilla livianas 136 g.",
+       "sku_id": "100955",
        "promo": true
       },
       {
@@ -2458,8 +2455,8 @@
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 2990.0,
-       "cost": 4485.0,
+       "unit_price": 4390.0,
+       "cost": 6585.0,
        "name": "Pollo Fresco x Kg.",
        "sku_id": "90150",
        "promo": false

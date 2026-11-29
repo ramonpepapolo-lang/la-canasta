@@ -3,111 +3,111 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.4,
+ "inflation": -0.51,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -1.78,
- "inflation_core": 0.84,
+ "inflation_other": -1.9,
+ "inflation_core": 0.72,
  "base_date": "2026-10-31",
- "end_date": "2026-11-28",
- "days_of_data": 28,
- "prices_collected": 594321,
+ "end_date": "2026-11-29",
+ "days_of_data": 29,
+ "prices_collected": 618389,
  "headline": {
-  "end_to_end_paid": -2.63,
-  "end_to_end_regular": -1.22,
+  "end_to_end_paid": -2.07,
+  "end_to_end_regular": -0.39,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -1.78,
-  "week_regular": -0.4,
-  "week_paid_core": 0.18,
-  "week_regular_core": 0.84,
+  "week_paid": -1.9,
+  "week_regular": -0.51,
+  "week_paid_core": 0.17,
+  "week_regular_core": 0.72,
   "week_now": [
-   "2026-11-22",
-   "2026-11-28"
+   "2026-11-23",
+   "2026-11-29"
   ],
   "week_before": [
    "2026-10-24",
-   "2026-10-28"
+   "2026-10-29"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -0.23
+   "pct": -0.79
   },
   {
    "shop": "ChangoMas",
-   "pct": -4.61
+   "pct": -4.51
   },
   {
    "shop": "Dia",
-   "pct": -1.43
+   "pct": -0.98
   },
   {
    "shop": "Jumbo",
-   "pct": -0.53
+   "pct": -1.16
   }
  ],
  "groups": [
   {
-   "group": "otros_alimentos",
-   "in_headline": true,
-   "pct": 2.44
-  },
-  {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.11
+   "pct": 2.19
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": 1.7
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 1.49
+   "pct": 1.44
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 1.49
+   "pct": 1.38
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 1.41
-  },
-  {
-   "group": "limpieza",
-   "in_headline": true,
-   "pct": 1.2
+   "pct": 1.36
   },
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 0.99
+   "pct": 1.17
   },
   {
-   "group": "cafe_te_yerba",
+   "group": "limpieza",
    "in_headline": true,
-   "pct": 0.92
-  },
-  {
-   "group": "aceites",
-   "in_headline": true,
-   "pct": 0.8
-  },
-  {
-   "group": "lacteos",
-   "in_headline": true,
-   "pct": 0.66
-  },
-  {
-   "group": "carne_vacuna",
-   "in_headline": true,
-   "pct": 0.33
+   "pct": 1.08
   },
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": -1.14
+   "pct": 0.97
+  },
+  {
+   "group": "cafe_te_yerba",
+   "in_headline": true,
+   "pct": 0.88
+  },
+  {
+   "group": "aceites",
+   "in_headline": true,
+   "pct": 0.67
+  },
+  {
+   "group": "lacteos",
+   "in_headline": true,
+   "pct": 0.55
+  },
+  {
+   "group": "carne_vacuna",
+   "in_headline": true,
+   "pct": 0.26
   },
   {
    "group": "carne_ave",
@@ -117,13 +117,13 @@
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -12.46
+   "pct": -13.27
   }
  ],
- "products_compared": 926,
- "products_up": 362,
- "products_down": 287,
- "products_same": 277,
+ "products_compared": 935,
+ "products_up": 379,
+ "products_down": 272,
+ "products_same": 284,
  "top_up": [
   {
    "type": "manteca",
@@ -142,10 +142,10 @@
    "shop": "Dia",
    "sku_id": "110069",
    "name": "Pasta Dental Colgate Sensitive Whitening 100 Gr.",
-   "before": 3841.6,
+   "before": 3833.0,
    "now": 6320.0,
-   "pct": 64.51,
-   "regular_pct": 5.19
+   "pct": 64.88,
+   "regular_pct": 4.29
   },
   {
    "type": "pasta_dental",
@@ -188,9 +188,9 @@
    "shop": "Jumbo",
    "sku_id": "167685",
    "name": "Cebolla Superior Por Kg",
-   "before": 4299.0,
-   "now": 2213.29,
-   "pct": -48.52,
+   "before": 4249.0,
+   "now": 2170.43,
+   "pct": -48.92,
    "regular_pct": null
   },
   {
@@ -202,7 +202,18 @@
    "before": 3999.0,
    "now": 2113.29,
    "pct": -47.15,
-   "regular_pct": -35.72
+   "regular_pct": -32.87
+  },
+  {
+   "type": "cebolla",
+   "type_en": "Onions",
+   "shop": "Carrefour",
+   "sku_id": "7968",
+   "name": "Cebolla x kg.",
+   "before": 3999.0,
+   "now": 2151.86,
+   "pct": -46.19,
+   "regular_pct": -37.51
   },
   {
    "type": "cebolla",
@@ -218,24 +229,13 @@
   {
    "type": "cebolla",
    "type_en": "Onions",
-   "shop": "Carrefour",
-   "sku_id": "7968",
-   "name": "Cebolla x kg.",
-   "before": 3999.0,
-   "now": 2181.86,
-   "pct": -45.44,
-   "regular_pct": -37.51
-  },
-  {
-   "type": "cebolla",
-   "type_en": "Onions",
    "shop": "Dia",
    "sku_id": "90063",
    "name": "Cebolla Comercial en bolsa malla x Kg.",
-   "before": 3810.0,
+   "before": 3673.33,
    "now": 2275.71,
-   "pct": -40.27,
-   "regular_pct": -29.85
+   "pct": -38.05,
+   "regular_pct": -25.34
   }
  ],
  "series": [
@@ -441,6 +441,13 @@
    "regular": 98.729,
    "paid7": 98.363,
    "regular7": 99.4
+  },
+  {
+   "date": "2026-11-29",
+   "paid": 97.453,
+   "regular": 99.559,
+   "paid7": 98.29,
+   "regular7": 99.438
   }
  ]
 }

@@ -1,5 +1,76 @@
 [
  {
+  "id": "2026-11-29",
+  "start": "2026-11-29",
+  "end": "2026-11-30",
+  "label_es": "Semana del 29 al 30 de noviembre de 2026",
+  "label_en": "Week of 29 to 30 November 2026",
+  "complete": false,
+  "days": [
+   "2026-11-29",
+   "2026-11-29"
+  ],
+  "days_of_data": 1,
+  "n_products": 287,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1199209.75,
+    "pct": 0.0
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1246000.8,
+    "pct": 3.9
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1249436.02,
+    "pct": 4.19
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1419912.0,
+    "pct": 18.4
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 103,
+   "Jumbo": 5,
+   "ChangoMas": 126,
+   "Dia": 117
+  },
+  "examples": [
+   {
+    "ean": "7791290796898",
+    "name": "Suavizante Comfort Concentrado Lavanda 380ml",
+    "low_shop": "Dia",
+    "low": 2890.0,
+    "high_shop": "Jumbo",
+    "high": 6400.0,
+    "pct": 121.5
+   },
+   {
+    "ean": "7891150105836",
+    "name": "Suavizante Comfort Secrets 10 500ml",
+    "low_shop": "Dia",
+    "low": 5394.0,
+    "high_shop": "Jumbo",
+    "high": 9950.0,
+    "pct": 84.5
+   },
+   {
+    "ean": "7891150028944",
+    "name": "Suavizante Comfort Frescor Intenso 1l",
+    "low_shop": "Dia",
+    "low": 9174.0,
+    "high_shop": "Jumbo",
+    "high": 16850.0,
+    "pct": 83.7
+   }
+  ]
+ },
+ {
   "id": "2026-11-22",
   "start": "2026-11-22",
   "end": "2026-11-28",

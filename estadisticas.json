@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-11-29 14:42",
+ "when_utc": "2026-11-29 16:29",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -17,9 +17,9 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "779",
+  "subscribers_text": "778",
   "views_total_text": "197,612",
-  "views_sum_of_videos": 93871,
+  "views_sum_of_videos": 93938,
   "videos": 55,
   "list": [
    {
@@ -149,7 +149,7 @@
     "player_status": null,
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
     "published": "2026-11-22",
-    "views": 16,
+    "views": 15,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -161,7 +161,7 @@
     "player_status": null,
     "title": "Aceite de oliva La Toscana: $6.889 en Carrefour, $11.600 en Jumbo",
     "published": "2026-11-21",
-    "views": 55,
+    "views": 56,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -449,7 +449,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 27495,
+    "views": 27551,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -521,9 +521,9 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 1391,
+    "views": 1393,
     "views_exact": true,
-    "likes": 148,
+    "likes": 150,
     "comments": null
    },
    {
@@ -569,9 +569,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 21676,
+    "views": 21677,
     "views_exact": true,
-    "likes": 182,
+    "likes": 181,
     "comments": 1
    },
    {
@@ -629,7 +629,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 10081,
+    "views": 10093,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -677,7 +677,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 20895,
+    "views": 20891,
     "views_exact": true,
     "likes": 5,
     "comments": 2

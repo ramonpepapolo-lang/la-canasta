@@ -1,0 +1,62 @@
+{
+ "total": 28.111,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 9 panes. Mismo código de barras.",
+   "say": "Los mismos nueve panes. Mismo código de barras.",
+   "start": 0.12,
+   "end": 2.703,
+   "dur": 2.583,
+   "ps": "los mˈismos nwˈeβe pˈanes. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$30.213 en Día. $41.300 en Jumbo.",
+   "say": "Treinta mil doscientos trece en Día. Cuarenta y un mil trescientos en Jumbo.",
+   "gap": 0.3,
+   "start": 2.923,
+   "end": 7.235,
+   "dur": 4.312,
+   "ps": "tɾˈAnta mˈil ðosjˈɛntos tɾˈese en dˈia. kwaɾˈɛnta i ˈun mˈil tɾesjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás $35.735. Carrefour $36.442.",
+   "say": "ChangoMás, treinta y cinco mil setecientos. Carrefour, treinta y seis mil cuatrocientos.",
+   "start": 7.535,
+   "end": 12.638,
+   "dur": 5.103,
+   "ps": "ʧˈaŋɡo mˈas, tɾˈAnta i sˈinko mˈil sˌetesjˈɛntos. kˌarefˈowɾ, tɾˈAnta i sˈAs mˈil kwˌatɾosjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en Día, 6 de los 9 están en oferta desde el miércoles 25.",
+   "say": "Pero ojo. En Día, seis de los nueve están en oferta, desde el miércoles veinticinco.",
+   "gap": 0.3,
+   "start": 12.858,
+   "end": 17.204,
+   "dur": 4.345,
+   "ps": "pˌeɾo ˈoxo. en dˈia, sˈAs ðe los nwˈeβe estˈan en ofˈeɾta, dˌesðe el mjˈeɾkoles βˌAntisˈinko."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin ofertas, los tres quedan casi iguales: unos $38.400.",
+   "say": "Sin ofertas, los tres quedan casi iguales: unos treinta y ocho mil cuatrocientos.",
+   "start": 17.504,
+   "end": 22.062,
+   "dur": 4.558,
+   "ps": "sin ofˈeɾtas, los tɾˈes kˈeðan kˈasi iɣwˈales: ˈunos tɾˈAnta i ˈoʧo mˈil kwˌatɾosjˈɛntos."
+  },
+  {
+   "k": "p1",
+   "sub": "Un lactal grande por semana en Día y no en Jumbo: por mes son $8.600.",
+   "say": "Un lactal grande por semana, en Día y no en Jumbo: por mes son ocho mil seiscientos.",
+   "start": 22.282,
+   "end": 26.691,
+   "dur": 4.409,
+   "ps": "ˈun laktˈal ɣɾˈande poɾ semˈana, en dˈia i nˈo en xˈumbo: poɾ mˈes sˈon ˈoʧo mˈil sAsjˈɛntos."
+  }
+ ]
+}

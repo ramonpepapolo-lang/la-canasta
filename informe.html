@@ -432,6 +432,7 @@ ul.plain { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; max-wid
         <dl class="facts" id="facts"></dl>
       </div>
       <p class="period" id="period"></p>
+      <p style="margin:0.8rem 0 0"><a id="resumenLink" hidden style="font-weight:700" target="_blank" rel="noopener"><span data-lang="es">Informe en una página (PDF) →</span><span data-lang="en">One-page report (PDF) →</span></a></p>
     </section>
 
     <section class="note-box" id="noteBox" hidden>
@@ -714,6 +715,9 @@ function render() {
   $("noteBox").hidden = !note;
   if (note) { const n = $("note"); n.textContent = ""; note.trim().split(/\n\s*\n/).forEach(p => n.append(el("p", null, p.trim()))); }
 
+  // one-page summary PDF, when there is one (informes/resumen/YYYY-MM-es.pdf), added 30 Nov 2026
+  const rs = $("resumenLink"); rs.hidden = true;
+  fetch(`informes/resumen/${m}-${lang === "en" ? "en" : "es"}.pdf`, { method: "HEAD" }).then(r => { if (r.ok) { rs.href = r.url; rs.hidden = false; } }).catch(() => {});
   chart();
   bars($("groups"), rep.groups.map(g => ({ label: (GROUP[g.group] || [g.group, g.group])[lang === "es" ? 0 : 1], pct: g.pct, out: !g.in_headline,
     sub: g.in_headline ? null : L("no cuenta en el número principal", "not in the main number") })));

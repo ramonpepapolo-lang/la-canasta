@@ -1,0 +1,24 @@
+name: Newsletter (one hand-written monthly email)
+on:
+  workflow_dispatch:
+    inputs:
+      month: {description: "YYYY-MM", required: true}
+      subject: {description: "Subject", required: true}
+permissions:
+  contents: write
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: Send
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
+          BREVO_SENDER: ${{ secrets.BREVO_SENDER }}
+        run: python send_newsletter.py "${{ inputs.month }}" "${{ inputs.subject }}"
+      - name: Save that it was sent
+        run: |
+          git config user.name "la-canasta-bot" && git config user.email "actions@users.noreply.github.com"
+          git add index/informes/enviados.txt && git commit -q -m "Newsletter ${{ inputs.month }} sent" && git pull -q --rebase && git push -q

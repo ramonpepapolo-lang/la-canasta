@@ -14,6 +14,10 @@ for i, m in enumerate(json.load(open(SRC, encoding="utf-8"))):
         msg["bcc"] = [{"email": BCC}]
     if m.get("headers"):
         msg["headers"] = m["headers"]
+    if m.get("attachment"):  # a PDF in this branch, sent as an attachment (added 30 Nov 2026)
+        import base64
+        msg["attachment"] = [{"name": os.path.basename(m["attachment"]),
+                              "content": base64.b64encode(open(m["attachment"], "rb").read()).decode()}]
     req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", data=json.dumps(msg).encode(), method="POST",
                                  headers={"api-key": KEY, "content-type": "application/json", "accept": "application/json"})
     try:

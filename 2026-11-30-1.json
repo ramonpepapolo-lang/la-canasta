@@ -1,0 +1,8 @@
+{"voice":"em_alex","speed":1.08,"pre":0.12,"gap":0.22,"tail":1.3,"lines":[
+{"k":"h1","sub":"Los mismos 9 panes. Mismo código de barras.","say":"Los mismos nueve panes. Mismo código de barras."},
+{"k":"h2","sub":"$30.213 en Día. $41.300 en Jumbo.","say":"Treinta mil doscientos trece en Día. Cuarenta y un mil trescientos en Jumbo.","gap":0.3},
+{"k":"w1","sub":"ChangoMás $35.735. Carrefour $36.442.","say":"En ChangoMás, treinta y cinco mil setecientos. En Carrefour, treinta y seis mil cuatrocientos."},
+{"k":"b1","sub":"Pero ojo: en Día, 6 de los 9 están en oferta desde el miércoles 25.","say":"Pero ojo. En Día, seis de los nueve están en oferta, desde el miércoles veinticinco.","gap":0.3},
+{"k":"b2","sub":"Sin ofertas, Día, Carrefour y ChangoMás quedan casi iguales: unos $38.400.","say":"Sin ofertas, Día, Carrefour y ChangoMás quedan casi iguales: unos treinta y ocho mil cuatrocientos."},
+{"k":"p1","sub":"Un lactal grande por semana en Día y no en Jumbo: por mes son $8.600.","say":"Un lactal grande por semana, en Día y no en Jumbo: por mes son ocho mil seiscientos pesos."}
+]}

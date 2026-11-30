@@ -1,0 +1,353 @@
+{
+ "id": "2026-11-29",
+ "start": "2026-11-29",
+ "end": "2026-11-30",
+ "label_es": "Semana del 29 al 30 de noviembre de 2026",
+ "label_en": "Week of 29 to 30 November 2026",
+ "before_start": "2026-11-22",
+ "before_end": "2026-11-23",
+ "days_now": [
+  "2026-11-29",
+  "2026-11-30"
+ ],
+ "days_before": [
+  "2026-11-22",
+  "2026-11-23"
+ ],
+ "min_in_stock": 2,
+ "paid": -0.09,
+ "regular": 0.24,
+ "shops": [
+  {
+   "shop": "Carrefour",
+   "pct": -0.51
+  },
+  {
+   "shop": "Jumbo",
+   "pct": -2.83
+  },
+  {
+   "shop": "ChangoMas",
+   "pct": -0.15
+  },
+  {
+   "shop": "Dia",
+   "pct": 2.56
+  }
+ ],
+ "groups": [
+  {
+   "group": "pan_cereales",
+   "name_es": "Pan y cereales",
+   "name_en": "Bread and cereals",
+   "in_headline": true,
+   "pct": 4.81
+  },
+  {
+   "group": "frutas",
+   "name_es": "Frutas",
+   "name_en": "Fruit",
+   "in_headline": true,
+   "pct": 4.4
+  },
+  {
+   "group": "alcohol",
+   "name_es": "Bebidas alcohólicas",
+   "name_en": "Alcoholic drinks",
+   "in_headline": true,
+   "pct": 4.32
+  },
+  {
+   "group": "cuidado_personal",
+   "name_es": "Cuidado personal",
+   "name_en": "Personal care",
+   "in_headline": false,
+   "pct": 2.54
+  },
+  {
+   "group": "otros_alimentos",
+   "name_es": "Otros alimentos",
+   "name_en": "Other food",
+   "in_headline": true,
+   "pct": 2.28
+  },
+  {
+   "group": "aceites",
+   "name_es": "Aceites",
+   "name_en": "Oils",
+   "in_headline": true,
+   "pct": 1.34
+  },
+  {
+   "group": "carne_vacuna",
+   "name_es": "Carne vacuna",
+   "name_en": "Beef",
+   "in_headline": true,
+   "pct": 0.96
+  },
+  {
+   "group": "aguas_gaseosas",
+   "name_es": "Aguas y gaseosas",
+   "name_en": "Water and soft drinks",
+   "in_headline": true,
+   "pct": 0.95
+  },
+  {
+   "group": "cafe_te_yerba",
+   "name_es": "Café, té y yerba",
+   "name_en": "Coffee, tea and yerba",
+   "in_headline": true,
+   "pct": 0.65
+  },
+  {
+   "group": "limpieza",
+   "name_es": "Limpieza",
+   "name_en": "Cleaning products",
+   "in_headline": true,
+   "pct": 0.56
+  },
+  {
+   "group": "azucar",
+   "name_es": "Azúcar y dulces",
+   "name_en": "Sugar and sweets",
+   "in_headline": true,
+   "pct": 0.1
+  },
+  {
+   "group": "lacteos",
+   "name_es": "Lácteos y huevos",
+   "name_en": "Dairy and eggs",
+   "in_headline": true,
+   "pct": -1.03
+  },
+  {
+   "group": "verduras",
+   "name_es": "Verduras",
+   "name_en": "Vegetables",
+   "in_headline": true,
+   "pct": -6.78
+  },
+  {
+   "group": "carne_ave",
+   "name_es": "Pollo",
+   "name_en": "Chicken",
+   "in_headline": true,
+   "pct": -11.41
+  }
+ ],
+ "products_compared": 907,
+ "products_up": 150,
+ "products_down": 124,
+ "products_same": 633,
+ "top_up": [
+  {
+   "type": "galletitas",
+   "type_en": "Biscuits",
+   "shop": "Dia",
+   "sku_id": "52289",
+   "name": "Galletitas Rellenas Melba 360 Gr.",
+   "before": 2250.0,
+   "now": 4540.0,
+   "pct": 101.78,
+   "regular_pct": 0.0
+  },
+  {
+   "type": "harina_000",
+   "type_en": "Wheat flour 000 / 0000",
+   "shop": "Dia",
+   "sku_id": "300779",
+   "name": "Harina 0000 con Vitaminas Favorita 1 Kg.",
+   "before": 1050.0,
+   "now": 1836.0,
+   "pct": 74.86,
+   "regular_pct": 8.0
+  },
+  {
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "ChangoMas",
+   "sku_id": "219133",
+   "name": "Shampoo Dove Hidratación 400ml",
+   "before": 6647.4,
+   "now": 11079.0,
+   "pct": 66.67,
+   "regular_pct": 0.0
+  },
+  {
+   "type": "cebolla",
+   "type_en": "Onions",
+   "shop": "Carrefour",
+   "sku_id": "6937",
+   "name": "Cebolla Sanes en red 4 uni",
+   "before": 2999.0,
+   "now": 4990.0,
+   "pct": 66.39,
+   "regular_pct": 0.0
+  },
+  {
+   "type": "yerba",
+   "type_en": "Yerba mate",
+   "shop": "Carrefour",
+   "sku_id": "3163",
+   "name": "Yerba mate Amanda tradicional 500 grs",
+   "before": 1735.0,
+   "now": 2675.0,
+   "pct": 54.18,
+   "regular_pct": 0.22
+  }
+ ],
+ "top_down": [
+  {
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "Carrefour",
+   "sku_id": "153889",
+   "name": "Shampoo Fructis Hydraliss 350 ml",
+   "before": 8990.0,
+   "now": 5394.0,
+   "pct": -40.0,
+   "regular_pct": 0.0
+  },
+  {
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "Dia",
+   "sku_id": "300040",
+   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
+   "before": 11880.0,
+   "now": 7128.0,
+   "pct": -40.0,
+   "regular_pct": 0.0
+  },
+  {
+   "type": "tomate",
+   "type_en": "Tomatoes",
+   "shop": "Jumbo",
+   "sku_id": "167769",
+   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
+   "before": 6599.0,
+   "now": 3999.0,
+   "pct": -39.4,
+   "regular_pct": null
+  },
+  {
+   "type": "vino",
+   "type_en": "Red wine",
+   "shop": "ChangoMas",
+   "sku_id": "1520",
+   "name": "Vino Tinto Suter Malbec 750ml",
+   "before": 4829.0,
+   "now": 2999.0,
+   "pct": -37.9,
+   "regular_pct": 0.0
+  },
+  {
+   "type": "cerveza",
+   "type_en": "Beer",
+   "shop": "Dia",
+   "sku_id": "259728",
+   "name": "Cerveza Schneider Rubia 710 Ml.",
+   "before": 3890.0,
+   "now": 2490.0,
+   "pct": -35.99,
+   "regular_pct": 0.0
+  }
+ ],
+ "promos_now": {
+  "Carrefour": 39.5,
+  "ChangoMas": 32.5,
+  "Dia": 71.0
+ },
+ "promos_before": {
+  "Carrefour": 62.0,
+  "ChangoMas": 49.0,
+  "Dia": 80.0
+ },
+ "series": [
+  {
+   "date": "2026-11-22",
+   "paid": 97.967,
+   "regular": 99.295
+  },
+  {
+   "date": "2026-11-23",
+   "paid": 98.822,
+   "regular": 99.294
+  },
+  {
+   "date": "2026-11-29",
+   "paid": 97.453,
+   "regular": 99.559
+  },
+  {
+   "date": "2026-11-30",
+   "paid": 99.393,
+   "regular": 99.505
+  }
+ ],
+ "ranking": {
+  "days": [
+   "2026-11-29",
+   "2026-11-30"
+  ],
+  "days_of_data": 2,
+  "n_products": 303,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1277386.75,
+    "pct": 0.0
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1322857.32,
+    "pct": 3.56
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1356577.0,
+    "pct": 6.2
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1510362.0,
+    "pct": 18.24
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 111,
+   "Jumbo": 5,
+   "ChangoMas": 125,
+   "Dia": 128
+  },
+  "examples": [
+   {
+    "ean": "7791290796898",
+    "name": "Suavizante Comfort Concentrado Lavanda 380ml",
+    "low_shop": "Dia",
+    "low": 2890.0,
+    "high_shop": "Jumbo",
+    "high": 6400.0,
+    "pct": 121.5
+   },
+   {
+    "ean": "7891150105836",
+    "name": "Suavizante Comfort Secrets 10 500ml",
+    "low_shop": "Dia",
+    "low": 5394.0,
+    "high_shop": "Jumbo",
+    "high": 9950.0,
+    "pct": 84.5
+   },
+   {
+    "ean": "7790240017069",
+    "name": "Vino Blanco Alaris Sauvignon Blanc 750 Ml",
+    "low_shop": "ChangoMas",
+    "low": 3499.0,
+    "high_shop": "Dia",
+    "high": 6444.0,
+    "pct": 84.2
+   }
+  ]
+ }
+}

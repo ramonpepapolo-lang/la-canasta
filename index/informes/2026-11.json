@@ -1,108 +1,108 @@
 {
  "month": "2026-11",
- "complete": false,
+ "complete": true,
  "full_month": false,
  "method": "week",
- "inflation": -0.48,
+ "inflation": -0.51,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -1.9,
- "inflation_core": 0.75,
+ "inflation_other": -1.94,
+ "inflation_core": 0.7,
  "base_date": "2026-10-31",
- "end_date": "2026-11-29",
- "days_of_data": 29,
- "prices_collected": 618389,
+ "end_date": "2026-11-30",
+ "days_of_data": 30,
+ "prices_collected": 642460,
  "headline": {
-  "end_to_end_paid": -2.07,
-  "end_to_end_regular": -0.39,
+  "end_to_end_paid": -0.12,
+  "end_to_end_regular": -0.44,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -1.9,
-  "week_regular": -0.48,
-  "week_paid_core": 0.17,
-  "week_regular_core": 0.75,
+  "week_paid": -1.94,
+  "week_regular": -0.51,
+  "week_paid_core": 0.21,
+  "week_regular_core": 0.7,
   "week_now": [
-   "2026-11-23",
-   "2026-11-29"
+   "2026-11-24",
+   "2026-11-30"
   ],
   "week_before": [
    "2026-10-24",
-   "2026-10-29"
+   "2026-10-30"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -0.79
+   "pct": -1.07
   },
   {
    "shop": "ChangoMas",
-   "pct": -4.51
+   "pct": -4.28
   },
   {
    "shop": "Dia",
-   "pct": -0.98
+   "pct": -0.61
   },
   {
    "shop": "Jumbo",
-   "pct": -1.16
+   "pct": -1.47
   }
  ],
  "groups": [
   {
+   "group": "frutas",
+   "in_headline": true,
+   "pct": 2.66
+  },
+  {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.19
+   "pct": 2.25
   },
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": 1.7
-  },
-  {
-   "group": "aguas_gaseosas",
-   "in_headline": true,
-   "pct": 1.44
+   "pct": 1.64
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 1.38
-  },
-  {
-   "group": "pan_cereales",
-   "in_headline": true,
    "pct": 1.36
   },
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 1.17
+   "pct": 1.35
+  },
+  {
+   "group": "pan_cereales",
+   "in_headline": true,
+   "pct": 1.32
+  },
+  {
+   "group": "aguas_gaseosas",
+   "in_headline": true,
+   "pct": 1.32
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 1.08
-  },
-  {
-   "group": "frutas",
-   "in_headline": true,
-   "pct": 0.97
+   "pct": 1.06
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.88
+   "pct": 0.85
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.67
+   "pct": 0.65
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.55
+   "pct": 0.45
   },
   {
    "group": "carne_vacuna",
@@ -112,18 +112,18 @@
   {
    "group": "carne_ave",
    "in_headline": true,
-   "pct": -2.36
+   "pct": -2.54
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -13.27
+   "pct": -13.85
   }
  ],
- "products_compared": 935,
- "products_up": 379,
- "products_down": 272,
- "products_same": 284,
+ "products_compared": 933,
+ "products_up": 386,
+ "products_down": 252,
+ "products_same": 295,
  "top_up": [
   {
    "type": "manteca",
@@ -131,9 +131,9 @@
    "shop": "Carrefour",
    "sku_id": "28722",
    "name": "Manteca Tonadita calidad extra 200 g.",
-   "before": 2199.0,
+   "before": 2513.29,
    "now": 4600.0,
-   "pct": 109.19,
+   "pct": 83.03,
    "regular_pct": 4.57
   },
   {
@@ -142,10 +142,10 @@
    "shop": "Dia",
    "sku_id": "110069",
    "name": "Pasta Dental Colgate Sensitive Whitening 100 Gr.",
-   "before": 3833.0,
+   "before": 3826.86,
    "now": 6320.0,
-   "pct": 64.88,
-   "regular_pct": 4.29
+   "pct": 65.15,
+   "regular_pct": 3.66
   },
   {
    "type": "pasta_dental",
@@ -170,15 +170,15 @@
    "regular_pct": 5.49
   },
   {
-   "type": "dulce_de_leche",
-   "type_en": "Dulce de leche",
-   "shop": "Carrefour",
-   "sku_id": "7238",
-   "name": "Dulce de leche San Ignacio tradicional 400 g.",
-   "before": 2462.85,
-   "now": 3925.0,
-   "pct": 59.37,
-   "regular_pct": 3.59
+   "type": "pasta_dental",
+   "type_en": "Toothpaste",
+   "shop": "Dia",
+   "sku_id": "311096",
+   "name": "Pasta Dental Colgate Luminous White Color Correct 70 Gr.",
+   "before": 4576.0,
+   "now": 7227.14,
+   "pct": 57.94,
+   "regular_pct": 6.46
   }
  ],
  "top_down": [
@@ -188,9 +188,9 @@
    "shop": "Jumbo",
    "sku_id": "167685",
    "name": "Cebolla Superior Por Kg",
-   "before": 4249.0,
-   "now": 2170.43,
-   "pct": -48.92,
+   "before": 4213.29,
+   "now": 2127.57,
+   "pct": -49.5,
    "regular_pct": null
   },
   {
@@ -202,7 +202,7 @@
    "before": 3999.0,
    "now": 2113.29,
    "pct": -47.15,
-   "regular_pct": -32.87
+   "regular_pct": -30.01
   },
   {
    "type": "cebolla",
@@ -211,8 +211,8 @@
    "sku_id": "7968",
    "name": "Cebolla x kg.",
    "before": 3999.0,
-   "now": 2151.86,
-   "pct": -46.19,
+   "now": 2121.86,
+   "pct": -46.94,
    "regular_pct": -37.51
   },
   {
@@ -227,15 +227,15 @@
    "regular_pct": null
   },
   {
-   "type": "cebolla",
-   "type_en": "Onions",
-   "shop": "Dia",
-   "sku_id": "90063",
-   "name": "Cebolla Comercial en bolsa malla x Kg.",
-   "before": 3673.33,
-   "now": 2275.71,
-   "pct": -38.05,
-   "regular_pct": -25.34
+   "type": "pasta_dental",
+   "type_en": "Toothpaste",
+   "shop": "ChangoMas",
+   "sku_id": "189292",
+   "name": "Pasta Dental Colgate Luminous Charcoal 90 G",
+   "before": 7789.0,
+   "now": 4799.0,
+   "pct": -38.39,
+   "regular_pct": 3.59
   }
  ],
  "series": [
@@ -448,6 +448,13 @@
    "regular": 99.559,
    "paid7": 98.29,
    "regular7": 99.467
+  },
+  {
+   "date": "2026-11-30",
+   "paid": 99.393,
+   "regular": 99.505,
+   "paid7": 98.372,
+   "regular7": 99.497
   }
  ]
 }

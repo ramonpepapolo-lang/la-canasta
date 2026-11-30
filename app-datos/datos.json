@@ -1,12 +1,12 @@
 {
- "date": "2026-11-29",
- "previous": "2026-11-28",
+ "date": "2026-11-30",
+ "previous": "2026-11-29",
  "index": {
-  "date": "2026-11-29",
-  "paid": 97.453,
-  "regular": 99.559,
-  "day_change": 0.57,
-  "days_of_data": 37,
+  "date": "2026-11-30",
+  "paid": 99.393,
+  "regular": 99.505,
+  "day_change": 1.99,
+  "days_of_data": 38,
   "series": [
    [
     "2026-10-24",
@@ -181,29 +181,34 @@
    [
     "2026-11-27",
     97.413,
-    99.137
+    99.239
    ],
    [
     "2026-11-28",
     96.903,
-    98.729
+    98.831
    ],
    [
     "2026-11-29",
     97.453,
     99.559
+   ],
+   [
+    "2026-11-30",
+    99.393,
+    99.505
    ]
   ],
   "mode": "week",
-  "week_paid": -0.7,
-  "week_regular": 0.22,
+  "week_paid": -0.5,
+  "week_regular": 0.26,
   "now": [
-   "2026-11-23",
-   "2026-11-29"
+   "2026-11-24",
+   "2026-11-30"
   ],
   "before": [
-   "2026-11-16",
-   "2026-11-22"
+   "2026-11-17",
+   "2026-11-23"
   ]
  },
  "ranking": {
@@ -211,126 +216,252 @@
   "label_en": "Week of 29 to 30 November 2026",
   "days": [
    "2026-11-29",
-   "2026-11-29"
+   "2026-11-30"
   ],
-  "n_products": 287,
+  "n_products": 303,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1199209.75,
+    "total": 1277386.75,
     "pct": 0.0
    },
    {
-    "shop": "ChangoMas",
-    "total": 1246000.8,
-    "pct": 3.9
+    "shop": "Carrefour",
+    "total": 1322857.32,
+    "pct": 3.56
    },
    {
-    "shop": "Carrefour",
-    "total": 1249436.02,
-    "pct": 4.19
+    "shop": "ChangoMas",
+    "total": 1356577.0,
+    "pct": 6.2
    },
    {
     "shop": "Jumbo",
-    "total": 1419912.0,
-    "pct": 18.4
+    "total": 1510362.0,
+    "pct": 18.24
    }
   ]
  },
  "down": [
   {
-   "shop": "Dia",
-   "name": "Vacío Envasado al Vacío x Kg.",
+   "shop": "ChangoMas",
+   "name": "Aceite De Girasol Cocinero 1.5 L",
+   "type": "aceite_girasol",
+   "before": 6929.0,
+   "now": 4999.0,
+   "pct": -27.9,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cerveza Clasica Quilmes Retornable 1 L",
+   "type": "cerveza",
+   "before": 3099.85,
+   "now": 2861.4,
+   "pct": -7.7,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Pasta Dental Kolynos Frescura 123 90 Grs",
+   "type": "pasta_dental",
+   "before": 2950.0,
+   "now": 2750.0,
+   "pct": -6.8,
+   "why": "price"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cebolla 350 G Cebolla 350g",
+   "type": "cebolla",
+   "before": 1999.0,
+   "now": 2099.0,
+   "pct": 5.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Callia Malbec 750ml",
+   "type": "vino",
+   "before": 4199.3,
+   "now": 4499.25,
+   "pct": 7.1,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Choclo X Unidad",
+   "type": "choclo",
+   "before": 1399.0,
+   "now": 1499.0,
+   "pct": 7.1,
+   "why": "price"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Vacio Medio Envasado Al Vacio La Hacienda",
    "type": "vacio",
-   "before": 16990.0,
-   "now": 19900.0,
-   "pct": 17.1,
-   "why": "list_up"
+   "before": 17999.0,
+   "now": 22289.0,
+   "pct": 23.8,
+   "why": "price"
   },
   {
-   "shop": "Dia",
-   "name": "Vacio de Novillo X Kg.",
-   "type": "vacio",
-   "before": 16990.0,
-   "now": 19990.0,
-   "pct": 17.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Limón x Kg.",
-   "type": "limon",
-   "before": 1890.0,
-   "now": 2690.0,
-   "pct": 42.3,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pollo Entero x Kg.",
+   "shop": "ChangoMas",
+   "name": "Pollo Entero Fresco 2.700kg",
    "type": "pollo_entero",
-   "before": 2990.0,
-   "now": 4390.0,
-   "pct": 46.8,
-   "why": "list_up"
+   "before": 2989.0,
+   "now": 3789.0,
+   "pct": 26.8,
+   "why": "list_down"
   },
   {
-   "shop": "Dia",
-   "name": "Pollo Fresco x Kg.",
-   "type": "pollo_entero",
-   "before": 2990.0,
-   "now": 4390.0,
-   "pct": 46.8,
-   "why": "list_up"
+   "shop": "Jumbo",
+   "name": "Papa Colorada x 1 Kg",
+   "type": "papa",
+   "before": 4299.0,
+   "now": 5499.0,
+   "pct": 27.9,
+   "why": "price"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Papa Malla Fraccionada 1 Kg Papín Blanco Fraccionado 1 Kg",
+   "type": "papa",
+   "before": 4299.0,
+   "now": 5499.0,
+   "pct": 27.9,
+   "why": "price"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Café En Granos Nescafé® Gold Café 250 G",
+   "type": "cafe",
+   "before": 15719.25,
+   "now": 20959.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Café Molido La Morenita Intenso 250gr",
+   "type": "cafe",
+   "before": 5301.75,
+   "now": 7069.0,
+   "pct": 33.3,
+   "why": "promo_end"
   }
  ],
  "up": [
   {
-   "shop": "Dia",
-   "name": "Pollo Entero x Kg.",
-   "type": "pollo_entero",
-   "before": 2990.0,
-   "now": 4390.0,
-   "pct": 46.8,
-   "why": "list_up"
+   "shop": "ChangoMas",
+   "name": "Shampoo Fructis Hydraliss 350ml",
+   "type": "shampoo",
+   "before": 5393.4,
+   "now": 8989.0,
+   "pct": 66.7,
+   "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Pollo Fresco x Kg.",
-   "type": "pollo_entero",
-   "before": 2990.0,
-   "now": 4390.0,
-   "pct": 46.8,
-   "why": "list_up"
+   "shop": "Carrefour",
+   "name": "Banana selección x kg.",
+   "type": "banana",
+   "before": 2299.0,
+   "now": 3599.0,
+   "pct": 56.5,
+   "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Limón x Kg.",
-   "type": "limon",
-   "before": 1890.0,
-   "now": 2690.0,
-   "pct": 42.3,
-   "why": "list_up"
+   "shop": "Jumbo",
+   "name": "Lechuga Francesa Por Kg",
+   "type": "lechuga",
+   "before": 2899.0,
+   "now": 4499.0,
+   "pct": 55.2,
+   "why": "price"
   },
   {
-   "shop": "Dia",
-   "name": "Vacio de Novillo X Kg.",
-   "type": "vacio",
-   "before": 16990.0,
-   "now": 19990.0,
-   "pct": 17.7,
-   "why": "list_up"
+   "shop": "ChangoMas",
+   "name": "Cerveza Rubia Quilmes Laton 710 Cc",
+   "type": "cerveza",
+   "before": 2488.85,
+   "now": 3829.0,
+   "pct": 53.8,
+   "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Vacío Envasado al Vacío x Kg.",
-   "type": "vacio",
-   "before": 16990.0,
-   "now": 19900.0,
-   "pct": 17.1,
-   "why": "list_up"
+   "shop": "ChangoMas",
+   "name": "Detergente Líquido Ala Concentrado Pomelo 300ml",
+   "type": "detergente",
+   "before": 1507.35,
+   "now": 2319.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Clásico 1 Kg",
+   "type": "dulce_de_leche",
+   "before": 6375.85,
+   "now": 9809.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Clásico 400 G",
+   "type": "dulce_de_leche",
+   "before": 2716.35,
+   "now": 4179.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Colonial 400 G",
+   "type": "dulce_de_leche",
+   "before": 3249.35,
+   "now": 4999.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Pan Lactal De Mesa 315 G",
+   "type": "pan_lactal",
+   "before": 2347.8,
+   "now": 3612.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Shampoo Pantene Restauración 400ml",
+   "type": "shampoo",
+   "before": 7649.85,
+   "now": 11769.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Yogur Cremoso La Serenísima Nutrición Activa Natural Sin Azúcar 120 G",
+   "type": "yogur",
+   "before": 941.85,
+   "now": 1449.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Tapa De Nalga De Novillito Envasado Al Vacío 1.3 Kg",
+   "type": "nalga",
+   "before": 12889.0,
+   "now": 18699.0,
+   "pct": 45.1,
+   "why": "promo_end"
   }
  ],
- "n_down": 0,
- "n_up": 5
+ "n_down": 3,
+ "n_up": 31
 }

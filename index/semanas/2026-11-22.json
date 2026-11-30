@@ -159,7 +159,9 @@
    "before": 2466.29,
    "now": 3321.0,
    "pct": 34.66,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3690.0,
+   "regular_now": 3690.0
   },
   {
    "type": "detergente",
@@ -170,7 +172,9 @@
    "before": 1890.0,
    "now": 2430.0,
    "pct": 28.57,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 2700.0,
+   "regular_now": 2700.0
   },
   {
    "type": "detergente",
@@ -181,7 +185,9 @@
    "before": 3073.0,
    "now": 3951.0,
    "pct": 28.57,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4390.0,
+   "regular_now": 4390.0
   },
   {
    "type": "detergente",
@@ -192,7 +198,9 @@
    "before": 4585.0,
    "now": 5895.0,
    "pct": 28.57,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 6550.0,
+   "regular_now": 6550.0
   },
   {
    "type": "detergente",
@@ -203,7 +211,9 @@
    "before": 2695.0,
    "now": 3465.0,
    "pct": 28.57,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3850.0,
+   "regular_now": 3850.0
   }
  ],
  "top_down": [
@@ -216,7 +226,9 @@
    "before": 5157.0,
    "now": 3699.0,
    "pct": -28.27,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 5400.0,
+   "regular_now": 5400.0
   },
   {
    "type": "mayonesa",
@@ -227,7 +239,9 @@
    "before": 3089.0,
    "now": 2304.42,
    "pct": -25.4,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3089.0,
+   "regular_now": 3089.0
   },
   {
    "type": "papel_higienico",
@@ -238,7 +252,9 @@
    "before": 2599.07,
    "now": 1999.29,
    "pct": -23.08,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 2799.0,
+   "regular_now": 2799.0
   },
   {
    "type": "fideos",
@@ -249,7 +265,9 @@
    "before": 2199.0,
    "now": 1693.23,
    "pct": -23.0,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 2199.0,
+   "regular_now": 2199.0
   },
   {
    "type": "shampoo",
@@ -260,7 +278,9 @@
    "before": 11880.0,
    "now": 9164.57,
    "pct": -22.86,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 11880.0,
+   "regular_now": 11880.0
   }
  ],
  "promos_now": {

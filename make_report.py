@@ -160,7 +160,7 @@ def week_compare(now_days, before_days, min_stock=MIN_IN_STOCK):
                 continue
             logs[kind][(b["type_id"], key[0])].append(math.log(ratio))
             if kind == "regular":
-                reg_ratio[key] = ratio
+                reg_ratio[key] = (ratio, mean(pb), mean(pn))
             if kind == "paid":
                 products.append({"type": b["type_id"], "type_en": b["product_type"], "shop": key[0],
                                  "sku_id": key[1], "name": b["name"], "before": round(mean(pb), 2),
@@ -186,7 +186,9 @@ def week_compare(now_days, before_days, min_stock=MIN_IN_STOCK):
 
     for p_ in products:
         r_ = reg_ratio.get((p_["shop"], p_["sku_id"]))
-        p_["regular_pct"] = round((r_ - 1) * 100, 2) if r_ else None
+        p_["regular_pct"] = round((r_[0] - 1) * 100, 2) if r_ else None
+        if r_:
+            p_["regular_before"], p_["regular_now"] = round(r_[1], 2), round(r_[2], 2)
     return products, combine
 
 
@@ -277,6 +279,21 @@ for i, m in enumerate(months):
     products.sort(key=lambda x: -x["pct"])
     up = [p for p in products if p["pct"] > 0]
     down = [p for p in products if p["pct"] < 0]
+    # When the main number is the regular price (November 2026), the biggest rises and falls are by regular
+    # price too: a promotion that ended is not a price rise (e.g. a toothpaste on promotion in October).
+    # "before", "now" and "pct" then hold the regular prices; "paid_pct" keeps the price-paid change.
+    if main_kind == "regular":
+        reg_list = []
+        for p_ in products:
+            if p_.get("regular_pct") is None:
+                continue  # Jumbo: no real list price
+            q = dict(p_, paid_pct=p_["pct"], before=p_["regular_before"], now=p_["regular_now"], pct=p_["regular_pct"])
+            reg_list.append(q)
+        reg_list.sort(key=lambda x: -x["pct"])
+        top_up_ = [p for p in reg_list if p["pct"] > 0][:TOP]
+        top_down_ = sorted([p for p in reg_list if p["pct"] < 0], key=lambda x: x["pct"])[:TOP]
+    else:
+        top_up_, top_down_ = up[:TOP], sorted(down, key=lambda x: x["pct"])[:TOP]
 
     report = {
         "month": m, "complete": complete, "full_month": full, "method": method, "inflation": main,
@@ -287,7 +304,7 @@ for i, m in enumerate(months):
         "headline": headline, "shops": shop_changes, "groups": group_changes,
         "products_compared": len(products), "products_up": len(up), "products_down": len(down),
         "products_same": len(products) - len(up) - len(down),
-        "top_up": up[:TOP], "top_down": sorted(down, key=lambda x: x["pct"])[:TOP],
+        "top_up": top_up_, "top_down": top_down_, "top_kind": main_kind,
         "series": [{"date": r["date"], "paid": float(r["index_paid"]), "regular": float(r["index_regular"]),
                     "paid7": avg7[r["date"]][0], "regular7": avg7[r["date"]][1]}
                    for r in ([base] if prev else []) + rows],

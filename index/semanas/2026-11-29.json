@@ -149,7 +149,9 @@
    "before": 2250.0,
    "now": 4540.0,
    "pct": 101.78,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4540.0,
+   "regular_now": 4540.0
   },
   {
    "type": "harina_000",
@@ -160,7 +162,9 @@
    "before": 1050.0,
    "now": 1836.0,
    "pct": 74.86,
-   "regular_pct": 8.0
+   "regular_pct": 8.0,
+   "regular_before": 1700.0,
+   "regular_now": 1836.0
   },
   {
    "type": "shampoo",
@@ -171,7 +175,9 @@
    "before": 6647.4,
    "now": 11079.0,
    "pct": 66.67,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 11079.0,
+   "regular_now": 11079.0
   },
   {
    "type": "cebolla",
@@ -182,7 +188,9 @@
    "before": 2999.0,
    "now": 4990.0,
    "pct": 66.39,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4990.0,
+   "regular_now": 4990.0
   },
   {
    "type": "yerba",
@@ -193,7 +201,9 @@
    "before": 1735.0,
    "now": 2675.0,
    "pct": 54.18,
-   "regular_pct": 0.22
+   "regular_pct": 0.22,
+   "regular_before": 2669.23,
+   "regular_now": 2675.0
   }
  ],
  "top_down": [
@@ -206,7 +216,9 @@
    "before": 8990.0,
    "now": 5394.0,
    "pct": -40.0,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 8990.0,
+   "regular_now": 8990.0
   },
   {
    "type": "shampoo",
@@ -217,7 +229,9 @@
    "before": 11880.0,
    "now": 7128.0,
    "pct": -40.0,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 11880.0,
+   "regular_now": 11880.0
   },
   {
    "type": "tomate",
@@ -239,7 +253,9 @@
    "before": 4829.0,
    "now": 2999.0,
    "pct": -37.9,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4829.0,
+   "regular_now": 4829.0
   },
   {
    "type": "cerveza",
@@ -250,7 +266,9 @@
    "before": 3890.0,
    "now": 2490.0,
    "pct": -35.99,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3890.0,
+   "regular_now": 3890.0
   }
  ],
  "promos_now": {

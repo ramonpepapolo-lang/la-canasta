@@ -159,7 +159,9 @@
    "before": 4536.94,
    "now": 6808.0,
    "pct": 50.06,
-   "regular_pct": 6.93
+   "regular_pct": 6.93,
+   "regular_before": 6920.71,
+   "regular_now": 7400.0
   },
   {
    "type": "pasta_dental",
@@ -170,7 +172,9 @@
    "before": 4316.54,
    "now": 6235.43,
    "pct": 44.45,
-   "regular_pct": -0.91
+   "regular_pct": -0.91,
+   "regular_before": 7105.0,
+   "regular_now": 7040.0
   },
   {
    "type": "detergente",
@@ -181,7 +185,9 @@
    "before": 2881.32,
    "now": 4136.38,
    "pct": 43.56,
-   "regular_pct": 0.05
+   "regular_pct": 0.05,
+   "regular_before": 4384.62,
+   "regular_now": 4386.93
   },
   {
    "type": "cerveza",
@@ -192,7 +198,9 @@
    "before": 2290.14,
    "now": 3285.86,
    "pct": 43.48,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3485.0,
+   "regular_now": 3485.0
   },
   {
    "type": "cerveza",
@@ -203,7 +211,9 @@
    "before": 2579.29,
    "now": 3700.71,
    "pct": 43.48,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3925.0,
+   "regular_now": 3925.0
   }
  ],
  "top_down": [
@@ -216,7 +226,9 @@
    "before": 4762.71,
    "now": 3512.0,
    "pct": -26.26,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4990.0,
+   "regular_now": 4990.0
   },
   {
    "type": "yerba",
@@ -227,7 +239,9 @@
    "before": 2500.0,
    "now": 1922.86,
    "pct": -23.09,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 2500.0,
+   "regular_now": 2500.0
   },
   {
    "type": "cerveza",
@@ -238,7 +252,9 @@
    "before": 3061.43,
    "now": 2404.29,
    "pct": -21.47,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3690.0,
+   "regular_now": 3690.0
   },
   {
    "type": "galletitas",
@@ -249,7 +265,9 @@
    "before": 2764.0,
    "now": 2176.0,
    "pct": -21.27,
-   "regular_pct": 2.42
+   "regular_pct": 2.42,
+   "regular_before": 2764.0,
+   "regular_now": 2830.86
   },
   {
    "type": "cebolla",
@@ -260,7 +278,9 @@
    "before": 3256.14,
    "now": 2599.0,
    "pct": -20.18,
-   "regular_pct": -20.18
+   "regular_pct": -20.18,
+   "regular_before": 3256.14,
+   "regular_now": 2599.0
   }
  ],
  "promos_now": {

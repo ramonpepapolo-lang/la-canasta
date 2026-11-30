@@ -159,7 +159,9 @@
    "before": 2827.57,
    "now": 4399.0,
    "pct": 55.58,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4399.0,
+   "regular_now": 4399.0
   },
   {
    "type": "yerba",
@@ -170,7 +172,9 @@
    "before": 1990.0,
    "now": 3095.0,
    "pct": 55.53,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3095.0,
+   "regular_now": 3095.0
   },
   {
    "type": "coca_cola",
@@ -181,7 +185,9 @@
    "before": 4042.14,
    "now": 5400.0,
    "pct": 33.59,
-   "regular_pct": 2.02
+   "regular_pct": 2.02,
+   "regular_before": 5292.86,
+   "regular_now": 5400.0
   },
   {
    "type": "mayonesa",
@@ -192,7 +198,9 @@
    "before": 1619.25,
    "now": 2159.0,
    "pct": 33.33,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 2159.0,
+   "regular_now": 2159.0
   },
   {
    "type": "pure_tomate",
@@ -203,7 +211,9 @@
    "before": 915.0,
    "now": 1220.0,
    "pct": 33.33,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 1220.0,
+   "regular_now": 1220.0
   }
  ],
  "top_down": [
@@ -216,7 +226,9 @@
    "before": 11990.0,
    "now": 7365.29,
    "pct": -38.57,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 11990.0,
+   "regular_now": 11990.0
   },
   {
    "type": "detergente",
@@ -227,7 +239,9 @@
    "before": 4388.46,
    "now": 2881.32,
    "pct": -34.34,
-   "regular_pct": -0.09
+   "regular_pct": -0.09,
+   "regular_before": 4388.46,
+   "regular_now": 4384.62
   },
   {
    "type": "cerveza",
@@ -238,7 +252,9 @@
    "before": 3485.0,
    "now": 2290.14,
    "pct": -34.29,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3485.0,
+   "regular_now": 3485.0
   },
   {
    "type": "cerveza",
@@ -249,7 +265,9 @@
    "before": 3925.0,
    "now": 2579.29,
    "pct": -34.29,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 3925.0,
+   "regular_now": 3925.0
   },
   {
    "type": "detergente",
@@ -260,7 +278,9 @@
    "before": 2700.0,
    "now": 1774.29,
    "pct": -34.29,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 2700.0,
+   "regular_now": 2700.0
   }
  ],
  "promos_now": {

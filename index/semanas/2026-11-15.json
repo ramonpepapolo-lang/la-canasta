@@ -159,7 +159,9 @@
    "before": 2573.4,
    "now": 3798.83,
    "pct": 47.62,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4289.0,
+   "regular_now": 4289.0
   },
   {
    "type": "detergente",
@@ -170,7 +172,9 @@
    "before": 2573.4,
    "now": 3798.83,
    "pct": 47.62,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4289.0,
+   "regular_now": 4289.0
   },
   {
    "type": "detergente",
@@ -181,7 +185,9 @@
    "before": 4943.4,
    "now": 7297.4,
    "pct": 47.62,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 8239.0,
+   "regular_now": 8239.0
   },
   {
    "type": "vino",
@@ -192,7 +198,9 @@
    "before": 3379.64,
    "now": 4653.57,
    "pct": 37.69,
-   "regular_pct": 6.42
+   "regular_pct": 6.42,
+   "regular_before": 4825.0,
+   "regular_now": 5135.0
   },
   {
    "type": "yerba",
@@ -203,7 +211,9 @@
    "before": 3128.21,
    "now": 4275.0,
    "pct": 36.66,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4750.0,
+   "regular_now": 4750.0
   }
  ],
  "top_down": [
@@ -227,7 +237,9 @@
    "before": 8069.0,
    "now": 5733.29,
    "pct": -28.95,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 8069.0,
+   "regular_now": 8069.0
   },
   {
    "type": "galletitas",
@@ -238,7 +250,9 @@
    "before": 4540.0,
    "now": 3231.43,
    "pct": -28.82,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 4540.0,
+   "regular_now": 4540.0
   },
   {
    "type": "pasta_dental",
@@ -249,7 +263,9 @@
    "before": 11299.0,
    "now": 8877.79,
    "pct": -21.43,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 11299.0,
+   "regular_now": 11299.0
   },
   {
    "type": "cerveza",
@@ -260,7 +276,9 @@
    "before": 2829.0,
    "now": 2228.13,
    "pct": -21.24,
-   "regular_pct": 0.0
+   "regular_pct": 0.0,
+   "regular_before": 2829.0,
+   "regular_now": 2829.0
   }
  ],
  "promos_now": {

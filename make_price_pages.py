@@ -607,7 +607,7 @@ function setLang(l) {
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.set)));
 setLang(lang);
 </script>
-<script src="../counter.js?v=7"></script>"""
+<script src="../counter.js?v=8"></script>"""
     def chrome(title, desc, path, body, ld):
         url = f"{SITE}/{path}"
         return f"""<!doctype html>

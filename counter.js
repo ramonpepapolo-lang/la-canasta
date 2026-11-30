@@ -57,6 +57,14 @@ var UNSUBSCRIBE_ACTION = "";
     var t = arToday(), y = t[0], m = t[1], d = t[2];
     bar.textContent = "";
     var a = document.createElement("a");
+    // The report of the month that is ending came out early (on its last day, e.g. 30 Nov 2026)
+    if (latest && +latest.slice(0, 4) === y && +latest.slice(5) - 1 === m) {
+      bar.append(es ? "Nuevo: " : "New: ");
+      a.href = "informe.html?m=" + latest;
+      a.textContent = es ? "informe de " + MES[m] + " " + y + " →" : MON[m] + " " + y + " report →";
+      bar.append(a);
+      return;
+    }
     // A new report came out this month (shown from the 1st to the 7th)
     if (latest && d <= 7) {
       var lm = +latest.slice(5) - 1, ly = +latest.slice(0, 4);

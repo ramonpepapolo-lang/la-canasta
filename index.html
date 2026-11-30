@@ -1285,9 +1285,19 @@ function render() {
     const mi = +latestReport.month.slice(5) - 1, y = latestReport.month.slice(0, 4);
     label.textContent = es ? `Inflación del súper en ${MESES[mi]} ${y}` : `Supermarket inflation, ${MONTHS[mi]} ${y}`;
     big.textContent = pct(latestReport.inflation);
-    document.getElementById("tagSub").textContent = es ? "Informe mensual · precio pagado" : "Monthly report · price paid";
-    // Under the month's figure, the live weekly change, so the page still moves every day (Ramon, 16 Nov 2026)
-    if (wk && n >= 14) { wk.textContent = es ? `Esta semana: ${pct(week("index_paid"))} · últimos 7 días contra los 7 anteriores, al ${fmtDate(last.date)}`
+    const reg = latestReport.main_kind === "regular";
+    document.getElementById("tagSub").textContent = es ? (reg ? "Informe mensual · precio de lista, sin promociones" : "Informe mensual · precio que se paga")
+                                                       : (reg ? "Monthly report · list price, no promotions" : "Monthly report · price paid");
+    // Under the month's figure, the month so far (average of this month vs average of the month before, like INDEC),
+    // once this month has 7 days of data; before that, the live weekly change (Ramon, 16 and 30 Nov 2026)
+    const curM = last.date.slice(0, 7), curRows = daily.filter(r => r.date.slice(0, 7) === curM);
+    const prevRows = daily.filter(r => r.date.slice(0, 7) === latestReport.month);
+    if (wk && curM !== latestReport.month && curRows.length >= 7 && prevRows.length >= 20) {
+      const mtd = (avg(curRows, "index_paid") / avg(prevRows, "index_paid") - 1) * 100, ci = +curM.slice(5) - 1;
+      wk.textContent = es ? `${MESES[ci][0].toUpperCase() + MESES[ci].slice(1)}, hasta hoy: ${pct(mtd)} · promedio del mes contra el de ${MESES[mi]}, al ${fmtDate(last.date)}`
+                          : `${MONTHS[ci]} so far: ${pct(mtd)} · this month's average vs ${MONTHS[mi]}'s, to ${fmtDate(last.date)}`;
+      wk.hidden = false;
+    } else if (wk && n >= 14) { wk.textContent = es ? `Esta semana: ${pct(week("index_paid"))} · últimos 7 días contra los 7 anteriores, al ${fmtDate(last.date)}`
                                           : `This week: ${pct(week("index_paid"))} · last 7 days vs the 7 before, to ${fmtDate(last.date)}`; wk.hidden = false; }
   } else if (n >= 14) {
     label.textContent = es ? "Últimos 7 días contra la semana anterior" : "Last 7 days vs the week before";
@@ -1410,7 +1420,7 @@ daily = parseCSV(FALLBACK_DAILY); groups = parseCSV(FALLBACK_GROUPS); render();
     if (r.ok) { const ready = (await r.json()).filter(x => x.publishable); if (ready.length) { latestReport = ready[ready.length - 1]; render(); } } } catch (e) {}
 })();
 </script>
-<script src="counter.js?v=7"></script>
+<script src="counter.js?v=8"></script>
 <script>
 (function () {
   // Email sign-up box. This browser remembers if you signed up (only on this device).
@@ -1542,8 +1552,8 @@ daily = parseCSV(FALLBACK_DAILY); groups = parseCSV(FALLBACK_GROUPS); render();
     if (typeof latestReport === "undefined" || !latestReport) return;
     var MES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
     var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-    var p = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Argentina/Buenos_Aires" }).format(new Date()).split("-");
-    var nm = (+p[1]) % 12;                                   // next month, 0-based
+    // the next report covers the month after the latest one and comes out on the 1st of the month after that
+    var nm = (+latestReport.month.slice(5) + 1) % 12;        // 0-based month of the next report's release
     var el = $("nextRep");
     if (!el) { el = document.createElement("p"); el.id = "nextRep"; el.className = "muted"; el.style.fontSize = "0.92rem";
       $("reportLinks").parentNode.appendChild(el); }

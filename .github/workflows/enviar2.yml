@@ -1,0 +1,15 @@
+name: Enviar emails a medios (segundo envío)
+on:
+  push:
+    branches: [envios]
+    paths: [emails10.json]
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python3 enviar.py emails10.json resultados10.json hola@lacanastaindex.com && cat resultados10.json

@@ -26,7 +26,7 @@
  ],
  "min_in_stock": 4,
  "paid": -0.75,
- "regular": 0.19,
+ "regular": 0.22,
  "shops": [
   {
    "shop": "Carrefour",
@@ -337,12 +337,12 @@
   {
    "date": "2026-11-27",
    "paid": 97.413,
-   "regular": 99.137
+   "regular": 99.239
   },
   {
    "date": "2026-11-28",
    "paid": 96.903,
-   "regular": 98.729
+   "regular": 98.831
   }
  ],
  "ranking": {

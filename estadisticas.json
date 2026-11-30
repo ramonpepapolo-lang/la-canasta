@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-11-30 14:42",
+ "when_utc": "2026-11-30 20:29",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 5147,
-  "/": 4912,
+  "TOTAL": 5210,
+  "/": 4969,
   "/precios/": 23,
   "/canastas/": 27,
   "/informes.html": 58,
@@ -17,11 +17,23 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "815",
-  "views_total_text": "205,454",
-  "views_sum_of_videos": 96279,
-  "videos": 56,
+  "subscribers_text": "827",
+  "views_total_text": "208,829",
+  "views_sum_of_videos": 96637,
+  "videos": 57,
   "list": [
+   {
+    "id": "v3R4gfcLsg4",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Los mismos 9 panes: $30.213 en Día, $41.300 en Jumbo",
+    "published": "2026-11-30",
+    "views": 8,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "XrtAJrNMKcI",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "Mismo almacén: $35.694 más caro en Jumbo que en ChangoMás",
     "published": "2026-11-30",
-    "views": 10,
+    "views": 12,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +53,7 @@
     "player_status": null,
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
     "published": "2026-11-29",
-    "views": 19,
+    "views": 13,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -53,7 +65,7 @@
     "player_status": null,
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
     "published": "2026-11-29",
-    "views": 6,
+    "views": 5,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -89,7 +101,7 @@
     "player_status": null,
     "title": "Misma picada: $22.139 más cara en Jumbo que en Carrefour",
     "published": "2026-11-26",
-    "views": 31,
+    "views": 33,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -149,7 +161,7 @@
     "player_status": null,
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
     "published": "2026-11-22",
-    "views": 20,
+    "views": 22,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -161,7 +173,7 @@
     "player_status": null,
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
     "published": "2026-11-22",
-    "views": 19,
+    "views": 18,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -173,7 +185,7 @@
     "player_status": null,
     "title": "Aceite de oliva La Toscana: $6.889 en Carrefour, $11.600 en Jumbo",
     "published": "2026-11-21",
-    "views": 57,
+    "views": 58,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -245,7 +257,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
     "published": "",
-    "views": 18,
+    "views": 16,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -271,7 +283,7 @@
     "published": "2026-11-17",
     "views": 148,
     "views_exact": true,
-    "likes": 1,
+    "likes": 273,
     "comments": null
    },
    {
@@ -461,7 +473,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 28913,
+    "views": 29091,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -533,7 +545,7 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 1440,
+    "views": 1434,
     "views_exact": true,
     "likes": 157,
     "comments": 1
@@ -581,9 +593,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 21858,
+    "views": 21953,
     "views_exact": true,
-    "likes": 208,
+    "likes": 227,
     "comments": 1
    },
    {
@@ -617,9 +629,9 @@
     "player_status": null,
     "title": "Armé un programa y 6 agentes de IA que miden la inflación del súper.. #argentina #precios  #economía",
     "published": "2026-10-29",
-    "views": 10489,
+    "views": 10488,
     "views_exact": true,
-    "likes": 712,
+    "likes": 713,
     "comments": 2
    },
    {
@@ -641,7 +653,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 10476,
+    "views": 10525,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -677,7 +689,7 @@
     "player_status": null,
     "title": "La misma manteca: $2.199 - $4.650 ‼️⚠️ ¿Dónde está más barata? #argentina #supermercado #inflacion",
     "published": "2026-10-28",
-    "views": 276,
+    "views": 275,
     "views_exact": true,
     "likes": 4,
     "comments": 1
@@ -689,7 +701,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 21166,
+    "views": 21205,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -704,10 +716,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 66,
-  "tweet_count": 94,
+  "media_count": 68,
+  "tweet_count": 96,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-11-30",
+    "text": "Los mismos 270 productos, lunes 30/11: Día $1.139.417, Carrefour +4,0%, ChangoMás +8,3%, J",
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Los mismos 9 panes (lactal, panchos, hamburguesas), mismo código de barras, hoy 30/11:\n\nDí",
+    "bookmark_count": 0,
+    "impression_count": 4,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-11-30",
     "text": "Del lunes 23 al domingo 29/11, ¿cuántos precios cambiaron al menos una vez? ChangoMás 87,1",
@@ -721,26 +753,6 @@
    {
     "date": "2026-11-30",
     "text": "Mismo almacén, 80 productos con el mismo código de barras, hoy 29/11: $252.033 en ChangoMá",
-    "bookmark_count": 0,
-    "impression_count": 1,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Weekly report, Nov 22 to 28 🛒\n\nFor the first time, Día was not the cheapest supermarket: C",
-    "bookmark_count": 0,
-    "impression_count": 1,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Reporte semanal, 22 al 28 de noviembre 🛒\n\nPor primera vez, Día no fue el súper más barato:",
     "bookmark_count": 0,
     "impression_count": 1,
     "like_count": 0,

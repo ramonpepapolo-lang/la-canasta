@@ -1,0 +1,62 @@
+{
+ "total": 29.757,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 9 panes. Mismo código de barras.",
+   "say": "Los mismos nueve panes. Mismo código de barras.",
+   "start": 0.12,
+   "end": 2.703,
+   "dur": 2.583,
+   "ps": "los mˈismos nwˈeβe pˈanes. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$30.213 en Día. $41.300 en Jumbo.",
+   "say": "Treinta mil doscientos trece en Día. Cuarenta y un mil trescientos en Jumbo.",
+   "gap": 0.3,
+   "start": 2.923,
+   "end": 7.235,
+   "dur": 4.312,
+   "ps": "tɾˈAnta mˈil ðosjˈɛntos tɾˈese en dˈia. kwaɾˈɛnta i ˈun mˈil tɾesjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás $35.735. Carrefour $36.442.",
+   "say": "En ChangoMás, treinta y cinco mil setecientos. En Carrefour, treinta y seis mil cuatrocientos.",
+   "start": 7.535,
+   "end": 12.889,
+   "dur": 5.354,
+   "ps": "en ʧˈaŋɡo mˈas, tɾˈAnta i sˈinko mˈil sˌetesjˈɛntos. en kˌarefˈowɾ, tɾˈAnta i sˈAs mˈil kwˌatɾosjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en Día, 6 de los 9 están en oferta desde el miércoles 25.",
+   "say": "Pero ojo. En Día, seis de los nueve están en oferta, desde el miércoles veinticinco.",
+   "gap": 0.3,
+   "start": 13.109,
+   "end": 17.454,
+   "dur": 4.345,
+   "ps": "pˌeɾo ˈoxo. en dˈia, sˈAs ðe los nwˈeβe estˈan en ofˈeɾta, dˌesðe el mjˈeɾkoles βˌAntisˈinko."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin ofertas, Día, Carrefour y ChangoMás quedan casi iguales: unos $38.400.",
+   "say": "Sin ofertas, Día, Carrefour y ChangoMás quedan casi iguales: unos treinta y ocho mil cuatrocientos.",
+   "start": 17.754,
+   "end": 23.283,
+   "dur": 5.529,
+   "ps": "sin ofˈeɾtas, dˈia, kˌarefˈowɾ i ʧˈaŋɡo mˈas kˈeðan kˈasi iɣwˈales: ˈunos tɾˈAnta i ˈoʧo mˈil kwˌatɾosjˈɛntos."
+  },
+  {
+   "k": "p1",
+   "sub": "Un lactal grande por semana en Día y no en Jumbo: por mes son $8.600.",
+   "say": "Un lactal grande por semana, en Día y no en Jumbo: por mes son ocho mil seiscientos pesos.",
+   "start": 23.503,
+   "end": 28.237,
+   "dur": 4.733,
+   "ps": "ˈun laktˈal ɣɾˈande poɾ semˈana, en dˈia i nˈo en xˈumbo: poɾ mˈes sˈon ˈoʧo mˈil sAsjˈɛntos pˈesos."
+  }
+ ]
+}

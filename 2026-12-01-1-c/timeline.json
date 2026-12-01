@@ -1,0 +1,52 @@
+{
+ "total": 27.525,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 26 lácteos: $103.458 en Carrefour, $109.453 en Jumbo.",
+   "say": "Los mismos veintiséis lácteos: ciento tres mil cuatrocientos cincuenta y ocho en Carrefour, ciento nueve mil cuatrocientos cincuenta y tres en Jumbo.",
+   "start": 0.12,
+   "end": 8.315,
+   "dur": 8.195,
+   "ps": "los mˈismos βˌAntisˈeis lˈakteos: sjˈɛnto tɾˈes mˈil kwˌatɾosjˈɛntos sinkwˈɛnta i ˈoʧo en kˌarefˈowɾ, sjˈɛnto nwˈeβe mˈil kwˌatɾosjˈɛntos sinkwˈɛnta i tɾˈes en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, casi lo mismo. Día, $105.386.",
+   "say": "ChangoMás, casi lo mismo. Día, ciento cinco mil trescientos ochenta y seis.",
+   "start": 8.535,
+   "end": 12.763,
+   "dur": 4.228,
+   "ps": "ʧˈaŋɡo mˈas, kˈasi lo mˈismo. dˈia, sjˈɛnto sˈinko mˈil tɾesjˈɛntos oʧˈɛnta i sˈAs."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: hasta ayer, Día los tenía a $98.712.",
+   "say": "Pero ojo: hasta ayer, Día los tenía a noventa y ocho mil setecientos doce.",
+   "gap": 0.3,
+   "start": 12.983,
+   "end": 16.948,
+   "dur": 3.965,
+   "ps": "pˌeɾo ˈoxo: ˌasta aʃˈeɾ, dˈia los tenˈia a noβˈɛnta i ˈoʧo mˈil sˌetesjˈɛntos ðˈose."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy terminaron 6 ofertas: dulce de leche, mantecas, yogures y rallado.",
+   "say": "Hoy terminaron seis ofertas: dulce de leche, mantecas, yogures y rallado.",
+   "start": 17.248,
+   "end": 21.368,
+   "dur": 4.12,
+   "ps": "ˈoɪ tˌeɾminˈaɾon sˈAs ofˈeɾtas: dˈulse ðe lˈeʧe, mantˈekas, ʃoɣˈuɾes i raʃˈaðo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $5.995 entre Jumbo y Carrefour.",
+   "say": "Por mes son cinco mil novecientos noventa y cinco pesos entre Jumbo y Carrefour.",
+   "start": 21.588,
+   "end": 26.005,
+   "dur": 4.417,
+   "ps": "poɾ mˈes sˈon sˈinko mˈil nˌoβesjˈɛntos noβˈɛnta i sˈinko pˈesos ˌentɾe xˈumbo i kˌarefˈowɾ."
+  }
+ ]
+}

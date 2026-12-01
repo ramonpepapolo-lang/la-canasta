@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Serif";src:url(dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:"Sans";font-weight:700;src:url(dm-sans-latin-700-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;overflow:hidden;background:#0E2620;font-family:"Sans";color:#F6F1E4}
+.g{position:absolute;inset:0;background:radial-gradient(700px 500px at 78% 30%,rgba(199,155,218,.28),transparent 65%),radial-gradient(600px 420px at 0% 100%,rgba(95,227,168,.2),transparent 60%)}
+.tag{position:absolute;left:56px;top:48px;background:#F6C453;color:#0E2620;font-size:32px;letter-spacing:3px;padding:10px 22px;border-radius:12px}
+.big{position:absolute;left:52px;top:120px;font-family:"Serif";font-size:96px;line-height:.98;letter-spacing:-2px;width:760px}
+.n{position:absolute;left:46px;top:370px;font-family:"Serif";font-size:250px;line-height:1;color:#5FE3A8;letter-spacing:-6px}
+svg{position:absolute;right:120px;top:170px;width:360px;transform:rotate(8deg);filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+.logo{position:absolute;right:48px;bottom:44px;background:#fff;border-radius:999px;padding:12px 26px}
+.logo img{height:52px;display:block}
+</style></head><body><div class="g"></div>
+<div class="tag" id="t1"></div>
+<div class="big" id="t3"></div>
+<div class="n" id="t4"></div>
+<svg viewBox="0 0 300 300"><ellipse cx="150" cy="170" rx="105" ry="100" fill="#C79BDA"/><path d="M150 70 C130 110 120 150 150 270 C180 150 170 110 150 70Z" fill="#A877BF"/><path d="M80 120 C100 160 100 230 140 265" stroke="#F6F1E4" stroke-opacity=".35" stroke-width="6" fill="none"/><path d="M150 70 L140 20 M150 70 L162 22" stroke="#7FCB8F" stroke-width="10" stroke-linecap="round"/></svg>
+<div class="logo"><img src="la-canasta-logo-horizontal.svg"></div>
+<script>const en=new URLSearchParams(location.search).get('lang')=='en';
+document.getElementById('t1').textContent=en?'NOVEMBER 2026 REPORT':'INFORME DE NOVIEMBRE 2026';
+document.getElementById('t3').textContent=en?'Deflation at Argentina’s supermarkets':'Hay deflación en el súper argentino';
+document.getElementById('t4').textContent=en?'−0.5%':'−0,5%';
+document.fonts.ready.then(()=>window.READY=true)</script>
+</body></html>

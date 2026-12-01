@@ -47,3 +47,13 @@ se hicieron el 17/11 con estas herramientas. A Ramon le encantaron: mantené est
     "Weekly report: <hook> | Week of <Mon> D to D".
 
 `minidoc-ejemplo.html` y `thumb-minidoc.html` son el mini-doc del 17/11, como ejemplo de otro formato.
+
+## Informe mensual en video (desde el 1/12/2026, pedido de Ramon)
+
+Cada mes, cuando sale el informe (día 1): un video largo (ES y EN) y un Short (ES y EN), en "publicar largos AAAA-MM-DD".
+- Largo: `informe-mensual.html` (8 capítulos: el número, qué pasó, sin frutas ni verduras, lo que más subió, los súper,
+  por qué importa, lo que viene, en resumen) + `thumb-informe.html` + `sfx_informe.py`. Números SOLO del informe publicado
+  (`notas/informes-publicados/AAAA-MM.json`, congelado), nunca recalculados.
+- Short: `../ejemplos/informe-mensual/short.html` (1080x1920, el número desde el cuadro 0).
+- Voces: pedidos `informe-largo-es-AAAA-MM.json` / `-en-` y `informe-short-...` en `voz-pedidos`.
+- Cortes de capítulos con `pauses.py` (1,6 s), música con `bed.py` (máx. 75 s por tema).

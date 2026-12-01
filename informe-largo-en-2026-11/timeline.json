@@ -1,0 +1,367 @@
+{
+ "total": 215.178,
+ "voice": "af_heart",
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "La Canasta. November 2026 report.",
+   "say": "La Canasta. November twenty twenty-six report.",
+   "gap": 0.6,
+   "start": 3.2,
+   "end": 6.229,
+   "dur": 3.03,
+   "ps": "lˌɑ kənˈæstə. nOvˈɛmbəɹ twˈɛnti twˈɛntisˌɪks ɹəpˈɔɹt."
+  },
+  {
+   "k": "i2",
+   "sub": "In November, supermarket prices in Argentina went down.",
+   "say": "In November, supermarket prices in Argentina went down.",
+   "start": 6.83,
+   "end": 10.149,
+   "dur": 3.32,
+   "ps": "ɪn nOvˈɛmbəɹ, sˈupəɹmˌɑɹkət pɹˈIsᵻz ɪn ˌɑɹʤəntˈinə wˈɛnt dˌWn."
+  },
+  {
+   "k": "i3",
+   "sub": "There is deflation at the supermarket. What happened?",
+   "say": "There is deflation at the supermarket. What happened?",
+   "gap": 0.5,
+   "start": 10.449,
+   "end": 13.125,
+   "dur": 2.676,
+   "ps": "ðˌɛɹ ɪz dəflˈAʃən æt ðə sˈupəɹmˌɑɹkət. wˌʌt hˈæpənd?"
+  },
+  {
+   "k": "i4",
+   "sub": "Let's go step by step, with 933 products and more than 600,000 prices.",
+   "say": "Let's go step by step, with nine hundred thirty-three products and more than six hundred thousand prices.",
+   "gap": 0.6,
+   "start": 13.625,
+   "end": 19.572,
+   "dur": 5.947,
+   "ps": "lˈɛts ɡˌO stˈɛp bI stˈɛp, wɪð nˈIn hˈʌndɹəd θˈɜɹTiθɹˌi pɹˈɑdˌʌkts ænd mˈɔɹ ðən sˈɪks hˈʌndɹəd θˈWzᵊnd pɹˈIsᵻz."
+  },
+  {
+   "k": "n1",
+   "sub": "Each product, at the same store: November 24 to 30, against the same days of October.",
+   "say": "We compare each product, at the same store: November twenty-fourth to thirtieth, against the same days of October.",
+   "start": 20.172,
+   "end": 26.487,
+   "dur": 6.315,
+   "ps": "wˌi kəmpˈɛɹ ˈiʧ pɹˈɑdˌʌkt, æt ðə sˈAm stˈɔɹ: nOvˈɛmbəɹ twˈɛntifˌɔɹθ tə θˈɜɹTiəθ, əɡˈɛnst ðə sˈAm dˈAz ʌv ɑktˈObəɹ."
+  },
+  {
+   "k": "n2",
+   "sub": "933 products, with the same barcode.",
+   "say": "Nine hundred thirty-three products, with the same barcode.",
+   "start": 26.787,
+   "end": 29.828,
+   "dur": 3.041,
+   "ps": "nˈIn hˈʌndɹəd θˈɜɹTiθɹˌi pɹˈɑdˌʌkts, wɪð ðə sˈAm bˈɑɹkˌOd."
+  },
+  {
+   "k": "n3",
+   "sub": "Result: −0.5%. List prices went down.",
+   "say": "Result: minus zero point five percent. List prices went down.",
+   "start": 30.128,
+   "end": 34.026,
+   "dur": 3.898,
+   "ps": "ɹəzˈʌlt: mˈInəs zˈɪɹO pˈYnt fˈIv pəɹsˈɛnt. lˈɪst pɹˈIsᵻz wˈɛnt dˌWn."
+  },
+  {
+   "k": "n4",
+   "sub": "With the deals open to everyone, what people paid fell even more: −1.9%.",
+   "say": "With the deals open to everyone, what people paid fell even more: minus one point nine.",
+   "start": 34.326,
+   "end": 39.36,
+   "dur": 5.034,
+   "ps": "wˌɪð ðə dˈilz ˈOpᵊn tʊ ˈɛvɹiwən, wˌʌt pˈipᵊl pˈAd fˈɛl ˈivən mˈɔɹ: mˈInəs wˈʌn pˈYnt nˈIn."
+  },
+  {
+   "k": "n5",
+   "sub": "386 went up, 252 went down and 295 stayed the same.",
+   "say": "Three hundred eighty-six went up, two hundred fifty-two went down, and two hundred ninety-five stayed the same.",
+   "start": 39.66,
+   "end": 45.353,
+   "dur": 5.693,
+   "ps": "θɹˈi hˈʌndɹəd ˌATisˈɪks wˈɛnt ˌʌp, tˈu hˈʌndɹəd fˈɪftitˌu wˈɛnt dˌWn, ænd tˈu hˈʌndɹəd nˈIndifˌIv stˈAd ðə sˈAm."
+  },
+  {
+   "k": "n6",
+   "sub": "You can see it day by day: at the end of November, the same shopping cart cost less than at the end of October.",
+   "say": "You can see it day by day: at the end of November, the same shopping cart cost less than at the end of October.",
+   "start": 45.653,
+   "end": 51.803,
+   "dur": 6.15,
+   "ps": "jˌu kæn sˈi ɪt dˈA bI dˈA: æt ði ˈɛnd ʌv nOvˈɛmbəɹ, ðə sˈAm ʃˈɑpɪŋ kˈɑɹt kˈɔst lˈɛs ðən æt ði ˈɛnd ʌv ɑktˈObəɹ."
+  },
+  {
+   "k": "n7",
+   "sub": "And it comes out two weeks before the official figure: INDEC publishes November on December 15.",
+   "say": "And it comes out two weeks before the official figure: INDEC publishes November on December fifteenth.",
+   "gap": 0.6,
+   "start": 52.103,
+   "end": 58.159,
+   "dur": 6.056,
+   "ps": "ˌænd ɪt kˈʌmz ˈWt tˈu wˈiks bəfˈɔɹ ði əfˈɪʃᵊl fˈɪɡjəɹ: ˌIˌɛndˌiˌisˈi pˈʌblɪʃᵻz nOvˈɛmbəɹ ˌɔn disˈɛmbəɹ fˌɪftˈinθ."
+  },
+  {
+   "k": "v1",
+   "sub": "Split the supermarket into groups, like INDEC does, and the answer jumps out.",
+   "say": "Split the supermarket into groups, like INDEC does, and the answer jumps out.",
+   "start": 58.759,
+   "end": 63.453,
+   "dur": 4.694,
+   "ps": "splˈɪt ðə sˈupəɹmˌɑɹkət ˈɪntu ɡɹˈups, lˈIk ˌIˌɛndˌiˌisˈi dˈʌz, ænd ði ˈænsəɹ ʤˈʌmps ˈWt."
+  },
+  {
+   "k": "v2",
+   "sub": "Almost everything went up a little. But vegetables fell 13.9%.",
+   "say": "Almost everything went up a little. But vegetables fell thirteen point nine percent.",
+   "start": 63.753,
+   "end": 68.175,
+   "dur": 4.422,
+   "ps": "ˈɔlmOst ˈɛvəɹiθˌɪŋ wˈɛnt ˌʌp ɐ lˈɪTᵊl. bˌʌt vˈɛʤtəbəlz fˈɛl θˌɜɹtˈin pˈYnt nˈIn pəɹsˈɛnt."
+  },
+  {
+   "k": "v3",
+   "sub": "Onions, with the new harvest: at Carrefour they went from $3,999 to $2,499 a kilo.",
+   "say": "Onions, with the new harvest: at Carrefour they went from three thousand nine hundred ninety-nine, to two thousand four hundred ninety-nine pesos a kilo.",
+   "start": 68.475,
+   "end": 77.116,
+   "dur": 8.641,
+   "ps": "ˈʌnjᵊnz, wɪð ðə nˈu hˈɑɹvəst: æt kˌɛɹəfˈʊɹ ðA wˈɛnt fɹʌm θɹˈi θˈWzᵊnd nˈIn hˈʌndɹəd nˈIndinˌIn, tə tˈu θˈWzᵊnd fˈɔɹ hˈʌndɹəd nˈIndinˌIn pˈAsOz ɐ kˈilO."
+  },
+  {
+   "k": "v4",
+   "sub": "Potatoes, at ChangoMás: from $3,999 to $2,799.",
+   "say": "Potatoes, at Chango Mas: from three thousand nine hundred ninety-nine, to two thousand seven hundred ninety-nine pesos.",
+   "start": 77.416,
+   "end": 84.574,
+   "dur": 7.158,
+   "ps": "pətˈATOz, æt ʧˈæŋɡO mˈɑz: fɹʌm θɹˈi θˈWzᵊnd nˈIn hˈʌndɹəd nˈIndinˌIn, tə tˈu θˈWzᵊnd sˈɛvən hˈʌndɹəd nˈIndinˌIn pˈAsOz."
+  },
+  {
+   "k": "v5",
+   "sub": "Was it just onions? Adding six more vegetables we track since November 7, it's almost the same: −0.6%.",
+   "say": "Was it just onions? Adding six more vegetables we track since November seventh, it's almost the same: minus zero point six.",
+   "gap": 0.6,
+   "start": 84.874,
+   "end": 92.502,
+   "dur": 7.627,
+   "ps": "wˌʌz ɪt ʤˈʌst ˈʌnjᵊnz? ˈædɪŋ sˈɪks mˈɔɹ vˈɛʤtəbəlz wi tɹˈæk sˈɪns nOvˈɛmbəɹ sˈɛvənθ, ɪts ˈɔlmOst ðə sˈAm: mˈInəs zˈɪɹO pˈYnt sˈɪks."
+  },
+  {
+   "k": "c1",
+   "sub": "Now, what if we take out fruit and vegetables?",
+   "say": "Now, what if we take out fruit and vegetables?",
+   "start": 93.102,
+   "end": 95.452,
+   "dur": 2.35,
+   "ps": "nˈW, wˌʌt ɪf wi tˈAk ˈWt fɹˈut ænd vˈɛʤtəbəlz?"
+  },
+  {
+   "k": "c2",
+   "sub": "Groceries would have gone up 0.7% in the month.",
+   "say": "Groceries would have gone up zero point seven percent in the month.",
+   "start": 95.752,
+   "end": 98.825,
+   "dur": 3.074,
+   "ps": "ɡɹˈOsəɹiz wʊd hæv ɡɔn ˌʌp zˈɪɹO pˈYnt sˈɛvən pəɹsˈɛnt ɪn ðə mˈʌnθ."
+  },
+  {
+   "k": "c3",
+   "sub": "Repeated for a year, that would be 8.7% a year.",
+   "say": "Repeated for a year, that would be eight point seven percent a year.",
+   "start": 99.125,
+   "end": 102.54,
+   "dur": 3.414,
+   "ps": "ɹəpˈiTᵻd fɔɹ ɐ jˈɪɹ, ðˈæt wʊd bi ˈAt pˈYnt sˈɛvən pəɹsˈɛnt ɐ jˈɪɹ."
+  },
+  {
+   "k": "c4",
+   "sub": "But you can't take vegetables out: people eat them every day. Asado comes with salad, potatoes with eggs.",
+   "say": "But you can't take vegetables out: people eat them every day. Asado comes with salad, potatoes with eggs.",
+   "start": 102.84,
+   "end": 109.044,
+   "dur": 6.204,
+   "ps": "bˌʌt ju kˈænt tˈAk vˈɛʤtəbəlz ˈWt: pˈipᵊl ˈit ðˌɛm ˈɛvəɹi dˈA. əsˈɑdO kˈʌmz wɪð sˈæləd, pətˈATOz wɪð ˈɛɡz."
+  },
+  {
+   "k": "c5",
+   "sub": "A supermarket index has to include them. And this month, thanks to them, groceries went down.",
+   "say": "A supermarket index has to include them. And this month, thanks to them, groceries went down.",
+   "gap": 0.6,
+   "start": 109.344,
+   "end": 114.781,
+   "dur": 5.437,
+   "ps": "ɐ sˈupəɹmˌɑɹkət ˈɪndˌɛks hæz tʊ ɪnklˈud ðˌɛm. ˌænd ðɪs mˈʌnθ, θˈæŋks tə ðˌɛm, ɡɹˈOsəɹiz wˈɛnt dˌWn."
+  },
+  {
+   "k": "u1",
+   "sub": "On the other side, what went up the most. Bananas, at Carrefour: from $2,366 to $3,382 a kilo.",
+   "say": "On the other side, what went up the most. Bananas, at Carrefour: from two thousand three hundred sixty-six, to three thousand three hundred eighty-two pesos a kilo.",
+   "start": 115.381,
+   "end": 124.664,
+   "dur": 9.284,
+   "ps": "ˌɔn ði ˈʌðəɹ sˈId, wˌʌt wˈɛnt ˌʌp ðə mˈOst. bənˈænəz, æt kˌɛɹəfˈʊɹ: fɹʌm tˈu θˈWzᵊnd θɹˈi hˈʌndɹəd sˈɪkstisˌɪks, tə θɹˈi θˈWzᵊnd θɹˈi hˈʌndɹəd ˈATitˌu pˈAsOz ɐ kˈilO."
+  },
+  {
+   "k": "u2",
+   "sub": "Ayudín bleach, one liter, at Día: +21%.",
+   "say": "Ayudín bleach, one liter, at Dee-ah: plus twenty-one percent.",
+   "start": 124.964,
+   "end": 128.547,
+   "dur": 3.583,
+   "ps": "ˈIjudˌɪn blˈiʧ, wˈʌn lˈiTəɹ, æt dˈiˌɑ: plˈʌs twˌɛntiwˈʌn pəɹsˈɛnt."
+  },
+  {
+   "k": "u3",
+   "sub": "Natura yerba mate, half a kilo, at Carrefour: from $1,829 to $2,200. +20%.",
+   "say": "Natura yerba mate, half a kilo, at Carrefour: from one thousand eight hundred twenty-nine, to two thousand two hundred pesos. Plus twenty percent.",
+   "gap": 0.6,
+   "start": 128.847,
+   "end": 137.592,
+   "dur": 8.746,
+   "ps": "nˈæʧəɹɹə jˈɛɹbə mˈAt, hˈæf ɐ kˈilO, æt kˌɛɹəfˈʊɹ: fɹʌm wˈʌn θˈWzᵊnd ˈAt hˈʌndɹəd twˈɛntinˌIn, tə tˈu θˈWzᵊnd tˈu hˈʌndɹəd pˈAsOz. plˈʌs twˈɛnti pəɹsˈɛnt."
+  },
+  {
+   "k": "s1",
+   "sub": "By chain, with what people paid: all four went down.",
+   "say": "By chain, with what people paid: all four went down.",
+   "start": 138.192,
+   "end": 140.969,
+   "dur": 2.776,
+   "ps": "bˌI ʧˈAn, wɪð wˌʌt pˈipᵊl pˈAd: ˈɔl fˈɔɹ wˈɛnt dˌWn."
+  },
+  {
+   "k": "s2",
+   "sub": "ChangoMás fell the most: −4.3%, with lots of deals in the last week.",
+   "say": "Chango Mas fell the most: minus four point three, with lots of deals in the last week.",
+   "start": 141.269,
+   "end": 146.205,
+   "dur": 4.936,
+   "ps": "ʧˈæŋɡO mˈɑz fˈɛl ðə mˈOst: mˈInəs fˈɔɹ pˈYnt θɹˈi, wɪð lˈɑts ʌv dˈilz ɪn ðə lˈæst wˈik."
+  },
+  {
+   "k": "s3",
+   "sub": "Then Jumbo, −1.5%. Carrefour, −1.1%. And Día, −0.6%.",
+   "say": "Then Jumbo, minus one point five. Carrefour, minus one point one. And Dee-ah, minus zero point six.",
+   "gap": 0.6,
+   "start": 146.505,
+   "end": 153.064,
+   "dur": 6.56,
+   "ps": "ðˈɛn ʤˈʌmbO, mˈInəs wˈʌn pˈYnt fˈIv. kˌɛɹəfˈʊɹ, mˈInəs wˈʌn pˈYnt wˈʌn. ˌænd dˈiˌɑ, mˈInəs zˈɪɹO pˈYnt sˈɪks."
+  },
+  {
+   "k": "w1",
+   "sub": "Why does the supermarket matter?",
+   "say": "Why does the supermarket matter?",
+   "start": 153.664,
+   "end": 155.253,
+   "dur": 1.589,
+   "ps": "wˌI dˈʌz ðə sˈupəɹmˌɑɹkət mˈæTəɹ?"
+  },
+  {
+   "k": "w2",
+   "sub": "Food is a much bigger share of spending for families with lower incomes.",
+   "say": "Food is a much bigger share of spending for families with lower incomes.",
+   "start": 155.553,
+   "end": 159.434,
+   "dur": 3.881,
+   "ps": "fˈud ɪz ɐ mˈʌʧ bˈɪɡəɹ ʃˈɛɹ ʌv spˈɛndɪŋ fɔɹ fˈæmᵊliz wɪð lˈOəɹ ˈɪnkˌʌmz."
+  },
+  {
+   "k": "w3",
+   "sub": "Those without a car, private school or private health insurance spend a much larger part of their money at the supermarket.",
+   "say": "Those without a car, private school or private health insurance spend a much larger part of their money at the supermarket.",
+   "start": 159.734,
+   "end": 166.214,
+   "dur": 6.48,
+   "ps": "ðˌOz wɪðˈWt ɐ kˈɑɹ, pɹˈIvət skˈul ɔɹ pɹˈIvət hˈɛlθ ɪnʃˈʊɹəns spˈɛnd ɐ mˈʌʧ lˈɑɹʤəɹ pˈɑɹt ʌv ðɛɹ mˈʌni æt ðə sˈupəɹmˌɑɹkət."
+  },
+  {
+   "k": "w4",
+   "sub": "For them, the shopping cart is everyday inflation. Not overall inflation: supermarket inflation.",
+   "say": "For them, the shopping cart is everyday inflation. Not overall inflation: supermarket inflation.",
+   "gap": 0.6,
+   "start": 166.514,
+   "end": 172.633,
+   "dur": 6.12,
+   "ps": "fˌɔɹ ðˌɛm, ðə ʃˈɑpɪŋ kˈɑɹt ɪz ˈɛvɹidˌA ɪnflˈAʃən. nˌɑt ˈOvəɹˌɔl ɪnflˈAʃən: sˈupəɹmˌɑɹkət ɪnflˈAʃən."
+  },
+  {
+   "k": "d1",
+   "sub": "Is it a one-off, or a change of trend? We'll see in December.",
+   "say": "Is it a one-off, or a change of trend? We'll see in December.",
+   "start": 173.233,
+   "end": 176.419,
+   "dur": 3.186,
+   "ps": "ˌɪz ɪt ɐ wˈʌnˌɔf, ɔɹ ɐ ʧˈAnʤ ʌv tɹˈɛnd? wˌil sˈi ɪn disˈɛmbəɹ."
+  },
+  {
+   "k": "d2",
+   "sub": "And since December 1, La Canasta measures much more: 3,870 products, of 121 kinds.",
+   "say": "And since December first, La Canasta measures much more: three thousand eight hundred seventy products, of a hundred twenty-one kinds.",
+   "start": 176.719,
+   "end": 184.27,
+   "dur": 7.551,
+   "ps": "ˌænd sˈɪns disˈɛmbəɹ fˈɜɹst, lˌɑ kənˈæstə mˈɛʒəɹz mˈʌʧ mˈɔɹ: θɹˈi θˈWzᵊnd ˈAt hˈʌndɹəd sˈɛvənti pɹˈɑdˌʌkts, ʌv ɐ hˈʌndɹəd twˌɛntiwˈʌn kˈIndz."
+  },
+  {
+   "k": "d3",
+   "sub": "At seven supermarkets: Carrefour, Jumbo, ChangoMás and Día, and now also Vea, Cordiez and Coto.",
+   "say": "At seven supermarkets: Carrefour, Jumbo, Chango Mas and Dee-ah, and now also Vay-ah, Cordiez and Coto.",
+   "start": 184.57,
+   "end": 190.957,
+   "dur": 6.387,
+   "ps": "ˌæt sˈɛvən sˈupəɹmˌɑɹkəts: kˌɛɹəfˈʊɹ, ʤˈʌmbO, ʧˈæŋɡO mˈɑz ænd dˈiˌɑ, ænd nˈW ˈɔlsO vˈAˈɑ, kˈɔɹdiz ænd kˈOTO."
+  },
+  {
+   "k": "d4",
+   "sub": "And the monthly number is now the full month against the full month, like INDEC.",
+   "say": "And the monthly number is now the full month against the full month, like INDEC.",
+   "start": 191.257,
+   "end": 195.74,
+   "dur": 4.483,
+   "ps": "ˌænd ðə mˈʌnθli nˈʌmbəɹ ɪz nˈW ðə fˈʊl mˈʌnθ əɡˈɛnst ðə fˈʊl mˈʌnθ, lˈIk ˌIˌɛndˌiˌisˈi."
+  },
+  {
+   "k": "d5",
+   "sub": "The December report comes out on January 1.",
+   "say": "The December report comes out on January first.",
+   "gap": 0.6,
+   "start": 196.04,
+   "end": 198.718,
+   "dur": 2.677,
+   "ps": "ðə disˈɛmbəɹ ɹəpˈɔɹt kˈʌmz ˈWt ˌɔn ʤˈænjəwˌɛɹi fˈɜɹst."
+  },
+  {
+   "k": "e1",
+   "sub": "In short: in November, groceries fell 0.5%. Vegetables explain it. Without them, +0.7%.",
+   "say": "In short: in November, groceries fell zero point five percent. Vegetables explain it. Without them, plus zero point seven.",
+   "start": 199.318,
+   "end": 206.933,
+   "dur": 7.616,
+   "ps": "ɪn ʃˈɔɹt: ɪn nOvˈɛmbəɹ, ɡɹˈOsəɹiz fˈɛl zˈɪɹO pˈYnt fˈIv pəɹsˈɛnt. vˈɛʤtəbəlz ɪksplˈAn ɪt. wɪðˈWt ðˌɛm, plˈʌs zˈɪɹO pˈYnt sˈɛvən."
+  },
+  {
+   "k": "e2",
+   "sub": "All the data, free, at lacanastaindex.com.",
+   "say": "All the data, free, at la canasta index dot com.",
+   "start": 207.233,
+   "end": 210.213,
+   "dur": 2.98,
+   "ps": "ˈɔl ðə dˈATə, fɹˈi, æt lˌɑ kənˈæstə ˈɪndˌɛks dˈɑt kˈɑm."
+  },
+  {
+   "k": "e3",
+   "sub": "Subscribe, and thanks for watching.",
+   "say": "Subscribe, and thanks for watching.",
+   "start": 210.513,
+   "end": 212.278,
+   "dur": 1.765,
+   "ps": "səbskɹˈIb, ænd θˈæŋks fɔɹ wˈɑʧɪŋ."
+  }
+ ]
+}

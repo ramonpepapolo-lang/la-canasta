@@ -1,0 +1,69 @@
+{
+ "total": 32.121,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h",
+   "sub": "En noviembre, los precios del súper argentino bajaron: −0,5%.",
+   "say": "En noviembre, los precios del súper argentino bajaron: menos cero coma cinco por ciento.",
+   "start": 0.12,
+   "end": 5.04,
+   "dur": 4.92,
+   "ps": "en noβjˈembɾe, los pɾˈesjos ðel sˈupeɾ ˌaɾxentˈino βaxˈaɾon: mˈenos sˈeɾo kˈoma sˈinko poɾ sjˈɛnto."
+  },
+  {
+   "k": "p",
+   "sub": "Con las promociones, lo que se pagó bajó 1,9%.",
+   "say": "Con las promociones, lo que se pagó bajó uno coma nueve.",
+   "start": 5.26,
+   "end": 8.273,
+   "dur": 3.014,
+   "ps": "kon las pɾˌomosjˈones, lo ke se paɣˈo βaxˈo ˈuno kˈoma nwˈeβe."
+  },
+  {
+   "k": "v",
+   "sub": "¿Por qué? Las verduras: −14%. La cebolla, −37% con la cosecha nueva.",
+   "say": "¿Por qué? Las verduras: menos catorce. La cebolla, menos treinta y siete por ciento, con la cosecha nueva.",
+   "start": 8.493,
+   "end": 14.202,
+   "dur": 5.709,
+   "ps": "¿poɾ kˈe? las βeɾðˈuɾas: mˈenos katˈoɾse. la seβˈoʃa, mˈenos tɾˈAnta i sjˈete poɾ sjˈɛnto, kon la kosˈeʧa nwˈeβa."
+  },
+  {
+   "k": "c",
+   "sub": "Pero ojo: sin frutas ni verduras, el súper subió 0,7%.",
+   "say": "Pero ojo: sin frutas ni verduras, el súper subió cero coma siete.",
+   "start": 14.422,
+   "end": 18.137,
+   "dur": 3.715,
+   "ps": "pˌeɾo ˈoxo: sim fɾˈutas nˈi βeɾðˈuɾas, el sˈupeɾ suβjˈo sˈeɾo kˈoma sjˈete."
+  },
+  {
+   "k": "m",
+   "sub": "933 productos, mismo código de barras. Y sale dos semanas antes que el INDEC.",
+   "say": "Novecientos treinta y tres productos, mismo código de barras. Y sale dos semanas antes que el INDEC.",
+   "start": 18.357,
+   "end": 23.917,
+   "dur": 5.56,
+   "ps": "nˌoβesjˈɛntos tɾˈAnta i tɾˈes pɾoðˈuktos, mˈismo kˈoðiɣo ðe βˈaras. i sˈale ðˈos semˈanas ˈantes ke el indˈek."
+  },
+  {
+   "k": "d",
+   "sub": "¿Algo puntual, o cambio de tendencia? En diciembre lo vemos.",
+   "say": "¿Algo puntual, o cambio de tendencia? En diciembre lo vemos.",
+   "start": 24.137,
+   "end": 27.325,
+   "dur": 3.187,
+   "ps": "¿ˈalɣo puntwˈal, o kˈambjo ðe tendˈɛnsja? en disjˈembɾe lo βˈemos."
+  },
+  {
+   "k": "e",
+   "sub": "Informe completo en lacanastaindex.com.",
+   "say": "Informe completo en la canasta index punto com.",
+   "start": 27.545,
+   "end": 30.301,
+   "dur": 2.756,
+   "ps": "infˈoɾme komplˈeto en la kanˈasta indˈeks pˈunto kˈom."
+  }
+ ]
+}

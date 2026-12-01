@@ -1,0 +1,80 @@
+[
+ {
+  "outlet": "Zona Norte Diario",
+  "to": "contacto@zonanortediario.com.ar",
+  "sent": true,
+  "info": "<202612011842.79199679503@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Revista Mercado",
+  "to": "gacetillas@mercado.com.ar",
+  "sent": true,
+  "info": "<202612011843.22021664239@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Aire de Santa Fe",
+  "to": "redaccion@airedesantafe.com.ar",
+  "sent": true,
+  "info": "<202612011843.39578812831@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario La Verdad",
+  "to": "nora.toia@gmail.com",
+  "sent": true,
+  "info": "<202612011843.45502250755@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Prensa (Ushuaia)",
+  "to": "info@diarioprensa.com.ar",
+  "sent": true,
+  "info": "<202612011844.97537837245@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Territorio (Misiones)",
+  "to": "redaccion@elterritorio.com.ar",
+  "sent": true,
+  "info": "<202612011844.31597878919@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario San Rafael",
+  "to": "direccion@diariosanrafael.com.ar",
+  "sent": true,
+  "info": "<202612011844.52969228006@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "ADN Río Negro",
+  "to": "info@adnrionegro.com.ar",
+  "sent": true,
+  "info": "<202612011845.90203593262@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "En Estos Días",
+  "to": "contacto@enestosdias.com.ar",
+  "sent": true,
+  "info": "<202612011845.46625243166@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Nuevo Diario de Salta",
+  "to": "prensa@nuevodiariodesalta.com.ar",
+  "sent": true,
+  "info": "<202612011846.39733942806@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Telégrafo (Paysandú, Uruguay)",
+  "to": "redaccion@eltelegrafo.com",
+  "sent": true,
+  "info": "<202612011846.17680930412@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Cambio (Salto, Uruguay)",
+  "to": "diariocambio.adm@gmail.com",
+  "sent": true,
+  "info": "<202612011846.63243314151@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Pueblo (Salto, Uruguay)",
+  "to": "redaccion@elpueblodigital.com.uy",
+  "sent": true,
+  "info": "<202612011847.70444008670@smtp-relay.mailin.fr>"
+ }
+]

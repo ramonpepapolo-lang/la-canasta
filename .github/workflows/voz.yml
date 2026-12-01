@@ -16,7 +16,7 @@ concurrency:
 jobs:
   voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,6 +40,8 @@ jobs:
           for f in pedidos/*.json; do
             id=$(basename "$f" .json)
             [ -f "salida/$id/timeline.json" ] && continue
-            python main/videos/voz_kokoro.py "$f" "salida/$id" && n=$((n+1))
+            # each voice is saved as soon as it is ready (long videos take several minutes each)
+            python main/videos/voz_kokoro.py "$f" "salida/$id" && n=$((n+1)) && \
+              (cd salida && git add -A && git commit -q -m "Voz $id" && git push -q "$R" HEAD:voz-salida) || echo "falló $id"
           done
-          cd salida && git add -A && git commit -q -m "Voces ($n nuevas)" && git push -q "$R" voz-salida || echo "nada nuevo"
+          echo "$n voces nuevas"

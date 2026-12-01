@@ -93,6 +93,7 @@ function render(t){
  let cur=null;for(const l of TL.lines){if(t>=l.start-.05&&t<l.end+.2)cur=l;}
  $('#cap span').textContent=cur?cur.sub:'';op($('#cap'),cur&&t<S('e')?1:0);op($('#src'),t<S('e')?1:0);
 }
+if(new URLSearchParams(location.search).get('thumb')){const st=document.createElement('style');st.textContent='#top,#cap,#src{display:none!important}';document.head.append(st);}
 async function init(){TL=await (await fetch('timeline.json')).json();L={};TL.lines.forEach(l=>L[l.k]=l);await document.fonts.ready;setup();window.TOTAL=TL.total;window.READY=true;render(0);}
 init();
 </script></body></html>

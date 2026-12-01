@@ -310,6 +310,14 @@ for i, m in enumerate(months):
                     "paid7": avg7[r["date"]][0], "regular7": avg7[r["date"]][1]}
                    for r in ([base] if prev else []) + rows],
     }
+    # A month already published (sent to the press and subscribers) is FROZEN: its report never changes again,
+    # even if a later daily review leaves out a price inside it (Ramon, 1 Dec 2026: November stays at -0.51%,
+    # the number that was sent, although a review of 1 Dec would have made it -0.33%). Like INDEC, no revisions.
+    frozen_path = f"notas/informes-publicados/{m}.json"
+    if os.path.exists(frozen_path):
+        report = json.load(open(frozen_path, encoding="utf-8"))
+        main, method, main_kind = report["inflation"], report["method"], report["main_kind"]
+        other, core = report["inflation_other"], report["inflation_core"]
     with open(f"index/informes/{m}.json", "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=1)
     listing.append({"month": m, "complete": complete, "days_of_data": len(rows),

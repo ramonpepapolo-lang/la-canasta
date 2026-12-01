@@ -34,3 +34,8 @@ Nunca se borra una línea vieja. Nunca se inventa ni se reemplaza un precio: el 
 - Jumbo no entra en el índice "sin promociones" (solo en el del precio pagado), así que la regla B **no se aplica a Jumbo**: excluir su `regular` no cambia nada.
 - Jumbo baja muchos precios de viernes a domingo sin marcarlos como descuento (por ejemplo suprema 12.449 → 8.999, vacío 22.289 → 17.999, papa 2.999 → 2.499) y el lunes vuelven. Es el precio real que paga cualquiera ese fin de semana: **se deja, no se excluye ni se pregunta**. El promedio semanal y el mensual comparan los mismos días de la semana, así que este vaivén se compensa solo.
 - Frutas y verduras se mueven mucho: un cambio grande en papa, tomate o banana suele ser real.
+
+## Meses publicados: congelados (Ramon, 1/12/2026)
+Un mes cuyo informe ya se mandó a la prensa y a los suscriptores queda congelado en notas/informes-publicados/AAAA-MM.json.
+Las exclusiones nuevas dentro de ese mes siguen sirviendo para el índice diario, pero el número del informe NO cambia
+(noviembre 2026 queda en -0,51%, aunque la revisión del 1/12 del pollo de Día lo habría llevado a -0,33%).

@@ -211,7 +211,14 @@ for i, m in enumerate(ms):
     if m in monthly and abs(float(monthly[m]["avg_index_paid"]) - avg) > TOL:
         problems.append(f"{m}: promedio publicado {monthly[m]['avg_index_paid']}, recalculado {avg:.3f}")
     rep_path = f"index/informes/{m}.json"
-    if os.path.exists(rep_path):
+    frozen_path = f"notas/informes-publicados/{m}.json"
+    if os.path.exists(rep_path) and os.path.exists(frozen_path):
+        # published month: frozen as it was sent (no revisions); only check the website shows exactly that
+        if json.load(open(rep_path, encoding="utf-8")) != json.load(open(frozen_path, encoding="utf-8")):
+            problems.append(f"Informe {m}: no coincide con el publicado (notas/informes-publicados/{m}.json)")
+        else:
+            notes.append(f"Informe {m}: publicado y congelado ({json.load(open(frozen_path, encoding='utf-8'))['inflation']}%), no se recalcula.")
+    elif os.path.exists(rep_path):
         rep = json.load(open(rep_path, encoding="utf-8"))
         prev_rows = by_m[ms[i - 1]] if i > 0 else []
         full = len(by_m[m]) >= 20 and len(prev_rows) >= 20

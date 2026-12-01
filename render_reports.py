@@ -20,7 +20,7 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 TEMPLATE_VERSION = "1"
 NAVY, CELESTE, SUN, UP, DOWN, MUTED = "#2B3B5C", "#7FB1C6", "#D98A2B", "#C0392B", "#2E7D5B", "#6B7488"
-SHOP = {"Carrefour": "Carrefour", "Jumbo": "Jumbo", "ChangoMas": "ChangoMás", "Dia": "Día"}
+SHOP = {"Carrefour": "Carrefour", "Jumbo": "Jumbo", "ChangoMas": "ChangoMás", "Dia": "Día", "Vea": "Vea", "Cordiez": "Cordiez", "Coto": "Coto"}
 MES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
        "noviembre", "diciembre"]
 MONTH_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
@@ -32,7 +32,7 @@ TYPE_ES = {"lechuga": "Lechuga", "zanahoria": "Zanahoria", "zapallo": "Zapallo",
            "yerba": "Yerba mate", "cafe": "Café", "te": "Té", "mayonesa": "Mayonesa", "pure_tomate": "Puré de tomate",
            "coca_cola": "Gaseosa", "agua": "Agua", "cerveza": "Cerveza", "vino": "Vino", "papel_higienico": "Papel higiénico",
            "detergente": "Detergente", "lavandina": "Lavandina", "jabon_ropa": "Jabón para ropa", "shampoo": "Shampoo",
-           "pasta_dental": "Pasta dental", "jabon_tocador": "Jabón de tocador"}
+           "pasta_dental": "Pasta dental", "jabon_tocador": "Jabón de tocador", "polenta": "Polenta", "pan_rallado": "Pan rallado", "tostadas": "Tostadas", "avena": "Avena", "tapas_empanadas": "Tapas de empanadas", "tapas_tarta": "Tapas de tarta", "prepizza": "Prepizza", "ravioles": "Ravioles", "noquis": "Ñoquis", "pan_hamburguesa": "Pan de hamburguesa", "pan_pancho": "Pan de pancho", "matambre": "Matambre", "osobuco": "Osobuco", "lomo": "Lomo", "entrana": "Entraña", "falda": "Falda", "hamburguesas": "Hamburguesas de carne", "milanesa_pollo": "Milanesas de pollo", "muzzarella": "Muzzarella", "queso_rallado": "Queso rallado", "ricota": "Ricota", "queso_untable": "Queso untable", "crema_leche": "Crema de leche", "leche_polvo": "Leche en polvo", "provoleta": "Provoleta", "aceite_oliva": "Aceite de oliva", "palta": "Palta", "zapallito": "Zapallito", "morron": "Morrón", "ajo": "Ajo", "espinaca": "Espinaca", "pepino": "Pepino", "berenjena": "Berenjena", "brocoli": "Brócoli", "legumbres": "Legumbres (garbanzos, porotos, arvejas, lentejas)", "mermelada": "Mermelada", "miel": "Miel", "dulce_membrillo": "Dulce de membrillo", "alfajor": "Alfajor", "edulcorante": "Edulcorante", "cacao": "Cacao", "sal": "Sal", "pimienta": "Pimienta", "vinagre": "Vinagre", "ketchup": "Ketchup", "mostaza": "Mostaza", "caldo": "Caldo en cubos", "aceitunas": "Aceitunas", "papas_fritas": "Papas fritas (snack)", "chimichurri": "Chimichurri", "jugo": "Jugo", "jugo_polvo": "Jugo en polvo", "soda": "Soda", "agua_saborizada": "Agua saborizada", "sprite": "Gaseosa lima limón (Sprite)", "fernet": "Fernet", "vino_blanco": "Vino blanco", "suavizante": "Suavizante", "limpiador_piso": "Limpiador de pisos", "esponja": "Esponjas", "bolsas_residuos": "Bolsas de residuos", "rollo_cocina": "Rollo de cocina", "desodorante": "Desodorante", "panales": "Pañales"}
 
 
 def esc(x):

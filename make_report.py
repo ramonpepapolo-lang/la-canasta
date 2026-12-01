@@ -51,6 +51,10 @@ daily = read_csv("index/daily.csv")
 groups = read_csv("index/groups.csv")
 basket = {(r["shop"], r["sku_id"]): r for r in read_csv("basket.csv")}
 shops = [c[:-5] for c in daily[0] if c.endswith("_paid") and c != "index_paid"]
+from precios_del_dia import rows as day_rows, kinds as price_kinds
+SHOP_START = defaultdict(str)  # first day each shop counts ("" = from the start)
+for (s_, _k), b_ in basket.items():
+    SHOP_START[s_] = min(SHOP_START.get(s_, "9999"), (b_.get("from_date") or "").strip())
 group_of, weight = {}, {}
 for r in read_csv("weights.csv"):
     weight[r["group"]] = float(r["spending_2004_gba"]) if r["spending_2004_gba"] else None
@@ -81,14 +85,18 @@ if os.path.exists("notas/excluir.csv"):
 prices = defaultdict(dict)    # date -> (shop, sku) -> price
 regular = defaultdict(dict)   # date -> (shop, sku) -> regular price (list price, or the price paid)
 collected = defaultdict(int)  # date -> number of prices saved that day
-RANK_SHOPS = ["Carrefour", "Jumbo", "ChangoMas", "Dia"]  # the 4 shops in the index (Coto has no barcodes)
+# The cheapest-supermarket ranking stays on the 4 Buenos Aires chains with barcodes and promotions (Coto's saved
+# price has no promotions, Cordiez is in Córdoba, Vea has the same owner and prices as Jumbo).
+RANK_SHOPS = ["Carrefour", "Jumbo", "ChangoMas", "Dia"]
 ean_price = defaultdict(dict)  # date -> (barcode, shop) -> price paid, for products sold by the unit
 ean_name = {}
 for path in sorted(glob.glob("data/????-??-??.csv.gz")):
     date = os.path.basename(path)[:10]
-    with gzip.open(path, "rt", newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
+    if True:
+        for r in day_rows(date, all_extra=True):
             collected[date] += 1
+            if r["shop"] in ("Disco", "Toledo"):
+                continue  # collected, never counted
             key = (r["shop"], str(r["sku_id"]))
             if (r["shop"] in RANK_SHOPS and r.get("ean") and r.get("available") == "True"
                     and (r.get("unit") or "").lower() == "un" and str(r.get("unit_multiplier")) in ("1", "1.0")):
@@ -99,22 +107,15 @@ for path in sorted(glob.glob("data/????-??-??.csv.gz")):
                 if pe > 0:
                     ean_price[date][(r["ean"], r["shop"])] = pe
                     ean_name.setdefault(r["ean"], []).append(r["name"] or "")
-            if key in basket and r.get("available") == "True" and (basket[key].get("from_date") or "").strip() <= date:
-                try:
-                    p = float(r["price"])
-                except (TypeError, ValueError):
-                    continue
-                if p <= 0:
-                    continue
-                if (date, key[0], key[1]) not in EXCL_PAID:
-                    prices[date][key] = p
-                try:
-                    lp = float(r["list_price"])
-                except (TypeError, ValueError):
-                    lp = 0.0
-                # Jumbo has no real list price (the field is the price without VAT x 100): not in the regular figures
-                if (date, key[0], key[1]) not in EXCL_REG and key[0] != "Jumbo":
-                    regular[date][key] = lp if lp > 0 else p
+            if key in basket and (basket[key].get("from_date") or "").strip() <= date:
+                # which price of each shop counts (Jumbo and Vea: no regular price; Coto: no price paid)
+                k_ = price_kinds(r)
+                if "paid" in k_ and (date, key[0], key[1]) not in EXCL_PAID:
+                    prices[date][key] = k_["paid"]
+                if "regular" in k_ and (date, key[0], key[1]) not in EXCL_REG:
+                    regular[date][key] = k_["regular"]
+                if k_ and date not in prices:
+                    prices[date] = {}  # a day with data (even if only regular prices)
 
 
 def last_price(key, upto, since):
@@ -146,8 +147,6 @@ def week_compare(now_days, before_days, min_stock=MIN_IN_STOCK):
     reg_ratio = {}
     logs = {"paid": defaultdict(list), "regular": defaultdict(list)}  # kind -> (type, shop) -> logs
     for key, b in basket.items():
-        if key[0] not in shops:
-            continue
         if (b.get("from_date") or "").strip() > now_days[0]:
             continue  # added later: followed before its from_date, but not counted (same rule as the index)
         for kind, src in (("paid", prices), ("regular", regular)):
@@ -246,10 +245,12 @@ for i, m in enumerate(months):
     core = {"average": headline.get(f"avg_{main_kind}_core"), "week": headline.get(f"week_{main_kind}_core"),
             "end_to_end": None}[method]
 
+    # each shop's own index (a shop added later only from the month it started; its first day = 100)
+    shops_m = [s for s in shops if SHOP_START.get(s, "") <= end["date"]]
     if use_week:
-        shop_changes = [{"shop": s, "pct": combine("paid", shop=s)} for s in shops]
+        shop_changes = [{"shop": s, "pct": combine("paid", shop=s)} for s in shops_m]
     else:
-        shop_changes = [{"shop": s, "pct": pct(float(end[f"{s}_paid"]), float(base[f"{s}_paid"]))} for s in shops]
+        shop_changes = [{"shop": s, "pct": pct(float(end[f"{s}_paid"]), float(base[f"{s}_paid"] or 100))} for s in shops_m]
 
     group_changes = []
     for g, gr in group_at[end["date"]].items():
@@ -473,7 +474,9 @@ for s_, e_ in _blocks:
            "before_start": (s_ - _td(days=7)).isoformat(), "before_end": (e_ - _td(days=7)).isoformat(),
            "days_now": now_d, "days_before": before_d, "min_in_stock": min_stock,
            "paid": w_combine("paid"), "regular": w_combine("regular"),
-           "shops": [{"shop": x, "pct": w_combine("paid", shop=x)} for x in RANK_SHOPS],
+           "shops": [{"shop": x, "pct": w_combine("paid", shop=x)} for x in RANK_SHOPS] +
+                    [{"shop": x, "pct": w_combine("paid", shop=x)} for x in shops if x not in RANK_SHOPS
+                     and w_combine("paid", shop=x) is not None],
            "groups": groups_w,
            "products_compared": len(w_products), "products_up": len(up), "products_down": len(down),
            "products_same": len(w_products) - len(up) - len(down),

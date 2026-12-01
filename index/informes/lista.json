@@ -26,10 +26,10 @@
   "complete": false,
   "days_of_data": 1,
   "publishable": false,
-  "inflation": 1.26,
+  "inflation": 1.11,
   "method": "end_to_end",
   "main_kind": "paid",
-  "inflation_other": -0.33,
+  "inflation_other": -0.1,
   "inflation_core": null
  }
 ]

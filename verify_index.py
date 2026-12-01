@@ -10,6 +10,7 @@
 
 import csv
 import glob
+from precios_del_dia import rows as day_rows, kinds as price_kinds
 import gzip
 import json
 import os
@@ -61,23 +62,15 @@ if missing:
 prices = {}
 for p, d in zip(files, dates):
     t = {}
-    with gzip.open(p, "rt", newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            k = (r["shop"], str(r["sku_id"]))
-            if k not in basket or r.get("available") != "True":
-                continue
-            try:
-                paid = float(r["price"])
-            except (TypeError, ValueError):
-                continue
-            if paid <= 0:
-                continue
-            try:
-                reg = float(r["list_price"])
-            except (TypeError, ValueError):
-                reg = 0.0
-            # Jumbo has no real list price (its field is the price without VAT x 100): no regular price
-            t[k] = {"paid": paid} if k[0] == "Jumbo" else {"paid": paid, "regular": reg if reg > 0 else paid}
+    # same reading as the index (precios_del_dia.py: Jumbo and Vea no regular price, Coto no price paid,
+    # Cordiez and Vea from data-extra/ from 1 Dec 2026); the calculation below is written separately
+    for r in day_rows(d):
+        k = (r["shop"], str(r["sku_id"]))
+        if k not in basket:
+            continue
+        v = price_kinds(r)
+        if v:
+            t[k] = v
     prices[d] = t
     if len([k for k in t if starts[k] <= d]) < 100:
         problems.append(f"{d}: solo {len(t)} productos de la canasta con stock (mínimo 100)")
@@ -198,7 +191,7 @@ for r in daily:
     if not c:
         continue
     checks = [("index_paid", ("all", "paid")), ("index_regular", ("all", "regular"))] + \
-             [(f"{s}_paid", (s, "paid")) for s in shops if f"{s}_paid" in r]
+             [(f"{s}_paid", (s, "paid")) for s in shops if r.get(f"{s}_paid")]  # empty before a shop starts
     for col, key in checks:
         if abs(float(r[col]) - c[key]) > TOL:
             problems.append(f"{r['date']} {col}: publicado {r[col]}, recalculado {c[key]:.3f}")

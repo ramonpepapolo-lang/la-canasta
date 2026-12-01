@@ -8,7 +8,7 @@
 
 ## What it is
 
-Every day, La Canasta automatically collects the online prices of thousands of everyday products from Argentina's five biggest supermarket chains, and uses them to measure how fast prices are rising.
+Every day, La Canasta automatically collects the online prices of thousands of everyday products from nine Argentine supermarket chains, and uses them to measure how fast prices are rising.
 
 Official inflation (INDEC) is published once a month, about two weeks after the month ends. La Canasta measures supermarket prices **every day** and publishes its monthly figure **before** the official one.
 
@@ -20,13 +20,17 @@ Official inflation (INDEC) is published once a month, about two weeks after the 
 | Jumbo | 24 Oct 2026 | ✅ |
 | ChangoMás | 24 Oct 2026 | ✅ |
 | Día | 24 Oct 2026 | ✅ |
-| Coto | 24 Oct 2026 | ⏳ Not yet (see below) |
+| Coto | 24 Oct 2026 | ✅ from 1 Dec 2026, regular price only (see below) |
+| Vea | 11 Nov 2026 | ✅ from 1 Dec 2026, price paid only (no real list price, like Jumbo) |
+| Cordiez (Córdoba) | 11 Nov 2026 | ✅ from 1 Dec 2026 |
+| Disco | 11 Nov 2026 | Collected, not counted (same owner and prices as Jumbo and Vea) |
+| Toledo (Mar del Plata) | 11 Nov 2026 | Collected, not counted (98% of its prices never change) |
 
-About **10,500 prices a day**.
+More than **40,000 prices a day**: `data/` (Carrefour, Jumbo, ChangoMás, Día, Coto) and `data-extra/` (Vea, Cordiez, Disco, Toledo).
 
 ## The basket
 
-The index follows **1,018 everyday products of 45 kinds** (up to ten per kind and shop; widened on 1 and 6 November 2026 (beef added, and from five to ten per kind and shop) and cleaned on 8 November (150 variants such as light milk or flavoured yoghurt, dead or doubtful products out, 57 clean ones in, see [`notas/sacados-canasta.csv`](notas/sacados-canasta.csv)), each time recalculated from the first day with the saved prices), listed in [`basket.csv`](basket.csv): beef, bread and cereals, dairy and eggs, oil, fruit and vegetables, chicken, sugar, yerba, coffee and tea, drinks, cleaning and personal care.
+The index follows **3,870 everyday products of 121 kinds at seven supermarkets** from 1 December 2026 (Carrefour, Jumbo, ChangoMás, Día, Vea, Cordiez and Coto; Coto in the regular-price index only; see [`precios_del_dia.py`](precios_del_dia.py) and [`sumar_supermercados.py`](sumar_supermercados.py); before that 1,018 products of 45 kinds at the first four, up to ten per kind and shop; widened on 1 and 6 November 2026 (beef added, and from five to ten per kind and shop) and cleaned on 8 November (150 variants such as light milk or flavoured yoghurt, dead or doubtful products out, 57 clean ones in, see [`notas/sacados-canasta.csv`](notas/sacados-canasta.csv)), each time recalculated from the first day with the saved prices), listed in [`basket.csv`](basket.csv): beef, bread and cereals, dairy and eggs, oil, fruit and vegetables, chicken, sugar, yerba, coffee and tea, drinks, cleaning and personal care.
 
 Each product is followed in its own shop, with its own code. Many are exactly the same item in every shop (same barcode); fresh fruit, vegetables, eggs and some milks are each shop's own version.
 
@@ -42,9 +46,9 @@ Products that could not be measured reliably across shops were left out. Meat cu
 4. **Out of stock:** the product is skipped that day. Prices are **never guessed**.
 5. **Prices that look wrong are left out.**
 
-## Why Coto is not in the index yet
+## Coto: regular price only
 
-Coto's website search system still contains **old prices for some products** (for example, a 1 kg yoghurt at $140). Until real and old prices can be told apart reliably, Coto's data is collected but **not used in the index**.
+Coto's website search system still contains **old prices for some products** (for example, a 1 kg yoghurt at $140), so that price is never used. From 1 December 2026 Coto counts in the **regular-price index only**, with the shelf price of its online store (store 200, in `extra.stores`), which is current but has no promotions. Its barcode is `extra.product_main_ean`.
 
 ## How the index is calculated
 
@@ -92,11 +96,11 @@ For Coto, which prices each store separately, `price` is the typical (median) pr
 ## Status
 
 - ✅ Daily collection from all 5 chains (since 24 October 2026)
-- ✅ Daily index with 1,018 products, checked every day by an independent recalculation
+- ✅ Daily index with 3,870 products at seven supermarkets (1,018 at four until 30 Nov 2026), checked every day by an independent recalculation
 - ✅ Website: https://lacanastaindex.com
 - ✅ Open data on Kaggle and Zenodo (DOI [10.5281/zenodo.23856045](https://doi.org/10.5281/zenodo.23856045))
 - 🔜 First monthly report: **1 December 2026** (November)
-- ⏳ Coto: collected, not in the index yet
+- ✅ From 1 Dec 2026: Vea, Cordiez and Coto in the index, 64 more kinds of product (3,870 products)
 
 ## Notes
 

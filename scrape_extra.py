@@ -1,8 +1,9 @@
-# La Canasta: prices of more supermarkets, saved every day but NOT used by the index or the website.
-# Disco and Vea (Greater Buenos Aires, Cencosud like Jumbo), Toledo (Mar del Plata) and Cordiez (Cordoba).
-# Same searches and same columns as scrape_supermarkets.py. Result: data-extra/YYYY-MM-DD.csv.gz,
-# kept on the separate branch "datos-extra" (workflow "Más supermercados"), so they can be added later
-# with their whole history.
+# La Canasta: prices of more supermarkets, saved every day: Disco and Vea (Greater Buenos Aires, Cencosud
+# like Jumbo), Toledo (Mar del Plata) and Cordiez (Cordoba). Same searches and same columns as
+# scrape_supermarkets.py. Result: data-extra/YYYY-MM-DD.csv.gz.
+# Collected since 11 Nov 2026 (until 30 Nov on the separate branch "datos-extra", copied here on 1 Dec 2026).
+# From 1 Dec 2026 it runs inside the daily workflow, right after scrape_supermarkets.py, and Cordiez and Vea
+# count in the index (precios_del_dia.py). Disco and Toledo are collected but not counted.
 import csv, datetime, gzip, os, time
 from urllib.parse import quote
 from zoneinfo import ZoneInfo

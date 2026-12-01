@@ -6,6 +6,8 @@
 # in stock almost every day, its name never changed, and its price never jumped 3x in a day.
 # Usage: python ampliar_canasta.py            -> writes notas/canasta-propuesta.csv and prints a report
 #        python ampliar_canasta.py --apply DATE -> adds the proposal to basket.csv, counting from DATE
+#        add "--solo-nuevos" to propose only the kinds added on 1 Dec 2026 (DEC_RULES)
+#        add "--desde YYYY-MM-DD" to look only at the days from that date (1 Dec 2026: --apply 2026-12-01 --desde 2026-11-11)
 #        python ampliar_canasta.py --limpiar    -> (8 Nov 2026) takes out of basket.csv every product that is a
 #            variant (VARIANTS / MUST below), out of stock all of the last week, a beef or chicken price far from
 #            the rest of its kind, or listed in notas/sacar-canasta.csv; logs each one with its reason in
@@ -42,7 +44,7 @@ RULES = {
  "manzana": (r"^manzana", r"jugo|sidra|pure|deshidrat|chips|compota|vinagre|gaseosa|snack|aguas", ["fruta", "verdu"]),
  "papa": (r"^papa\b|^papas\b", r"frita|chips|bast|noisette|pure|congel|snack|rejilla|lays|pay|smile|carita|bocado|kryzpo|pringles", ["verdu", "fruta"]),
  "cebolla": (r"^cebolla", r"frita|deshidrat|crisp|aros|polvo|salsa|sopa|caramel|en escabeche|pickle|picad|escama|congel|verdeo", ["verdu", "fruta"]),
- "tomate": (r"^tomate", r"pure|triturad|salsa|pelad|seco|cubetead|lata|extracto|deshidrat|ketchup|jugo|perita en|en conserva|tetra|cherry|cocktail|coctel|amarillo|morado|\braf\b", ["verdu", "fruta"]),
+ "tomate": (r"^tomate", r"pure|triturad|salsa|pelad|seco|cubetead|lata|extracto|deshidrat|ketchup|jugo|perita|en conserva|tetra|cherry|cocktail|coctel|amarillo|morado|\braf\b", ["verdu", "fruta"]),
  "azucar": (r"^azucar\b", r"impalpable|mascabo|rubia|edulcor|stevia|sin azucar|light|glas|negra|organica|sobre|sobrecito|terron|caña|morena|integral", ["azucar", "endulz"]),
  "mayonesa": (r"\bmayonesa\b", r"vegana|ketchup|mostaza|savora|aderezo de|alioli|ajo|limon|light|0%|sin huevo|picante|dip|tasty|liviana|oliva|sabor|asado|pesto", ["aderezo", "mayonesa", "salsa"]),
  "pure_tomate": (r"pure de tomate|pure tomate", r"salsa|pizza|con ", ["tomate", "pure", "conserva", "salsa"]),
@@ -90,6 +92,127 @@ RULES = {
  "galletitas": (r"^galletitas?\b", r"perro|gato|mascota|sin tacc|sin gluten|arroz|surtid|pack|x ?\d+ ?(u|un|paq)|caja|lata|navide|regalo|helado", ["galletit", "desayuno", "almacen"]),
  "suprema": (r"^supremas? (de )?pollo\b", r"rebozad|congel|milanesa|napolitana|rellen|cocid|nugget|apanad|empanad", ["pollo", "carniceria", "carnes/", "milanesas"]),
 }
+# ---- added 1 December 2026 (Ramon's OK, 30 Nov: "count everything we possibly can"), counting from 1 December ----
+# Every kind the daily collection already searched that clearly belongs to one of the INDEC groups we have a weight
+# for. Pork, cold cuts, sausages and fish are left out: their INDEC groups have no weight in weights.csv yet.
+DEC_BEEF_CATS = ["carne vacuna", "carniceria", "carnes/"]
+DEC_LEG = ["legumbre", "conserva", "enlatad", "almacen"]
+DEC_RULES = {
+ # Bread and cereals (INDEC 111000)
+ "polenta": (r"^polenta\b", r"espinaca|crema|salsa|sabor|con leche|sin tacc|sin gluten|box|mama cocina|vegetal|queso|organic", ["harina", "polenta"]),
+ "pan_rallado": (r"^pan rallado\b", r"sin gluten|libre de gluten|sin tacc|saboriz|condiment|integral|rebozador|panko|fortificad|vitamina", ["harina", "panific", "rallado"]),
+ "tostadas": (r"^tostadas?\b", r"arroz|sin tacc|sin gluten|libre|light|semilla|multicereal|integral|salvado|sarraceno|maiz|dulce|sin sal|finas|gluten|keto", ["tostad", "desayuno", "galletit"]),
+ "avena": (r"^avena\b", r"box|chips|almendra|galle|barra|bebida|leche|sin tacc|sin gluten|organic|con |sabor|salvado|harina|instant", ["harina", "desayuno", "cereal", "avena"]),
+ "tapas_empanadas": (r"^tapas? (para |de )?empanadas?\b", r"hojald|libre|tin tacc|copetin|mini|integral|sin tacc|sin gluten|semilla|arabe|hojaldre|light|balance|espinaca", ["tapas", "pastas"]),
+ "tapas_tarta": (r"^tapas? (para |de )?(tarta|pascualina)s?\b", r"hojald|libre|tin tacc|integral|sin tacc|sin gluten|semilla|espinaca|balance|light|hojaldre", ["tapas", "pastas"]),
+ "prepizza": (r"^prepizzas?\b", r"premezcla|salvado|integral|sin tacc|sin gluten|tomate|muzzarella|queso|congel|veneziana", ["panader", "pizza", "panific"]),
+ "ravioles": (r"^ravioles\b", r"sin tacc|sin gluten|chino|congel|integral|vegan|salmon|osobuco|ossobuco|cordero|hongo|sorrentino|calabaza", ["pasta", "tapas"]),
+ "noquis": (r"^noquis\b", r"premezcla|sin tacc|sin gluten|integral|calabaza|espinaca|rellen|remolacha|batata", ["pasta", "tapas"]),
+ "pan_hamburguesa": (r"^pan (de |para )?hamburguesas?\b", r"briosh|gourmet|brioche|sin gluten|sin tacc|integral|papa|semilla|sesamo|keto|negro|mini|elab", ["panader", "panific"]),
+ "pan_pancho": (r"^pan (de |para )?(super )?panchos?\b", r"brioche|sin gluten|sin tacc|integral|papa|semilla|keto|mini|elab", ["panader", "panific"]),
+ "pan_frances": (r"^pan frances\b", r"schar|integral|sin tacc|sin gluten|pillsbury|congel|semilla|salvado|100 ?gr", ["panader", "panific"]),
+ # Beef (INDEC 112100: fresh, frozen or semi-prepared beef)
+ "matambre": (r"^(medio )?matambre\b", BEEF_NO + r"|arrollad|polymat|pesto|relleno|cocid|verdeo", DEC_BEEF_CATS),
+ "osobuco": (r"^osobuco\b", BEEF_NO, DEC_BEEF_CATS),
+ "lomo": (r"^lomo\b", BEEF_NO + r"|feteado|horneado|ahumad|medallon", DEC_BEEF_CATS),
+ "entrana": (r"^(centro de )?entrana\b", BEEF_NO, DEC_BEEF_CATS),
+ "falda": (r"^falda\b", BEEF_NO + r"|dama|nina|jean|corta|lycra", DEC_BEEF_CATS),
+ "hamburguesas": (r"^hamburguesas?\b", r"pollo|cerdo|soja|vegetal|vegan|pescado|merluza|lenteja|garbanzo|quinoa|\bnot\b|pan |set |mix|espinaca|calabaza|arveja|legumbre|queso|cheddar|pavo|light|rellen", ["hamburg"]),
+ # Chicken (INDEC 112200)
+ "pata_muslo": (r"^pata ?muslos?\b", r"congel|rebozad|marinad|condiment|sin hueso|deshuesad|rotiser|cocid|nugget|sin piel", ["pollo", "ave", "granja"]),
+ "milanesa_pollo": (r"^milanesas? (de )?pollo\b", r"sin tacc|sin gluten|rellen|napolitana|cocid|rotiser|soja|vegetal|congel|light", ["pollo", "carnes/", "milanesa", "listos"]),
+ # Dairy and eggs (INDEC 115000)
+ "muzzarella": (r"^(queso )?(muzzarella|mozzarella)\b", r"sin lactosa|light|vegan|baston|fundido|rallad|feteado|fetas|bufala|bocconcin|sabor|ahumad|untable|pizza|reducid", ["queso"]),
+ "queso_rallado": (r"^queso (reggianito |parmesano |sardo )?rallado\b", r"light|sin lactosa|vegan|hebras|combo|sabor", ["queso"]),
+ "ricota": (r"^ricott?a\b", r"menos grasa|crema|sodio|light|sin lactosa|vegan|ravio|tarta|canelon|panzott|torta|semigrasa|descrem|magra|baja", ["queso", "tapas", "pastas", "lacteo"]),
+ "queso_untable": (r"^queso untable\b", r"salmon|gruyere|balance|sabor|light|azul|cabra|jamon|salame|fontina|ahumad|cheddar|blue|roquefort|hierbas|sin lactosa|vegan|0%|descrem|livian|ciboulette|cebolla|pimient|aceituna|reducid", ["queso"]),
+ "crema_leche": (r"^crema (de leche|doble|para batir)\b", r"sin lactosa|light|vegan|vegetal|chantilly|aerosol|sabor|helado|reducid", ["crema", "lacteo"]),
+ "leche_polvo": (r"^leche (entera )?(en )?polvo\b", r"infantil|bebe|etapa|\bnan\b|nidina|nido|crecim|optipro|nutri|fortigrow|prebio|vital|descrem|lactosa|protein|kids|forti|sabor|chocolat", ["leche", "desayuno", "lacteo", "almacen"]),
+ "provoleta": (r"^(queso )?provolet", r"hierbas|condiment|ahumad|bufala|pimient|mini|oregano|sabor|tostex|cintitas", ["queso"]),
+ # Oils (INDEC 114000)
+ "aceite_oliva": (r"^aceite de oliva\b", r"aerosol|spray|saboriz|sabor|ajo|limon|albahaca|romero|trufa|organic|mezcla|blend|papas", ["aceite"]),
+ # Fruit (INDEC 116000)
+ "palta": (r"^paltas?\b", r"pulpa|snack|salsa|dip|shampoo|crema|peluche|aceite|guacamol|sabor|organic", ["fruta", "verdu"]),
+ # Vegetables, tubers and pulses (INDEC 117000)
+ "zapallito": (r"^zapallitos?\b", r"tarta|tartin|rellen|semilla|organic|congel|elaborac", ["verdu", "fruta"]),
+ "morron": (r"^(pimiento )?morron|^pimientos? (rojo|verde)", r"caracas|entero|\d+ ?grs?\b|lata|conserva|asado|en tiras|aceituna|fideo|pizza|frasco|pimenton|deshidrat|en aceite|organic|escabeche", ["verdu", "fruta"]),
+ "ajo": (r"^ajos?\b", r"echalote|deshidrat|picado|polvo|en pasta|sal |sabor|negro|molido|granulad|pasta|aceite|crema|frasco|organic", ["verdu", "fruta"]),
+ "espinaca": (r"^espinacas?\b", r"acelga|congel|deshidrat|bocadit|medallon|fideo|tarta|pasta|crema|organic|baby|lista|lavada", ["verdu", "fruta"]),
+ "pepino": (r"^pepinos?\b", r"barril|frasco|vinagre|mini|organic|pickle|conserva", ["verdu", "fruta"]),
+ "berenjena": (r"^berenjenas?\b", r"aceite|napolitana|babaganush|pure|mini|frasco|escabeche|conserva|semilla|organic|rellen|pimiento", ["verdu", "fruta"]),
+ "brocoli": (r"^brocoli\b", r"congel|tarta|medallon|organic", ["verdu", "fruta"]),
+ "tomate_perita": (r"^tomates? perita\b", r"lata|cubetead|triturad|pelad|desecad|seco|mitades|conserva|organic|cherry|pure|salsa", ["verdu", "fruta"]),
+ "legumbres": (r"^(garbanzos?|porotos?|arvejas?|lentejas?)\b", r"premezcla|falafel|hummus|harina|snack|sopa|guiso|medallon|tostad|organic|con |sabor|refried|frito|salsa|chili|mung|soja|germinad|confitad|chocolat|mix|crema|congel|zanahoria|jardinera|pasta|fideo|plato", DEC_LEG),
+ # Sugar, sweets, chocolate (INDEC 118000)
+ "mermelada": (r"^mermelada\b", r"light|diet|sin azucar|reducid|0%|zero|stevia|organic|artesanal|saint dalfour", ["mermelad", "dulce", "desayuno"]),
+ "miel": (r"^miel\b", r"mani|contenedor|organic|con |sabor|propoleo|caramel|whisky|barbacoa|granola|panal|melero|dispensador", ["miel", "dulce", "desayuno", "mermelad", "endulz"]),
+ "dulce_membrillo": (r"^dulce de membrillo\b", r"nuec|naranja|light|diet|sin azucar|reducid|0%", ["dulce", "membrillo", "fiambre", "queso"]),
+ "alfajor": (r"^alfajor(es)?\b", r"arroz|sin tacc|sin gluten|light|vegan|keto|proteic|sin azucar|pack|x ?\d|\d+ ?(u|un|uni|unidades)\b|caja|regalo|maicena|mini|surtid", ["golosin", "alfajor", "chocolat"]),
+ "edulcorante": (r"^edulcorante\b", r"xilitol|organic|eritritol|monk", ["endulz", "azucar", "edulcor", "desayuno"]),
+ # Coffee, tea, yerba and cocoa (INDEC 121100)
+ "cacao": (r"^cacao\b", r"amargo|organic|sin tacc|nibs|manteca|pasta|sin azucar|light|\d0 ?%|crema|snack|cookies|puro", ["cacao", "desayuno", "chocolat"]),
+ # Other food (INDEC 119000)
+ "sal": (r"^sal (fina|gruesa)\b", r"light|diet|hierba|grill|saboriz|sabor|marina|rosa|parrill|sodio|potasio|\bdeli\b|25 ?kg", ["sal", "condiment", "especia"]),
+ "pimienta": (r"^pimienta (negra|blanca)\b", r"grano|molinillo|limon|sal |mix|verde|rosa|cayena|organic", ["condiment", "especia", "sal"]),
+ "vinagre": (r"^vinagre de (alcohol|vino)\b", r"concentrad|balsam|manzana|organic|frambuesa|jerez|modena|aceto|sin tacc|saboriz", ["vinagre", "aceite", "aderezo"]),
+ "ketchup": (r"^(salsa )?ketchup\b", r"picante|honey|sin azucar|light|zero|snack|sabor|mostaza|barbacoa|bbq", ["aderezo", "salsa", "ketchup"]),
+ "mostaza": (r"^mostaza\b", r"livian|alemana|antigua|miel|sin sal|ahumad|dijon|picante|light|sabor|almohad|grano", ["aderezo", "salsa", "mostaza"]),
+ "caldo": (r"^caldos?\b", r"sodio|balance|liquido|organic|sin sal|light|sopa|gelatina|hongo|champi|deshidrat|bajo|reducid", ["caldo", "sopa"]),
+ "aceitunas": (r"^aceitunas? (verdes?|negras?)\b", r"livian|ajo|rellen|rodaja|descarozad|pate|morron|anchoa|con |picante|organic|griega|kalamata|sabor|en aceite", ["conserva", "enlatad", "aceituna", "encurtido"]),
+ "papas_fritas": (r"^papas fritas\b", r"sabor|congel|baston|oliva|provoleta|queso|ketchup|ondulad|pimienta|limon|ajo|cebolla|crema|picante|bbq|barbacoa|jamon|light|horneada|sin sal|nativa|batata|kettle|rejilla", ["snack", "picada"]),
+ "chimichurri": (r"^(salsa )?chimichurri\b", r"picante|sabor|mostaza|sin sal|organic", ["aderezo", "condiment", "salsa", "especia"]),
+ # Water, soft drinks and juice (INDEC 121200)
+ "jugo": (r"^jugos?\b", r"tang|\d+ ?grs?\b|ades|soja|polvo|isoton|exprim|juguera|concentrad|sin azucar|light|zero|vino|exprimid|organic|kombucha|detox|smoothie|gatorade|energ|cero", ["jugo"]),
+ "jugo_polvo": (r"^jugos? en polvo\b", r"light|clight|sin azucar|zero|diet|terere|cero", ["jugo", "polvo"]),
+ "soda": (r"^soda\b", r"caustica|stereo|sodastream|maquina|cilindro|gasificador|botella|bicarbonat|limon|sabor", ["agua", "soda", "bebida", "gaseosa"]),
+ "agua_saborizada": (r"^agua saborizada\b", r"cero|sin azucar|zero|light|0%", ["agua", "bebida"]),
+ "sprite": (r"\bsprite\b", r"combo|duo|coca|zero|sin azucar|light|vaso|six pack|pack|x ?\d+ ?(u|un)\b|lata", ["gaseosa", "bebida"]),
+ # Alcoholic drinks (INDEC 122000)
+ "fernet": (r"^(aperitivo )?fernet\b", r"pomelo|cola|473|menta|kit|vaso|estuche|espuma|combo|galletit|\+|blend|gift|regalo|lata", ["aperitiv", "fernet", "bebida"]),
+ "vino_blanco": (r"^vino blanco\b", r"dulce|tardi|espumante|rosado|frizzante|cocina|bag in box|gasificado|naranja", ["vino", "bebida", "bodega"]),
+ # Cleaning products (INDEC 461100)
+ "suavizante": (r"^suavizante\b", r"bebe|baby|aerosol|capsul|kit|pack|combo|\+", ["ropa"]),
+ "limpiador_piso": (r"^limpiador\b.*\bpisos?\b", r"madera|vinilic|plastific|flotant|porcelanat|cera|repuesto|aerosol|mopa|toallit|concentrad", ["piso", "limpieza"]),
+ "esponja": (r"^esponjas?\b", r"calzado|maquillaje|auto|bano|corporal|bebe|cuerpo|exfoli|metal|inoxid|acero|facial|ducha|wassington|brillo", ["limpieza"]),
+ "bolsas_residuos": (r"^bolsas? (de |para )?residuos\b", r"perfum|aroma|sabor|limon|lavanda|biodegrad|compostab|consorcio|camiseta", ["limpieza", "bolsa"]),
+ "rollo_cocina": (r"^rollos? (de )?cocina\b", r"gratis|\+|promo|ahorro", ["limpieza", "papel", "rollo"]),
+ # Personal care (no INDEC weight yet: followed, not in the headline number)
+ "desodorante": (r"^desodorante\b", r"ambiente|pies|\bpie\b|inodoro|calzado|auto|bebe|intimo|perfume|mascota", ["desodorante", "antitransp"]),
+ "panales": (r"^panales\b", r"nadar|splash|adulto|toallit|mascota|perro", ["panal", "bebe"]),
+}
+RULES.update(DEC_RULES)
+DEC_INFO = {
+ "polenta": ("Polenta", "Bread and cereals"), "pan_rallado": ("Breadcrumbs", "Bread and cereals"),
+ "tostadas": ("Toasts", "Bread and cereals"), "avena": ("Oats", "Bread and cereals"),
+ "tapas_empanadas": ("Empanada pastry", "Bread and cereals"), "tapas_tarta": ("Tart pastry", "Bread and cereals"),
+ "prepizza": ("Pizza base", "Bread and cereals"), "ravioles": ("Ravioli", "Bread and cereals"), "noquis": ("Gnocchi", "Bread and cereals"),
+ "pan_hamburguesa": ("Burger buns", "Bread and cereals"), "pan_pancho": ("Hot dog buns", "Bread and cereals"),
+ "pan_frances": ("French bread (pan francés)", "Bread and cereals"),
+ "matambre": ("Beef flank steak (matambre)", "Beef"), "osobuco": ("Beef shank (osobuco)", "Beef"),
+ "lomo": ("Beef tenderloin (lomo)", "Beef"), "entrana": ("Skirt steak (entraña)", "Beef"), "falda": ("Beef plate (falda)", "Beef"),
+ "hamburguesas": ("Beef burgers", "Beef"),
+ "pata_muslo": ("Chicken leg (pata muslo)", "Chicken"), "milanesa_pollo": ("Chicken milanesas", "Chicken"),
+ "muzzarella": ("Mozzarella", "Dairy and eggs"), "queso_rallado": ("Grated cheese", "Dairy and eggs"),
+ "ricota": ("Ricotta", "Dairy and eggs"), "queso_untable": ("Cream cheese spread", "Dairy and eggs"),
+ "crema_leche": ("Cream", "Dairy and eggs"), "leche_polvo": ("Powdered milk", "Dairy and eggs"), "provoleta": ("Provoleta cheese", "Dairy and eggs"),
+ "aceite_oliva": ("Olive oil", "Oils"), "palta": ("Avocado", "Fruit"),
+ "zapallito": ("Round courgette (zapallito)", "Vegetables"), "morron": ("Bell pepper", "Vegetables"), "ajo": ("Garlic", "Vegetables"),
+ "espinaca": ("Spinach", "Vegetables"), "pepino": ("Cucumber", "Vegetables"), "berenjena": ("Aubergine", "Vegetables"),
+ "brocoli": ("Broccoli", "Vegetables"), "tomate_perita": ("Plum tomato (perita)", "Vegetables"),
+ "legumbres": ("Pulses (chickpeas, beans, peas, lentils)", "Vegetables"),
+ "mermelada": ("Jam", "Sugar and sweets"), "miel": ("Honey", "Sugar and sweets"), "dulce_membrillo": ("Quince paste", "Sugar and sweets"),
+ "alfajor": ("Alfajor", "Sugar and sweets"), "edulcorante": ("Sweetener", "Sugar and sweets"),
+ "cacao": ("Cocoa", "Coffee, tea and yerba"),
+ "sal": ("Salt", "Other food"), "pimienta": ("Pepper", "Other food"), "vinagre": ("Vinegar", "Other food"),
+ "ketchup": ("Ketchup", "Other food"), "mostaza": ("Mustard", "Other food"), "caldo": ("Stock cubes", "Other food"),
+ "aceitunas": ("Olives", "Other food"), "papas_fritas": ("Crisps", "Other food"), "chimichurri": ("Chimichurri", "Other food"),
+ "jugo": ("Juice", "Water and soft drinks"), "jugo_polvo": ("Powdered juice", "Water and soft drinks"), "soda": ("Soda water", "Water and soft drinks"),
+ "agua_saborizada": ("Flavoured water", "Water and soft drinks"), "sprite": ("Lemon-lime soda (Sprite)", "Water and soft drinks"),
+ "fernet": ("Fernet", "Alcoholic drinks"), "vino_blanco": ("White wine", "Alcoholic drinks"),
+ "suavizante": ("Fabric softener", "Cleaning products"), "limpiador_piso": ("Floor cleaner", "Cleaning products"),
+ "esponja": ("Sponges", "Cleaning products"), "bolsas_residuos": ("Bin bags", "Cleaning products"), "rollo_cocina": ("Kitchen roll", "Cleaning products"),
+ "desodorante": ("Deodorant", "Personal care"), "panales": ("Nappies", "Personal care"),
+}
 PRODUCE_NEW = {"lechuga", "zanahoria", "zapallo", "batata", "acelga", "choclo",
                "naranja", "limon", "mandarina", "frutilla", "pera", "uva"}
 FRESH = PRODUCE_NEW | {"asado", "vacio", "nalga", "carne_picada", "milanesa_carne", "cuadril", "cortes_magros", "bifes", "roast_paleta", "suprema"}
@@ -105,6 +228,13 @@ NEW_INFO = {
  "roast_paleta": ("Roast beef and paleta", "Beef"), "yogur": ("Yoghurt", "Dairy and eggs"), "galletitas": ("Biscuits", "Bread and cereals"),
  "suprema": ("Chicken breast fillet (suprema)", "Chicken"),
 }
+NEW_INFO.update(DEC_INFO)
+DEC_PRODUCE = {"palta", "zapallito", "morron", "ajo", "espinaca", "pepino", "berenjena", "brocoli", "tomate_perita"}
+DEC_FRESH = DEC_PRODUCE | {"pan_frances", "matambre", "osobuco", "lomo", "entrana", "falda", "pata_muslo", "milanesa_pollo"}
+FRESH |= DEC_FRESH
+CHICKEN = {"suprema", "pata_muslo", "milanesa_pollo"}  # chicken comes from the chicken aisle (the beef-aisle rule does not apply)
+NOT_BEEF_AISLE = DEC_PRODUCE | {"pan_frances"}       # fresh but not meat: the meat-aisle rule does not apply either
+ALLOW_FROZEN = {"hamburguesas"}                       # INDEC 112100 includes frozen and semi-prepared beef
 
 # ---- added 8 November 2026 (weekly audit): variants that are NOT the basic product of their kind ----
 # Light, skimmed, flavoured, wholegrain, frozen, other varieties. Checked on new products AND on the
@@ -129,7 +259,7 @@ VARIANTS = {
 }
 # fresh produce (26 Nov 2026): never canned, cooked, dried or packaged-brand versions
 PRODUCE_NO = r"mitades|desecad|cocid|al vacio|almibar|bonduelle|arcor|campagnola|cuisine|gentleman|hidrop|\blata\b|rocky|amarillo entero|extra fina"
-for _t in PRODUCE_NEW:
+for _t in PRODUCE_NEW | DEC_PRODUCE:
     VARIANTS[_t] = PRODUCE_NO
 # the name MUST say this (yoghurt: plain only)
 MUST = {"yogur": r"\bnatural\b"}
@@ -210,8 +340,8 @@ def propose(basket, days, dates, banned):
         if k in have or k in banned:
             continue
         name, cat = norm(r["name"]), norm(r["category"])
-        if "congelad" in cat:
-            continue  # frozen food is never one of the basket types
+        if "congelad" in cat and not any(re.search(RULES[t][0], name) for t in ALLOW_FROZEN):
+            continue  # frozen food is never one of the basket types (except frozen beef burgers, from 1 Dec 2026)
         matches = [t for t, (inc, exc, cats) in RULES.items()
                    if re.search(inc, name) and not re.search(exc, name) and any(c in cat for c in cats)]
         if len(matches) != 1:
@@ -219,7 +349,7 @@ def propose(basket, days, dates, banned):
         t = matches[0]
         if is_variant(t, r["name"]):
             continue  # light, flavoured, wholegrain, other variety...
-        if t in FRESH and t != "suprema" and re.search(r"cerdo|porcin|pollo|cordero|lechon|congel|rotiser|elaboracion|especiales", cat):
+        if t in FRESH and t not in CHICKEN and t not in NOT_BEEF_AISLE and re.search(r"cerdo|porcin|pollo|cordero|lechon|congel|rotiser|elaboracion|especiales", cat):
             continue  # beef only from the beef aisle (Dia sells "vacio" of pork in its pork aisle)
         hist = [days[d].get(k) for d in dates]
         ps = in_stock_prices(days, dates, k)
@@ -277,6 +407,9 @@ def write_basket(rows):
 def main():
     basket = list(csv.DictReader(open("basket.csv", encoding="utf-8")))
     days = load_days(); dates = sorted(days)
+    if "--desde" in sys.argv:  # only look at the days from this date (1 Dec 2026: from 11 Nov, when every search had run for weeks)
+        since = sys.argv[sys.argv.index("--desde") + 1]
+        dates = [d for d in dates if d >= since]
     banned = set()
     if len(sys.argv) >= 2 and sys.argv[1] == "--limpiar":
         out = clean(basket, days, dates)
@@ -304,6 +437,8 @@ def main():
     if os.path.exists("notas/sacados-canasta.csv"):
         banned = {(r["shop"], r["sku_id"]) for r in csv.DictReader(open("notas/sacados-canasta.csv", encoding="utf-8"))}
     added, count = propose(basket, days, dates, banned)
+    if "--solo-nuevos" in sys.argv:  # 1 Dec 2026: only the kinds added that day (the older kinds stay as they are)
+        added = [a for a in added if a["type_id"] in DEC_RULES]
     if added:
         with open("notas/canasta-propuesta.csv", "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(added[0].keys())); w.writeheader(); w.writerows(added)
@@ -312,7 +447,7 @@ def main():
     print(f"{len(dates)} days ({dates[0]} to {dates[-1]}). Proposed: {len(added)} new products.")
     for t in RULES:
         print(f"{t:16} " + "  ".join(f"{s[:4]} {count[(t,s)]}+{tot[(t,s)]}" for s in SHOPS))
-    if len(sys.argv) == 3 and sys.argv[1] == "--apply":
+    if len(sys.argv) >= 3 and sys.argv[1] == "--apply":
         start = sys.argv[2]
         for a in added: a["from_date"] = start
         write_basket(basket + added)

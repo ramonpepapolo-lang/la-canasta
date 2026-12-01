@@ -3,89 +3,102 @@
  "complete": false,
  "full_month": false,
  "method": "end_to_end",
- "inflation": 1.26,
+ "inflation": 1.11,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.33,
+ "inflation_other": -0.1,
  "inflation_core": null,
  "base_date": "2026-11-30",
  "end_date": "2026-12-01",
  "days_of_data": 1,
- "prices_collected": 24097,
+ "prices_collected": 42512,
  "headline": {
-  "end_to_end_paid": 1.26,
-  "end_to_end_regular": -0.33,
+  "end_to_end_paid": 1.11,
+  "end_to_end_regular": -0.1,
   "avg_paid": null,
   "avg_regular": null
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -0.23
+   "pct": -0.35
   },
   {
    "shop": "ChangoMas",
-   "pct": 0.12
+   "pct": 0.01
   },
   {
    "shop": "Dia",
-   "pct": 5.05
+   "pct": 4.53
   },
   {
    "shop": "Jumbo",
-   "pct": 0.01
+   "pct": 0.16
+  },
+  {
+   "shop": "Cordiez",
+   "pct": 0.0
+  },
+  {
+   "shop": "Vea",
+   "pct": 0.0
   }
  ],
  "groups": [
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 7.38
-  },
-  {
-   "group": "aguas_gaseosas",
-   "in_headline": true,
-   "pct": 5.49
-  },
-  {
-   "group": "alcohol",
-   "in_headline": true,
-   "pct": 3.83
-  },
-  {
-   "group": "lacteos",
-   "in_headline": true,
-   "pct": 2.68
-  },
-  {
-   "group": "aceites",
-   "in_headline": true,
-   "pct": 2.16
+   "pct": 5.26
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 2.11
+   "pct": 4.16
+  },
+  {
+   "group": "aguas_gaseosas",
+   "in_headline": true,
+   "pct": 2.76
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": 2.54
+  },
+  {
+   "group": "lacteos",
+   "in_headline": true,
+   "pct": 2.09
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 1.83
+   "pct": 1.98
   },
   {
-   "group": "azucar",
+   "group": "aceites",
    "in_headline": true,
-   "pct": 1.53
+   "pct": 1.05
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.11
+   "pct": 1.05
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 0.21
   },
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.0
+   "pct": 0.15
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": 0.12
   },
   {
    "group": "carne_ave",
@@ -93,19 +106,14 @@
    "pct": 0.0
   },
   {
-   "group": "otros_alimentos",
+   "group": "verduras",
    "in_headline": true,
-   "pct": -1.01
+   "pct": -0.97
   },
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": -1.1
-  },
-  {
-   "group": "verduras",
-   "in_headline": true,
-   "pct": -3.22
+   "pct": -1.49
   }
  ],
  "products_compared": 935,
@@ -217,10 +225,10 @@
   },
   {
    "date": "2026-12-01",
-   "paid": 100.648,
-   "regular": 99.181,
-   "paid7": 98.64,
-   "regular7": 99.637
+   "paid": 100.495,
+   "regular": 99.408,
+   "paid7": 98.619,
+   "regular7": 99.669
   }
  ]
 }

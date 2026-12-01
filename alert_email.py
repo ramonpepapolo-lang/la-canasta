@@ -21,7 +21,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 AR = ZoneInfo("America/Argentina/Buenos_Aires")
-SHOPS = ["Carrefour", "Jumbo", "ChangoMas", "Dia", "Coto"]
+SHOPS = ["Carrefour", "Jumbo", "ChangoMas", "Dia", "Coto", "Cordiez", "Vea", "Disco", "Toledo"]  # last 4: data-extra/ (from 1 Dec 2026)
 SITE = "https://lacanastaindex.com"
 NAVY, MUTED, OK, BAD = "#2B3B5C", "#5D6A84", "#2D7A57", "#B2462B"
 
@@ -56,8 +56,14 @@ def send(subject, body_html):
 
 
 def rows_of(path):
+    """A day's rows from data/ plus, if it exists, the same day in data-extra/ (Cordiez, Vea, Disco, Toledo)."""
     with gzip.open(path, "rt", newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        out = list(csv.DictReader(f))
+    extra = path.replace("data/", "data-extra/", 1)
+    if os.path.exists(extra):
+        with gzip.open(extra, "rt", newline="", encoding="utf-8") as f:
+            out += list(csv.DictReader(f))
+    return out
 
 
 def daily_check():
@@ -69,9 +75,10 @@ def daily_check():
                     "Las próximas corridas automáticas lo van a intentar de nuevo.</p>")
     rows = rows_of(path)
     by_shop = Counter(r["shop"] for r in rows)
-    basket_found = sum(1 for r in rows if r["basket_type"] and not r["basket_type"].startswith("watch"))
-    watch_found = sum(1 for r in rows if r["basket_type"].startswith("watch"))
+    watch_found = sum(1 for r in rows if (r["basket_type"] or "").startswith("watch"))
     basket_rows = list(csv.DictReader(open("basket.csv", newline="", encoding="utf-8")))
+    basket_keys = {(b["shop"], b["sku_id"]) for b in basket_rows}
+    basket_found = sum(1 for r in rows if (r["shop"], str(r["sku_id"])) in basket_keys)
     n_basket = len(basket_rows)
     n_active = sum(1 for b in basket_rows if (b.get("from_date") or "") <= today)
 

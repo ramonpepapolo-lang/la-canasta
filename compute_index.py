@@ -10,7 +10,11 @@
 # Jumbo is left out of the regular-price index: its list_price field is not a real list price
 # (it is the price paid without VAT, times 100), so it would carry Jumbo's promotions.
 # Each shop is only ever compared with itself.
-# The basket has up to 10 products of each type per shop (1,018 in all since the 8 Nov 2026 clean-up, 45 types). Each type counts once inside
+# From 1 December 2026 (Ramon's OK) the index also counts Cordiez and Vea (price paid; Vea has no real list
+# price either, like Jumbo) and Coto (regular price only: the shelf price of its online store, which has no
+# promotions), plus 64 more kinds of product. Which price of each shop counts: precios_del_dia.py.
+# Disco and Toledo are collected but not counted. Days before 1 December 2026 are not recalculated.
+# The basket has up to 10 products of each type per shop (1,018 in all since the 8 Nov 2026 clean-up, 45 types; 3,870 and 121 types from 1 Dec 2026). Each type counts once inside
 # its group, whatever the number of products: first the average of each type (each shop counting
 # the same), then the average of the types in the group. The bigger basket was added on 1 November
 # 2026 and the whole index was recalculated with it from the first day (24 October 2026). On 6 November 2026
@@ -29,7 +33,7 @@ from collections import defaultdict
 MAX_JUMP = 3.0  # a price that triples or falls to a third overnight is treated as a data error
 CHANGE_DATE = "2026-10-24"  # type-by-type averaging applies from this day (the first day of data)
 BASE_WEEK = ("2026-10-24", "2026-10-30")  # the average of these 7 days = 100
-NO_REGULAR = {"Jumbo"}  # shops without a real list price: not in the regular-price index
+from precios_del_dia import rows as day_rows, kinds as price_kinds  # which shops and prices count
 
 # ---------- Read the basket and the weights ----------
 basket = {}  # (shop, sku_id) -> type_id
@@ -61,14 +65,13 @@ days = {}  # date -> {(shop, sku): {"paid": price, "regular": price}}
 for path in sorted(glob.glob("data/????-??-??.csv.gz")):
     date = os.path.basename(path)[:10]
     today = {}
-    with gzip.open(path, "rt", newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            key = (r["shop"], str(r["sku_id"]))
-            if key not in basket or r.get("available") != "True":
-                continue  # not in the basket, or out of stock: skipped, never guessed
-            paid, regular = number(r["price"]), number(r["list_price"])
-            if paid:
-                today[key] = {"paid": paid} if key[0] in NO_REGULAR else {"paid": paid, "regular": regular or paid}
+    for r in day_rows(date):
+        key = (r["shop"], str(r["sku_id"]))
+        if key not in basket:
+            continue  # not in the basket
+        k = price_kinds(r)  # out of stock or no usable price: skipped, never guessed
+        if k:
+            today[key] = k
     days[date] = today
 
 dates = sorted(days)
@@ -86,7 +89,10 @@ if os.path.exists("notas/excluir.csv"):
                 EXCLUDED.add((r["date"].strip(), r["shop"].strip(), str(r["sku_id"]).strip(), k))
 
 # ---------- Chain the days ----------
-SHOP_NAMES = sorted({shop for shop, _ in basket})
+# One price-paid index per shop: the first four in their old order, then the shops added later (Coto has no price paid)
+FIRST_SHOPS = ["Carrefour", "ChangoMas", "Dia", "Jumbo"]
+SHOP_NAMES = FIRST_SHOPS + sorted({shop for shop, _ in basket} - set(FIRST_SHOPS) - {"Coto"})
+SHOP_START = {s: min(from_date[k] for k in basket if k[0] == s) for s in SHOP_NAMES}  # "" = from the first day
 SCOPES = ["all"] + SHOP_NAMES  # the whole index, plus one index per shop
 level = {(s, kind): 100.0 for s in SCOPES for kind in ("paid", "regular")}
 group_level = {(g, kind): 100.0 for g in group_name for kind in ("paid", "regular")}
@@ -191,6 +197,10 @@ for r in daily_rows + group_rows:
     for col in r:
         if col.startswith("index_") or col.endswith("_paid"):
             r[col] = round(r[col], 3)
+for r in daily_rows:  # a shop added later is left empty before its first day (it starts at 100)
+    for s in SHOP_NAMES:
+        if r["date"] < SHOP_START[s]:
+            r[f"{s}_paid"] = ""
 
 # ---------- Monthly inflation: average of the month vs average of the month before ----------
 months = defaultdict(list)

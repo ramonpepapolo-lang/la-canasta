@@ -17,6 +17,7 @@ import math
 import os
 import sys
 from collections import defaultdict
+from precios_del_dia import rows as day_rows, kinds as price_kinds
 
 BIG_CHANGE = 0.15   # 15%
 BIG_POINTS = 0.25   # index points
@@ -48,14 +49,13 @@ days = {}
 for path in sorted(glob.glob("data/????-??-??.csv.gz")):
     d = os.path.basename(path)[:10]
     t = {}
-    with gzip.open(path, "rt", newline="", encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            key = (r["shop"], str(r["sku_id"]))
-            if key not in basket or r.get("available") != "True":
-                continue
-            paid, reg = num(r["price"]), num(r["list_price"])
-            if paid:
-                t[key] = {"paid": paid, "regular": reg or paid, "name": r["name"]}
+    for r in day_rows(d):  # data/ and, from 1 Dec 2026, Cordiez and Vea from data-extra/
+        key = (r["shop"], str(r["sku_id"]))
+        if key not in basket:
+            continue
+        k = price_kinds(r)  # the prices the index uses (Jumbo/Vea: paid only; Coto: regular only)
+        if k:
+            t[key] = dict(k, name=r["name"])
     days[d] = t
 dates = sorted(days)
 target = sys.argv[1] if len(sys.argv) > 1 else dates[-1]
@@ -69,7 +69,7 @@ for d in dates:
     items = defaultdict(list)  # group -> [(key, kind, logchange, before, now)]
     for key, now in days[d].items():
         for kind in ("paid", "regular"):
-            if (d, key[0], key[1], kind) in excluded:
+            if kind not in now or (d, key[0], key[1], kind) in excluded:
                 continue
             if (key, kind) in last:
                 lc = math.log(now[kind] / last[(key, kind)])
@@ -104,15 +104,15 @@ for _, key, kind, before, now, pts in sorted(flags, reverse=True):
     for d in dates[-10:]:
         x = days[d].get(key)
         if x:
-            flag = " <- lista = pagado" if x["paid"] == x["regular"] else ""
-            print(f"  {d}: {x['paid']:g} / {x['regular']:g} / {x['name'][:50]}{flag}")
+            flag = " <- lista = pagado" if x.get("paid") == x.get("regular") else ""
+            print(f"  {d}: {x.get('paid', '-')} / {x.get('regular', '-')} / {x['name'][:50]}{flag}")
         else:
             print(f"  {d}: sin stock / no encontrado")
     print(f"Mismo producto ({basket[key]}) en los otros super, {target}:")
     for k2, t2 in basket.items():
         if t2 == basket[key] and k2 != key:
             x = days[target].get(k2)
-            print(f"  {k2[0]}: " + (f"{x['paid']:g} / {x['regular']:g} / {x['name'][:50]}" if x else "sin stock"))
+            print(f"  {k2[0]}: " + (f"{x.get('paid', '-')} / {x.get('regular', '-')} / {x['name'][:50]}" if x else "sin stock"))
 
 print("""
 REGLAS (ver notas/LEEME-revision.md):

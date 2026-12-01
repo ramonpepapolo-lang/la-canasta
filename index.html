@@ -30,7 +30,7 @@
 {"@context": "https://schema.org", "@type": "Dataset",
  "name": "La Canasta: índice diario de precios de supermercados en Argentina",
  "alternateName": "La Canasta Index",
- "description": "Índice diario de precios de 1.018 productos básicos (45 tipos) en los principales supermercados de la Argentina (Carrefour, Jumbo, ChangoMás y Día), ponderado con las ponderaciones oficiales del INDEC. Datos abiertos, actualizados todos los días desde el 24 de octubre de 2026. Daily supermarket price index for Argentina, open data.",
+ "description": "Índice diario de precios de 3.870 productos básicos (121 tipos) en siete supermercados de la Argentina (Carrefour, Jumbo, ChangoMás, Día, Vea, Cordiez y Coto), ponderado con las ponderaciones oficiales del INDEC. Datos abiertos, actualizados todos los días desde el 24 de octubre de 2026. Daily supermarket price index for Argentina, open data.",
  "url": "https://lacanastaindex.com/",
  "keywords": ["inflación", "Argentina", "precios", "supermercados", "índice de precios", "inflation", "food prices"],
  "creator": {"@type": "Person", "@id": "https://lacanastaindex.com/ramon-pepa.html#ramon", "name": "Ramon Pepa", "url": "https://lacanastaindex.com/ramon-pepa.html"},
@@ -465,7 +465,7 @@ footer p { font-size: 0.8rem; line-height: 1.55; }
         <span class="eyebrow sun" data-t="eyebrow">Índice diario de precios de supermercados · Argentina</span>
         <h1 data-t="title">¿Qué tan rápido suben los precios del súper en Argentina?</h1>
         <p class="lede" data-t="lede">La Canasta revisa todas las mañanas los precios de productos de todos los días en los supermercados más grandes de Argentina, y los convierte en un solo número. Datos abiertos, publicados antes que la cifra oficial.</p>
-        <p class="hero-point"><span data-t="ledePoint">Todos los días, un programa automático lee más de 20.000 precios en cinco supermercados, y 7 agentes de IA lo cuidan: que no falte ningún día, que los datos estén limpios, que cada precio dudoso se revise, la comparación con el INDEC, que el informe mensual se verifique antes de enviarse, y los videos: uno corto cada día y un reporte semanal. De esos precios, este número sigue 1.018 productos de 45 tipos básicos (carne, leche, pan, yerba y más) en cuatro cadenas.</span><span data-lang="es"> Mirá cómo funciona <a href="#video">acá</a>.</span><span data-lang="en"> See how it works <a href="#video">here</a>.</span></p>
+        <p class="hero-point"><span data-t="ledePoint">Todos los días, un programa automático lee más de 40.000 precios en nueve supermercados, y 7 agentes de IA lo cuidan: que no falte ningún día, que los datos estén limpios, que cada precio dudoso se revise, la comparación con el INDEC, que el informe mensual se verifique antes de enviarse, y los videos: uno corto cada día y un reporte semanal. De esos precios, este número sigue 3.870 productos de 121 tipos básicos (carne, leche, pan, yerba y más) en siete cadenas.</span><span data-lang="es"> Mirá cómo funciona <a href="#video">acá</a>.</span><span data-lang="en"> See how it works <a href="#video">here</a>.</span></p>
         <div class="hero-sub" id="heroSub" hidden>
           <div id="hsFormWrap">
             <strong><span data-lang="es">Recibí la inflación del súper <em>antes que el INDEC</em>. Gratis.</span><span data-lang="en">Get supermarket inflation <em>before INDEC</em>. Free.</span></strong>
@@ -525,7 +525,7 @@ footer p { font-size: 0.8rem; line-height: 1.55; }
     <div class="stats">
       <div><strong id="statDays">1</strong><span data-t="statDays">días de datos</span></div>
       <div><strong>5</strong><span data-t="statShops">cadenas recolectadas, 4 en el índice</span></div>
-      <div><strong>1.018</strong><span data-t="statProducts">productos en la canasta</span></div>
+      <div><strong>3.870</strong><span data-t="statProducts">productos en la canasta</span></div>
       <div><strong>12</strong><span><span data-t="statDaily">grupos de gasto, ponderados como el INDEC</span> <button type="button" class="qm" data-q="q4" aria-expanded="false" aria-controls="q4"><span class="sr">¿Qué es?</span><span aria-hidden="true">?</span></button></span></div>
     </div>
     <p class="qtip" id="q4" hidden><span data-lang="es">Lo que más gastan las familias pesa más en el número. Por ejemplo, la carne pesa más que el café, con los pesos oficiales del INDEC.</span><span data-lang="en">What families spend most on counts more in the number. For example, beef counts more than coffee, using INDEC's official weights.</span></p>
@@ -569,7 +569,7 @@ footer p { font-size: 0.8rem; line-height: 1.55; }
         <div class="head">
           <span class="eyebrow" data-t="shopsEyebrow">Supermercados</span>
           <h2 data-t="shopsTitle">Súper por súper</h2>
-          <p data-t="shopsIntro">¿Qué súper es más barato? Los mismos productos, con el mismo código de barras, en los 4 súper del índice. Cada precio es el promedio de la semana.</p>
+          <p data-t="shopsIntro">¿Qué súper es más barato? Los mismos productos, con el mismo código de barras, en Carrefour, Jumbo, ChangoMás y Día. Cada precio es el promedio de la semana.</p>
           <p class="week-pick"><label for="rankWeek" id="rankWeekLabel">Semana:</label> <select id="rankWeek"></select></p>
           <p class="rank-note" id="rankNote"></p>
           <p class="rank-more"><a href="precios/supermercado-mas-barato.html"><span data-lang="es">¿Qué supermercado es más barato? El ranking completo →</span><span data-lang="en">Which supermarket is cheapest? The full ranking →</span></a></p>
@@ -616,7 +616,7 @@ footer p { font-size: 0.8rem; line-height: 1.55; }
       </div>
     </div>
     <ol class="steps" aria-label="How it works">
-      <li><h3 data-t="s1t">Recolectar</h3><p data-t="s1">Todas las mañanas, un programa lee más de 20.000 precios online en Carrefour, Jumbo, ChangoMás, Día y Coto. Para el índice usa 1.018 productos de todos los días (45 tipos) en las primeras cuatro.</p></li>
+      <li><h3 data-t="s1t">Recolectar</h3><p data-t="s1">Todas las mañanas, un programa lee más de 40.000 precios online en nueve supermercados. Para el índice usa 3.870 productos de todos los días (121 tipos) en siete: Carrefour, Jumbo, ChangoMás, Día, Vea, Cordiez y Coto (Coto solo con precio de lista).</p></li>
       <li><h3 data-t="s2t">Comparar</h3><p data-t="s2">Cada precio se compara con el del día anterior. Mismo súper, mismo producto. Si no hay stock, se saltea; nunca se inventa.</p></li>
       <li><h3 data-t="s3t">Ponderar</h3><p data-t="s3">Los cambios se combinan con las ponderaciones oficiales del INDEC, así lo que más gastan las familias pesa más.</p></li>
     </ol>
@@ -997,7 +997,7 @@ const T = {
     title: "How fast are supermarket prices rising in Argentina?",
     lede: "La Canasta checks the prices of everyday products in Argentina's biggest supermarkets every morning, and turns them into one number. Open data, published before the official figure.",
     ctaIndex: "See the index", ctaData: "Download the data", ctaReport: "Monthly report",
-    ledePoint: "Every day, an automated program reads more than 20,000 prices across five supermarkets, and 7 AI agents look after it: making sure no day is missed, auditing the data, reviewing every doubtful price, tracking INDEC, checking the monthly report before it is sent, and making the videos: a short one every day and a weekly report. From those prices, this number tracks 1,018 everyday products of 45 basic kinds (beef, milk, bread, yerba and more) at four chains.",
+    ledePoint: "Every day, an automated program reads more than 40,000 prices across nine supermarkets, and 7 AI agents look after it: making sure no day is missed, auditing the data, reviewing every doubtful price, tracking INDEC, checking the monthly report before it is sent, and making the videos: a short one every day and a weekly report. From those prices, this number tracks 3,870 everyday products of 121 basic kinds (beef, milk, bread, yerba and more) at seven chains.",
     noteTitle: "Why does the number look so high?",
     noteText: "La Canasta started measuring on a weekend (24 Oct), when many supermarkets were running promotions. When those offers ended, prices went back to normal, and that shows up as a rise. The data should settle in about 8 days, and the number will then reflect real inflation much better.",
     tagLabel: "What shoppers pay", tagSub: "Prices from", indexLabel: "Index today", regularLabel: "Without promotions",
@@ -1017,7 +1017,7 @@ const T = {
     why1: "The official index still weighs prices by how households spent in 2004/05, more than 20 years ago.",
     why2: "And inflation hits hardest those who have least: the lower the income, the bigger the share spent on food.",
     closing: "We don't give opinions on inflation. We measure it, every day, and publish the data so anyone can check it.",
-    s1t: "Collect", s1: "Every morning, a program reads more than 20,000 online prices at Carrefour, Jumbo, ChangoMás, Día and Coto. For the index it uses 1,018 everyday products (45 kinds) at the first four.",
+    s1t: "Collect", s1: "Every morning, a program reads more than 40,000 online prices at nine supermarkets. For the index it uses 3,870 everyday products (121 kinds) at seven: Carrefour, Jumbo, ChangoMás, Día, Vea, Cordiez and Coto (Coto with its regular price only).",
     s2t: "Compare", s2: "Each price is compared with the day before. Same shop, same product. Out of stock means skipped, never guessed.",
     s3t: "Weigh", s3: "The changes are combined using INDEC's official weights, so what families spend more on counts more.",
     basketEyebrow: "The basket", basketTitle: "What's in the basket",
@@ -1029,8 +1029,8 @@ const T = {
     personal: "Personal care", pending: "not counted yet",
     receiptFoot: "Personal care is collected but not counted until INDEC's official weight for it is found.",
     shopsEyebrow: "Supermarkets", shopsTitle: "Shop by shop",
-    shopsIntro: "Which supermarket is cheapest? The same products, with the same barcode, at the 4 shops in the index. Each price is the average for the week.",
-    coto: "collected, not counted yet",
+    shopsIntro: "Which supermarket is cheapest? The same products, with the same barcode, at Carrefour, Jumbo, ChangoMás and Día. Each price is the average for the week.",
+    coto: "in the index, not in this ranking (its online price has no promotions)",
     navReport: "Reports", repEyebrow: "Monthly report", repTitle: "Every month, the full report", reportDate: "1 Dec", reportChip: "Coming", reportTitle: "First monthly report",
     reportText: "November's result, in English and Spanish, with the biggest risers and fallers and a comparison with INDEC.",
     dataEyebrow: "Data and method", dataTitle: "Check every number",
@@ -1047,7 +1047,7 @@ const T = {
     title: "¿Qué tan rápido suben los precios del súper en Argentina?",
     lede: "La Canasta revisa todas las mañanas los precios de productos de todos los días en los supermercados más grandes de Argentina, y los convierte en un solo número. Datos abiertos, publicados antes que la cifra oficial.",
     ctaIndex: "Ver el índice", ctaData: "Descargar los datos", ctaReport: "Informe mensual",
-    ledePoint: "Todos los días, un programa automático lee más de 20.000 precios en cinco supermercados, y 7 agentes de IA lo cuidan: que no falte ningún día, que los datos estén limpios, que cada precio dudoso se revise, la comparación con el INDEC, que el informe mensual se verifique antes de enviarse, y los videos: uno corto cada día y un reporte semanal. De esos precios, este número sigue 1.018 productos de 45 tipos básicos (carne, leche, pan, yerba y más) en cuatro cadenas.",
+    ledePoint: "Todos los días, un programa automático lee más de 40.000 precios en nueve supermercados, y 7 agentes de IA lo cuidan: que no falte ningún día, que los datos estén limpios, que cada precio dudoso se revise, la comparación con el INDEC, que el informe mensual se verifique antes de enviarse, y los videos: uno corto cada día y un reporte semanal. De esos precios, este número sigue 3.870 productos de 121 tipos básicos (carne, leche, pan, yerba y más) en siete cadenas.",
     noteTitle: "¿Por qué el número parece tan alto?",
     noteText: "La Canasta empezó a medir un fin de semana (24 oct), cuando muchos supermercados tenían promociones. Cuando esas ofertas terminaron, los precios volvieron a lo normal y eso aparece como una suba. En unos 8 días los datos se estabilizan y el número va a reflejar mejor la inflación real.",
     tagLabel: "Lo que se paga", tagSub: "Precios del", indexLabel: "Índice hoy", regularLabel: "Sin promociones",
@@ -1067,7 +1067,7 @@ const T = {
     why1: "El índice oficial todavía pondera los precios según cómo gastaban los hogares en 2004/05, hace más de 20 años.",
     why2: "Y la inflación golpea más a quien menos tiene: cuanto más chico el ingreso, más se gasta en comida.",
     closing: "No opinamos sobre la inflación. La medimos, todos los días, y publicamos los datos para que cualquiera pueda comprobarlo.",
-    s1t: "Recolectar", s1: "Todas las mañanas, un programa lee más de 20.000 precios online en Carrefour, Jumbo, ChangoMás, Día y Coto. Para el índice usa 1.018 productos de todos los días (45 tipos) en las primeras cuatro.",
+    s1t: "Recolectar", s1: "Todas las mañanas, un programa lee más de 40.000 precios online en nueve supermercados. Para el índice usa 3.870 productos de todos los días (121 tipos) en siete: Carrefour, Jumbo, ChangoMás, Día, Vea, Cordiez y Coto (Coto solo con precio de lista).",
     s2t: "Comparar", s2: "Cada precio se compara con el del día anterior. Mismo súper, mismo producto. Si no hay stock, se saltea; nunca se inventa.",
     s3t: "Ponderar", s3: "Los cambios se combinan con las ponderaciones oficiales del INDEC, así lo que más gastan las familias pesa más.",
     basketEyebrow: "La canasta", basketTitle: "Qué hay en la canasta",
@@ -1079,8 +1079,8 @@ const T = {
     personal: "Cuidado personal", pending: "todavía no cuenta",
     receiptFoot: "Cuidado personal se recolecta pero no se cuenta hasta encontrar la ponderación oficial del INDEC.",
     shopsEyebrow: "Supermercados", shopsTitle: "Súper por súper",
-    shopsIntro: "¿Qué súper es más barato? Los mismos productos, con el mismo código de barras, en los 4 súper del índice. Cada precio es el promedio de la semana.",
-    coto: "se recolecta, todavía no cuenta",
+    shopsIntro: "¿Qué súper es más barato? Los mismos productos, con el mismo código de barras, en Carrefour, Jumbo, ChangoMás y Día. Cada precio es el promedio de la semana.",
+    coto: "en el índice, no en este ranking (su precio online no tiene promociones)",
     navReport: "Informes", repEyebrow: "Informe mensual", repTitle: "Cada mes, el informe completo", reportDate: "1 dic", reportChip: "Próximamente", reportTitle: "Primer informe mensual",
     reportText: "El resultado de noviembre, en español e inglés, con las mayores subas y bajas y una comparación con el INDEC.",
     dataEyebrow: "Datos y método", dataTitle: "Revisá cada número",

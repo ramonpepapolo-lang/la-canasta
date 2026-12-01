@@ -1,0 +1,44 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.6,
+ "lines": [
+  {
+   "k": "h",
+   "sub": "En noviembre, los precios del súper argentino bajaron: −0,5%.",
+   "say": "En noviembre, los precios del súper argentino bajaron: menos cero coma cinco por ciento."
+  },
+  {
+   "k": "p",
+   "sub": "Con las promociones, lo que se pagó bajó 1,9%.",
+   "say": "Con las promociones, lo que se pagó bajó uno coma nueve."
+  },
+  {
+   "k": "v",
+   "sub": "¿Por qué? Las verduras: −14%. La cebolla, −37% con la cosecha nueva.",
+   "say": "¿Por qué? Las verduras: menos catorce. La cebolla, menos treinta y siete por ciento, con la cosecha nueva."
+  },
+  {
+   "k": "c",
+   "sub": "Pero ojo: sin frutas ni verduras, el súper subió 0,7%.",
+   "say": "Pero ojo: sin frutas ni verduras, el súper subió cero coma siete."
+  },
+  {
+   "k": "m",
+   "sub": "933 productos, mismo código de barras. Y sale dos semanas antes que el INDEC.",
+   "say": "Novecientos treinta y tres productos, mismo código de barras. Y sale dos semanas antes que el INDEC."
+  },
+  {
+   "k": "d",
+   "sub": "¿Algo puntual, o cambio de tendencia? En diciembre lo vemos.",
+   "say": "¿Algo puntual, o cambio de tendencia? En diciembre lo vemos."
+  },
+  {
+   "k": "e",
+   "sub": "Informe completo en lacanastaindex.com.",
+   "say": "Informe completo en la canasta index punto com."
+  }
+ ]
+}

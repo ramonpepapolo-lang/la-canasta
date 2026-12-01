@@ -1,0 +1,45 @@
+{
+ "voice": "af_heart",
+ "lang": "en",
+ "speed": 1.05,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.6,
+ "lines": [
+  {
+   "k": "h",
+   "sub": "In November, Argentina's supermarket prices went down: −0.5%.",
+   "say": "In November, Argentina's supermarket prices went down: minus zero point five percent."
+  },
+  {
+   "k": "p",
+   "sub": "With deals, what people paid fell 1.9%.",
+   "say": "With deals, what people paid fell one point nine."
+  },
+  {
+   "k": "v",
+   "sub": "Why? Vegetables: −14%. Onions, −37% with the new harvest.",
+   "say": "Why? Vegetables: minus fourteen. Onions, minus thirty-seven percent, with the new harvest."
+  },
+  {
+   "k": "c",
+   "sub": "But careful: without fruit and vegetables, groceries rose 0.7%.",
+   "say": "But careful: without fruit and vegetables, groceries rose zero point seven."
+  },
+  {
+   "k": "m",
+   "sub": "933 products, same barcode. And it's out two weeks before INDEC.",
+   "say": "Nine hundred thirty-three products, same barcode. And it's out two weeks before INDEC."
+  },
+  {
+   "k": "d",
+   "sub": "A one-off, or a new trend? We'll see in December.",
+   "say": "A one-off, or a new trend? We'll see in December."
+  },
+  {
+   "k": "e",
+   "sub": "Full report at lacanastaindex.com.",
+   "say": "Full report at la canasta index dot com."
+  }
+ ]
+}

@@ -1297,6 +1297,12 @@ function render() {
       wk.textContent = es ? `${MESES[ci][0].toUpperCase() + MESES[ci].slice(1)}, hasta hoy: ${pct(mtd)} · promedio del mes contra el de ${MESES[mi]}, al ${fmtDate(last.date)}`
                           : `${MONTHS[ci]} so far: ${pct(mtd)} · this month's average vs ${MONTHS[mi]}'s, to ${fmtDate(last.date)}`;
       wk.hidden = false;
+    } else if (wk && curM !== latestReport.month && prevRows.length >= 20) {
+      // first days of a new month (Ramon, 1 Dec 2026): say it is month against month now, and when the first partial number comes
+      const ci = +curM.slice(5) - 1, need = 7 - curRows.length;
+      wk.textContent = es ? `Desde ${MESES[ci]}: mes contra mes (promedio de ${MESES[ci]} contra el de ${MESES[mi]}), con 3.870 productos en 7 súper. Primer número parcial en ${need === 1 ? "1 día" : need + " días"}.`
+                          : `From ${MONTHS[ci]}: month against month (${MONTHS[ci]}'s average vs ${MONTHS[mi]}'s), with 3,870 products at 7 supermarkets. First partial number in ${need === 1 ? "1 day" : need + " days"}.`;
+      wk.hidden = false;
     } else if (wk && n >= 14) { wk.textContent = es ? `Esta semana: ${pct(week("index_paid"))} · últimos 7 días contra los 7 anteriores, al ${fmtDate(last.date)}`
                                           : `This week: ${pct(week("index_paid"))} · last 7 days vs the 7 before, to ${fmtDate(last.date)}`; wk.hidden = false; }
   } else if (n >= 14) {

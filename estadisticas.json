@@ -1,14 +1,14 @@
 {
- "when_utc": "2026-11-30 20:29",
+ "when_utc": "2026-12-01 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 5210,
-  "/": 4969,
-  "/precios/": 23,
+  "TOTAL": 5281,
+  "/": 5039,
+  "/precios/": 24,
   "/canastas/": 27,
-  "/informes.html": 58,
+  "/informes.html": 60,
   "/metodo.html": 34,
   "/articulos.html": 15,
   "/ramon-pepa.html": 26,
@@ -17,9 +17,9 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "827",
-  "views_total_text": "208,829",
-  "views_sum_of_videos": 96637,
+  "subscribers_text": "847",
+  "views_total_text": "213,268",
+  "views_sum_of_videos": 99283,
   "videos": 57,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Los mismos 9 panes: $30.213 en Día, $41.300 en Jumbo",
     "published": "2026-11-30",
-    "views": 8,
+    "views": 18,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +41,7 @@
     "player_status": null,
     "title": "Mismo almacén: $35.694 más caro en Jumbo que en ChangoMás",
     "published": "2026-11-30",
-    "views": 12,
+    "views": 26,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -53,7 +53,7 @@
     "player_status": null,
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
     "published": "2026-11-29",
-    "views": 13,
+    "views": 14,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +65,7 @@
     "player_status": null,
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
     "published": "2026-11-29",
-    "views": 5,
+    "views": 9,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -101,7 +101,7 @@
     "player_status": null,
     "title": "Misma picada: $22.139 más cara en Jumbo que en Carrefour",
     "published": "2026-11-26",
-    "views": 33,
+    "views": 35,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -149,7 +149,7 @@
     "player_status": null,
     "title": "Fernet Branca Menta 750: $13.650 en Carrefour, $21.000 en Jumbo",
     "published": "2026-11-22",
-    "views": 50,
+    "views": 51,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -173,7 +173,7 @@
     "player_status": null,
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
     "published": "2026-11-22",
-    "views": 18,
+    "views": 17,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -233,7 +233,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
     "published": "",
-    "views": 25,
+    "views": 22,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -283,7 +283,7 @@
     "published": "2026-11-17",
     "views": 148,
     "views_exact": true,
-    "likes": 273,
+    "likes": 1,
     "comments": null
    },
    {
@@ -473,7 +473,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 29091,
+    "views": 30750,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -545,9 +545,9 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 1434,
+    "views": 1475,
     "views_exact": true,
-    "likes": 157,
+    "likes": 163,
     "comments": 1
    },
    {
@@ -593,9 +593,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 21953,
+    "views": 22266,
     "views_exact": true,
-    "likes": 227,
+    "likes": 244,
     "comments": 1
    },
    {
@@ -629,9 +629,9 @@
     "player_status": null,
     "title": "Armé un programa y 6 agentes de IA que miden la inflación del súper.. #argentina #precios  #economía",
     "published": "2026-10-29",
-    "views": 10488,
+    "views": 10521,
     "views_exact": true,
-    "likes": 713,
+    "likes": 719,
     "comments": 2
    },
    {
@@ -653,7 +653,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 10525,
+    "views": 10854,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -701,7 +701,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 21205,
+    "views": 21448,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -724,7 +724,7 @@
     "date": "2026-11-30",
     "text": "Los mismos 270 productos, lunes 30/11: Día $1.139.417, Carrefour +4,0%, ChangoMás +8,3%, J",
     "bookmark_count": 0,
-    "impression_count": 2,
+    "impression_count": 8,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 1,
@@ -734,7 +734,7 @@
     "date": "2026-11-30",
     "text": "Los mismos 9 panes (lactal, panchos, hamburguesas), mismo código de barras, hoy 30/11:\n\nDí",
     "bookmark_count": 0,
-    "impression_count": 4,
+    "impression_count": 6,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -744,7 +744,7 @@
     "date": "2026-11-30",
     "text": "Del lunes 23 al domingo 29/11, ¿cuántos precios cambiaron al menos una vez? ChangoMás 87,1",
     "bookmark_count": 0,
-    "impression_count": 2,
+    "impression_count": 3,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -754,7 +754,7 @@
     "date": "2026-11-30",
     "text": "Mismo almacén, 80 productos con el mismo código de barras, hoy 29/11: $252.033 en ChangoMá",
     "bookmark_count": 0,
-    "impression_count": 1,
+    "impression_count": 3,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

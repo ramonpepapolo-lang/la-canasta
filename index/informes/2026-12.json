@@ -1,0 +1,226 @@
+{
+ "month": "2026-12",
+ "complete": false,
+ "full_month": false,
+ "method": "end_to_end",
+ "inflation": 1.26,
+ "main_kind": "paid",
+ "other_kind": "regular",
+ "inflation_other": -0.33,
+ "inflation_core": null,
+ "base_date": "2026-11-30",
+ "end_date": "2026-12-01",
+ "days_of_data": 1,
+ "prices_collected": 24097,
+ "headline": {
+  "end_to_end_paid": 1.26,
+  "end_to_end_regular": -0.33,
+  "avg_paid": null,
+  "avg_regular": null
+ },
+ "shops": [
+  {
+   "shop": "Carrefour",
+   "pct": -0.23
+  },
+  {
+   "shop": "ChangoMas",
+   "pct": 0.12
+  },
+  {
+   "shop": "Dia",
+   "pct": 5.05
+  },
+  {
+   "shop": "Jumbo",
+   "pct": 0.01
+  }
+ ],
+ "groups": [
+  {
+   "group": "limpieza",
+   "in_headline": true,
+   "pct": 7.38
+  },
+  {
+   "group": "aguas_gaseosas",
+   "in_headline": true,
+   "pct": 5.49
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": 3.83
+  },
+  {
+   "group": "lacteos",
+   "in_headline": true,
+   "pct": 2.68
+  },
+  {
+   "group": "aceites",
+   "in_headline": true,
+   "pct": 2.16
+  },
+  {
+   "group": "cuidado_personal",
+   "in_headline": false,
+   "pct": 2.11
+  },
+  {
+   "group": "pan_cereales",
+   "in_headline": true,
+   "pct": 1.83
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 1.53
+  },
+  {
+   "group": "cafe_te_yerba",
+   "in_headline": true,
+   "pct": 0.11
+  },
+  {
+   "group": "carne_vacuna",
+   "in_headline": true,
+   "pct": 0.0
+  },
+  {
+   "group": "carne_ave",
+   "in_headline": true,
+   "pct": 0.0
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": -1.01
+  },
+  {
+   "group": "frutas",
+   "in_headline": true,
+   "pct": -1.1
+  },
+  {
+   "group": "verduras",
+   "in_headline": true,
+   "pct": -3.22
+  }
+ ],
+ "products_compared": 935,
+ "products_up": 96,
+ "products_down": 21,
+ "products_same": 818,
+ "top_up": [
+  {
+   "type": "cerveza",
+   "type_en": "Beer",
+   "shop": "ChangoMas",
+   "name": "Cerveza Clasica Quilmes Retornable 1 L",
+   "before": 2861.4,
+   "now": 4769.0,
+   "pct": 66.67
+  },
+  {
+   "type": "detergente",
+   "type_en": "Dish soap",
+   "shop": "Dia",
+   "name": "Detergente Concentrado Cif Active Gel Original 500 Ml.",
+   "before": 3270.0,
+   "now": 5450.0,
+   "pct": 66.67
+  },
+  {
+   "type": "detergente",
+   "type_en": "Dish soap",
+   "shop": "Dia",
+   "name": "Detergente Concentrado Cif Active Gel Limon 500 Ml.",
+   "before": 3270.0,
+   "now": 5450.0,
+   "pct": 66.67
+  },
+  {
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "Dia",
+   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
+   "before": 7128.0,
+   "now": 11880.0,
+   "pct": 66.67
+  },
+  {
+   "type": "detergente",
+   "type_en": "Dish soap",
+   "shop": "ChangoMas",
+   "name": "Detergente Cif Active Gel 500 Ml",
+   "before": 3399.0,
+   "now": 5489.0,
+   "pct": 61.49
+  }
+ ],
+ "top_down": [
+  {
+   "type": "cebolla",
+   "type_en": "Onions",
+   "shop": "Carrefour",
+   "name": "Cebolla Sanes en red 4 uni",
+   "before": 4990.0,
+   "now": 2999.0,
+   "pct": -39.9
+  },
+  {
+   "type": "manteca",
+   "type_en": "Butter",
+   "shop": "ChangoMas",
+   "name": "Manteca Cotampo 200 G",
+   "before": 3859.0,
+   "now": 2399.0,
+   "pct": -37.83
+  },
+  {
+   "type": "banana",
+   "type_en": "Bananas",
+   "shop": "Carrefour",
+   "name": "Banana selección x kg.",
+   "before": 3599.0,
+   "now": 2299.0,
+   "pct": -36.12
+  },
+  {
+   "type": "pure_tomate",
+   "type_en": "Tomato puree",
+   "shop": "ChangoMas",
+   "name": "Puré De Tomate Arcor 520 G",
+   "before": 1229.0,
+   "now": 799.0,
+   "pct": -34.99
+  },
+  {
+   "type": "cerveza",
+   "type_en": "Beer",
+   "shop": "ChangoMas",
+   "name": "Cerveza Rubia Quilmes Laton 710 Cc",
+   "before": 3829.0,
+   "now": 2499.0,
+   "pct": -34.73
+  }
+ ],
+ "top_kind": "paid",
+ "series": [
+  {
+   "date": "2026-11-30",
+   "paid": 99.393,
+   "regular": 99.505,
+   "paid7": 98.372,
+   "regular7": 99.706
+  },
+  {
+   "date": "2026-12-01",
+   "paid": 100.648,
+   "regular": 99.181,
+   "paid7": 98.64,
+   "regular7": 99.637
+  }
+ ]
+}

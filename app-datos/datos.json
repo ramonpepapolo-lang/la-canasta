@@ -1,12 +1,12 @@
 {
- "date": "2026-11-30",
- "previous": "2026-11-29",
+ "date": "2026-12-01",
+ "previous": "2026-11-30",
  "index": {
-  "date": "2026-11-30",
-  "paid": 99.393,
-  "regular": 99.505,
-  "day_change": 1.99,
-  "days_of_data": 38,
+  "date": "2026-12-01",
+  "paid": 100.648,
+  "regular": 99.181,
+  "day_change": 1.26,
+  "days_of_data": 39,
   "series": [
    [
     "2026-10-24",
@@ -181,12 +181,12 @@
    [
     "2026-11-27",
     97.413,
-    99.239
+    99.97
    ],
    [
     "2026-11-28",
     96.903,
-    98.831
+    99.559
    ],
    [
     "2026-11-29",
@@ -197,271 +197,276 @@
     "2026-11-30",
     99.393,
     99.505
+   ],
+   [
+    "2026-12-01",
+    100.648,
+    99.181
    ]
   ],
   "mode": "week",
-  "week_paid": -0.5,
-  "week_regular": 0.26,
+  "week_paid": 0.25,
+  "week_regular": 0.28,
   "now": [
-   "2026-11-24",
-   "2026-11-30"
+   "2026-11-25",
+   "2026-12-01"
   ],
   "before": [
-   "2026-11-17",
-   "2026-11-23"
+   "2026-11-18",
+   "2026-11-24"
   ]
  },
  "ranking": {
-  "label_es": "Semana del 29 al 30 de noviembre de 2026",
-  "label_en": "Week of 29 to 30 November 2026",
+  "label_es": "Semana del 1 al 7 de diciembre de 2026",
+  "label_en": "Week of 1 to 7 December 2026",
   "days": [
-   "2026-11-29",
-   "2026-11-30"
+   "2026-12-01",
+   "2026-12-01"
   ],
-  "n_products": 303,
+  "n_products": 287,
   "shops": [
    {
-    "shop": "Dia",
-    "total": 1277386.75,
+    "shop": "Carrefour",
+    "total": 1271538.72,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1322857.32,
-    "pct": 3.56
+    "shop": "Dia",
+    "total": 1325445.0,
+    "pct": 4.24
    },
    {
     "shop": "ChangoMas",
-    "total": 1356577.0,
-    "pct": 6.2
+    "total": 1337458.55,
+    "pct": 5.18
    },
    {
     "shop": "Jumbo",
-    "total": 1510362.0,
-    "pct": 18.24
+    "total": 1433441.0,
+    "pct": 12.73
    }
   ]
  },
  "down": [
   {
    "shop": "ChangoMas",
-   "name": "Aceite De Girasol Cocinero 1.5 L",
-   "type": "aceite_girasol",
-   "before": 6929.0,
-   "now": 4999.0,
-   "pct": -27.9,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cerveza Clasica Quilmes Retornable 1 L",
-   "type": "cerveza",
-   "before": 3099.85,
-   "now": 2861.4,
-   "pct": -7.7,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Pasta Dental Kolynos Frescura 123 90 Grs",
-   "type": "pasta_dental",
-   "before": 2950.0,
-   "now": 2750.0,
-   "pct": -6.8,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cebolla 350 G Cebolla 350g",
-   "type": "cebolla",
-   "before": 1999.0,
-   "now": 2099.0,
-   "pct": 5.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Tinto Callia Malbec 750ml",
-   "type": "vino",
-   "before": 4199.3,
-   "now": 4499.25,
-   "pct": 7.1,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Choclo X Unidad",
+   "name": "Choclo 500 G",
    "type": "choclo",
-   "before": 1399.0,
-   "now": 1499.0,
-   "pct": 7.1,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Vacio Medio Envasado Al Vacio La Hacienda",
-   "type": "vacio",
-   "before": 17999.0,
-   "now": 22289.0,
-   "pct": 23.8,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Pollo Entero Fresco 2.700kg",
-   "type": "pollo_entero",
-   "before": 2989.0,
-   "now": 3789.0,
-   "pct": 26.8,
+   "before": 3999.0,
+   "now": 1999.0,
+   "pct": -50.0,
    "why": "list_down"
   },
   {
-   "shop": "Jumbo",
-   "name": "Papa Colorada x 1 Kg",
-   "type": "papa",
-   "before": 4299.0,
-   "now": 5499.0,
-   "pct": 27.9,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Papa Malla Fraccionada 1 Kg Papín Blanco Fraccionado 1 Kg",
-   "type": "papa",
-   "before": 4299.0,
-   "now": 5499.0,
-   "pct": 27.9,
-   "why": "price"
+   "shop": "Carrefour",
+   "name": "Cebolla Sanes en red 4 uni",
+   "type": "cebolla",
+   "before": 4990.0,
+   "now": 2999.0,
+   "pct": -39.9,
+   "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Café En Granos Nescafé® Gold Café 250 G",
-   "type": "cafe",
-   "before": 15719.25,
-   "now": 20959.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Café Molido La Morenita Intenso 250gr",
-   "type": "cafe",
-   "before": 5301.75,
-   "now": 7069.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  }
- ],
- "up": [
-  {
-   "shop": "ChangoMas",
-   "name": "Shampoo Fructis Hydraliss 350ml",
-   "type": "shampoo",
-   "before": 5393.4,
-   "now": 8989.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "name": "Manteca Cotampo 200 G",
+   "type": "manteca",
+   "before": 3859.0,
+   "now": 2399.0,
+   "pct": -37.8,
+   "why": "promo_start"
   },
   {
    "shop": "Carrefour",
    "name": "Banana selección x kg.",
    "type": "banana",
-   "before": 2299.0,
-   "now": 3599.0,
-   "pct": 56.5,
-   "why": "promo_end"
+   "before": 3599.0,
+   "now": 2299.0,
+   "pct": -36.1,
+   "why": "promo_start"
   },
   {
-   "shop": "Jumbo",
-   "name": "Lechuga Francesa Por Kg",
-   "type": "lechuga",
-   "before": 2899.0,
-   "now": 4499.0,
-   "pct": 55.2,
-   "why": "price"
+   "shop": "ChangoMas",
+   "name": "Puré De Tomate Arcor 520 G",
+   "type": "pure_tomate",
+   "before": 1229.0,
+   "now": 799.0,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
    "name": "Cerveza Rubia Quilmes Laton 710 Cc",
    "type": "cerveza",
-   "before": 2488.85,
-   "now": 3829.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "before": 3829.0,
+   "now": 2499.0,
+   "pct": -34.7,
+   "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Detergente Líquido Ala Concentrado Pomelo 300ml",
-   "type": "detergente",
-   "before": 1507.35,
-   "now": 2319.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "name": "Café Instantáneo Arlistan 170 G",
+   "type": "cafe",
+   "before": 10999.0,
+   "now": 7199.0,
+   "pct": -34.5,
+   "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Dulce De Leche La Serenísima Clásico 1 Kg",
-   "type": "dulce_de_leche",
-   "before": 6375.85,
-   "now": 9809.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "shop": "Dia",
+   "name": "Pasta Dental Colgate Luminous White Color Correct 70 Gr.",
+   "type": "pasta_dental",
+   "before": 7495.0,
+   "now": 5620.0,
+   "pct": -25.0,
+   "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Dulce De Leche La Serenísima Clásico 400 G",
-   "type": "dulce_de_leche",
-   "before": 2716.35,
-   "now": 4179.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Dulce De Leche La Serenísima Colonial 400 G",
-   "type": "dulce_de_leche",
-   "before": 3249.35,
-   "now": 4999.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Pan Lactal De Mesa 315 G",
-   "type": "pan_lactal",
-   "before": 2347.8,
-   "now": 3612.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Shampoo Pantene Restauración 400ml",
+   "shop": "Dia",
+   "name": "Shampoo Head & Shoulders Manzana Fresh Control Caspa 375 Ml.",
    "type": "shampoo",
-   "before": 7649.85,
-   "now": 11769.0,
-   "pct": 53.8,
+   "before": 13830.0,
+   "now": 10370.0,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Shampoo Elvive Colorvive 400ml",
+   "type": "shampoo",
+   "before": 11989.0,
+   "now": 9591.2,
+   "pct": -20.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Yerba Mate Mañanita 4 Flex 500 Gr.",
+   "type": "yerba",
+   "before": 2850.0,
+   "now": 2390.0,
+   "pct": -16.1,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Té Común La Virginia Saquitos 50 Ud.",
+   "type": "te",
+   "before": 2040.0,
+   "now": 1750.0,
+   "pct": -14.2,
+   "why": "promo_start"
+  }
+ ],
+ "up": [
+  {
+   "shop": "ChangoMas",
+   "name": "Cerveza Clasica Quilmes Retornable 1 L",
+   "type": "cerveza",
+   "before": 2861.4,
+   "now": 4769.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Detergente Concentrado Cif Active Gel Limon 500 Ml.",
+   "type": "detergente",
+   "before": 3270.0,
+   "now": 5450.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Detergente Concentrado Cif Active Gel Original 500 Ml.",
+   "type": "detergente",
+   "before": 3270.0,
+   "now": 5450.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
+   "type": "shampoo",
+   "before": 7128.0,
+   "now": 11880.0,
+   "pct": 66.7,
    "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
-   "name": "Yogur Cremoso La Serenísima Nutrición Activa Natural Sin Azúcar 120 G",
-   "type": "yogur",
-   "before": 941.85,
-   "now": 1449.0,
-   "pct": 53.8,
+   "name": "Detergente Cif Active Gel Limón 500 Ml",
+   "type": "detergente",
+   "before": 3399.0,
+   "now": 5489.0,
+   "pct": 61.5,
    "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
-   "name": "Tapa De Nalga De Novillito Envasado Al Vacío 1.3 Kg",
-   "type": "nalga",
-   "before": 12889.0,
-   "now": 18699.0,
-   "pct": 45.1,
+   "name": "Detergente Cif Concentrado Active Gel 500ml",
+   "type": "detergente",
+   "before": 3399.0,
+   "now": 5489.0,
+   "pct": 61.5,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cerveza Schneider Rubia 710 Ml.",
+   "type": "cerveza",
+   "before": 2490.0,
+   "now": 3890.0,
+   "pct": 56.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Agua Mineral sin Gas Eco de los Andes 2 Lts.",
+   "type": "agua",
+   "before": 2050.0,
+   "now": 3187.0,
+   "pct": 55.5,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Shampoo Low Poo Metodo Curly Plusbelle 700 Ml.",
+   "type": "shampoo",
+   "before": 5110.0,
+   "now": 7870.0,
+   "pct": 54.0,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pan Blanco Lactal 315 Gr.",
+   "type": "pan_lactal",
+   "before": 2349.0,
+   "now": 3615.0,
+   "pct": 53.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Detergente Cif Activegel de limón en botella 750 ml",
+   "type": "detergente",
+   "before": 5348.85,
+   "now": 8229.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Detergente Concentrado Cif Active Gel Limón 500 ml",
+   "type": "detergente",
+   "before": 3565.25,
+   "now": 5485.0,
+   "pct": 53.8,
    "why": "promo_end"
   }
  ],
- "n_down": 3,
- "n_up": 31
+ "n_down": 21,
+ "n_up": 87
 }

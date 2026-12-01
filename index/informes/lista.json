@@ -20,5 +20,16 @@
   "main_kind": "regular",
   "inflation_other": -1.94,
   "inflation_core": 0.91
+ },
+ {
+  "month": "2026-12",
+  "complete": false,
+  "days_of_data": 1,
+  "publishable": false,
+  "inflation": 1.26,
+  "method": "end_to_end",
+  "main_kind": "paid",
+  "inflation_other": -0.33,
+  "inflation_core": null
  }
 ]

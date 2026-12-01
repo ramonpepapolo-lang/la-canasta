@@ -477,7 +477,7 @@ date,group,group_name,in_headline_index,index_paid,index_regular
 2026-11-26,cuidado_personal,Personal care,no (weight pending),102.718,101.498
 2026-11-27,pan_cereales,Bread and cereals,yes,101.417,101.233
 2026-11-27,carne_vacuna,Beef,yes,101.016,100.439
-2026-11-27,carne_ave,Chicken,yes,84.292,90.845
+2026-11-27,carne_ave,Chicken,yes,84.292,100.0
 2026-11-27,lacteos,Dairy and eggs,yes,101.005,100.467
 2026-11-27,aceites,Oils,yes,98.85,100.587
 2026-11-27,frutas,Fruit,yes,93.935,106.342
@@ -491,7 +491,7 @@ date,group,group_name,in_headline_index,index_paid,index_regular
 2026-11-27,cuidado_personal,Personal care,no (weight pending),101.891,101.498
 2026-11-28,pan_cereales,Bread and cereals,yes,101.417,101.233
 2026-11-28,carne_vacuna,Beef,yes,101.016,100.439
-2026-11-28,carne_ave,Chicken,yes,81.214,90.845
+2026-11-28,carne_ave,Chicken,yes,81.214,100.0
 2026-11-28,lacteos,Dairy and eggs,yes,101.045,100.466
 2026-11-28,aceites,Oils,yes,98.85,100.587
 2026-11-28,frutas,Fruit,yes,93.935,106.342

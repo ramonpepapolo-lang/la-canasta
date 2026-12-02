@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
- "previous": "2026-11-30",
+ "date": "2026-12-02",
+ "previous": "2026-12-01",
  "index": {
-  "date": "2026-12-01",
-  "paid": 100.648,
-  "regular": 99.181,
-  "day_change": 1.26,
-  "days_of_data": 39,
+  "date": "2026-12-02",
+  "paid": 99.692,
+  "regular": 98.905,
+  "day_change": -0.8,
+  "days_of_data": 40,
   "series": [
    [
     "2026-10-24",
@@ -200,20 +200,25 @@
    ],
    [
     "2026-12-01",
-    100.648,
-    99.181
+    100.495,
+    99.408
+   ],
+   [
+    "2026-12-02",
+    99.692,
+    98.905
    ]
   ],
   "mode": "week",
-  "week_paid": 0.25,
-  "week_regular": 0.28,
+  "week_paid": -0.17,
+  "week_regular": 0.03,
   "now": [
-   "2026-11-25",
-   "2026-12-01"
+   "2026-11-26",
+   "2026-12-02"
   ],
   "before": [
-   "2026-11-18",
-   "2026-11-24"
+   "2026-11-19",
+   "2026-11-25"
   ]
  },
  "ranking": {
@@ -221,252 +226,252 @@
   "label_en": "Week of 1 to 7 December 2026",
   "days": [
    "2026-12-01",
-   "2026-12-01"
+   "2026-12-02"
   ],
-  "n_products": 287,
+  "n_products": 308,
   "shops": [
    {
-    "shop": "Carrefour",
-    "total": 1271538.72,
+    "shop": "Dia",
+    "total": 1346994.15,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1325445.0,
-    "pct": 4.24
+    "shop": "Carrefour",
+    "total": 1363823.04,
+    "pct": 1.25
    },
    {
     "shop": "ChangoMas",
-    "total": 1337458.55,
-    "pct": 5.18
+    "total": 1423538.38,
+    "pct": 5.68
    },
    {
     "shop": "Jumbo",
-    "total": 1433441.0,
-    "pct": 12.73
+    "total": 1531708.0,
+    "pct": 13.71
    }
   ]
  },
  "down": [
   {
-   "shop": "ChangoMas",
-   "name": "Choclo 500 G",
-   "type": "choclo",
-   "before": 3999.0,
-   "now": 1999.0,
-   "pct": -50.0,
+   "shop": "Carrefour",
+   "name": "Lechuga Capuchina x kg.",
+   "type": "lechuga",
+   "before": 5999.0,
+   "now": 2490.0,
+   "pct": -58.5,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Zanahoria x Kg.",
+   "type": "zanahoria",
+   "before": 2990.0,
+   "now": 1390.0,
+   "pct": -53.5,
    "why": "list_down"
   },
   {
    "shop": "Carrefour",
-   "name": "Cebolla Sanes en red 4 uni",
-   "type": "cebolla",
-   "before": 4990.0,
-   "now": 2999.0,
-   "pct": -39.9,
+   "name": "Queso provoleta Vaquero fraccionado",
+   "type": "provoleta",
+   "before": 43999.0,
+   "now": 22900.0,
+   "pct": -48.0,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Manteca Cotampo 200 G",
-   "type": "manteca",
-   "before": 3859.0,
-   "now": 2399.0,
-   "pct": -37.8,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Banana selección x kg.",
-   "type": "banana",
-   "before": 3599.0,
-   "now": 2299.0,
-   "pct": -36.1,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Puré De Tomate Arcor 520 G",
-   "type": "pure_tomate",
-   "before": 1229.0,
-   "now": 799.0,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cerveza Rubia Quilmes Laton 710 Cc",
+   "shop": "Dia",
+   "name": "Cerveza Heineken Lata 473 ml.",
    "type": "cerveza",
-   "before": 3829.0,
-   "now": 2499.0,
-   "pct": -34.7,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Café Instantáneo Arlistan 170 G",
-   "type": "cafe",
-   "before": 10999.0,
-   "now": 7199.0,
-   "pct": -34.5,
+   "before": 4290.0,
+   "now": 2400.0,
+   "pct": -44.1,
    "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Pasta Dental Colgate Luminous White Color Correct 70 Gr.",
-   "type": "pasta_dental",
-   "before": 7495.0,
-   "now": 5620.0,
-   "pct": -25.0,
+   "name": "Harina de Trigo 0000 DIA 1 Kg.",
+   "type": "harina_000",
+   "before": 1275.0,
+   "now": 750.0,
+   "pct": -41.2,
    "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Shampoo Head & Shoulders Manzana Fresh Control Caspa 375 Ml.",
-   "type": "shampoo",
-   "before": 13830.0,
-   "now": 10370.0,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Shampoo Elvive Colorvive 400ml",
-   "type": "shampoo",
-   "before": 11989.0,
-   "now": 9591.2,
-   "pct": -20.0,
+   "name": "Fideos Spaghetti N3 Matarazzo 500 Gr.",
+   "type": "fideos",
+   "before": 2200.0,
+   "now": 1295.0,
+   "pct": -41.1,
    "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Yerba Mate Mañanita 4 Flex 500 Gr.",
-   "type": "yerba",
-   "before": 2850.0,
-   "now": 2390.0,
-   "pct": -16.1,
-   "why": "list_up"
+   "name": "Fideos Tirabuzon N28 Matarazzo 500 Gr.",
+   "type": "fideos",
+   "before": 2200.0,
+   "now": 1295.0,
+   "pct": -41.1,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Té Común La Virginia Saquitos 50 Ud.",
-   "type": "te",
-   "before": 2040.0,
+   "name": "Cerveza Brahma Lata 473 ml.",
+   "type": "cerveza",
+   "before": 2940.0,
    "now": 1750.0,
-   "pct": -14.2,
+   "pct": -40.5,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cerveza Heineken lata 710 Ml.",
+   "type": "cerveza",
+   "before": 6190.0,
+   "now": 3690.0,
+   "pct": -40.4,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Rollo de Cocina 120 Paños 2 Ud.",
+   "type": "rollo_cocina",
+   "before": 3445.0,
+   "now": 2065.0,
+   "pct": -40.1,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
+   "type": "papel_higienico",
+   "before": 5300.0,
+   "now": 3180.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
+   "type": "shampoo",
+   "before": 11990.0,
+   "now": 7194.0,
+   "pct": -40.0,
    "why": "promo_start"
   }
  ],
  "up": [
   {
-   "shop": "ChangoMas",
-   "name": "Cerveza Clasica Quilmes Retornable 1 L",
-   "type": "cerveza",
-   "before": 2861.4,
-   "now": 4769.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Detergente Concentrado Cif Active Gel Limon 500 Ml.",
-   "type": "detergente",
-   "before": 3270.0,
-   "now": 5450.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Detergente Concentrado Cif Active Gel Original 500 Ml.",
-   "type": "detergente",
-   "before": 3270.0,
-   "now": 5450.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
-   "type": "shampoo",
-   "before": 7128.0,
-   "now": 11880.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Cif Active Gel Limón 500 Ml",
-   "type": "detergente",
-   "before": 3399.0,
-   "now": 5489.0,
-   "pct": 61.5,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Cif Concentrado Active Gel 500ml",
-   "type": "detergente",
-   "before": 3399.0,
-   "now": 5489.0,
-   "pct": 61.5,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Cerveza Schneider Rubia 710 Ml.",
-   "type": "cerveza",
-   "before": 2490.0,
-   "now": 3890.0,
-   "pct": 56.2,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Agua Mineral sin Gas Eco de los Andes 2 Lts.",
-   "type": "agua",
-   "before": 2050.0,
-   "now": 3187.0,
-   "pct": 55.5,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Shampoo Low Poo Metodo Curly Plusbelle 700 Ml.",
-   "type": "shampoo",
-   "before": 5110.0,
-   "now": 7870.0,
-   "pct": 54.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pan Blanco Lactal 315 Gr.",
-   "type": "pan_lactal",
-   "before": 2349.0,
-   "now": 3615.0,
-   "pct": 53.9,
+   "shop": "Carrefour",
+   "name": "Ñoquis Carrefour con papa 500 g.",
+   "type": "noquis",
+   "before": 1599.2,
+   "now": 2990.0,
+   "pct": 87.0,
    "why": "promo_end"
   },
   {
    "shop": "Carrefour",
-   "name": "Detergente Cif Activegel de limón en botella 750 ml",
+   "name": "Shampoo Fructis Hydraliss 350 ml",
+   "type": "shampoo",
+   "before": 5394.0,
+   "now": 8990.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Desodorante Aerosol AXE Aqua Citrus 150 Ml.",
+   "type": "desodorante",
+   "before": 3774.0,
+   "now": 6290.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cerveza Rubia Brahma 473ml",
+   "type": "cerveza",
+   "before": 1799.0,
+   "now": 2949.0,
+   "pct": 63.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Desodorante Aerosol AXE Peach Infusion 150 Ml.",
+   "type": "desodorante",
+   "before": 2916.0,
+   "now": 4721.25,
+   "pct": 61.9,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Vino tinto Malbec Suter 750 ml",
+   "type": "vino",
+   "before": 3100.0,
+   "now": 4825.0,
+   "pct": 55.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Detergente Magistral Ultra Limón Botella 300 ml",
    "type": "detergente",
-   "before": 5348.85,
-   "now": 8229.0,
+   "before": 2210.0,
+   "now": 3400.0,
    "pct": 53.8,
    "why": "promo_end"
   },
   {
    "shop": "Carrefour",
-   "name": "Detergente Concentrado Cif Active Gel Limón 500 ml",
+   "name": "Detergente Magistral Ultra Limón Botella 750 ml",
    "type": "detergente",
-   "before": 3565.25,
-   "now": 5485.0,
+   "before": 5355.35,
+   "now": 8239.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Detergente Magistral Ultra de limón Doy Pack 450 ml",
+   "type": "detergente",
+   "before": 3060.85,
+   "now": 4709.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Lavandina Ayudín antisplash 4 lts",
+   "type": "lavandina",
+   "before": 5785.0,
+   "now": 8900.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Lavandina clásica desinfectante Ayudín 4 lts.",
+   "type": "lavandina",
+   "before": 4061.85,
+   "now": 6249.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Leche La serenisima clásica 3% 1L.",
+   "type": "leche",
+   "before": 1970.0,
+   "now": 3030.0,
    "pct": 53.8,
    "why": "promo_end"
   }
  ],
- "n_down": 21,
- "n_up": 87
+ "n_down": 152,
+ "n_up": 68
 }

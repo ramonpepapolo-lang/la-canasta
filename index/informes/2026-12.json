@@ -3,102 +3,87 @@
  "complete": false,
  "full_month": false,
  "method": "end_to_end",
- "inflation": 1.11,
+ "inflation": 0.3,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.1,
+ "inflation_other": -0.6,
  "inflation_core": null,
  "base_date": "2026-11-30",
- "end_date": "2026-12-01",
- "days_of_data": 1,
- "prices_collected": 42512,
+ "end_date": "2026-12-02",
+ "days_of_data": 2,
+ "prices_collected": 85045,
  "headline": {
-  "end_to_end_paid": 1.11,
-  "end_to_end_regular": -0.1,
+  "end_to_end_paid": 0.3,
+  "end_to_end_regular": -0.6,
   "avg_paid": null,
   "avg_regular": null
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -0.35
+   "pct": -0.14
   },
   {
    "shop": "ChangoMas",
-   "pct": 0.01
+   "pct": -0.88
   },
   {
    "shop": "Dia",
-   "pct": 4.53
+   "pct": 0.19
   },
   {
    "shop": "Jumbo",
-   "pct": 0.16
+   "pct": 0.35
   },
   {
    "shop": "Cordiez",
-   "pct": 0.0
+   "pct": -0.19
   },
   {
    "shop": "Vea",
-   "pct": 0.0
+   "pct": 0.04
   }
  ],
  "groups": [
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 5.26
-  },
-  {
-   "group": "cuidado_personal",
-   "in_headline": false,
-   "pct": 4.16
+   "pct": 3.75
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 2.76
+   "pct": 3.43
+  },
+  {
+   "group": "cuidado_personal",
+   "in_headline": false,
+   "pct": 3.05
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.54
-  },
-  {
-   "group": "lacteos",
-   "in_headline": true,
-   "pct": 2.09
+   "pct": 1.76
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 1.98
+   "pct": 1.75
   },
   {
-   "group": "aceites",
+   "group": "lacteos",
    "in_headline": true,
-   "pct": 1.05
+   "pct": 1.33
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 1.05
+   "pct": 0.91
   },
   {
-   "group": "azucar",
+   "group": "aceites",
    "in_headline": true,
-   "pct": 0.21
-  },
-  {
-   "group": "carne_vacuna",
-   "in_headline": true,
-   "pct": 0.15
-  },
-  {
-   "group": "otros_alimentos",
-   "in_headline": true,
-   "pct": 0.12
+   "pct": 0.5
   },
   {
    "group": "carne_ave",
@@ -106,20 +91,35 @@
    "pct": 0.0
   },
   {
-   "group": "verduras",
+   "group": "carne_vacuna",
    "in_headline": true,
-   "pct": -0.97
+   "pct": -0.1
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": -0.75
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": -1.3
   },
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": -1.49
+   "pct": -3.22
+  },
+  {
+   "group": "verduras",
+   "in_headline": true,
+   "pct": -4.8
   }
  ],
- "products_compared": 935,
- "products_up": 96,
- "products_down": 21,
- "products_same": 818,
+ "products_compared": 942,
+ "products_up": 129,
+ "products_down": 70,
+ "products_same": 743,
  "top_up": [
   {
    "type": "cerveza",
@@ -131,21 +131,12 @@
    "pct": 66.67
   },
   {
-   "type": "detergente",
-   "type_en": "Dish soap",
-   "shop": "Dia",
-   "name": "Detergente Concentrado Cif Active Gel Original 500 Ml.",
-   "before": 3270.0,
-   "now": 5450.0,
-   "pct": 66.67
-  },
-  {
-   "type": "detergente",
-   "type_en": "Dish soap",
-   "shop": "Dia",
-   "name": "Detergente Concentrado Cif Active Gel Limon 500 Ml.",
-   "before": 3270.0,
-   "now": 5450.0,
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "Carrefour",
+   "name": "Shampoo Fructis Hydraliss 350 ml",
+   "before": 5394.0,
+   "now": 8990.0,
    "pct": 66.67
   },
   {
@@ -161,57 +152,66 @@
    "type": "detergente",
    "type_en": "Dish soap",
    "shop": "ChangoMas",
-   "name": "Detergente Cif Active Gel 500 Ml",
+   "name": "Detergente Cif Active Gel Limón 500 Ml",
    "before": 3399.0,
    "now": 5489.0,
    "pct": 61.49
+  },
+  {
+   "type": "cerveza",
+   "type_en": "Beer",
+   "shop": "Dia",
+   "name": "Cerveza Schneider Rubia 710 Ml.",
+   "before": 2490.0,
+   "now": 3890.0,
+   "pct": 56.22
   }
  ],
  "top_down": [
-  {
-   "type": "cebolla",
-   "type_en": "Onions",
-   "shop": "Carrefour",
-   "name": "Cebolla Sanes en red 4 uni",
-   "before": 4990.0,
-   "now": 2999.0,
-   "pct": -39.9
-  },
-  {
-   "type": "manteca",
-   "type_en": "Butter",
-   "shop": "ChangoMas",
-   "name": "Manteca Cotampo 200 G",
-   "before": 3859.0,
-   "now": 2399.0,
-   "pct": -37.83
-  },
   {
    "type": "banana",
    "type_en": "Bananas",
    "shop": "Carrefour",
    "name": "Banana selección x kg.",
    "before": 3599.0,
-   "now": 2299.0,
-   "pct": -36.12
-  },
-  {
-   "type": "pure_tomate",
-   "type_en": "Tomato puree",
-   "shop": "ChangoMas",
-   "name": "Puré De Tomate Arcor 520 G",
-   "before": 1229.0,
-   "now": 799.0,
-   "pct": -34.99
+   "now": 1890.0,
+   "pct": -47.49
   },
   {
    "type": "cerveza",
    "type_en": "Beer",
-   "shop": "ChangoMas",
-   "name": "Cerveza Rubia Quilmes Laton 710 Cc",
-   "before": 3829.0,
-   "now": 2499.0,
-   "pct": -34.73
+   "shop": "Dia",
+   "name": "Cerveza Heineken Lata 473 ml.",
+   "before": 4290.0,
+   "now": 2400.0,
+   "pct": -44.06
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "name": "Fideos Spaghetti N3 Matarazzo 500 Gr.",
+   "before": 2200.0,
+   "now": 1295.0,
+   "pct": -41.14
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "name": "Fideos Tirabuzon N28 Matarazzo 500 Gr.",
+   "before": 2200.0,
+   "now": 1295.0,
+   "pct": -41.14
+  },
+  {
+   "type": "cerveza",
+   "type_en": "Beer",
+   "shop": "Dia",
+   "name": "Cerveza Brahma Lata 473 ml.",
+   "before": 2940.0,
+   "now": 1750.0,
+   "pct": -40.48
   }
  ],
  "top_kind": "paid",
@@ -229,6 +229,13 @@
    "regular": 99.408,
    "paid7": 98.619,
    "regular7": 99.669
+  },
+  {
+   "date": "2026-12-02",
+   "paid": 99.692,
+   "regular": 98.905,
+   "paid7": 98.643,
+   "regular7": 99.548
   }
  ]
 }

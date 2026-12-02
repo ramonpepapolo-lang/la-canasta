@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-01",
-   "2026-12-01"
+   "2026-12-02"
   ],
-  "days_of_data": 1,
-  "n_products": 287,
+  "days_of_data": 2,
+  "n_products": 308,
   "shops": [
    {
-    "shop": "Carrefour",
-    "total": 1271538.72,
+    "shop": "Dia",
+    "total": 1346994.15,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1325445.0,
-    "pct": 4.24
+    "shop": "Carrefour",
+    "total": 1363823.04,
+    "pct": 1.25
    },
    {
     "shop": "ChangoMas",
-    "total": 1337458.55,
-    "pct": 5.18
+    "total": 1423538.38,
+    "pct": 5.68
    },
    {
     "shop": "Jumbo",
-    "total": 1433441.0,
-    "pct": 12.73
+    "total": 1531708.0,
+    "pct": 13.71
    }
   ],
   "cheapest_count": {
-   "Carrefour": 177,
-   "Jumbo": 10,
-   "ChangoMas": 104,
-   "Dia": 87
+   "Carrefour": 160,
+   "Jumbo": 4,
+   "ChangoMas": 95,
+   "Dia": 125
   },
   "examples": [
    {
@@ -51,22 +51,22 @@
     "pct": 121.5
    },
    {
-    "ean": "7891150028944",
-    "name": "Suavizante Comfort Frescor Intenso 1l",
-    "low_shop": "Carrefour",
-    "low": 9203.4,
-    "high_shop": "Jumbo",
-    "high": 16850.0,
-    "pct": 83.1
+    "ean": "7794626012846",
+    "name": "Pañales Huggies Soft Comfort G X 40 Ud.",
+    "low_shop": "Dia",
+    "low": 17100.0,
+    "high_shop": "ChangoMas",
+    "high": 31639.0,
+    "pct": 85.0
    },
    {
-    "ean": "7891150105836",
-    "name": "Suavizante Comfort Secrets 10 500ml",
+    "ean": "7791293025537",
+    "name": "Desodorante Rexona Antibacterial 150ml",
     "low_shop": "Carrefour",
-    "low": 5435.4,
+    "low": 3060.0,
     "high_shop": "Jumbo",
-    "high": 9950.0,
-    "pct": 83.1
+    "high": 5600.0,
+    "pct": 83.0
    }
   ]
  },

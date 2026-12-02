@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-01 14:42",
+ "when_utc": "2026-12-02 00:57",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 5281,
-  "/": 5039,
+  "TOTAL": 5360,
+  "/": 5107,
   "/precios/": 24,
   "/canastas/": 27,
   "/informes.html": 60,
@@ -17,11 +17,71 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "847",
-  "views_total_text": "213,268",
-  "views_sum_of_videos": 99283,
-  "videos": 57,
+  "subscribers_text": "856",
+  "views_total_text": "218,082",
+  "views_sum_of_videos": 100543,
+  "videos": 62,
   "list": [
+   {
+    "id": "ImiR-HpvIv0",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Súper argentino en noviembre: −0,5%. Hay deflación. ¿Por qué?",
+    "published": "2026-12-01",
+    "views": 14,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "AQGcysUqs_Q",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Argentina's supermarket prices in November: −0.5%. Deflation. Why?",
+    "published": "2026-12-01",
+    "views": 6,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "kU5ELMZyEKw",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
+    "published": "2026-12-01",
+    "views": 5,
+    "views_exact": true,
+    "likes": 1,
+    "comments": null
+   },
+   {
+    "id": "Fb0hBLEmMkc",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
+    "published": "2026-12-01",
+    "views": 2,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "DC_Tl0hajWs",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismos 26 lácteos: $5.995 más caros en Jumbo que en Carrefour",
+    "published": "2026-12-01",
+    "views": 14,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "v3R4gfcLsg4",
     "debug": null,
@@ -41,7 +101,7 @@
     "player_status": null,
     "title": "Mismo almacén: $35.694 más caro en Jumbo que en ChangoMás",
     "published": "2026-11-30",
-    "views": 26,
+    "views": 28,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -53,7 +113,7 @@
     "player_status": null,
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
     "published": "2026-11-29",
-    "views": 14,
+    "views": 15,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +125,7 @@
     "player_status": null,
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
     "published": "2026-11-29",
-    "views": 9,
+    "views": 10,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -77,7 +137,7 @@
     "player_status": null,
     "title": "Mismo lavado de ropa: $43.787 más caro en Jumbo que en Día",
     "published": "2026-11-28",
-    "views": 45,
+    "views": 46,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -101,7 +161,7 @@
     "player_status": null,
     "title": "Misma picada: $22.139 más cara en Jumbo que en Carrefour",
     "published": "2026-11-26",
-    "views": 35,
+    "views": 34,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -113,7 +173,7 @@
     "player_status": null,
     "title": "Mismos 19 de higiene: $20.271 más caro en Jumbo que en Día",
     "published": "2026-11-25",
-    "views": 36,
+    "views": 33,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -158,22 +218,22 @@
     "id": "2wkxKbiHD8Q",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
-    "published": "2026-11-22",
-    "views": 22,
+    "published": "",
+    "views": 20,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
     "id": "J8cL6VaFq00",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
-    "published": "2026-11-22",
-    "views": 17,
+    "published": "",
+    "views": 20,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -245,7 +305,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: misma cerveza, +43% en un súper y −21% en otro | Semana del 8 al 14 de noviembre",
     "published": "",
-    "views": 19,
+    "views": 20,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -269,7 +329,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
     "published": "",
-    "views": 8,
+    "views": 6,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -473,7 +533,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 30750,
+    "views": 31606,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -545,9 +605,9 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 1475,
+    "views": 1481,
     "views_exact": true,
-    "likes": 163,
+    "likes": 162,
     "comments": 1
    },
    {
@@ -593,9 +653,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 22266,
+    "views": 22380,
     "views_exact": true,
-    "likes": 244,
+    "likes": 254,
     "comments": 1
    },
    {
@@ -629,9 +689,9 @@
     "player_status": null,
     "title": "Armé un programa y 6 agentes de IA que miden la inflación del súper.. #argentina #precios  #economía",
     "published": "2026-10-29",
-    "views": 10521,
+    "views": 10513,
     "views_exact": true,
-    "likes": 719,
+    "likes": 720,
     "comments": 2
    },
    {
@@ -653,7 +713,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 10854,
+    "views": 10970,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -665,7 +725,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
     "published": "",
-    "views": 45,
+    "views": 46,
     "views_exact": true,
     "likes": 3,
     "comments": null
@@ -701,7 +761,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 21448,
+    "views": 21581,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -716,45 +776,45 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 68,
-  "tweet_count": 96,
+  "media_count": 74,
+  "tweet_count": 102,
   "tweets_status": 200,
   "last_posts": [
    {
-    "date": "2026-11-30",
-    "text": "Los mismos 270 productos, lunes 30/11: Día $1.139.417, Carrefour +4,0%, ChangoMás +8,3%, J",
+    "date": "2026-12-01",
+    "text": "Argentina's supermarket prices in November: −0.5%. Deflation, explained by vegetables (−14",
     "bookmark_count": 0,
-    "impression_count": 8,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 1,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Los mismos 9 panes (lactal, panchos, hamburguesas), mismo código de barras, hoy 30/11:\n\nDí",
-    "bookmark_count": 0,
-    "impression_count": 6,
+    "impression_count": 5,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
     "retweet_count": 0
    },
    {
-    "date": "2026-11-30",
-    "text": "Del lunes 23 al domingo 29/11, ¿cuántos precios cambiaron al menos una vez? ChangoMás 87,1",
+    "date": "2026-12-01",
+    "text": "El súper argentino en noviembre: −0,5%. Hay deflación, y la explican las verduras (−14%). ",
     "bookmark_count": 0,
-    "impression_count": 3,
+    "impression_count": 0,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
     "retweet_count": 0
    },
    {
-    "date": "2026-11-30",
-    "text": "Mismo almacén, 80 productos con el mismo código de barras, hoy 29/11: $252.033 en ChangoMá",
+    "date": "2026-12-01",
+    "text": "November report 🛒\n\nDeflation at Argentina's supermarkets: list prices fell 0.5% (933 produ",
     "bookmark_count": 0,
-    "impression_count": 3,
+    "impression_count": 5,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Informe de noviembre 🛒\n\nHay deflación en el súper argentino: los precios de lista bajaron ",
+    "bookmark_count": 0,
+    "impression_count": 0,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

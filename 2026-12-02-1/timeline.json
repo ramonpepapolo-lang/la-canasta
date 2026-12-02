@@ -1,0 +1,61 @@
+{
+ "total": 27.948,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 8 congelados: $48.421 en Día, $59.550 en Jumbo.",
+   "say": "Los mismos ocho congelados: cuarenta y ocho mil cuatrocientos en Día, cincuenta y nueve mil quinientos en Jumbo.",
+   "start": 0.12,
+   "end": 6.341,
+   "dur": 6.221,
+   "ps": "los mˈismos ˈoʧo kˌoŋxelˈaðos: kwaɾˈɛnta i ˈoʧo mˈil kwˌatɾosjˈɛntos en dˈia, sinkwˈɛnta i nwˈeβe mˈil kinjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, $51.083. Carrefour, $55.400.",
+   "say": "ChangoMás, cincuenta y un mil. Carrefour, cincuenta y cinco mil cuatrocientos.",
+   "start": 6.561,
+   "end": 11.015,
+   "dur": 4.454,
+   "ps": "ʧˈaŋɡo mˈas, sinkwˈɛnta i ˈun mˈil. kˌarefˈowɾ, sinkwˈɛnta i sˈinko mˈil kwˌatɾosjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer el más barato era Carrefour.",
+   "say": "Pero ojo: ayer, el más barato era Carrefour.",
+   "gap": 0.3,
+   "start": 11.235,
+   "end": 13.606,
+   "dur": 2.372,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ, el mˈas βaɾˈato ˈeɾa kˌarefˈowɾ."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy Día puso 3 milanesas de soja a $3.300, en vez de $5.500.",
+   "say": "Hoy Día puso tres milanesas de soja a tres mil trescientos, en vez de cinco mil quinientos.",
+   "start": 13.906,
+   "end": 18.985,
+   "dur": 5.079,
+   "ps": "ˈoɪ ðˈia pˈuso tɾˈes mˌilanˈesas ðe sˈoxa a tɾˈes mˈil tɾesjˈɛntos, em bˈes ðe sˈinko mˈil kinjˈɛntos."
+  },
+  {
+   "k": "b3",
+   "sub": "Es una oferta: puede terminar cualquier día.",
+   "say": "Es una oferta: puede terminar cualquier día.",
+   "start": 19.205,
+   "end": 21.646,
+   "dur": 2.44,
+   "ps": "ˈes ˈuna ofˈeɾta: pwˈeðe tˌeɾminˈaɾ kwalkjˈeɾ ðˈia."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $11.129. Al año, $133.548.",
+   "say": "Por mes son once mil ciento veintinueve pesos. Al año, ciento treinta y tres mil.",
+   "start": 21.866,
+   "end": 26.428,
+   "dur": 4.562,
+   "ps": "poɾ mˈes sˈon ˈonse mˈil sjˈɛnto βˌAntinwˈeβe pˈesos. al ˈaɲo, sjˈɛnto tɾˈAnta i tɾˈes mˈil."
+  }
+ ]
+}

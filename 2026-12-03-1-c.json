@@ -1,0 +1,46 @@
+{
+"voice": "em_alex",
+"speed": 1.12,
+"pre": 0.12,
+"gap": 0.15,
+"tail": 1.15,
+"lines": [
+{
+"k": "h1",
+"sub": "Mismas 59 bebidas.",
+"say": "Mismas cincuenta y nueve bebidas."
+},
+{
+"k": "h2",
+"sub": "$249.389 en ChangoMás… o $265.293 en Jumbo.",
+"say": "Doscientos cuarenta y nueve mil en ChangoMás, o doscientos sesenta y cinco mil en Jumbo.",
+"gap": 0.2
+},
+{
+"k": "w1",
+"sub": "ChangoMás, Día y Carrefour, casi pegados. Jumbo, 6% arriba.",
+"say": "ChangoMás, Día y Carrefour, casi pegados. Jumbo, seis por ciento arriba."
+},
+{
+"k": "b1",
+"sub": "Pero ojo: las 28 gaseosas cuestan casi igual en los cuatro.",
+"say": "Pero ojo: las veintiocho gaseosas cuestan casi igual en los cuatro.",
+"gap": 0.2
+},
+{
+"k": "b2",
+"sub": "La diferencia la hacen las ofertas. Jumbo no tiene ninguna.",
+"say": "La diferencia la hacen las ofertas. Jumbo no tiene ninguna."
+},
+{
+"k": "b3",
+"sub": "Sin ofertas, los otros tres quedan a menos de $1.400.",
+"say": "Sin ofertas, los otros tres quedan a menos de mil cuatrocientos pesos."
+},
+{
+"k": "p1",
+"sub": "Por mes, $15.904. Al año, casi $191.000.",
+"say": "Por mes, quince mil novecientos cuatro. Al año, casi ciento noventa y un mil."
+}
+]
+}

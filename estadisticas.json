@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-03 09:24",
+ "when_utc": "2026-12-03 12:41",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 5377,
-  "/": 5114,
+  "TOTAL": 5383,
+  "/": 5117,
   "/precios/": 29,
   "/canastas/": 28,
   "/informes.html": 62,
@@ -19,7 +19,7 @@
   "source": "public pages",
   "subscribers_text": "853",
   "views_total_text": "223,061",
-  "views_sum_of_videos": 100666,
+  "views_sum_of_videos": 100675,
   "videos": 63,
   "list": [
    {
@@ -65,7 +65,7 @@
     "player_status": null,
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
     "published": "2026-12-01",
-    "views": 115,
+    "views": 122,
     "views_exact": true,
     "likes": 2,
     "comments": 1
@@ -77,7 +77,7 @@
     "player_status": null,
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
     "published": "2026-12-01",
-    "views": 2,
+    "views": 3,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -329,7 +329,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
     "published": "",
-    "views": 16,
+    "views": 17,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -806,7 +806,7 @@
     "date": "2026-12-02",
     "text": "Los mismos 8 congelados, mismo código de barras, hoy 2/12: $48.421 en Día y $59.550 en Jum",
     "bookmark_count": 0,
-    "impression_count": 1,
+    "impression_count": 2,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -816,7 +816,7 @@
     "date": "2026-12-01",
     "text": "Argentina's supermarket prices in November: −0.5%. Deflation, explained by vegetables (−14",
     "bookmark_count": 0,
-    "impression_count": 7,
+    "impression_count": 8,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

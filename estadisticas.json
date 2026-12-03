@@ -1,14 +1,14 @@
 {
- "when_utc": "2026-12-02 14:42",
+ "when_utc": "2026-12-03 09:24",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 5374,
-  "/": 5111,
+  "TOTAL": 5377,
+  "/": 5114,
   "/precios/": 29,
-  "/canastas/": 27,
-  "/informes.html": 61,
+  "/canastas/": 28,
+  "/informes.html": 62,
   "/metodo.html": 35,
   "/articulos.html": 15,
   "/ramon-pepa.html": 30,
@@ -18,10 +18,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "853",
-  "views_total_text": "222,980",
-  "views_sum_of_videos": 100575,
-  "videos": 62,
+  "views_total_text": "223,061",
+  "views_sum_of_videos": 100666,
+  "videos": 63,
   "list": [
+   {
+    "id": "1-d9F31k_-8",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismos 8 congelados: $11.129 más caros en Jumbo que en Día",
+    "published": "2026-12-02",
+    "views": 12,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "ImiR-HpvIv0",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "Súper argentino en noviembre: −0,5%. Hay deflación. ¿Por qué?",
     "published": "2026-12-01",
-    "views": 20,
+    "views": 21,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +53,7 @@
     "player_status": null,
     "title": "Argentina's supermarket prices in November: −0.5%. Deflation. Why?",
     "published": "2026-12-01",
-    "views": 11,
+    "views": 12,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -53,10 +65,10 @@
     "player_status": null,
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
     "published": "2026-12-01",
-    "views": 5,
+    "views": 115,
     "views_exact": true,
-    "likes": 1,
-    "comments": null
+    "likes": 2,
+    "comments": 1
    },
    {
     "id": "Fb0hBLEmMkc",
@@ -77,7 +89,7 @@
     "player_status": null,
     "title": "Mismos 26 lácteos: $5.995 más caros en Jumbo que en Carrefour",
     "published": "2026-12-01",
-    "views": 26,
+    "views": 24,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -89,7 +101,7 @@
     "player_status": null,
     "title": "Los mismos 9 panes: $30.213 en Día, $41.300 en Jumbo",
     "published": "2026-11-30",
-    "views": 22,
+    "views": 25,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -197,7 +209,7 @@
     "player_status": null,
     "title": "Leche condensada Nestlé: $2.838 en Carrefour, $6.200 en Jumbo",
     "published": "2026-11-23",
-    "views": 83,
+    "views": 85,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -221,7 +233,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
     "published": "",
-    "views": 20,
+    "views": 21,
     "views_exact": true,
     "likes": null,
     "comments": null
@@ -533,7 +545,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 31606,
+    "views": 31603,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -605,7 +617,7 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 1481,
+    "views": 1476,
     "views_exact": true,
     "likes": 162,
     "comments": 1
@@ -653,7 +665,7 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 22380,
+    "views": 22356,
     "views_exact": true,
     "likes": 252,
     "comments": 1
@@ -689,7 +701,7 @@
     "player_status": null,
     "title": "Armé un programa y 6 agentes de IA que miden la inflación del súper.. #argentina #precios  #economía",
     "published": "2026-10-29",
-    "views": 10513,
+    "views": 10510,
     "views_exact": true,
     "likes": 720,
     "comments": 2
@@ -713,7 +725,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 10970,
+    "views": 10968,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -776,23 +788,13 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 74,
-  "tweet_count": 102,
+  "media_count": 76,
+  "tweet_count": 104,
   "tweets_status": 200,
   "last_posts": [
    {
-    "date": "2026-12-01",
-    "text": "Argentina's supermarket prices in November: −0.5%. Deflation, explained by vegetables (−14",
-    "bookmark_count": 0,
-    "impression_count": 6,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-01",
-    "text": "El súper argentino en noviembre: −0,5%. Hay deflación, y la explican las verduras (−14%). ",
+    "date": "2026-12-02",
+    "text": "Día volvió a poner sus ofertas: los mismos 267 productos costaban $1.240.947 el martes y $",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,
@@ -801,10 +803,10 @@
     "retweet_count": 0
    },
    {
-    "date": "2026-12-01",
-    "text": "November report 🛒\n\nDeflation at Argentina's supermarkets: list prices fell 0.5% (933 produ",
+    "date": "2026-12-02",
+    "text": "Los mismos 8 congelados, mismo código de barras, hoy 2/12: $48.421 en Día y $59.550 en Jum",
     "bookmark_count": 0,
-    "impression_count": 6,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -812,7 +814,17 @@
    },
    {
     "date": "2026-12-01",
-    "text": "Informe de noviembre 🛒\n\nHay deflación en el súper argentino: los precios de lista bajaron ",
+    "text": "Argentina's supermarket prices in November: −0.5%. Deflation, explained by vegetables (−14",
+    "bookmark_count": 0,
+    "impression_count": 7,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-01",
+    "text": "El súper argentino en noviembre: −0,5%. Hay deflación, y la explican las verduras (−14%). ",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,

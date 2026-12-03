@@ -1,0 +1,122 @@
+[
+ {
+  "outlet": "Mendoza Post",
+  "to": "redaccion@mendozapost.com",
+  "sent": true,
+  "info": "<202612031230.63347558356@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Realpolitik",
+  "to": "contacto@realpolitik.com.ar",
+  "sent": true,
+  "info": "<202612031231.17886753925@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Chaco",
+  "to": "redaccion@diariochaco.com",
+  "sent": true,
+  "info": "<202612031231.79325285253@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Arena (La Pampa)",
+  "to": "info@laarena.com.ar",
+  "sent": true,
+  "info": "<202612031232.26522210365@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Democracia (Junín)",
+  "to": "redaccion@diariodemocracia.net",
+  "sent": true,
+  "info": "<202612031232.73611626657@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Diario de Carlos Paz",
+  "to": "eldiariodecarlospaz@yahoo.com.ar",
+  "sent": true,
+  "info": "<202612031232.29208637606@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Litoral (Corrientes)",
+  "to": "redaccion@ellitoral.com.ar",
+  "sent": true,
+  "info": "<202612031233.30534098379@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Voz del Pueblo (Tres Arroyos)",
+  "to": "locales@lavozdelpueblo.com.ar",
+  "sent": true,
+  "info": "<202612031233.55526942201@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Zona Norte Diario",
+  "to": "contacto@zonanortediario.com.ar",
+  "sent": true,
+  "info": "<202612031233.40431099204@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Revista Mercado",
+  "to": "gacetillas@mercado.com.ar",
+  "sent": true,
+  "info": "<202612031234.44890775684@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Aire de Santa Fe",
+  "to": "redaccion@airedesantafe.com.ar",
+  "sent": true,
+  "info": "<202612031234.96902519768@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Prensa (Ushuaia)",
+  "to": "info@diarioprensa.com.ar",
+  "sent": true,
+  "info": "<202612031234.80899365227@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Territorio (Misiones)",
+  "to": "redaccion@elterritorio.com.ar",
+  "sent": true,
+  "info": "<202612031235.78204576367@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario San Rafael",
+  "to": "direccion@diariosanrafael.com.ar",
+  "sent": true,
+  "info": "<202612031235.38935219170@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "ADN Río Negro",
+  "to": "info@adnrionegro.com.ar",
+  "sent": true,
+  "info": "<202612031235.35890490054@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "En Estos Días",
+  "to": "contacto@enestosdias.com.ar",
+  "sent": true,
+  "info": "<202612031236.47729108954@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Nuevo Diario de Salta",
+  "to": "prensa@nuevodiariodesalta.com.ar",
+  "sent": true,
+  "info": "<202612031236.88372870347@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Telégrafo (Paysandú, Uruguay)",
+  "to": "redaccion@eltelegrafo.com",
+  "sent": true,
+  "info": "<202612031236.70741782968@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Cambio (Salto, Uruguay)",
+  "to": "diariocambio.adm@gmail.com",
+  "sent": true,
+  "info": "<202612031237.48664147516@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Pueblo (Salto, Uruguay)",
+  "to": "redaccion@elpueblodigital.com.uy",
+  "sent": true,
+  "info": "<202612031237.85264185581@smtp-relay.mailin.fr>"
+ }
+]

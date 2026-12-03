@@ -3,72 +3,72 @@
  "complete": false,
  "full_month": false,
  "method": "end_to_end",
- "inflation": 0.3,
+ "inflation": 0.49,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.6,
+ "inflation_other": -0.32,
  "inflation_core": null,
  "base_date": "2026-11-30",
- "end_date": "2026-12-02",
- "days_of_data": 2,
- "prices_collected": 85045,
+ "end_date": "2026-12-03",
+ "days_of_data": 3,
+ "prices_collected": 127564,
  "headline": {
-  "end_to_end_paid": 0.3,
-  "end_to_end_regular": -0.6,
+  "end_to_end_paid": 0.49,
+  "end_to_end_regular": -0.32,
   "avg_paid": null,
   "avg_regular": null
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -0.14
+   "pct": 0.24
   },
   {
    "shop": "ChangoMas",
-   "pct": -0.88
+   "pct": -0.71
   },
   {
    "shop": "Dia",
-   "pct": 0.19
+   "pct": -0.05
   },
   {
    "shop": "Jumbo",
-   "pct": 0.35
+   "pct": 0.52
   },
   {
    "shop": "Cordiez",
-   "pct": -0.19
+   "pct": -1.69
   },
   {
    "shop": "Vea",
-   "pct": 0.04
+   "pct": 0.31
   }
  ],
  "groups": [
   {
-   "group": "limpieza",
-   "in_headline": true,
-   "pct": 3.75
-  },
-  {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 3.43
+   "pct": 4.19
+  },
+  {
+   "group": "limpieza",
+   "in_headline": true,
+   "pct": 3.72
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 3.05
-  },
-  {
-   "group": "alcohol",
-   "in_headline": true,
-   "pct": 1.76
+   "pct": 3.01
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 1.75
+   "pct": 2.15
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": 1.8
   },
   {
    "group": "lacteos",
@@ -78,12 +78,17 @@
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.91
+   "pct": 1.09
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.5
+   "pct": 0.51
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 0.21
   },
   {
    "group": "carne_ave",
@@ -93,33 +98,28 @@
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": -0.1
-  },
-  {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": -0.75
+   "pct": -0.2
   },
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": -1.3
+   "pct": -1.05
   },
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": -3.22
+   "pct": -2.3
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -4.8
+   "pct": -5.07
   }
  ],
- "products_compared": 942,
- "products_up": 129,
- "products_down": 70,
- "products_same": 743,
+ "products_compared": 947,
+ "products_up": 156,
+ "products_down": 84,
+ "products_same": 707,
  "top_up": [
   {
    "type": "cerveza",
@@ -236,6 +236,13 @@
    "regular": 98.905,
    "paid7": 98.643,
    "regular7": 99.558
+  },
+  {
+   "date": "2026-12-03",
+   "paid": 99.88,
+   "regular": 99.182,
+   "paid7": 98.747,
+   "regular7": 99.451
   }
  ]
 }

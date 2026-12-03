@@ -1,12 +1,12 @@
 {
- "date": "2026-12-02",
- "previous": "2026-12-01",
+ "date": "2026-12-03",
+ "previous": "2026-12-02",
  "index": {
-  "date": "2026-12-02",
-  "paid": 99.692,
-  "regular": 98.905,
-  "day_change": -0.8,
-  "days_of_data": 40,
+  "date": "2026-12-03",
+  "paid": 99.88,
+  "regular": 99.182,
+  "day_change": 0.19,
+  "days_of_data": 41,
   "series": [
    [
     "2026-10-24",
@@ -201,24 +201,29 @@
    [
     "2026-12-01",
     100.495,
-    99.408
+    99.476
    ],
    [
     "2026-12-02",
     99.692,
     98.905
+   ],
+   [
+    "2026-12-03",
+    99.88,
+    99.182
    ]
   ],
   "mode": "week",
-  "week_paid": -0.17,
-  "week_regular": 0.03,
+  "week_paid": -0.4,
+  "week_regular": -0.22,
   "now": [
-   "2026-11-26",
-   "2026-12-02"
+   "2026-11-27",
+   "2026-12-03"
   ],
   "before": [
-   "2026-11-19",
-   "2026-11-25"
+   "2026-11-20",
+   "2026-11-26"
   ]
  },
  "ranking": {
@@ -226,252 +231,252 @@
   "label_en": "Week of 1 to 7 December 2026",
   "days": [
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-03"
   ],
-  "n_products": 308,
+  "n_products": 287,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1346994.15,
+    "total": 1244924.47,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1363823.04,
-    "pct": 1.25
+    "total": 1287851.95,
+    "pct": 3.45
    },
    {
     "shop": "ChangoMas",
-    "total": 1423538.38,
-    "pct": 5.68
+    "total": 1339586.17,
+    "pct": 7.6
    },
    {
     "shop": "Jumbo",
-    "total": 1531708.0,
-    "pct": 13.71
+    "total": 1444125.67,
+    "pct": 16.0
    }
   ]
  },
  "down": [
   {
    "shop": "Carrefour",
-   "name": "Lechuga Capuchina x kg.",
-   "type": "lechuga",
-   "before": 5999.0,
-   "now": 2490.0,
-   "pct": -58.5,
+   "name": "Papel higiénico Felpita hoja simple 4 x 30 m.",
+   "type": "papel_higienico",
+   "before": 2799.0,
+   "now": 1959.3,
+   "pct": -30.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Anco x Kg.",
+   "type": "zapallo",
+   "before": 3990.0,
+   "now": 2990.0,
+   "pct": -25.1,
    "why": "list_down"
   },
   {
    "shop": "Dia",
-   "name": "Zanahoria x Kg.",
-   "type": "zanahoria",
+   "name": "Ajo X 2 Ud.",
+   "type": "ajo",
+   "before": 1390.0,
+   "now": 1090.0,
+   "pct": -21.6,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pepino x Kg.",
+   "type": "pepino",
    "before": 2990.0,
-   "now": 1390.0,
-   "pct": -53.5,
+   "now": 2490.0,
+   "pct": -16.7,
+   "why": "list_down"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Zapallito Redondo Por Kg",
+   "type": "zapallito",
+   "before": 1899.0,
+   "now": 1599.0,
+   "pct": -15.8,
+   "why": "price"
+  },
+  {
+   "shop": "Dia",
+   "name": "Tomate Redondo x Kg.",
+   "type": "tomate",
+   "before": 4490.0,
+   "now": 3790.0,
+   "pct": -15.6,
    "why": "list_down"
   },
   {
    "shop": "Carrefour",
-   "name": "Queso provoleta Vaquero fraccionado",
-   "type": "provoleta",
-   "before": 43999.0,
-   "now": 22900.0,
-   "pct": -48.0,
+   "name": "Manteca Milkaut con vitamina D pan 200 grs",
+   "type": "manteca",
+   "before": 5200.0,
+   "now": 4420.0,
+   "pct": -15.0,
    "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Cerveza Heineken Lata 473 ml.",
-   "type": "cerveza",
-   "before": 4290.0,
-   "now": 2400.0,
-   "pct": -44.1,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Harina de Trigo 0000 DIA 1 Kg.",
-   "type": "harina_000",
-   "before": 1275.0,
-   "now": 750.0,
-   "pct": -41.2,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Spaghetti N3 Matarazzo 500 Gr.",
-   "type": "fideos",
-   "before": 2200.0,
-   "now": 1295.0,
-   "pct": -41.1,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Tirabuzon N28 Matarazzo 500 Gr.",
-   "type": "fideos",
-   "before": 2200.0,
-   "now": 1295.0,
-   "pct": -41.1,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Cerveza Brahma Lata 473 ml.",
-   "type": "cerveza",
-   "before": 2940.0,
-   "now": 1750.0,
-   "pct": -40.5,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Cerveza Heineken lata 710 Ml.",
-   "type": "cerveza",
-   "before": 6190.0,
-   "now": 3690.0,
-   "pct": -40.4,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Rollo de Cocina 120 Paños 2 Ud.",
-   "type": "rollo_cocina",
-   "before": 3445.0,
-   "now": 2065.0,
-   "pct": -40.1,
+   "name": "Papa Blanca en malla x Kg.",
+   "type": "papa",
+   "before": 4690.0,
+   "now": 3990.0,
+   "pct": -14.9,
    "why": "list_down"
   },
   {
    "shop": "Dia",
-   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
-   "type": "papel_higienico",
-   "before": 5300.0,
-   "now": 3180.0,
-   "pct": -40.0,
-   "why": "promo_start"
+   "name": "Papa Comercial en bolsa malla x 1 Kg.",
+   "type": "papa",
+   "before": 3990.0,
+   "now": 3490.0,
+   "pct": -12.5,
+   "why": "list_down"
   },
   {
    "shop": "Dia",
-   "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
-   "type": "shampoo",
-   "before": 11990.0,
-   "now": 7194.0,
-   "pct": -40.0,
-   "why": "promo_start"
+   "name": "Polenta Prestopronta 490 Gr.",
+   "type": "polenta",
+   "before": 1768.0,
+   "now": 1590.0,
+   "pct": -10.1,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Manzana Roja x Kg.",
+   "type": "manzana",
+   "before": 4990.0,
+   "now": 4490.0,
+   "pct": -10.0,
+   "why": "list_down"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Arroz Parboil 500 Grs Lucchetti",
+   "type": "arroz",
+   "before": 1600.0,
+   "now": 1450.0,
+   "pct": -9.4,
+   "why": "price"
   }
  ],
  "up": [
   {
-   "shop": "Carrefour",
-   "name": "Ñoquis Carrefour con papa 500 g.",
-   "type": "noquis",
-   "before": 1599.2,
-   "now": 2990.0,
-   "pct": 87.0,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Miel Líquida 340 Grs Cuisine & Co",
+   "type": "miel",
+   "before": 4900.0,
+   "now": 6600.0,
+   "pct": 34.7,
+   "why": "price"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Jugo Listo Del Valle Manzana 200cc Jugo Sabor Manzana 200 Ml Del Valle",
+   "type": "jugo",
+   "before": 850.0,
+   "now": 1050.0,
+   "pct": 23.5,
+   "why": "price"
   },
   {
    "shop": "Carrefour",
-   "name": "Shampoo Fructis Hydraliss 350 ml",
-   "type": "shampoo",
-   "before": 5394.0,
-   "now": 8990.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "name": "Alfajor triple de chocolate Bon o Bon 60 grs",
+   "type": "alfajor",
+   "before": 2129.0,
+   "now": 2600.0,
+   "pct": 22.1,
+   "why": "list_up"
   },
   {
    "shop": "Dia",
-   "name": "Desodorante Aerosol AXE Aqua Citrus 150 Ml.",
-   "type": "desodorante",
-   "before": 3774.0,
-   "now": 6290.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cerveza Rubia Brahma 473ml",
-   "type": "cerveza",
-   "before": 1799.0,
-   "now": 2949.0,
-   "pct": 63.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Desodorante Aerosol AXE Peach Infusion 150 Ml.",
-   "type": "desodorante",
-   "before": 2916.0,
-   "now": 4721.25,
-   "pct": 61.9,
+   "name": "Uvas x Kg.",
+   "type": "uva",
+   "before": 9990.0,
+   "now": 11990.0,
+   "pct": 20.0,
    "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Vino tinto Malbec Suter 750 ml",
-   "type": "vino",
-   "before": 3100.0,
-   "now": 4825.0,
-   "pct": 55.6,
-   "why": "promo_end"
+   "name": "Cacao en polvo Arcor en bolsa 180 g.",
+   "type": "cacao",
+   "before": 2029.0,
+   "now": 2400.0,
+   "pct": 18.3,
+   "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Detergente Magistral Ultra Limón Botella 300 ml",
-   "type": "detergente",
-   "before": 2210.0,
-   "now": 3400.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "name": "Brócoli x kg.",
+   "type": "brocoli",
+   "before": 4990.0,
+   "now": 5899.0,
+   "pct": 18.2,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Alfajor Triple Bon o Bon 60 Gr.",
+   "type": "alfajor",
+   "before": 2130.0,
+   "now": 2485.0,
+   "pct": 16.7,
+   "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Detergente Magistral Ultra Limón Botella 750 ml",
-   "type": "detergente",
-   "before": 5355.35,
-   "now": 8239.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "name": "Galletitas coco Coquitas 260 g.",
+   "type": "galletitas",
+   "before": 2600.0,
+   "now": 3000.0,
+   "pct": 15.4,
+   "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Detergente Magistral Ultra de limón Doy Pack 450 ml",
-   "type": "detergente",
-   "before": 3060.85,
-   "now": 4709.0,
-   "pct": 53.8,
+   "name": "Acelga x paquete",
+   "type": "acelga",
+   "before": 1490.0,
+   "now": 1699.0,
+   "pct": 14.0,
    "why": "promo_end"
   },
   {
-   "shop": "Carrefour",
-   "name": "Lavandina Ayudín antisplash 4 lts",
-   "type": "lavandina",
-   "before": 5785.0,
-   "now": 8900.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
+   "type": "jugo_polvo",
+   "before": 400.0,
+   "now": 450.0,
+   "pct": 12.5,
+   "why": "price"
   },
   {
-   "shop": "Carrefour",
-   "name": "Lavandina clásica desinfectante Ayudín 4 lts.",
-   "type": "lavandina",
-   "before": 4061.85,
-   "now": 6249.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Jugo en Polvo Sabor Limonada 15 Grs Arcor",
+   "type": "jugo_polvo",
+   "before": 400.0,
+   "now": 450.0,
+   "pct": 12.5,
+   "why": "price"
   },
   {
-   "shop": "Carrefour",
-   "name": "Leche La serenisima clásica 3% 1L.",
-   "type": "leche",
-   "before": 1970.0,
-   "now": 3030.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Jugo en Polvo Sabor Manzana 7 Grs Bc",
+   "type": "jugo_polvo",
+   "before": 400.0,
+   "now": 450.0,
+   "pct": 12.5,
+   "why": "price"
   }
  ],
- "n_down": 152,
- "n_up": 68
+ "n_down": 19,
+ "n_up": 88
 }

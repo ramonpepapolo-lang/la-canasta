@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-03"
   ],
-  "days_of_data": 2,
-  "n_products": 308,
+  "days_of_data": 3,
+  "n_products": 287,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1346994.15,
+    "total": 1244924.47,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1363823.04,
-    "pct": 1.25
+    "total": 1287851.95,
+    "pct": 3.45
    },
    {
     "shop": "ChangoMas",
-    "total": 1423538.38,
-    "pct": 5.68
+    "total": 1339586.17,
+    "pct": 7.6
    },
    {
     "shop": "Jumbo",
-    "total": 1531708.0,
-    "pct": 13.71
+    "total": 1444125.67,
+    "pct": 16.0
    }
   ],
   "cheapest_count": {
-   "Carrefour": 160,
+   "Carrefour": 151,
    "Jumbo": 4,
-   "ChangoMas": 95,
-   "Dia": 125
+   "ChangoMas": 85,
+   "Dia": 117
   },
   "examples": [
    {
@@ -54,19 +54,19 @@
     "ean": "7794626012846",
     "name": "Pañales Huggies Soft Comfort G X 40 Ud.",
     "low_shop": "Dia",
-    "low": 17100.0,
+    "low": 16466.67,
     "high_shop": "ChangoMas",
     "high": 31639.0,
-    "pct": 85.0
+    "pct": 92.1
    },
    {
-    "ean": "7791293025537",
-    "name": "Desodorante Rexona Antibacterial 150ml",
+    "ean": "7791293032481",
+    "name": "Desodorante Rexona Invisible 150ml",
     "low_shop": "Carrefour",
     "low": 3060.0,
     "high_shop": "Jumbo",
-    "high": 5600.0,
-    "pct": 83.0
+    "high": 5550.0,
+    "pct": 81.4
    }
   ]
  },

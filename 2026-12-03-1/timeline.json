@@ -1,0 +1,71 @@
+{
+ "total": 31.67,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Las mismas 59 bebidas, en cuatro súper.",
+   "say": "Las mismas cincuenta y nueve bebidas, en cuatro súper.",
+   "start": 0.12,
+   "end": 3.154,
+   "dur": 3.034,
+   "ps": "las mˈismas sinkwˈɛnta i nwˈeβe βeβˈiðas, en kwˈatɾo sˈupeɾ."
+  },
+  {
+   "k": "h2",
+   "sub": "$249.389 en ChangoMás… o $265.293 en Jumbo.",
+   "say": "Doscientos cuarenta y nueve mil en ChangoMás, o doscientos sesenta y cinco mil en Jumbo.",
+   "gap": 0.3,
+   "start": 3.374,
+   "end": 8.219,
+   "dur": 4.845,
+   "ps": "dosjˈɛntos kwaɾˈɛnta i nwˈeβe mˈil en ʧˈaŋɡo mˈas, o ðosjˈɛntos sesˈɛnta i sˈinko mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, Día y Carrefour, casi pegados. Jumbo, 6% arriba.",
+   "say": "ChangoMás, Día y Carrefour, casi pegados. Jumbo, un seis por ciento arriba.",
+   "start": 8.519,
+   "end": 12.771,
+   "dur": 4.252,
+   "ps": "ʧˈaŋɡo mˈas, dˈia i kˌarefˈowɾ, kˈasi peɣˈaðos. xˈumbo, ˈun sˈAs poɾ sjˈɛnto arˈiβa."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: las 28 gaseosas cuestan casi igual en los cuatro.",
+   "say": "Pero ojo: las veintiocho gaseosas cuestan casi igual en los cuatro.",
+   "gap": 0.3,
+   "start": 12.991,
+   "end": 16.536,
+   "dur": 3.545,
+   "ps": "pˌeɾo ˈoxo: las βAntjˈoʧo ɣˌaseˈosas kwˈestan kˈasi iɣwˈal en los kwˈatɾo."
+  },
+  {
+   "k": "b2",
+   "sub": "La diferencia la hacen las ofertas: Día 11, ChangoMás 9, Jumbo ninguna.",
+   "say": "La diferencia la hacen las ofertas: Día tiene once, ChangoMás nueve, Jumbo ninguna.",
+   "start": 16.836,
+   "end": 21.349,
+   "dur": 4.513,
+   "ps": "la ðˌifeɾˈɛnsja la ˈasen las ofˈeɾtas: dˈia tjˈene ˈonse, ʧˈaŋɡo mˈas nwˈeβe, xˈumbo niŋɡˈuna."
+  },
+  {
+   "k": "b3",
+   "sub": "Sin ofertas, esos tres quedan a menos de $1.400.",
+   "say": "Sin ofertas, esos tres quedan a menos de mil cuatrocientos pesos.",
+   "start": 21.569,
+   "end": 25.097,
+   "dur": 3.528,
+   "ps": "sin ofˈeɾtas, ˈesos tɾˈes kˈeðan a mˈenos ðe mˈil kwˌatɾosjˈɛntos pˈesos."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $15.904. Al año, casi $191.000.",
+   "say": "Por mes son quince mil novecientos cuatro pesos. Al año, casi ciento noventa y un mil.",
+   "start": 25.317,
+   "end": 30.15,
+   "dur": 4.833,
+   "ps": "poɾ mˈes sˈon kˈinse mˈil nˌoβesjˈɛntos kwˈatɾo pˈesos. al ˈaɲo, kˈasi sjˈɛnto noβˈɛnta i ˈun mˈil."
+  }
+ ]
+}

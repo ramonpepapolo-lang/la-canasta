@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-04 16:22",
+ "when_utc": "2026-12-04 17:16",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,7 +19,7 @@
   "source": "public pages",
   "subscribers_text": "853",
   "views_total_text": "223,201",
-  "views_sum_of_videos": 100998,
+  "views_sum_of_videos": 100999,
   "videos": 65,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismo changuito del mate: $9.212 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-04",
-    "views": 0,
+    "views": 1,
     "views_exact": true,
     "likes": 0,
     "comments": null

@@ -1,0 +1,61 @@
+{
+ "total": 32.411,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "El mismo changuito del mate: $28.700 en ChangoMás. $37.912 en Jumbo.",
+   "say": "El mismo changuito del mate: veintiocho mil setecientos en ChangoMás. Treinta y siete mil novecientos doce en Jumbo.",
+   "start": 0.12,
+   "end": 6.44,
+   "dur": 6.32,
+   "ps": "el mˈismo ʧaŋɡˈito ðel mˈate: bAntjˈoʧo mˈil sˌetesjˈɛntos en ʧˈaŋɡo mˈas. tɾˈAnta i sjˈete mˈil nˌoβesjˈɛntos ðˈose en xˈumbo."
+  },
+  {
+   "k": "h2",
+   "sub": "Seis yerbas, azúcar y edulcorante. Mismo código de barras.",
+   "say": "Seis yerbas, azúcar y edulcorante. Mismo código de barras.",
+   "start": 6.66,
+   "end": 9.965,
+   "dur": 3.305,
+   "ps": "sˈAs ʃˈeɾβas, asˈukaɾ i ˌeðulkoɾˈante. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "w1",
+   "sub": "En Carrefour, $32.823. En Día, $32.320.",
+   "say": "En Carrefour, treinta y dos mil ochocientos veintitrés. En Día, treinta y dos mil trescientos veinte.",
+   "start": 10.185,
+   "end": 15.735,
+   "dur": 5.55,
+   "ps": "en kˌarefˈowɾ, tɾˈAnta i ðˈos mˈil ˌoʧosjˈɛntos βˌAntitɾˈes. en dˈia, tɾˈAnta i ðˈos mˈil tɾesjˈɛntos βˈAnte."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en ChangoMás, 5 de los 8 están en oferta. 3 arrancaron hoy.",
+   "say": "Pero ojo: en ChangoMás, cinco de los ocho están en oferta. Tres arrancaron hoy.",
+   "gap": 0.3,
+   "start": 15.955,
+   "end": 20.246,
+   "dur": 4.291,
+   "ps": "pˌeɾo ˈoxo: en ʧˈaŋɡo mˈas, sˈinko ðe los ˈoʧo estˈan en ofˈeɾta. tɾˈes ˌarankˈaɾon ˈoɪ."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin esas ofertas, pagarías $35.412: más que en Día y en Carrefour.",
+   "say": "Sin esas ofertas, pagarías treinta y cinco mil cuatrocientos doce: más que en Día y en Carrefour.",
+   "start": 20.546,
+   "end": 25.718,
+   "dur": 5.172,
+   "ps": "sin ˈesas ofˈeɾtas, pˌaɣaɾˈias tɾˈAnta i sˈinko mˈil kwˌatɾosjˈɛntos ðˈose: mˈas ke en dˈia i en kˌarefˈowɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $9.212 de diferencia. Más de $110.000 al año.",
+   "say": "Por mes son nueve mil doscientos doce pesos de diferencia. Más de ciento diez mil al año.",
+   "start": 25.938,
+   "end": 30.891,
+   "dur": 4.952,
+   "ps": "poɾ mˈes sˈon nwˈeβe mˈil ðosjˈɛntos ðˈose pˈesos ðe ðˌifeɾˈɛnsja. mˈas ðe sjˈɛnto ðjˈes mˈil al ˈaɲo."
+  }
+ ]
+}

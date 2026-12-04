@@ -1,25 +1,25 @@
 {
- "when_utc": "2026-12-04 00:53",
+ "when_utc": "2026-12-04 14:37",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 5386,
-  "/": 5117,
+  "TOTAL": 5391,
+  "/": 5121,
   "/precios/": 30,
-  "/canastas/": 28,
+  "/canastas/": 29,
   "/informes.html": 62,
-  "/metodo.html": 35,
+  "/metodo.html": 36,
   "/articulos.html": 15,
   "/ramon-pepa.html": 30,
-  "/prensa.html": 7,
+  "/prensa.html": 8,
   "/precios/supermercado-mas-barato.html": 11
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "853",
-  "views_total_text": "223,099",
-  "views_sum_of_videos": 100811,
+  "views_total_text": "223,201",
+  "views_sum_of_videos": 100994,
   "videos": 64,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismas 59 bebidas: $15.904 más caras en Jumbo que en ChangoMás",
     "published": "2026-12-03",
-    "views": 36,
+    "views": 41,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +41,7 @@
     "player_status": null,
     "title": "Mismos 8 congelados: $11.129 más caros en Jumbo que en Día",
     "published": "2026-12-02",
-    "views": 14,
+    "views": 19,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -77,7 +77,7 @@
     "player_status": null,
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
     "published": "2026-12-01",
-    "views": 219,
+    "views": 390,
     "views_exact": true,
     "likes": 2,
     "comments": 3
@@ -161,7 +161,7 @@
     "player_status": null,
     "title": "Mismo lavado de ropa: $43.787 más caro en Jumbo que en Día",
     "published": "2026-11-28",
-    "views": 46,
+    "views": 47,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -173,7 +173,7 @@
     "player_status": null,
     "title": "Mismo desayuno: $33.683 más caro en Jumbo que en ChangoMás",
     "published": "2026-11-27",
-    "views": 30,
+    "views": 31,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -545,7 +545,7 @@
     "player_status": null,
     "title": "What is La Canasta? Argentina's supermarket prices, every day 🛒 #argentina",
     "published": "2026-11-05",
-    "views": 10,
+    "views": 11,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -557,7 +557,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 31603,
+    "views": 31602,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -569,7 +569,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "What is La Canasta? Argentina's supermarket price index, measured every day",
     "published": "",
-    "views": 56,
+    "views": 57,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -677,7 +677,7 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 22356,
+    "views": 22355,
     "views_exact": true,
     "likes": 252,
     "comments": 1
@@ -808,7 +808,7 @@
     "date": "2026-12-03",
     "text": "Pañales Huggies talle G x40, mismo código de barras, hoy 3/12: $15.200 en Día y $31.639 en",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -818,7 +818,7 @@
     "date": "2026-12-03",
     "text": "Las mismas 59 bebidas, mismo código de barras, hoy 3/12: $249.389 en ChangoMás y $265.293 ",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

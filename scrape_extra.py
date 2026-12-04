@@ -4,6 +4,12 @@
 # Collected since 11 Nov 2026 (until 30 Nov on the separate branch "datos-extra", copied here on 1 Dec 2026).
 # From 1 Dec 2026 it runs inside the daily workflow, right after scrape_supermarkets.py, and Cordiez and Vea
 # count in the index (precios_del_dia.py). Disco and Toledo are collected but not counted.
+# From 5 Dec 2026 also Josimar (Greater Buenos Aires) and Modo Market (online supermarket), both with the
+# same public catalog as the others (Ramon: "add everything we can, but reliable"). Collected, not counted yet:
+# they can only enter the index (sumar_supermercados.py rules: same barcode, in stock 85% of days) once they
+# have a full month of prices, so the earliest is the January 2027 report (January against December).
+# Checked 4 Dec 2026 and NOT added: Hipermercado Libertad, La Anónima, Super Mami and Yaguar block automatic
+# requests (403); La Coope, Átomo, Makro, Diarco, Maxiconsumo, Vital and La Gallega have no public catalog like this.
 import csv, datetime, gzip, os, time
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
@@ -12,7 +18,8 @@ import importlib.util
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 SHOPS = {"Disco": "https://www.disco.com.ar", "Vea": "https://www.vea.com.ar",
-         "Toledo": "https://www.toledodigital.com.ar", "Cordiez": "https://www.cordiez.com.ar"}
+         "Toledo": "https://www.toledodigital.com.ar", "Cordiez": "https://www.cordiez.com.ar",
+         "Josimar": "https://www.josimar.com.ar", "ModoMarket": "https://www.modomarket.com"}
 # the same search list as the daily collection (read from scrape_supermarkets.py without running it)
 src = open("scrape_supermarkets.py", encoding="utf-8").read()
 ns = {}

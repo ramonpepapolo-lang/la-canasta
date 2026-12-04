@@ -67,10 +67,10 @@ jobs:
         run: pip install requests pillow
       - if: steps.check.outputs.done == 'no'
         run: python scrape_supermarkets.py
-      - name: Collect Cordiez, Vea, Disco and Toledo (data-extra/; never stops the main prices being saved)
+      - name: Collect Cordiez, Vea, Disco, Toledo, Josimar and Modo Market (data-extra/; never stops the main prices being saved)
         if: steps.check.outputs.done == 'no'
         continue-on-error: true
-        timeout-minutes: 30
+        timeout-minutes: 45
         run: python scrape_extra.py
       - if: steps.check.outputs.done == 'no'
         run: python compute_index.py

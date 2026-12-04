@@ -1257,7 +1257,7 @@ function render() {
     q("reportTitle").textContent = lang === "es" ? `Informe de ${MES[mi]} de ${y}: ${pct(r.inflation)}` : `${MON[mi]} ${y} report: ${pct(r.inflation)}`;
     q("reportText").textContent = lang === "es" ? "Cuánto subieron los precios del súper, por grupo y por supermercado, con los productos que más subieron y bajaron."
                                                 : "How much supermarket prices rose, by group and by supermarket, with the products that rose and fell the most.";
-    document.getElementById("reportLinks").hidden = false; document.getElementById("reportLink").textContent = lang === "es" ? "Leer el informe →" : "Read the report →"; document.getElementById("archiveLink").textContent = lang === "es" ? "Todos los informes" : "All reports";
+    document.getElementById("reportLinks").hidden = false; { const rl = document.getElementById("reportLink"), u = `informes/resumen/${r.month}-${lang === "en" ? "en" : "es"}.pdf`; fetch(u, { method: "HEAD" }).then(x => { if (x.ok) rl.href = u; }).catch(() => {}); } document.getElementById("reportLink").textContent = lang === "es" ? "Leer el informe →" : "Read the report →"; document.getElementById("archiveLink").textContent = lang === "es" ? "Todos los informes" : "All reports";
   }
 
   const last = daily[daily.length - 1];

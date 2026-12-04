@@ -508,7 +508,9 @@ function render() {
     : L("Estás viendo los informes semanales. Para volver a los mensuales, cambiá acá:", "You are looking at the weekly reports. To go back to the monthly ones, switch here:");
   if (kind === "m") {
     const ready = list.filter(x => x.publishable).reverse();
-    ready.forEach(x => { const li = el("li"); li.append(link(L(`Informe de ${monthName(x.month)}`, `${monthName(x.month)} report`), `informes/mensuales/${x.month}-${lang}.pdf`)); box.append(li); });
+    ready.forEach(x => { const li = el("li"), a = link(L(`Informe de ${monthName(x.month)}`, `${monthName(x.month)} report`), `informes/mensuales/${x.month}-${lang}.pdf`); li.append(a); box.append(li);
+      // the one-page report sent to the press, when there is one (informes/resumen/), is the report
+      const u = `informes/resumen/${x.month}-${lang}.pdf`; fetch(u, { method: "HEAD" }).then(r => { if (r.ok) a.href = u; }).catch(() => {}); });
     const open = list.filter(x => !x.publishable && x.days_of_data >= 1 && x.month >= "2026-11").pop();
     if (open) {
       const nm = nextMonth(open.month), li = el("li", "soon");

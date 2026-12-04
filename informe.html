@@ -2,6 +2,24 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>
+// The monthly report is the one-page PDF sent to the press (Ramon, 4 Dec 2026): when that PDF exists, this page opens it.
+(function () {
+  var d = document.documentElement; d.style.visibility = "hidden";
+  var show = function () { d.style.visibility = ""; };
+  var l = "es"; try { if (localStorage.getItem("lc-lang") === "en") l = "en"; } catch (e) {}
+  var ql = new URLSearchParams(location.search).get("lang"); if (ql === "en" || ql === "es") l = ql;
+  function go(m) {
+    var u = "informes/resumen/" + m + "-" + l + ".pdf";
+    fetch(u, { method: "HEAD" }).then(function (r) { if (r.ok) location.replace(u); else show(); }).catch(show);
+  }
+  var m = new URLSearchParams(location.search).get("m");
+  if (m && /^\d{4}-\d{2}$/.test(m)) go(m);
+  else fetch("index/informes/lista.json", { cache: "no-store" }).then(function (r) { return r.json(); })
+    .then(function (L) { var p = L.filter(function (x) { return x.publishable; }).pop(); if (p) go(p.month); else show(); }).catch(show);
+  setTimeout(show, 4000);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, shrink-to-fit=no">
 <title>Informe mensual de precios del supermercado · La Canasta</title>
 <meta name="description" content="Cuánto subieron los precios del súper en Argentina en el mes: por grupo, por supermercado y los productos que más subieron y bajaron.">

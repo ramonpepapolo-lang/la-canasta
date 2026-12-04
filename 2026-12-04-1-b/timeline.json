@@ -1,0 +1,61 @@
+{
+ "total": 26.082,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo changuito del mate: $28.700 en ChangoMás. $37.912 en Jumbo.",
+   "say": "Mismo changuito del mate: veintiocho mil setecientos en ChangoMás. Treinta y siete mil novecientos doce en Jumbo.",
+   "start": 0.12,
+   "end": 6.316,
+   "dur": 6.196,
+   "ps": "mˈismo ʧaŋɡˈito ðel mˈate: bAntjˈoʧo mˈil sˌetesjˈɛntos en ʧˈaŋɡo mˈas. tɾˈAnta i sjˈete mˈil nˌoβesjˈɛntos ðˈose en xˈumbo."
+  },
+  {
+   "k": "h2",
+   "sub": "Seis yerbas, azúcar y edulcorante.",
+   "say": "Seis yerbas, azúcar y edulcorante.",
+   "start": 6.516,
+   "end": 8.51,
+   "dur": 1.994,
+   "ps": "sˈAs ʃˈeɾβas, asˈukaɾ i ˌeðulkoɾˈante."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour y Día, cerca de $32.000.",
+   "say": "Carrefour y Día, cerca de treinta y dos mil.",
+   "start": 8.71,
+   "end": 11.027,
+   "dur": 2.317,
+   "ps": "kˌarefˈowɾ i ðˈia, sˈeɾka ðe tɾˈAnta i ðˈos mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en ChangoMás, 5 de los 8 están en oferta. 3, desde hoy.",
+   "say": "Pero ojo: en ChangoMás, cinco de los ocho están en oferta. Tres, desde hoy.",
+   "gap": 0.28,
+   "start": 11.227,
+   "end": 15.218,
+   "dur": 3.991,
+   "ps": "pˌeɾo ˈoxo: en ʧˈaŋɡo mˈas, sˈinko ðe los ˈoʧo estˈan en ofˈeɾta. tɾˈes, dˌesðe ˈoɪ."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin ofertas, serían $35.412: más que Día y Carrefour.",
+   "say": "Sin ofertas, serían treinta y cinco mil cuatrocientos doce: más que Día y Carrefour.",
+   "start": 15.498,
+   "end": 20.105,
+   "dur": 4.606,
+   "ps": "sin ofˈeɾtas, seɾˈian tɾˈAnta i sˈinko mˈil kwˌatɾosjˈɛntos ðˈose: mˈas ke ðˈia i kˌarefˈowɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $9.212. Más de $110.000 al año.",
+   "say": "Por mes son nueve mil doscientos doce pesos. Más de ciento diez mil al año.",
+   "start": 20.305,
+   "end": 24.582,
+   "dur": 4.277,
+   "ps": "poɾ mˈes sˈon nwˈeβe mˈil ðosjˈɛntos ðˈose pˈesos. mˈas ðe sjˈɛnto ðjˈes mˈil al ˈaɲo."
+  }
+ ]
+}

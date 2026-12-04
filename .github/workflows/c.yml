@@ -1,0 +1,11 @@
+name: Probar supermercados
+on:
+  push:
+    branches: [comentarios-tmp]
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python3 probar.py

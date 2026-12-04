@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-04"
   ],
-  "days_of_data": 3,
-  "n_products": 287,
+  "days_of_data": 4,
+  "n_products": 313,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1244924.47,
+    "total": 1327521.24,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1287851.95,
-    "pct": 3.45
+    "total": 1386543.25,
+    "pct": 4.45
    },
    {
     "shop": "ChangoMas",
-    "total": 1339586.17,
-    "pct": 7.6
+    "total": 1407008.78,
+    "pct": 5.99
    },
    {
     "shop": "Jumbo",
-    "total": 1444125.67,
-    "pct": 16.0
+    "total": 1552972.5,
+    "pct": 16.98
    }
   ],
   "cheapest_count": {
-   "Carrefour": 151,
-   "Jumbo": 4,
-   "ChangoMas": 85,
-   "Dia": 117
+   "Carrefour": 125,
+   "Jumbo": 3,
+   "ChangoMas": 120,
+   "Dia": 114
   },
   "examples": [
    {
@@ -54,10 +54,10 @@
     "ean": "7794626012846",
     "name": "Pañales Huggies Soft Comfort G X 40 Ud.",
     "low_shop": "Dia",
-    "low": 16466.67,
+    "low": 16150.0,
     "high_shop": "ChangoMas",
     "high": 31639.0,
-    "pct": 92.1
+    "pct": 95.9
    },
    {
     "ean": "7791293032481",

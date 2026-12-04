@@ -1,12 +1,12 @@
 {
- "date": "2026-12-03",
- "previous": "2026-12-02",
+ "date": "2026-12-04",
+ "previous": "2026-12-03",
  "index": {
-  "date": "2026-12-03",
-  "paid": 99.88,
-  "regular": 99.182,
-  "day_change": 0.19,
-  "days_of_data": 41,
+  "date": "2026-12-04",
+  "paid": 98.79,
+  "regular": 99.385,
+  "day_change": -1.09,
+  "days_of_data": 42,
   "series": [
    [
     "2026-10-24",
@@ -206,24 +206,29 @@
    [
     "2026-12-02",
     99.692,
-    98.905
+    99.093
    ],
    [
     "2026-12-03",
     99.88,
-    99.182
+    99.183
+   ],
+   [
+    "2026-12-04",
+    98.79,
+    99.385
    ]
   ],
   "mode": "week",
-  "week_paid": -0.4,
-  "week_regular": -0.22,
+  "week_paid": -0.32,
+  "week_regular": -0.43,
   "now": [
-   "2026-11-27",
-   "2026-12-03"
+   "2026-11-28",
+   "2026-12-04"
   ],
   "before": [
-   "2026-11-20",
-   "2026-11-26"
+   "2026-11-21",
+   "2026-11-27"
   ]
  },
  "ranking": {
@@ -231,252 +236,252 @@
   "label_en": "Week of 1 to 7 December 2026",
   "days": [
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-04"
   ],
-  "n_products": 287,
+  "n_products": 313,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1244924.47,
+    "total": 1327521.24,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1287851.95,
-    "pct": 3.45
+    "total": 1386543.25,
+    "pct": 4.45
    },
    {
     "shop": "ChangoMas",
-    "total": 1339586.17,
-    "pct": 7.6
+    "total": 1407008.78,
+    "pct": 5.99
    },
    {
     "shop": "Jumbo",
-    "total": 1444125.67,
-    "pct": 16.0
+    "total": 1552972.5,
+    "pct": 16.98
    }
   ]
  },
  "down": [
   {
-   "shop": "Carrefour",
-   "name": "Papel higiénico Felpita hoja simple 4 x 30 m.",
-   "type": "papel_higienico",
-   "before": 2799.0,
-   "now": 1959.3,
-   "pct": -30.0,
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 360 G",
+   "type": "cacao",
+   "before": 6649.0,
+   "now": 3989.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Anco x Kg.",
-   "type": "zapallo",
-   "before": 3990.0,
-   "now": 2990.0,
-   "pct": -25.1,
-   "why": "list_down"
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik® Original 150g",
+   "type": "cacao",
+   "before": 2899.0,
+   "now": 1739.4,
+   "pct": -40.0,
+   "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Ajo X 2 Ud.",
-   "type": "ajo",
-   "before": 1390.0,
-   "now": 1090.0,
-   "pct": -21.6,
-   "why": "list_down"
+   "shop": "ChangoMas",
+   "name": "Suavizante Ecovita Lirios E Ylang 3 Lts.",
+   "type": "suavizante",
+   "before": 8489.0,
+   "now": 5093.4,
+   "pct": -40.0,
+   "why": "promo_start"
   },
   {
+   "shop": "ChangoMas",
+   "name": "Suavizante Ecovita Único 900ml",
+   "type": "suavizante",
+   "before": 3369.0,
+   "now": 2021.4,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse Triple 55 G",
+   "type": "alfajor",
+   "before": 2239.0,
+   "now": 1455.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Oreo Triple 61 G",
+   "type": "alfajor",
+   "before": 2239.0,
+   "now": 1455.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Oreo Triple 56g",
+   "type": "alfajor",
+   "before": 2239.0,
+   "now": 1455.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Blanco Triple 60 G",
+   "type": "alfajor",
+   "before": 2239.0,
+   "now": 1455.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Con Maní Triple 60 G",
+   "type": "alfajor",
+   "before": 2239.0,
+   "now": 1455.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Terrabusi Clásico Triple 70 G",
+   "type": "alfajor",
+   "before": 2239.0,
+   "now": 1455.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Arroz Largo Fino Lucchetti 1 Kg",
+   "type": "arroz",
+   "before": 2239.0,
+   "now": 1455.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Cif Active Gel Limón 400 Ml",
+   "type": "detergente",
+   "before": 4289.0,
+   "now": 2787.85,
+   "pct": -35.0,
+   "why": "promo_start"
+  }
+ ],
+ "up": [
+  {
    "shop": "Dia",
-   "name": "Pepino x Kg.",
-   "type": "pepino",
-   "before": 2990.0,
-   "now": 2490.0,
-   "pct": -16.7,
-   "why": "list_down"
+   "name": "Morrón Rojo x Kg.",
+   "type": "morron",
+   "before": 4690.0,
+   "now": 6990.0,
+   "pct": 49.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Lentejas Check 400 G",
+   "type": "legumbres",
+   "before": 2099.3,
+   "now": 2999.0,
+   "pct": 42.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Lentejas Super Rapidas Egran 400gr",
+   "type": "legumbres",
+   "before": 2288.3,
+   "now": 3269.0,
+   "pct": 42.9,
+   "why": "promo_end"
   },
   {
    "shop": "Jumbo",
-   "name": "Zapallito Redondo Por Kg",
-   "type": "zapallito",
-   "before": 1899.0,
-   "now": 1599.0,
-   "pct": -15.8,
+   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
+   "type": "tomate",
+   "before": 3499.0,
+   "now": 4799.0,
+   "pct": 37.2,
    "why": "price"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Papas Fritas Krachitos Tradicionales 105 G",
+   "type": "papas_fritas",
+   "before": 2499.0,
+   "now": 3339.0,
+   "pct": 33.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Callia Malbec 750ml",
+   "type": "vino",
+   "before": 4499.25,
+   "now": 5999.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Suprema de pollo al vacio Que Rico x kg",
+   "type": "suprema",
+   "before": 17999.0,
+   "now": 22500.0,
+   "pct": 25.0,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Shampoo Elvive Colorvive 400ml",
+   "type": "shampoo",
+   "before": 9591.2,
+   "now": 11989.0,
+   "pct": 25.0,
+   "why": "promo_end"
   },
   {
    "shop": "Dia",
    "name": "Tomate Redondo x Kg.",
    "type": "tomate",
-   "before": 4490.0,
-   "now": 3790.0,
-   "pct": -15.6,
-   "why": "list_down"
+   "before": 3790.0,
+   "now": 4690.0,
+   "pct": 23.7,
+   "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Manteca Milkaut con vitamina D pan 200 grs",
-   "type": "manteca",
-   "before": 5200.0,
-   "now": 4420.0,
-   "pct": -15.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Papa Blanca en malla x Kg.",
-   "type": "papa",
-   "before": 4690.0,
-   "now": 3990.0,
-   "pct": -14.9,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Papa Comercial en bolsa malla x 1 Kg.",
-   "type": "papa",
-   "before": 3990.0,
-   "now": 3490.0,
-   "pct": -12.5,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Polenta Prestopronta 490 Gr.",
-   "type": "polenta",
-   "before": 1768.0,
-   "now": 1590.0,
-   "pct": -10.1,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Manzana Roja x Kg.",
-   "type": "manzana",
-   "before": 4990.0,
-   "now": 4490.0,
-   "pct": -10.0,
-   "why": "list_down"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Arroz Parboil 500 Grs Lucchetti",
-   "type": "arroz",
-   "before": 1600.0,
-   "now": 1450.0,
-   "pct": -9.4,
-   "why": "price"
-  }
- ],
- "up": [
-  {
-   "shop": "Jumbo",
-   "name": "Miel Líquida 340 Grs Cuisine & Co",
-   "type": "miel",
-   "before": 4900.0,
-   "now": 6600.0,
-   "pct": 34.7,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Jugo Listo Del Valle Manzana 200cc Jugo Sabor Manzana 200 Ml Del Valle",
-   "type": "jugo",
-   "before": 850.0,
-   "now": 1050.0,
-   "pct": 23.5,
-   "why": "price"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Alfajor triple de chocolate Bon o Bon 60 grs",
+   "name": "Alfajor triple Terrabusi clásico 70 g.",
    "type": "alfajor",
-   "before": 2129.0,
-   "now": 2600.0,
-   "pct": 22.1,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Uvas x Kg.",
-   "type": "uva",
-   "before": 9990.0,
-   "now": 11990.0,
-   "pct": 20.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Cacao en polvo Arcor en bolsa 180 g.",
-   "type": "cacao",
-   "before": 2029.0,
-   "now": 2400.0,
-   "pct": 18.3,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Brócoli x kg.",
-   "type": "brocoli",
-   "before": 4990.0,
-   "now": 5899.0,
-   "pct": 18.2,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Alfajor Triple Bon o Bon 60 Gr.",
-   "type": "alfajor",
-   "before": 2130.0,
-   "now": 2485.0,
-   "pct": 16.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Galletitas coco Coquitas 260 g.",
-   "type": "galletitas",
-   "before": 2600.0,
-   "now": 3000.0,
-   "pct": 15.4,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Acelga x paquete",
-   "type": "acelga",
-   "before": 1490.0,
-   "now": 1699.0,
-   "pct": 14.0,
+   "before": 1903.15,
+   "now": 2239.0,
+   "pct": 17.6,
    "why": "promo_end"
   },
   {
    "shop": "Jumbo",
-   "name": "Jugo En Polvo Arcor Anana X 15 Gr Jugo en Polvo Sabor Ananá 15 Grs Arcor",
-   "type": "jugo_polvo",
-   "before": 400.0,
-   "now": 450.0,
-   "pct": 12.5,
+   "name": "Espinaca Por U",
+   "type": "espinaca",
+   "before": 2899.0,
+   "now": 3299.0,
+   "pct": 13.8,
    "why": "price"
   },
   {
-   "shop": "Jumbo",
-   "name": "Jugo en Polvo Sabor Limonada 15 Grs Arcor",
-   "type": "jugo_polvo",
-   "before": 400.0,
-   "now": 450.0,
-   "pct": 12.5,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Jugo en Polvo Sabor Manzana 7 Grs Bc",
-   "type": "jugo_polvo",
-   "before": 400.0,
-   "now": 450.0,
-   "pct": 12.5,
-   "why": "price"
+   "shop": "Carrefour",
+   "name": "Garbanzos Inalpa secos remojados lata 300 g.",
+   "type": "legumbres",
+   "before": 980.0,
+   "now": 1100.0,
+   "pct": 12.2,
+   "why": "list_up"
   }
  ],
- "n_down": 19,
- "n_up": 88
+ "n_down": 133,
+ "n_up": 29
 }

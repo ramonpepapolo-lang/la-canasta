@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-03 21:01",
+ "when_utc": "2026-12-04 00:09",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,7 +19,7 @@
   "source": "public pages",
   "subscribers_text": "853",
   "views_total_text": "223,099",
-  "views_sum_of_videos": 100756,
+  "views_sum_of_videos": 100811,
   "videos": 64,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismas 59 bebidas: $15.904 más caras en Jumbo que en ChangoMás",
     "published": "2026-12-03",
-    "views": 0,
+    "views": 36,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -77,7 +77,7 @@
     "player_status": null,
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
     "published": "2026-12-01",
-    "views": 200,
+    "views": 219,
     "views_exact": true,
     "likes": 2,
     "comments": 3

@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-05 14:42",
+ "when_utc": "2026-12-05 16:33",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -17,11 +17,23 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "911",
-  "views_total_text": "226,102",
-  "views_sum_of_videos": 110070,
-  "videos": 65,
+  "subscribers_text": "922",
+  "views_total_text": "238,655",
+  "views_sum_of_videos": 110212,
+  "videos": 66,
   "list": [
+   {
+    "id": "KqoLlC7O3jw",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Misma limpieza de la casa: $12.489 más cara en Jumbo que en ChangoMás",
+    "published": "2026-12-05",
+    "views": 0,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "ykjoTKZMq1g",
     "debug": null,
@@ -235,7 +247,7 @@
     "published": "2026-11-23",
     "views": 85,
     "views_exact": true,
-    "likes": 354,
+    "likes": 2,
     "comments": null
    },
    {
@@ -401,7 +413,7 @@
     "player_status": null,
     "title": "Mismo changuito de limpieza, 4 súper: $43.404 de diferencia 🧽",
     "published": "2026-11-16",
-    "views": 33,
+    "views": 32,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -569,7 +581,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 36395,
+    "views": 36390,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -641,9 +653,9 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 2480,
+    "views": 2557,
     "views_exact": true,
-    "likes": 211,
+    "likes": 209,
     "comments": 1
    },
    {
@@ -689,9 +701,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 23740,
+    "views": 23795,
     "views_exact": true,
-    "likes": 304,
+    "likes": 316,
     "comments": 1
    },
    {
@@ -749,7 +761,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 11346,
+    "views": 11363,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -797,7 +809,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 22084,
+    "views": 22083,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -812,10 +824,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 80,
-  "tweet_count": 108,
+  "media_count": 82,
+  "tweet_count": 110,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-05",
+    "text": "Mismo producto, mismo código de barras, hasta el doble: suavizante Comfort 380 ml, $2.890 ",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-05",
+    "text": "Los mismos 14 productos de limpieza de la casa, mismo código de barras: $43.858 en ChangoM",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-04",
     "text": "Los mismos 313 productos, del 1 al 4 de diciembre: Día es el más barato en total ($1.327.5",
@@ -831,26 +863,6 @@
     "text": "El mismo changuito del mate (6 yerbas, azúcar y edulcorante, mismo código de barras): $28.",
     "bookmark_count": 0,
     "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-03",
-    "text": "Pañales Huggies talle G x40, mismo código de barras, hoy 3/12: $15.200 en Día y $31.639 en",
-    "bookmark_count": 0,
-    "impression_count": 1,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-03",
-    "text": "Las mismas 59 bebidas, mismo código de barras, hoy 3/12: $249.389 en ChangoMás y $265.293 ",
-    "bookmark_count": 0,
-    "impression_count": 2,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

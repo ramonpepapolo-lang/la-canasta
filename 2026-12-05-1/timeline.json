@@ -1,0 +1,71 @@
+{
+ "total": 30.499,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma limpieza de la casa: 14 productos.",
+   "say": "La misma limpieza de la casa: catorce productos.",
+   "start": 0.12,
+   "end": 2.883,
+   "dur": 2.763,
+   "ps": "la mˈisma limpjˈesa ðe la kˈasa: katˈoɾse pɾoðˈuktos."
+  },
+  {
+   "k": "h2",
+   "sub": "$43.858 en ChangoMás. $56.347 en Jumbo.",
+   "say": "Cuarenta y tres mil ochocientos en ChangoMás. Cincuenta y seis mil trescientos en Jumbo.",
+   "gap": 0.3,
+   "start": 3.103,
+   "end": 8.304,
+   "dur": 5.202,
+   "ps": "kwaɾˈɛnta i tɾˈes mˈil ˌoʧosjˈɛntos en ʧˈaŋɡo mˈas. sinkwˈɛnta i sˈAs mˈil tɾesjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día, $50.180. Carrefour, $52.615.",
+   "say": "Día, cincuenta mil ciento ochenta. Carrefour, cincuenta y dos mil seiscientos.",
+   "start": 8.604,
+   "end": 12.833,
+   "dur": 4.229,
+   "ps": "dˈia, sinkwˈɛnta mˈil sjˈɛnto oʧˈɛnta. kˌarefˈowɾ, sinkwˈɛnta i ðˈos mˈil sAsjˈɛntos."
+  },
+  {
+   "k": "w2",
+   "sub": "Jumbo no cambió ni un precio en 8 días.",
+   "say": "Jumbo no cambió ni un precio en ocho días.",
+   "start": 13.053,
+   "end": 15.322,
+   "dur": 2.268,
+   "ps": "xˈumbo nˈo kambjˈo nˈi ˈum pɾˈesjo en ˈoʧo ðˈias."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ChangoMás gana por 5 ofertas que arrancaron ayer.",
+   "say": "Pero ojo: ChangoMás gana por cinco ofertas que arrancaron ayer.",
+   "gap": 0.3,
+   "start": 15.542,
+   "end": 18.897,
+   "dur": 3.355,
+   "ps": "pˌeɾo ˈoxo: ʧˈaŋɡo mˈas ɣˈana poɾ sˈinko ofˈeɾtas ke ˌarankˈaɾon aʃˈeɾ."
+  },
+  {
+   "k": "b2",
+   "sub": "Magistral y Cif, 35% menos. Sin eso, quedaría tercero.",
+   "say": "Magistral y Cif, treinta y cinco por ciento menos. Sin eso, quedaría tercero.",
+   "start": 19.197,
+   "end": 23.557,
+   "dur": 4.359,
+   "ps": "mˌaxistɾˈal i sˈif, tɾˈAnta i sˈinko poɾ sjˈɛnto mˈenos. sin ˈeso, kˌeðaɾˈia teɾsˈeɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $12.489. Casi $150.000 al año.",
+   "say": "Por mes son doce mil cuatrocientos ochenta y nueve pesos. Casi ciento cincuenta mil al año.",
+   "start": 23.777,
+   "end": 28.979,
+   "dur": 5.202,
+   "ps": "poɾ mˈes sˈon dˈose mˈil kwˌatɾosjˈɛntos oʧˈɛnta i nwˈeβe pˈesos. kˈasi sjˈɛnto sinkwˈɛnta mˈil al ˈaɲo."
+  }
+ ]
+}

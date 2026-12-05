@@ -1,0 +1,71 @@
+{
+ "total": 27.333,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Misma limpieza de la casa: 14 productos.",
+   "say": "Misma limpieza de la casa: catorce productos.",
+   "start": 0.12,
+   "end": 2.779,
+   "dur": 2.659,
+   "ps": "mˈisma limpjˈesa ðe la kˈasa: katˈoɾse pɾoðˈuktos."
+  },
+  {
+   "k": "h2",
+   "sub": "$43.858 en ChangoMás. $56.347 en Jumbo.",
+   "say": "Cuarenta y tres mil ochocientos en ChangoMás. Cincuenta y seis mil trescientos en Jumbo.",
+   "gap": 0.3,
+   "start": 2.999,
+   "end": 8.194,
+   "dur": 5.195,
+   "ps": "kwaɾˈɛnta i tɾˈes mˈil ˌoʧosjˈɛntos en ʧˈaŋɡo mˈas. sinkwˈɛnta i sˈAs mˈil tɾesjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día y Carrefour, en el medio.",
+   "say": "Día y Carrefour, en el medio.",
+   "start": 8.494,
+   "end": 10.116,
+   "dur": 1.622,
+   "ps": "dˈia i kˌarefˈowɾ, en el mˈeðjo."
+  },
+  {
+   "k": "w2",
+   "sub": "Jumbo no cambió ni un precio en 8 días.",
+   "say": "Jumbo no cambió ni un precio en ocho días.",
+   "start": 10.336,
+   "end": 12.604,
+   "dur": 2.268,
+   "ps": "xˈumbo nˈo kambjˈo nˈi ˈum pɾˈesjo en ˈoʧo ðˈias."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ChangoMás gana por 5 ofertas que arrancaron ayer.",
+   "say": "Pero ojo: ChangoMás gana por cinco ofertas que arrancaron ayer.",
+   "gap": 0.3,
+   "start": 12.824,
+   "end": 16.18,
+   "dur": 3.356,
+   "ps": "pˌeɾo ˈoxo: ʧˈaŋɡo mˈas ɣˈana poɾ sˈinko ofˈeɾtas ke ˌarankˈaɾon aʃˈeɾ."
+  },
+  {
+   "k": "b2",
+   "sub": "Magistral y Cif, 35% menos. Sin eso, quedaría tercero.",
+   "say": "Magistral y Cif, treinta y cinco por ciento menos. Sin eso, quedaría tercero.",
+   "start": 16.48,
+   "end": 20.841,
+   "dur": 4.361,
+   "ps": "mˌaxistɾˈal i sˈif, tɾˈAnta i sˈinko poɾ sjˈɛnto mˈenos. sin ˈeso, kˌeðaɾˈia teɾsˈeɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $12.489. Casi $150.000 al año.",
+   "say": "Por mes son doce mil cuatrocientos ochenta y nueve. Casi ciento cincuenta mil al año.",
+   "start": 21.061,
+   "end": 25.813,
+   "dur": 4.752,
+   "ps": "poɾ mˈes sˈon dˈose mˈil kwˌatɾosjˈɛntos oʧˈɛnta i nwˈeβe. kˈasi sjˈɛnto sinkwˈɛnta mˈil al ˈaɲo."
+  }
+ ]
+}

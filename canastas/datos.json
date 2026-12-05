@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17677.51,
+     "total": 16742.43,
      "complete": false,
      "missing": [
       "pan"
@@ -170,8 +170,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 3499.0,
-       "cost": 419.88,
+       "unit_price": 4790.0,
+       "cost": 574.8,
        "name": "Tomate x kg.",
        "sku_id": "8051",
        "promo": false
@@ -210,11 +210,11 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4700.0,
-       "cost": 2350.0,
-       "name": "Cerveza rubia Schneider 1 lt",
-       "sku_id": "9286",
-       "promo": false
+       "unit_price": 2520.0,
+       "cost": 1260.0,
+       "name": "Cerveza Mecklenburger Pilsener 500 ml",
+       "sku_id": "9760",
+       "promo": true
       },
       {
        "ing": "gaseosa",
@@ -253,7 +253,7 @@
      "fixed_total": 2858.0
     },
     "Jumbo": {
-     "total": 19836.32,
+     "total": 19845.32,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -332,8 +332,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 4799.0,
-       "cost": 575.88,
+       "unit_price": 5499.0,
+       "cost": 659.88,
        "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
        "sku_id": "167769",
        "promo": false
@@ -372,10 +372,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 5300.0,
-       "cost": 2650.0,
-       "name": "Cerveza Lager 1 Lts Amstel",
-       "sku_id": "318177",
+       "unit_price": 5150.0,
+       "cost": 2575.0,
+       "name": "Cerveza Rubia 1000 Ml Schneider",
+       "sku_id": "26673",
        "promo": false
       },
       {
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 20344.72,
+     "total": 16881.95,
      "complete": false,
      "missing": [
       "pan",
@@ -425,11 +425,11 @@
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 17299.0,
-       "cost": 5189.7,
+       "unit_price": 11989.0,
+       "cost": 3596.7,
        "name": "Asado De Tira De Novillito 1 Kg",
        "sku_id": "112394",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "vacio",
@@ -445,21 +445,21 @@
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 12589.0,
-       "cost": 1510.68,
+       "unit_price": 9441.75,
+       "cost": 1133.01,
        "name": "Chorizo Tradicional Campo Austral Tradicional Al Vacio 400 Gr",
        "sku_id": "161138",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "unit_price": 11089.0,
-       "cost": 665.34,
+       "unit_price": 8316.75,
+       "cost": 499.0,
        "name": "Morcilla Tradicional Campo Austral Al Vacío 400 Gr",
        "sku_id": "161131",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "pan",
@@ -471,20 +471,20 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 1724.75,
-       "cost": 1034.85,
-       "name": "Carbón Vegetal 4kg",
-       "sku_id": "169821",
-       "promo": false
+       "unit_price": 1293.56,
+       "cost": 776.14,
+       "name": "Carbón La Taba 4 Kg",
+       "sku_id": "185957",
+       "promo": true
       },
       {
        "ing": "provoleta",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 31061.84,
-       "cost": 2484.95,
-       "name": "Queso Provoleta Doña Aurora 190 G",
-       "sku_id": "216375",
+       "unit_price": 24419.53,
+       "cost": 1953.56,
+       "name": "Queso Provoleta Vacalin 320g",
+       "sku_id": "221323",
        "promo": true
       },
       {
@@ -527,10 +527,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4769.0,
-       "cost": 2384.5,
-       "name": "Cerveza Clasica Quilmes Retornable 1 L",
-       "sku_id": "545",
+       "unit_price": 3697.67,
+       "cost": 1848.84,
+       "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
+       "sku_id": "244065",
        "promo": false
       },
       {
@@ -862,7 +862,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 40695.28,
+     "total": 41008.98,
      "complete": false,
      "missing": [
       "pollo"
@@ -949,10 +949,10 @@
        "ing": "pan_lactal",
        "qty": 1,
        "fixed": false,
-       "unit_price": 4190.0,
-       "cost": 4190.0,
-       "name": "Pan Blanco Briosh 315 grs",
-       "sku_id": "155322",
+       "unit_price": 3600.0,
+       "cost": 3600.0,
+       "name": "Pan Blanco Lactal 315 grs",
+       "sku_id": "126927",
        "promo": false
       },
       {
@@ -989,8 +989,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 3499.0,
-       "cost": 2449.3,
+       "unit_price": 4790.0,
+       "cost": 3353.0,
        "name": "Tomate x kg.",
        "sku_id": "8051",
        "promo": false
@@ -1062,7 +1062,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 46704.63,
+     "total": 47194.63,
      "complete": false,
      "missing": [
       "leche"
@@ -1189,8 +1189,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 4799.0,
-       "cost": 3359.3,
+       "unit_price": 5499.0,
+       "cost": 3849.3,
        "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
        "sku_id": "167769",
        "promo": false
@@ -1262,7 +1262,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 36346.8,
+     "total": 35967.93,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1331,11 +1331,11 @@
        "ing": "lentejas",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3212.14,
-       "cost": 1606.07,
-       "name": "Lentejas Inca 350 Gr",
-       "sku_id": "14397",
-       "promo": true
+       "unit_price": 5379.41,
+       "cost": 2689.7,
+       "name": "Lentejas Dona Pupa 340g",
+       "sku_id": "235577",
+       "promo": false
       },
       {
        "ing": "arroz",
@@ -1361,8 +1361,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2249.25,
-       "cost": 2249.25,
+       "unit_price": 1849.0,
+       "cost": 1849.0,
        "name": "Banana 1 Kg",
        "sku_id": "204538",
        "promo": true
@@ -1401,11 +1401,11 @@
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1599.0,
-       "cost": 799.5,
+       "unit_price": 1299.0,
+       "cost": 649.5,
        "name": "Zanahoria 250 G",
        "sku_id": "204533",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
@@ -1431,11 +1431,11 @@
        "ing": "queso",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 12639.0,
-       "cost": 3159.75,
+       "unit_price": 8990.0,
+       "cost": 2247.5,
        "name": "Queso Cremoso Aliada 600 G",
        "sku_id": "136640",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "aceite",
@@ -1792,7 +1792,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 41437.33,
+     "total": 40847.33,
      "complete": false,
      "missing": [
       "carne_picada",
@@ -1844,10 +1844,10 @@
        "ing": "pan_lactal",
        "qty": 1,
        "fixed": false,
-       "unit_price": 4190.0,
-       "cost": 4190.0,
-       "name": "Pan Blanco Briosh 315 grs",
-       "sku_id": "155322",
+       "unit_price": 3600.0,
+       "cost": 3600.0,
+       "name": "Pan Blanco Lactal 315 grs",
+       "sku_id": "126927",
        "promo": false
       },
       {
@@ -2170,7 +2170,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 39048.55,
+     "total": 37736.05,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2299,8 +2299,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2249.25,
-       "cost": 2249.25,
+       "unit_price": 1849.0,
+       "cost": 1849.0,
        "name": "Banana 1 Kg",
        "sku_id": "204538",
        "promo": true
@@ -2329,11 +2329,11 @@
        "ing": "queso",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 12639.0,
-       "cost": 3159.75,
+       "unit_price": 8990.0,
+       "cost": 2247.5,
        "name": "Queso Cremoso Aliada 600 G",
        "sku_id": "136640",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "mayonesa",

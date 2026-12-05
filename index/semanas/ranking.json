@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-01",
-   "2026-12-04"
+   "2026-12-05"
   ],
-  "days_of_data": 4,
-  "n_products": 313,
+  "days_of_data": 5,
+  "n_products": 295,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1327521.24,
+    "total": 1260012.86,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1386543.25,
-    "pct": 4.45
+    "total": 1323150.35,
+    "pct": 5.01
    },
    {
     "shop": "ChangoMas",
-    "total": 1407008.78,
-    "pct": 5.99
+    "total": 1327124.53,
+    "pct": 5.33
    },
    {
     "shop": "Jumbo",
-    "total": 1552972.5,
-    "pct": 16.98
+    "total": 1482426.0,
+    "pct": 17.65
    }
   ],
   "cheapest_count": {
-   "Carrefour": 125,
+   "Carrefour": 111,
    "Jumbo": 3,
-   "ChangoMas": 120,
-   "Dia": 114
+   "ChangoMas": 112,
+   "Dia": 110
   },
   "examples": [
    {
@@ -54,10 +54,10 @@
     "ean": "7794626012846",
     "name": "Pañales Huggies Soft Comfort G X 40 Ud.",
     "low_shop": "Dia",
-    "low": 16150.0,
+    "low": 15960.0,
     "high_shop": "ChangoMas",
     "high": 31639.0,
-    "pct": 95.9
+    "pct": 98.2
    },
    {
     "ean": "7791293032481",
@@ -540,7 +540,7 @@
   "examples": [
    {
     "ean": "7798060850026",
-    "name": "Manteca Tonadita Clásica 200 G",
+    "name": "Manteca Tonadita 200 Gr",
     "low_shop": "Carrefour",
     "low": 2199.0,
     "high_shop": "Jumbo",

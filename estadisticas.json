@@ -1,25 +1,25 @@
 {
- "when_utc": "2026-12-05 01:40",
+ "when_utc": "2026-12-05 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 5398,
-  "/": 5123,
-  "/precios/": 30,
+  "TOTAL": 5750,
+  "/": 5472,
+  "/precios/": 31,
   "/canastas/": 29,
-  "/informes.html": 62,
+  "/informes.html": 64,
   "/metodo.html": 36,
-  "/articulos.html": 15,
-  "/ramon-pepa.html": 30,
+  "/articulos.html": 16,
+  "/ramon-pepa.html": 31,
   "/prensa.html": 8,
   "/precios/supermercado-mas-barato.html": 11
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "888",
-  "views_total_text": "223,419",
-  "views_sum_of_videos": 104234,
+  "subscribers_text": "911",
+  "views_total_text": "226,102",
+  "views_sum_of_videos": 110070,
   "videos": 65,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismo changuito del mate: $9.212 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-04",
-    "views": 18,
+    "views": 52,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -89,10 +89,10 @@
     "player_status": null,
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
     "published": "2026-12-01",
-    "views": 410,
+    "views": 418,
     "views_exact": true,
     "likes": 3,
-    "comments": 6
+    "comments": 7
    },
    {
     "id": "Fb0hBLEmMkc",
@@ -101,7 +101,7 @@
     "player_status": null,
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
     "published": "2026-12-01",
-    "views": 3,
+    "views": 4,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -113,7 +113,7 @@
     "player_status": null,
     "title": "Mismos 26 lácteos: $5.995 más caros en Jumbo que en Carrefour",
     "published": "2026-12-01",
-    "views": 24,
+    "views": 25,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -137,7 +137,7 @@
     "player_status": null,
     "title": "Mismo almacén: $35.694 más caro en Jumbo que en ChangoMás",
     "published": "2026-11-30",
-    "views": 31,
+    "views": 32,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -149,7 +149,7 @@
     "player_status": null,
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
     "published": "2026-11-29",
-    "views": 15,
+    "views": 19,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -197,7 +197,7 @@
     "player_status": null,
     "title": "Misma picada: $22.139 más cara en Jumbo que en Carrefour",
     "published": "2026-11-26",
-    "views": 36,
+    "views": 37,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -235,7 +235,7 @@
     "published": "2026-11-23",
     "views": 85,
     "views_exact": true,
-    "likes": 2,
+    "likes": 354,
     "comments": null
    },
    {
@@ -401,7 +401,7 @@
     "player_status": null,
     "title": "Mismo changuito de limpieza, 4 súper: $43.404 de diferencia 🧽",
     "published": "2026-11-16",
-    "views": 32,
+    "views": 33,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -569,7 +569,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 32518,
+    "views": 36395,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -641,9 +641,9 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 2248,
+    "views": 2480,
     "views_exact": true,
-    "likes": 182,
+    "likes": 211,
     "comments": 1
    },
    {
@@ -689,9 +689,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 22584,
+    "views": 23740,
     "views_exact": true,
-    "likes": 257,
+    "likes": 304,
     "comments": 1
    },
    {
@@ -725,9 +725,9 @@
     "player_status": null,
     "title": "Armé un programa y 6 agentes de IA que miden la inflación del súper.. #argentina #precios  #economía",
     "published": "2026-10-29",
-    "views": 11329,
+    "views": 11423,
     "views_exact": true,
-    "likes": 753,
+    "likes": 750,
     "comments": 2
    },
    {
@@ -749,7 +749,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 11226,
+    "views": 11346,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -797,7 +797,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 21778,
+    "views": 22084,
     "views_exact": true,
     "likes": 5,
     "comments": 2

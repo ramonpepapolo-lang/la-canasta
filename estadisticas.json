@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-06 00:36",
+ "when_utc": "2026-12-06 02:10",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -17,9 +17,9 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "925",
+  "subscribers_text": "924",
   "views_total_text": "238,655",
-  "views_sum_of_videos": 114260,
+  "views_sum_of_videos": 114399,
   "videos": 66,
   "list": [
    {
@@ -41,7 +41,7 @@
     "player_status": null,
     "title": "Mismo changuito del mate: $9.212 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-04",
-    "views": 47,
+    "views": 48,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -113,7 +113,7 @@
     "player_status": null,
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
     "published": "2026-12-01",
-    "views": 5,
+    "views": 9,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -581,7 +581,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 39620,
+    "views": 39693,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -653,9 +653,9 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 2601,
+    "views": 2616,
     "views_exact": true,
-    "likes": 219,
+    "likes": 218,
     "comments": 1
    },
    {
@@ -701,9 +701,9 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 24127,
+    "views": 24140,
     "views_exact": true,
-    "likes": 327,
+    "likes": 329,
     "comments": 1
    },
    {
@@ -761,7 +761,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 11606,
+    "views": 11624,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -809,7 +809,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 22343,
+    "views": 22358,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -825,14 +825,24 @@
   "like_count": 39,
   "listed_count": 0,
   "media_count": 82,
-  "tweet_count": 110,
+  "tweet_count": 111,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-06",
+    "text": "Revista Mercado publicó el dato de noviembre de La Canasta: el súper bajó 0,5%, por la ver",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-05",
     "text": "Mismo producto, mismo código de barras, hasta el doble: suavizante Comfort 380 ml, $2.890 ",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -853,16 +863,6 @@
     "text": "Los mismos 313 productos, del 1 al 4 de diciembre: Día es el más barato en total ($1.327.5",
     "bookmark_count": 0,
     "impression_count": 1,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-04",
-    "text": "El mismo changuito del mate (6 yerbas, azúcar y edulcorante, mismo código de barras): $28.",
-    "bookmark_count": 0,
-    "impression_count": 2,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

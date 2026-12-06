@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-06 17:10",
+ "when_utc": "2026-12-06 20:10",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6026,
-  "/": 5739,
+  "TOTAL": 6047,
+  "/": 5754,
   "/precios/": 31,
   "/canastas/": 30,
   "/informes.html": 65,
@@ -19,7 +19,7 @@
   "source": "public pages",
   "subscribers_text": "922",
   "views_total_text": "255,910",
-  "views_sum_of_videos": 116181,
+  "views_sum_of_videos": 116219,
   "videos": 69,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Panchos y hamburguesas: $21.002 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-06",
-    "views": 9,
+    "views": 36,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +65,7 @@
     "player_status": null,
     "title": "Misma limpieza de la casa: $12.489 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-05",
-    "views": 5,
+    "views": 27,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -161,7 +161,7 @@
     "player_status": null,
     "title": "Mismos 26 lácteos: $5.995 más caros en Jumbo que en Carrefour",
     "published": "2026-12-01",
-    "views": 25,
+    "views": 26,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -185,7 +185,7 @@
     "player_status": null,
     "title": "Mismo almacén: $35.694 más caro en Jumbo que en ChangoMás",
     "published": "2026-11-30",
-    "views": 35,
+    "views": 36,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -617,7 +617,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40889,
+    "views": 40861,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -737,7 +737,7 @@
     "player_status": null,
     "title": "Mismo carrito en 4 súper: ¿cuál cobra menos? 🛒 #Shorts #argentina #inflación #supermercado #economía",
     "published": "2026-10-31",
-    "views": 24253,
+    "views": 24152,
     "views_exact": true,
     "likes": 326,
     "comments": 1
@@ -797,7 +797,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 11870,
+    "views": 11905,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -845,7 +845,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 22588,
+    "views": 22669,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -878,7 +878,7 @@
     "date": "2026-12-06",
     "text": "El mismo changuito de panchos y hamburguesas, 34 productos con el mismo código de barras: ",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

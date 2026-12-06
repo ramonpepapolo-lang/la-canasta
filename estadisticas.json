@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-06 14:42",
+ "when_utc": "2026-12-06 16:34",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,9 +19,21 @@
   "source": "public pages",
   "subscribers_text": "922",
   "views_total_text": "250,632",
-  "views_sum_of_videos": 255975,
-  "videos": 68,
+  "views_sum_of_videos": 256035,
+  "videos": 69,
   "list": [
+   {
+    "id": "hyN9eLiTdog",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Panchos y hamburguesas: $21.002 más caros en Jumbo que en ChangoMás",
+    "published": "2026-12-06",
+    "views": 9,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "TnPE2MWF80U",
     "debug": null,
@@ -53,7 +65,7 @@
     "player_status": null,
     "title": "Misma limpieza de la casa: $12.489 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-05",
-    "views": 3,
+    "views": 5,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +77,7 @@
     "player_status": null,
     "title": "Mismo changuito del mate: $9.212 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-04",
-    "views": 48,
+    "views": 49,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -128,7 +140,7 @@
     "views": 412,
     "views_exact": true,
     "likes": 3,
-    "comments": 7
+    "comments": null
    },
    {
     "id": "Fb0hBLEmMkc",
@@ -192,14 +204,14 @@
    },
    {
     "id": "hV9sRcc0Gq8",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=hV9sRcc0Gq8&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
     "published": "2026-11-29",
-    "views": 11,
+    "views": 13,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -288,26 +300,26 @@
    },
    {
     "id": "2wkxKbiHD8Q",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=2wkxKbiHD8Q&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
     "published": "2026-11-22",
     "views": 24,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
     "id": "J8cL6VaFq00",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=J8cL6VaFq00&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
     "published": "2026-11-22",
     "views": 20,
     "views_exact": true,
-    "likes": 1,
+    "likes": null,
     "comments": null
    },
    {
@@ -360,50 +372,50 @@
    },
    {
     "id": "jIYG_hhlfwA",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=jIYG_hhlfwA&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
     "published": "2026-11-17",
     "views": 23,
     "views_exact": true,
-    "likes": 1,
+    "likes": null,
     "comments": null
    },
    {
     "id": "LQS8enkY2BA",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=LQS8enkY2BA&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "Reporte semanal: misma cerveza, +43% en un súper y −21% en otro | Semana del 8 al 14 de noviembre",
     "published": "2026-11-17",
     "views": 20,
     "views_exact": true,
-    "likes": 1,
+    "likes": null,
     "comments": null
    },
    {
     "id": "fAwE77ipmCM",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=fAwE77ipmCM&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
     "published": "2026-11-17",
     "views": 18,
     "views_exact": true,
-    "likes": 1,
+    "likes": null,
     "comments": null
    },
    {
     "id": "cSz2RWeW-xM",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=cSz2RWeW-xM&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
     "published": "2026-11-17",
     "views": 6,
     "views_exact": true,
-    "likes": 1,
+    "likes": null,
     "comments": null
    },
    {
@@ -612,26 +624,26 @@
    },
    {
     "id": "Y9JkCvIlXLk",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=Y9JkCvIlXLk&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "What is La Canasta? Argentina's supermarket price index, measured every day",
     "published": "2026-11-04",
     "views": 57,
     "views_exact": true,
-    "likes": 2,
+    "likes": null,
     "comments": null
    },
    {
     "id": "JjtoCbpvaQg",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=JjtoCbpvaQg&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
     "published": "2026-11-04",
     "views": 6700,
     "views_exact": true,
-    "likes": 12,
+    "likes": null,
     "comments": null
    },
    {
@@ -680,7 +692,7 @@
     "views": 2625,
     "views_exact": true,
     "likes": 216,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "uYOS0ICnMvA",
@@ -716,7 +728,7 @@
     "views": 21,
     "views_exact": true,
     "likes": 2,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "XoBQeQhf8Aw",
@@ -728,7 +740,7 @@
     "views": 24253,
     "views_exact": true,
     "likes": 326,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "L1E_gsxHEb8",
@@ -740,7 +752,7 @@
     "views": 30,
     "views_exact": true,
     "likes": 2,
-    "comments": 3
+    "comments": null
    },
    {
     "id": "sq4QiYlzBHI",
@@ -764,7 +776,7 @@
     "views": 11374,
     "views_exact": true,
     "likes": 749,
-    "comments": 2
+    "comments": null
    },
    {
     "id": "EimZGNWwnkQ",
@@ -785,34 +797,34 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 11843,
+    "views": 11858,
     "views_exact": true,
     "likes": 7,
     "comments": null
    },
    {
     "id": "Sg7xwPm2cvA",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=Sg7xwPm2cvA&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
     "published": "2026-10-28",
     "views": 46,
     "views_exact": true,
-    "likes": 3,
+    "likes": null,
     "comments": null
    },
    {
     "id": "fKmu-LsOw64",
-    "debug": null,
+    "debug": "https://www.youtube.com/watch?v=fKmu-LsOw64&amp;hl=en",
     "views_text": null,
-    "player_status": null,
+    "player_status": "UNPLAYABLE",
     "title": "La Canasta: medimos los precios del súper en Argentina todos los días - (Supermarket Inflation)",
     "published": "2026-10-28",
     "views": 133138,
     "views_exact": true,
-    "likes": 8,
-    "comments": 1
+    "likes": null,
+    "comments": null
    },
    {
     "id": "tlgFxGkcb_Y",
@@ -824,7 +836,7 @@
     "views": 275,
     "views_exact": true,
     "likes": 4,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "EyudS8G5EmA",
@@ -833,10 +845,10 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 22542,
+    "views": 22573,
     "views_exact": true,
     "likes": 5,
-    "comments": 2
+    "comments": null
    }
   ]
  },
@@ -848,10 +860,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 84,
-  "tweet_count": 113,
+  "media_count": 86,
+  "tweet_count": 115,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-06",
+    "text": "Los mismos 204 productos, día por día. ChangoMás bajó 9,5% el viernes 4 ($88.707 menos en ",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-06",
+    "text": "El mismo changuito de panchos y hamburguesas, 34 productos con el mismo código de barras: ",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-06",
     "text": "Weekly report 🛒 Nov 29 to Dec 5\n\n374 products went up, 138 went down. Yet groceries overal",
@@ -867,26 +899,6 @@
     "text": "Reporte semanal 🛒 29/11 al 5/12\n\nSubieron 374 productos y bajaron 138. Pero el súper en to",
     "bookmark_count": 0,
     "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Revista Mercado publicó el dato de noviembre de La Canasta: el súper bajó 0,5%, por la ver",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-05",
-    "text": "Mismo producto, mismo código de barras, hasta el doble: suavizante Comfort 380 ml, $2.890 ",
-    "bookmark_count": 0,
-    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

@@ -1,0 +1,71 @@
+{
+ "total": 27.527,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "El mismo changuito de panchos y hamburguesas.",
+   "say": "El mismo changuito de panchos y hamburguesas.",
+   "start": 0.12,
+   "end": 2.478,
+   "dur": 2.358,
+   "ps": "el mˈismo ʧaŋɡˈito ðe pˈanʧos i ˌambuɾɣˈesas."
+  },
+  {
+   "k": "h2",
+   "sub": "$115.628 en ChangoMás, o $136.630 en Jumbo.",
+   "say": "Ciento quince mil en ChangoMás, o ciento treinta y seis mil en Jumbo.",
+   "gap": 0.25,
+   "start": 2.678,
+   "end": 6.505,
+   "dur": 3.827,
+   "ps": "sjˈɛnto kˈinse mˈil en ʧˈaŋɡo mˈas, o sjˈɛnto tɾˈAnta i sˈAs mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "34 productos iguales: salchichas, panes, aderezos y papas.",
+   "say": "Treinta y cuatro productos iguales: salchichas, panes, aderezos y papas.",
+   "start": 6.755,
+   "end": 10.788,
+   "dur": 4.033,
+   "ps": "tɾˈAnta i kwˈatɾo pɾoðˈuktos iɣwˈales: salʧˈiʧas, pˈanes, ˌaðeɾˈesos i pˈapas."
+  },
+  {
+   "k": "w2",
+   "sub": "Día $121.611. Carrefour $127.803.",
+   "say": "Día, ciento veintiún mil. Carrefour, ciento veintisiete mil.",
+   "start": 10.988,
+   "end": 13.971,
+   "dur": 2.983,
+   "ps": "dˈia, sjˈɛnto βAntjˈun mˈil. kˌarefˈowɾ, sjˈɛnto βˌAntisjˈete mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 11 de los 34 están en oferta en ChangoMás.",
+   "say": "Pero ojo: once de los treinta y cuatro están en oferta en ChangoMás.",
+   "gap": 0.25,
+   "start": 14.171,
+   "end": 17.933,
+   "dur": 3.763,
+   "ps": "pˌeɾo ˈoxo: ˈonse ðe los tɾˈAnta i kwˈatɾo estˈan en ofˈeɾta en ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin ofertas pagarías $128.685, más que en Carrefour.",
+   "say": "Sin esas ofertas pagarías ciento veintiocho mil, más que en Carrefour.",
+   "start": 18.183,
+   "end": 21.862,
+   "dur": 3.679,
+   "ps": "sin ˈesas ofˈeɾtas pˌaɣaɾˈias sjˈɛnto βAntjˈoʧo mˈil, mˈas ke en kˌarefˈowɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $21.002. Al año, $252.029.",
+   "say": "Por mes son veintiún mil pesos. Al año, doscientos cincuenta y dos mil.",
+   "start": 22.062,
+   "end": 26.027,
+   "dur": 3.965,
+   "ps": "poɾ mˈes sˈom bAntjˈun mˈil pˈesos. al ˈaɲo, dosjˈɛntos sinkwˈɛnta i ðˈos mˈil."
+  }
+ ]
+}

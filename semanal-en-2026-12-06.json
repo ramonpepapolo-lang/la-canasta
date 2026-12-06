@@ -1,0 +1,189 @@
+{
+ "lang": "en",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Weekly report. Week of 29 November to 5 December.",
+   "say": "Weekly report. The week of November twenty ninth to December fifth.",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "This week, 374 products went up and only 138 went down.",
+   "say": "This week, three hundred seventy four products went up. And only one hundred thirty eight went down."
+  },
+  {
+   "k": "i3",
+   "sub": "Almost three going up for every one going down.",
+   "say": "Almost three going up, for every one going down.",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "And yet, groceries overall did not go up. How is that possible? Let's go step by step.",
+   "say": "And yet, groceries overall did not go up. How is that possible? Let's take it step by step.",
+   "gap": 0.7
+  },
+  {
+   "k": "n1",
+   "sub": "Every product, against its price the week before (22 to 28 November).",
+   "say": "We compare every product against its price the week before, November twenty second to twenty eighth."
+  },
+  {
+   "k": "n2",
+   "sub": "905 products compared.",
+   "say": "Nine hundred five products."
+  },
+  {
+   "k": "n3",
+   "sub": "Result: −0.08%. Practically flat.",
+   "say": "Result: minus zero point zero eight percent. Practically flat."
+  },
+  {
+   "k": "n4",
+   "sub": "Without deals, at list price: −0.55%.",
+   "say": "Without deals, at list price, minus zero point five five."
+  },
+  {
+   "k": "n5",
+   "sub": "374 went up. 138 went down. 393 stayed the same.",
+   "say": "Three hundred seventy four went up. One hundred thirty eight went down. And three hundred ninety three stayed the same."
+  },
+  {
+   "k": "n6",
+   "sub": "Fifth week in a row going down. But the smallest drop of the five.",
+   "say": "It is the fifth week in a row going down. But this time, the smallest drop of the five.",
+   "gap": 0.7
+  },
+  {
+   "k": "g1",
+   "sub": "What made up for so many rises? Vegetables: −14.3% in a single week.",
+   "say": "So what made up for so many rises? Vegetables. Fourteen point three percent cheaper, in a single week."
+  },
+  {
+   "k": "g2",
+   "sub": "Chicken also fell, −4%, and fruit, −1.2%.",
+   "say": "Chicken also fell, four percent, and fruit, one point two."
+  },
+  {
+   "k": "g3",
+   "sub": "What rose most: cleaning, +4.5%, and water and soft drinks, +4.5%. We'll see why.",
+   "say": "And what rose most: cleaning products, four point five percent, and water and soft drinks, also four point five. We'll see why in a moment.",
+   "gap": 0.7
+  },
+  {
+   "k": "t1",
+   "sub": "A vegetable example: round tomatoes at Jumbo, per kilo.",
+   "say": "A vegetable example. Round tomatoes at Jumbo, per kilo."
+  },
+  {
+   "k": "t2",
+   "sub": "On Sunday the 22nd: $6,599. From Tuesday the 1st to Thursday the 3rd: $3,499. Almost half.",
+   "say": "On Sunday the twenty second, they cost six thousand five hundred ninety nine pesos. From Tuesday the first to Thursday the third, three thousand four hundred ninety nine. Almost half."
+  },
+  {
+   "k": "t3",
+   "sub": "By Saturday the 5th they were at $5,499. Vegetables go up and down fast.",
+   "say": "And by Saturday the fifth, they were back at five thousand four hundred ninety nine. Vegetable prices move very fast."
+  },
+  {
+   "k": "t4",
+   "sub": "Over the week, tomatoes fell 32% at Chango Mas. And onions, 18% at Día.",
+   "say": "On the weekly average, tomatoes fell thirty two percent at Chango Mas. And onions, eighteen percent at Dee-ah.",
+   "gap": 0.7
+  },
+  {
+   "k": "u1",
+   "sub": "Why did cleaning go up? Cif Active Gel dish soap 500 ml, at Carrefour: from $3,565 to $5,485.",
+   "say": "So why did cleaning products go up? Cif Active Gel dish soap, five hundred milliliters, at Carrefour. From three thousand five hundred sixty five pesos, to five thousand four hundred eighty five."
+  },
+  {
+   "k": "u2",
+   "sub": "Its list price did not change: $5,485. The deal ended on Tuesday the 1st. Same for 4 Cif Active Gel soaps.",
+   "say": "But its list price did not change. The deal ended on Tuesday the first. And the same happened with four Cif Active Gel soaps."
+  },
+  {
+   "k": "u3",
+   "sub": "Coca-Cola 1.75 liters at Carrefour: $3,699 until Monday the 30th. From Wednesday the 2nd: $5,650.",
+   "say": "And Coca-Cola, one point seven five liters, at Carrefour. Three thousand six hundred ninety nine until Monday the thirtieth. From Wednesday the second, five thousand six hundred fifty."
+  },
+  {
+   "k": "u4",
+   "sub": "The same deal we saw last week. It ended, and the list price rose 4.6% ($5,400 to $5,650).",
+   "say": "That is the same deal we saw last week. It ended. And on top of that, the list price rose four point six percent.",
+   "gap": 0.7
+  },
+  {
+   "k": "b1",
+   "sub": "Does it pay to always shop at the same place? Matarazzo spaghetti, 500 g. Same barcode.",
+   "say": "Now, a question. Does it pay to always shop at the same supermarket? Matarazzo spaghetti, five hundred grams. Same barcode."
+  },
+  {
+   "k": "b2",
+   "sub": "At ChangoMás it was on offer at $1,649. On Monday the 30th it went back to $2,199.",
+   "say": "At Chango Mas it was on offer, at one thousand six hundred forty nine pesos. On Monday the thirtieth it went back to two thousand one hundred ninety nine."
+  },
+  {
+   "k": "b3",
+   "sub": "At Día, the other way round: from $2,200 to $1,295 from Wednesday the 2nd. 41% less.",
+   "say": "At Dee-ah it went the other way. From two thousand two hundred, to one thousand two hundred ninety five, from Wednesday the second. Forty one percent less."
+  },
+  {
+   "k": "b4",
+   "sub": "Last Saturday, ChangoMás was cheaper. This Saturday, Día.",
+   "say": "Last Saturday, Chango Mas was the better deal. This Saturday, Dee-ah."
+  },
+  {
+   "k": "b5",
+   "sub": "Colgate Luminous White toothpaste 140 g, on Saturday the 5th: $7,748 at Día, $11,919 at ChangoMás.",
+   "say": "Something similar happened with Colgate Luminous White toothpaste, one hundred forty grams. On Saturday the fifth, seven thousand seven hundred forty eight pesos at Dee-ah. And eleven thousand nine hundred nineteen at Chango Mas.",
+   "gap": 0.7
+  },
+  {
+   "k": "s1",
+   "sub": "And each chain? ChangoMás rose most: +1.51%. Last week it was the one that fell most.",
+   "say": "And each chain, over the whole week? Chango Mas rose the most, one point five one percent. Last week, it was the one that fell the most."
+  },
+  {
+   "k": "s2",
+   "sub": "Jumbo −1.58%. Carrefour −1.03%. Día +0.48%.",
+   "say": "Jumbo fell one point five eight. Carrefour, one point zero three. And Dee-ah rose zero point four eight."
+  },
+  {
+   "k": "s3",
+   "sub": "And the deals: at Día, from 66 to 115 products on offer per day. At Carrefour, from 48 to 76.",
+   "say": "And deals multiplied. At Dee-ah, from sixty six to one hundred fifteen products on offer per day. At Carrefour, from forty eight to seventy six."
+  },
+  {
+   "k": "s4",
+   "sub": "Ranking: the same 283 products, same barcode. Día is the cheapest again.",
+   "say": "And the ranking. For the same two hundred eighty three products, with the same barcode, Dee-ah is the cheapest again."
+  },
+  {
+   "k": "s5",
+   "sub": "Carrefour, 4.6% more. ChangoMás, 5.5% more. Jumbo, 17.5% more for the same.",
+   "say": "Carrefour, four point six percent more. Chango Mas, five point five. And Jumbo, seventeen point five percent more, for exactly the same things.",
+   "gap": 0.7
+  },
+  {
+   "k": "e1",
+   "sub": "In short: lots of small rises, much cheaper vegetables, and groceries overall that stood still.",
+   "say": "In short. Lots of small rises, much cheaper vegetables, and groceries overall that stood still."
+  },
+  {
+   "k": "e2",
+   "sub": "On 1 January: the December report, supermarket inflation for the month.",
+   "say": "On January first, the December report comes out. Supermarket inflation for the month."
+  },
+  {
+   "k": "e3",
+   "sub": "A new report every Sunday. Subscribe. Data at lacanastaindex.com",
+   "say": "And every Sunday, a new weekly report. Subscribe. All the data is at la canasta index dot com."
+  }
+ ]
+}

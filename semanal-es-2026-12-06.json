@@ -1,0 +1,188 @@
+{
+ "voice": "em_alex",
+ "speed": 1.02,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Reporte semanal. Semana del 29 de noviembre al 5 de diciembre.",
+   "say": "Reporte semanal. Semana del veintinueve de noviembre al cinco de diciembre.",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "Esta semana subieron 374 productos y bajaron solo 138.",
+   "say": "Esta semana subieron trescientos setenta y cuatro productos. Y bajaron solo ciento treinta y ocho."
+  },
+  {
+   "k": "i3",
+   "sub": "Casi tres que suben por cada uno que baja.",
+   "say": "Casi tres que suben, por cada uno que baja.",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "Y sin embargo, el súper en total no subió. ¿Cómo puede ser? Vamos por partes.",
+   "say": "Y sin embargo, el súper en total no subió. ¿Cómo puede ser? Vamos por partes.",
+   "gap": 0.7
+  },
+  {
+   "k": "n1",
+   "sub": "Cada producto, contra su precio de la semana anterior (22 al 28 de noviembre).",
+   "say": "Comparamos cada producto contra su precio de la semana anterior, del veintidós al veintiocho de noviembre."
+  },
+  {
+   "k": "n2",
+   "sub": "905 productos comparados.",
+   "say": "Novecientos cinco productos."
+  },
+  {
+   "k": "n3",
+   "sub": "Resultado: −0,08%. Prácticamente plano.",
+   "say": "Resultado: menos cero coma cero ocho por ciento. Prácticamente plano."
+  },
+  {
+   "k": "n4",
+   "sub": "Sin promociones, con el precio de lista: −0,55%.",
+   "say": "Sin promociones, con el precio de lista, menos cero coma cincuenta y cinco."
+  },
+  {
+   "k": "n5",
+   "sub": "374 subieron. 138 bajaron. 393 quedaron igual.",
+   "say": "Trescientos setenta y cuatro subieron. Ciento treinta y ocho bajaron. Y trescientos noventa y tres quedaron igual."
+  },
+  {
+   "k": "n6",
+   "sub": "Quinta semana seguida en baja. Pero la más chica de las cinco.",
+   "say": "Es la quinta semana seguida en baja. Pero esta vez, la baja más chica de las cinco.",
+   "gap": 0.7
+  },
+  {
+   "k": "g1",
+   "sub": "¿Quién compensó tantas subas? Las verduras: −14,3% en una sola semana.",
+   "say": "¿Y quién compensó tantas subas? Las verduras. Catorce coma tres por ciento menos, en una sola semana."
+  },
+  {
+   "k": "g2",
+   "sub": "También bajaron el pollo, −4%, y las frutas, −1,2%.",
+   "say": "También bajaron el pollo, cuatro por ciento, y las frutas, uno coma dos."
+  },
+  {
+   "k": "g3",
+   "sub": "Lo que más subió: limpieza, +4,5%, y aguas y gaseosas, +4,5%. Ya vamos a ver por qué.",
+   "say": "Y lo que más subió: limpieza, cuatro coma cinco por ciento, y aguas y gaseosas, también cuatro coma cinco. Ya vamos a ver por qué.",
+   "gap": 0.7
+  },
+  {
+   "k": "t1",
+   "sub": "Un ejemplo de las verduras: el tomate redondo en Jumbo, por kilo.",
+   "say": "Un ejemplo de las verduras. El tomate redondo en Jumbo, por kilo."
+  },
+  {
+   "k": "t2",
+   "sub": "El domingo 22 costaba $6.599. Del martes 1 al jueves 3: $3.499. Casi la mitad.",
+   "say": "El domingo veintidós costaba seis mil quinientos noventa y nueve pesos. Del martes uno al jueves tres, tres mil cuatrocientos noventa y nueve. Casi la mitad."
+  },
+  {
+   "k": "t3",
+   "sub": "El sábado 5 ya estaba en $5.499. Las verduras suben y bajan rápido.",
+   "say": "Y el sábado cinco ya estaba en cinco mil cuatrocientos noventa y nueve. Las verduras suben y bajan muy rápido."
+  },
+  {
+   "k": "t4",
+   "sub": "En la semana, el tomate bajó 32% en ChangoMás. Y la cebolla, 18% en Día.",
+   "say": "En el promedio de la semana, el tomate bajó treinta y dos por ciento en ChangoMás. Y la cebolla, dieciocho por ciento en Día.",
+   "gap": 0.7
+  },
+  {
+   "k": "u1",
+   "sub": "¿Por qué subió limpieza? Detergente Cif Active Gel 500 ml, en Carrefour: de $3.565 a $5.485.",
+   "say": "¿Y por qué subió limpieza? Detergente Cif Active Gel, quinientos mililitros, en Carrefour. De tres mil quinientos sesenta y cinco pesos, a cinco mil cuatrocientos ochenta y cinco."
+  },
+  {
+   "k": "u2",
+   "sub": "Su precio de lista no cambió: $5.485. El martes 1 terminó la oferta. Igual en 4 detergentes Cif Active Gel.",
+   "say": "Pero su precio de lista no cambió. El martes uno terminó la oferta. Y lo mismo pasó con cuatro detergentes Cif Active Gel."
+  },
+  {
+   "k": "u3",
+   "sub": "Coca-Cola 1,75 litros, en Carrefour: $3.699 hasta el lunes 30. Desde el miércoles 2: $5.650.",
+   "say": "Y la Coca-Cola de un litro setenta y cinco, en Carrefour. Tres mil seiscientos noventa y nueve hasta el lunes treinta. Desde el miércoles dos, cinco mil seiscientos cincuenta."
+  },
+  {
+   "k": "u4",
+   "sub": "Es la oferta que vimos la semana pasada. Se terminó, y la lista subió 4,6% (de $5.400 a $5.650).",
+   "say": "Es la misma oferta que vimos la semana pasada. Se terminó. Y además, el precio de lista subió cuatro coma seis por ciento.",
+   "gap": 0.7
+  },
+  {
+   "k": "b1",
+   "sub": "¿Conviene comprar siempre en el mismo súper? Fideos spaghetti Matarazzo, 500 g. Mismo código de barras.",
+   "say": "Ahora, una pregunta. ¿Conviene comprar siempre en el mismo súper? Fideos spaghetti Matarazzo, de quinientos gramos. Mismo código de barras."
+  },
+  {
+   "k": "b2",
+   "sub": "En ChangoMás estaban en oferta a $1.649. El lunes 30 volvieron a $2.199.",
+   "say": "En ChangoMás estaban en oferta, a mil seiscientos cuarenta y nueve pesos. El lunes treinta volvieron a dos mil ciento noventa y nueve."
+  },
+  {
+   "k": "b3",
+   "sub": "En Día, al revés: de $2.200 a $1.295 desde el miércoles 2. 41% menos.",
+   "say": "En Día fue al revés. De dos mil doscientos, a mil doscientos noventa y cinco desde el miércoles dos. Cuarenta y uno por ciento menos."
+  },
+  {
+   "k": "b4",
+   "sub": "El sábado anterior convenía ChangoMás. Este sábado, Día.",
+   "say": "El sábado anterior convenía ChangoMás. Este sábado, Día."
+  },
+  {
+   "k": "b5",
+   "sub": "Pasta dental Colgate Luminous White 140 g, el sábado 5: $7.748 en Día, $11.919 en ChangoMás.",
+   "say": "Con la pasta dental Colgate Luminous White, de ciento cuarenta gramos, pasó algo parecido. El sábado cinco, siete mil setecientos cuarenta y ocho pesos en Día. Y once mil novecientos diecinueve en ChangoMás.",
+   "gap": 0.7
+  },
+  {
+   "k": "s1",
+   "sub": "¿Y cada cadena? ChangoMás fue la que más subió: +1,51%. La semana pasada había sido la que más bajó.",
+   "say": "¿Y cada cadena, en toda la semana? ChangoMás fue la que más subió, uno coma cincuenta y uno por ciento. La semana pasada había sido la que más bajó."
+  },
+  {
+   "k": "s2",
+   "sub": "Jumbo −1,58%. Carrefour −1,03%. Día +0,48%.",
+   "say": "Jumbo bajó uno coma cincuenta y ocho. Carrefour, uno coma cero tres. Y Día subió cero coma cuarenta y ocho."
+  },
+  {
+   "k": "s3",
+   "sub": "Y las ofertas: en Día, de 66 a 115 productos en oferta por día. En Carrefour, de 48 a 76.",
+   "say": "Y las ofertas se multiplicaron. En Día, de sesenta y seis a ciento quince productos en oferta por día. En Carrefour, de cuarenta y ocho a setenta y seis."
+  },
+  {
+   "k": "s4",
+   "sub": "Ranking: los mismos 283 productos, mismo código de barras. Día vuelve a ser el más barato.",
+   "say": "Y el ranking. Para los mismos doscientos ochenta y tres productos, con el mismo código de barras, Día vuelve a ser el más barato."
+  },
+  {
+   "k": "s5",
+   "sub": "Carrefour, 4,6% más. ChangoMás, 5,5% más. Jumbo, 17,5% más por lo mismo.",
+   "say": "Carrefour, cuatro coma seis por ciento más. ChangoMás, cinco coma cinco. Y Jumbo, diecisiete coma cinco por ciento más, por exactamente lo mismo.",
+   "gap": 0.7
+  },
+  {
+   "k": "e1",
+   "sub": "En resumen: muchas subas chicas, verduras mucho más baratas, y un súper que en total quedó quieto.",
+   "say": "En resumen. Muchas subas chicas, verduras mucho más baratas, y un súper que en total quedó quieto."
+  },
+  {
+   "k": "e2",
+   "sub": "El 1 de enero: el informe de diciembre, la inflación del súper del mes.",
+   "say": "El primero de enero sale el informe de diciembre. La inflación del súper del mes."
+  },
+  {
+   "k": "e3",
+   "sub": "Un reporte nuevo cada domingo. Suscribite. Datos en lacanastaindex.com",
+   "say": "Y cada domingo, un nuevo reporte semanal. Suscribite. Todos los datos están en la canasta index punto com."
+  }
+ ]
+}

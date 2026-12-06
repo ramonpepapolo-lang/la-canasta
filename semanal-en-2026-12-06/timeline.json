@@ -1,0 +1,321 @@
+{
+ "total": 244.434,
+ "voice": "af_heart",
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Weekly report. Week of 29 November to 5 December.",
+   "say": "Weekly report. The week of November twenty ninth to December fifth.",
+   "gap": 0.6,
+   "start": 3.2,
+   "end": 6.929,
+   "dur": 3.729,
+   "ps": "wˈikli ɹəpˈɔɹt. ðə wˈik ʌv nOvˈɛmbəɹ twˈɛnti nˈInθ tə disˈɛmbəɹ fˈɪfθ."
+  },
+  {
+   "k": "i2",
+   "sub": "This week, 374 products went up and only 138 went down.",
+   "say": "This week, three hundred seventy four products went up. And only one hundred thirty eight went down.",
+   "start": 7.529,
+   "end": 12.644,
+   "dur": 5.116,
+   "ps": "ðˌɪs wˈik, θɹˈi hˈʌndɹəd sˈɛvənti fˈɔɹ pɹˈɑdˌʌkts wˈɛnt ˌʌp. ˌænd ˈOnli wˈʌn hˈʌndɹəd θˈɜɹTi ˈAt wˈɛnt dˌWn."
+  },
+  {
+   "k": "i3",
+   "sub": "Almost three going up for every one going down.",
+   "say": "Almost three going up, for every one going down.",
+   "gap": 0.5,
+   "start": 12.944,
+   "end": 15.574,
+   "dur": 2.629,
+   "ps": "ˈɔlmOst θɹˈi ɡˈOɪŋ ˌʌp, fɔɹ ˈɛvəɹi wˈʌn ɡˈOɪŋ dˌWn."
+  },
+  {
+   "k": "i4",
+   "sub": "And yet, groceries overall did not go up. How is that possible? Let's go step by step.",
+   "say": "And yet, groceries overall did not go up. How is that possible? Let's take it step by step.",
+   "gap": 0.7,
+   "start": 16.074,
+   "end": 21.553,
+   "dur": 5.48,
+   "ps": "ˌænd jˈɛt, ɡɹˈOsəɹiz ˌOvəɹˈɔl dˈɪd nˌɑt ɡˌO ˌʌp. hˌW ɪz ðˈæt pˈɑsəbᵊl? lˈɛts tˈAk ɪt stˈɛp bI stˈɛp."
+  },
+  {
+   "k": "n1",
+   "sub": "Every product, against its price the week before (22 to 28 November).",
+   "say": "We compare every product against its price the week before, November twenty second to twenty eighth.",
+   "start": 22.253,
+   "end": 27.541,
+   "dur": 5.288,
+   "ps": "wˌi kəmpˈɛɹ ˈɛvəɹi pɹˈɑdˌʌkt əɡˈɛnst ɪts pɹˈIs ðə wˈik bəfˈɔɹ, nOvˈɛmbəɹ twˈɛnti sˈɛkənd tə twˈɛnti ˈAθ."
+  },
+  {
+   "k": "n2",
+   "sub": "905 products compared.",
+   "say": "Nine hundred five products.",
+   "start": 27.841,
+   "end": 29.358,
+   "dur": 1.517,
+   "ps": "nˈIn hˈʌndɹəd fˈIv pɹˈɑdˌʌkts."
+  },
+  {
+   "k": "n3",
+   "sub": "Result: −0.08%. Practically flat.",
+   "say": "Result: minus zero point zero eight percent. Practically flat.",
+   "start": 29.658,
+   "end": 33.333,
+   "dur": 3.675,
+   "ps": "ɹəzˈʌlt: mˈInəs zˈɪɹO pˈYnt zˈɪɹO ˈAt pəɹsˈɛnt. pɹˈæktəkᵊli flˈæt."
+  },
+  {
+   "k": "n4",
+   "sub": "Without deals, at list price: −0.55%.",
+   "say": "Without deals, at list price, minus zero point five five.",
+   "start": 33.633,
+   "end": 36.982,
+   "dur": 3.349,
+   "ps": "wɪðˈWt dˈilz, æt lˈɪst pɹˈIs, mˈInəs zˈɪɹO pˈYnt fˈIv fˈIv."
+  },
+  {
+   "k": "n5",
+   "sub": "374 went up. 138 went down. 393 stayed the same.",
+   "say": "Three hundred seventy four went up. One hundred thirty eight went down. And three hundred ninety three stayed the same.",
+   "start": 37.282,
+   "end": 43.601,
+   "dur": 6.32,
+   "ps": "θɹˈi hˈʌndɹəd sˈɛvənti fˈɔɹ wˈɛnt ˌʌp. wˈʌn hˈʌndɹəd θˈɜɹTi ˈAt wˈɛnt dˌWn. ˌænd θɹˈi hˈʌndɹəd nˈIndi θɹˈi stˈAd ðə sˈAm."
+  },
+  {
+   "k": "n6",
+   "sub": "Fifth week in a row going down. But the smallest drop of the five.",
+   "say": "It is the fifth week in a row going down. But this time, the smallest drop of the five.",
+   "gap": 0.7,
+   "start": 43.901,
+   "end": 49.046,
+   "dur": 5.145,
+   "ps": "ˌɪt ɪz ðə fˈɪfθ wˈik ɪn ɐ ɹˈO ɡˈOɪŋ dˌWn. bˌʌt ðɪs tˈIm, ðə smˈɔlᵻst dɹˈɑp ʌv ðə fˈIv."
+  },
+  {
+   "k": "g1",
+   "sub": "What made up for so many rises? Vegetables: −14.3% in a single week.",
+   "say": "So what made up for so many rises? Vegetables. Fourteen point three percent cheaper, in a single week.",
+   "start": 49.746,
+   "end": 55.639,
+   "dur": 5.893,
+   "ps": "sˌO wˌʌt mˌAd ˌʌp fɔɹ sˌO mˈɛni ɹˈIzᵻz? vˈɛʤtəbəlz. fˌɔɹtˈin pˈYnt θɹˈi pəɹsˈɛnt ʧˈipəɹ, ɪn ɐ sˈɪŋɡᵊl wˈik."
+  },
+  {
+   "k": "g2",
+   "sub": "Chicken also fell, −4%, and fruit, −1.2%.",
+   "say": "Chicken also fell, four percent, and fruit, one point two.",
+   "start": 55.939,
+   "end": 59.115,
+   "dur": 3.176,
+   "ps": "ʧˈɪkən ˈɔlsO fˈɛl, fˈɔɹ pəɹsˈɛnt, ænd fɹˈut, wˈʌn pˈYnt tˈu."
+  },
+  {
+   "k": "g3",
+   "sub": "What rose most: cleaning, +4.5%, and water and soft drinks, +4.5%. We'll see why.",
+   "say": "And what rose most: cleaning products, four point five percent, and water and soft drinks, also four point five. We'll see why in a moment.",
+   "gap": 0.7,
+   "start": 59.415,
+   "end": 67.54,
+   "dur": 8.125,
+   "ps": "ˌænd wˌʌt ɹˈOz mˈOst: klˈinɪŋ pɹˈɑdˌʌkts, fˈɔɹ pˈYnt fˈIv pəɹsˈɛnt, ænd wˈɔTəɹ ænd sˈɔft dɹˈɪŋks, ˈɔlsO fˈɔɹ pˈYnt fˈIv. wˌil sˈi wˌI ɪn ɐ mˈOmᵊnt."
+  },
+  {
+   "k": "t1",
+   "sub": "A vegetable example: round tomatoes at Jumbo, per kilo.",
+   "say": "A vegetable example. Round tomatoes at Jumbo, per kilo.",
+   "start": 68.24,
+   "end": 71.635,
+   "dur": 3.395,
+   "ps": "ɐ vˈɛʤtəbəl ɪɡzˈæmpəl. ɹˈWnd təmˈATOz æt ʤˈʌmbO, pɜɹ kˈilO."
+  },
+  {
+   "k": "t2",
+   "sub": "On Sunday the 22nd: $6,599. From Tuesday the 1st to Thursday the 3rd: $3,499. Almost half.",
+   "say": "On Sunday the twenty second, they cost six thousand five hundred ninety nine pesos. From Tuesday the first to Thursday the third, three thousand four hundred ninety nine. Almost half.",
+   "start": 71.935,
+   "end": 82.868,
+   "dur": 10.934,
+   "ps": "ˌɔn sˈʌndˌA ðə twˈɛnti sˈɛkənd, ðA kˈɔst sˈɪks θˈWzᵊnd fˈIv hˈʌndɹəd nˈIndi nˈIn pˈAsOz. fɹˌʌm tˈuzdˌA ðə fˈɜɹst tə θˈɜɹzdˌA ðə θˈɜɹd, θɹˈi θˈWzᵊnd fˈɔɹ hˈʌndɹəd nˈIndi nˈIn. ˈɔlmOst hˈæf."
+  },
+  {
+   "k": "t3",
+   "sub": "By Saturday the 5th they were at $5,499. Vegetables go up and down fast.",
+   "say": "And by Saturday the fifth, they were back at five thousand four hundred ninety nine. Vegetable prices move very fast.",
+   "start": 83.168,
+   "end": 90.011,
+   "dur": 6.843,
+   "ps": "ˌænd bI sˈæTəɹdˌA ðə fˈɪfθ, ðA wɜɹ bˈæk æt fˈIv θˈWzᵊnd fˈɔɹ hˈʌndɹəd nˈIndi nˈIn. vˈɛʤtəbəl pɹˈIsᵻz mˈuv vˈɛɹi fˈæst."
+  },
+  {
+   "k": "t4",
+   "sub": "Over the week, tomatoes fell 32% at Chango Mas. And onions, 18% at Día.",
+   "say": "On the weekly average, tomatoes fell thirty two percent at Chango Mas. And onions, eighteen percent at Dee-ah.",
+   "gap": 0.7,
+   "start": 90.311,
+   "end": 97.078,
+   "dur": 6.767,
+   "ps": "ˌɔn ðə wˈikli ˈævəɹɪʤ, təmˈATOz fˈɛl θˈɜɹTi tˈu pəɹsˈɛnt æt ʧˈæŋɡO mˈɑz. ˌænd ˈʌnjᵊnz, ˌAtˈin pəɹsˈɛnt æt dˈiˌɑ."
+  },
+  {
+   "k": "u1",
+   "sub": "Why did cleaning go up? Cif Active Gel dish soap 500 ml, at Carrefour: from $3,565 to $5,485.",
+   "say": "So why did cleaning products go up? Cif Active Gel dish soap, five hundred milliliters, at Carrefour. From three thousand five hundred sixty five pesos, to five thousand four hundred eighty five.",
+   "start": 97.778,
+   "end": 109.898,
+   "dur": 12.121,
+   "ps": "sˌO wˌI dˈɪd klˈinɪŋ pɹˈɑdˌʌkts ɡˌO ˌʌp? sˈɪf ˈæktɪv ʤˈɛl dˈɪʃ sˈOp, fˈIv hˈʌndɹəd mˈɪləlˌiTəɹz, æt kˌɛɹəfˈʊɹ. fɹˌʌm θɹˈi θˈWzᵊnd fˈIv hˈʌndɹəd sˈɪksti fˈIv pˈAsOz, tə fˈIv θˈWzᵊnd fˈɔɹ hˈʌndɹəd ˈATi fˈIv."
+  },
+  {
+   "k": "u2",
+   "sub": "Its list price did not change: $5,485. The deal ended on Tuesday the 1st. Same for 4 Cif Active Gel soaps.",
+   "say": "But its list price did not change. The deal ended on Tuesday the first. And the same happened with four Cif Active Gel soaps.",
+   "start": 110.198,
+   "end": 117.689,
+   "dur": 7.491,
+   "ps": "bˌʌt ɪts lˈɪst pɹˈIs dˈɪd nˌɑt ʧˈAnʤ. ðə dˈil ˈɛndᵻd ˌɔn tˈuzdˌA ðə fˈɜɹst. ˌænd ðə sˈAm hˈæpənd wɪð fˈɔɹ sˈɪf ˈæktɪv ʤˈɛl sˈOps."
+  },
+  {
+   "k": "u3",
+   "sub": "Coca-Cola 1.75 liters at Carrefour: $3,699 until Monday the 30th. From Wednesday the 2nd: $5,650.",
+   "say": "And Coca-Cola, one point seven five liters, at Carrefour. Three thousand six hundred ninety nine until Monday the thirtieth. From Wednesday the second, five thousand six hundred fifty.",
+   "start": 117.989,
+   "end": 129.33,
+   "dur": 11.341,
+   "ps": "ˌænd kˌOkəkˈOlə, wˈʌn pˈYnt sˈɛvən fˈIv lˈiTəɹz, æt kˌɛɹəfˈʊɹ. θɹˈi θˈWzᵊnd sˈɪks hˈʌndɹəd nˈIndi nˈIn ˌʌntˈɪl mˈʌndˌA ðə θˈɜɹTiəθ. fɹˌʌm wˈɛnzdˌA ðə sˈɛkənd, fˈIv θˈWzᵊnd sˈɪks hˈʌndɹəd fˈɪfti."
+  },
+  {
+   "k": "u4",
+   "sub": "The same deal we saw last week. It ended, and the list price rose 4.6% ($5,400 to $5,650).",
+   "say": "That is the same deal we saw last week. It ended. And on top of that, the list price rose four point six percent.",
+   "gap": 0.7,
+   "start": 129.63,
+   "end": 136.145,
+   "dur": 6.515,
+   "ps": "ðˈæt ɪz ðə sˈAm dˈil wi sˈɔ lˈæst wˈik. ˌɪt ˈɛndᵻd. ˌænd ˌɔn tˈɑp ʌv ðˈæt, ðə lˈɪst pɹˈIs ɹˈOz fˈɔɹ pˈYnt sˈɪks pəɹsˈɛnt."
+  },
+  {
+   "k": "b1",
+   "sub": "Does it pay to always shop at the same place? Matarazzo spaghetti, 500 g. Same barcode.",
+   "say": "Now, a question. Does it pay to always shop at the same supermarket? Matarazzo spaghetti, five hundred grams. Same barcode.",
+   "start": 136.845,
+   "end": 144.446,
+   "dur": 7.601,
+   "ps": "nˈW, ɐ kwˈɛsʧᵊn. dˈʌz ɪt pˈA tʊ ˈɔlwˌAz ʃˈɑp æt ðə sˈAm sˈupəɹmˌɑɹkət? mˌæTəɹˈætsO spəɡˈɛTi, fˈIv hˈʌndɹəd ɡɹˈæmz. sˈAm bˈɑɹkˌOd."
+  },
+  {
+   "k": "b2",
+   "sub": "At ChangoMás it was on offer at $1,649. On Monday the 30th it went back to $2,199.",
+   "say": "At Chango Mas it was on offer, at one thousand six hundred forty nine pesos. On Monday the thirtieth it went back to two thousand one hundred ninety nine.",
+   "start": 144.746,
+   "end": 153.816,
+   "dur": 9.071,
+   "ps": "ˌæt ʧˈæŋɡO mˈɑz ɪt wʌz ˌɔn ˈɔfəɹ, æt wˈʌn θˈWzᵊnd sˈɪks hˈʌndɹəd fˈɔɹTi nˈIn pˈAsOz. ˌɔn mˈʌndˌA ðə θˈɜɹTiəθ ɪt wˈɛnt bˈæk tə tˈu θˈWzᵊnd wˈʌn hˈʌndɹəd nˈIndi nˈIn."
+  },
+  {
+   "k": "b3",
+   "sub": "At Día, the other way round: from $2,200 to $1,295 from Wednesday the 2nd. 41% less.",
+   "say": "At Dee-ah it went the other way. From two thousand two hundred, to one thousand two hundred ninety five, from Wednesday the second. Forty one percent less.",
+   "start": 154.116,
+   "end": 163.169,
+   "dur": 9.052,
+   "ps": "ˌæt dˈiˌɑ ɪt wˈɛnt ði ˈʌðəɹ wˈA. fɹˌʌm tˈu θˈWzᵊnd tˈu hˈʌndɹəd, tə wˈʌn θˈWzᵊnd tˈu hˈʌndɹəd nˈIndi fˈIv, fɹʌm wˈɛnzdˌA ðə sˈɛkənd. fˈɔɹTi wˈʌn pəɹsˈɛnt lˈɛs."
+  },
+  {
+   "k": "b4",
+   "sub": "Last Saturday, ChangoMás was cheaper. This Saturday, Día.",
+   "say": "Last Saturday, Chango Mas was the better deal. This Saturday, Dee-ah.",
+   "start": 163.469,
+   "end": 167.443,
+   "dur": 3.974,
+   "ps": "lˈæst sˈæTəɹdˌA, ʧˈæŋɡO mˈɑz wʌz ðə bˈɛTəɹ dˈil. ðˌɪs sˈæTəɹdˌA, dˈiˌɑ."
+  },
+  {
+   "k": "b5",
+   "sub": "Colgate Luminous White toothpaste 140 g, on Saturday the 5th: $7,748 at Día, $11,919 at ChangoMás.",
+   "say": "Something similar happened with Colgate Luminous White toothpaste, one hundred forty grams. On Saturday the fifth, seven thousand seven hundred forty eight pesos at Dee-ah. And eleven thousand nine hundred nineteen at Chango Mas.",
+   "gap": 0.7,
+   "start": 167.743,
+   "end": 181.683,
+   "dur": 13.94,
+   "ps": "sˈʌmθˌɪŋ sˈɪmᵊləɹ hˈæpənd wɪð kˈɑlɡAt lˈumənəs wˈIt tˈuθpˌAst, wˈʌn hˈʌndɹəd fˈɔɹTi ɡɹˈæmz. ˌɔn sˈæTəɹdˌA ðə fˈɪfθ, sˈɛvən θˈWzᵊnd sˈɛvən hˈʌndɹəd fˈɔɹTi ˈAt pˈAsOz æt dˈiˌɑ. ˌænd əlˈɛvᵊn θˈWzᵊnd nˈIn hˈʌndɹəd nˌIntˈin æt ʧˈæŋɡO mˈɑz."
+  },
+  {
+   "k": "s1",
+   "sub": "And each chain? ChangoMás rose most: +1.51%. Last week it was the one that fell most.",
+   "say": "And each chain, over the whole week? Chango Mas rose the most, one point five one percent. Last week, it was the one that fell the most.",
+   "start": 182.383,
+   "end": 190.623,
+   "dur": 8.24,
+   "ps": "ˌænd ˈiʧ ʧˈAn, ˈOvəɹ ðə hˈOl wˈik? ʧˈæŋɡO mˈɑz ɹˈOz ðə mˈOst, wˈʌn pˈYnt fˈIv wˈʌn pəɹsˈɛnt. lˈæst wˈik, ɪt wʌz ðə wˈʌn ðæt fˈɛl ðə mˈOst."
+  },
+  {
+   "k": "s2",
+   "sub": "Jumbo −1.58%. Carrefour −1.03%. Día +0.48%.",
+   "say": "Jumbo fell one point five eight. Carrefour, one point zero three. And Dee-ah rose zero point four eight.",
+   "start": 190.923,
+   "end": 197.243,
+   "dur": 6.32,
+   "ps": "ʤˈʌmbO fˈɛl wˈʌn pˈYnt fˈIv ˈAt. kˌɛɹəfˈʊɹ, wˈʌn pˈYnt zˈɪɹO θɹˈi. ˌænd dˈiˌɑ ɹˈOz zˈɪɹO pˈYnt fˈɔɹ ˈAt."
+  },
+  {
+   "k": "s3",
+   "sub": "And the deals: at Día, from 66 to 115 products on offer per day. At Carrefour, from 48 to 76.",
+   "say": "And deals multiplied. At Dee-ah, from sixty six to one hundred fifteen products on offer per day. At Carrefour, from forty eight to seventy six.",
+   "start": 197.543,
+   "end": 206.721,
+   "dur": 9.178,
+   "ps": "ˌænd dˈilz mˌʌltɪplˈId. ˌæt dˈiˌɑ, fɹʌm sˈɪksti sˈɪks tə wˈʌn hˈʌndɹəd fˌɪftˈin pɹˈɑdˌʌkts ˌɔn ˈɔfəɹ pɜɹ dˈA. ˌæt kˌɛɹəfˈʊɹ, fɹʌm fˈɔɹTi ˈAt tə sˈɛvənti sˈɪks."
+  },
+  {
+   "k": "s4",
+   "sub": "Ranking: the same 283 products, same barcode. Día is the cheapest again.",
+   "say": "And the ranking. For the same two hundred eighty three products, with the same barcode, Dee-ah is the cheapest again.",
+   "start": 207.021,
+   "end": 213.507,
+   "dur": 6.485,
+   "ps": "ˌænd ðə ɹˈæŋkɪŋ. fˌɔɹ ðə sˈAm tˈu hˈʌndɹəd ˈATi θɹˈi pɹˈɑdˌʌkts, wɪð ðə sˈAm bˈɑɹkˌOd, dˈiˌɑ ɪz ðə ʧˈipɪst əɡˈɛn."
+  },
+  {
+   "k": "s5",
+   "sub": "Carrefour, 4.6% more. ChangoMás, 5.5% more. Jumbo, 17.5% more for the same.",
+   "say": "Carrefour, four point six percent more. Chango Mas, five point five. And Jumbo, seventeen point five percent more, for exactly the same things.",
+   "gap": 0.7,
+   "start": 213.807,
+   "end": 223.064,
+   "dur": 9.258,
+   "ps": "kˌɛɹəfˈʊɹ, fˈɔɹ pˈYnt sˈɪks pəɹsˈɛnt mˈɔɹ. ʧˈæŋɡO mˈɑz, fˈIv pˈYnt fˈIv. ˌænd ʤˈʌmbO, sˌɛvəntˈin pˈYnt fˈIv pəɹsˈɛnt mˈɔɹ, fɔɹ ɪɡzˈæktli ðə sˈAm θˈɪŋz."
+  },
+  {
+   "k": "e1",
+   "sub": "In short: lots of small rises, much cheaper vegetables, and groceries overall that stood still.",
+   "say": "In short. Lots of small rises, much cheaper vegetables, and groceries overall that stood still.",
+   "start": 223.764,
+   "end": 229.522,
+   "dur": 5.757,
+   "ps": "ɪn ʃˈɔɹt. lˈɑts ʌv smˈɔl ɹˈIzᵻz, mˈʌʧ ʧˈipəɹ vˈɛʤtəbəlz, ænd ɡɹˈOsəɹiz ˌOvəɹˈɔl ðæt stˈʊd stˈɪl."
+  },
+  {
+   "k": "e2",
+   "sub": "On 1 January: the December report, supermarket inflation for the month.",
+   "say": "On January first, the December report comes out. Supermarket inflation for the month.",
+   "start": 229.822,
+   "end": 234.946,
+   "dur": 5.124,
+   "ps": "ˌɔn ʤˈænjəwˌɛɹi fˈɜɹst, ðə disˈɛmbəɹ ɹəpˈɔɹt kˈʌmz ˈWt. sˈupəɹmˌɑɹkət ɪnflˈAʃən fɔɹ ðə mˈʌnθ."
+  },
+  {
+   "k": "e3",
+   "sub": "A new report every Sunday. Subscribe. Data at lacanastaindex.com",
+   "say": "And every Sunday, a new weekly report. Subscribe. All the data is at la canasta index dot com.",
+   "start": 235.246,
+   "end": 241.533,
+   "dur": 6.288,
+   "ps": "ˌænd ˈɛvəɹi sˈʌndˌA, ɐ nˈu wˈikli ɹəpˈɔɹt. səbskɹˈIb. ˈɔl ðə dˈATə ɪz æt lˌɑ kənˈæstə ˈɪndˌɛks dˈɑt kˈɑm."
+  }
+ ]
+}

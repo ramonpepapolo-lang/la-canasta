@@ -337,6 +337,10 @@ nav a.nav-rep:hover { background: var(--navy); color: #FFFFFF; }
 .rsec td { vertical-align: middle; }
 .note-box .sig { font-weight: 700; }
 .rsec { display: grid; gap: 1rem; align-content: start; min-width: 0; }
+.medios { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.medios li { border-left: 4px solid var(--navy); padding: 0.55rem 0 0.55rem 1rem; display: grid; gap: 0.15rem; }
+.medios .m-src { font-size: 0.82rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.medios a { font-weight: 600; overflow-wrap: anywhere; }
 .rsec h2 { font-size: 1.8rem; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
 .legend { display: flex; align-items: center; gap: 0.5rem 0.8rem; flex-wrap: wrap; font-size: 0.92rem; color: var(--muted); }
@@ -442,6 +446,17 @@ ul.plain { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; max-wid
     <h1><span data-lang="es">La Canasta para periodistas</span><span data-lang="en">La Canasta for journalists</span></h1>
     <p class="lede" data-lang="es">Los datos de La Canasta son gratis para cualquier medio. Solo pedimos que cites la fuente: La Canasta, de Ramon Pepa, con el enlace a lacanastaindex.com.</p>
     <p class="lede" data-lang="en">La Canasta's data is free for any outlet. All we ask is that you cite the source: La Canasta, by Ramon Pepa, with a link to lacanastaindex.com.</p>
+  </section>
+
+  <section class="rsec" id="medios">
+    <h2><span data-lang="es">La Canasta en los medios</span><span data-lang="en">La Canasta in the press</span></h2>
+    <!-- Only real, published articles. Newest first. -->
+    <ul class="medios">
+      <li>
+        <span class="m-src">Revista Mercado · <span data-lang="es">3 de diciembre de 2026</span><span data-lang="en">3 December 2026</span></span>
+        <a href="https://mercado.com.ar/economia-y-politica/la-canasta-registro-en-noviembre-una-baja-de-05-en-precios-del-super" target="_blank" rel="noopener">La Canasta registró en noviembre una baja de 0,5% en precios del súper</a>
+      </li>
+    </ul>
   </section>
 
   <section class="rsec">

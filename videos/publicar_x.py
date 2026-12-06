@@ -46,8 +46,10 @@ def post_x(v):
     import requests
     from requests_oauthlib import OAuth1
     auth = OAuth1(os.environ["X_API_KEY"], os.environ["X_API_SECRET"], os.environ["X_ACCESS_TOKEN"], os.environ["X_ACCESS_SECRET"])
-    mid = upload_video("vd/" + v["file"])
-    r = requests.post("https://api.twitter.com/2/tweets", auth=auth, json={"text": v["x_text"], "media": {"media_ids": [mid]}})
+    body = {"text": v["x_text"]}
+    if v.get("file"):  # a post without "file" is text only (for example the 6 Dec 2026 post about Revista Mercado)
+        body["media"] = {"media_ids": [upload_video("vd/" + v["file"])]}
+    r = requests.post("https://api.twitter.com/2/tweets", auth=auth, json=body)
     if r.status_code >= 300:
         raise RuntimeError(f"X contestó {r.status_code}: {r.text[:400]}")
     tid = r.json()["data"]["id"]

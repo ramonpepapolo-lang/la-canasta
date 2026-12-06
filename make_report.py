@@ -51,7 +51,7 @@ daily = read_csv("index/daily.csv")
 groups = read_csv("index/groups.csv")
 basket = {(r["shop"], r["sku_id"]): r for r in read_csv("basket.csv")}
 shops = [c[:-5] for c in daily[0] if c.endswith("_paid") and c != "index_paid"]
-from precios_del_dia import rows as day_rows, kinds as price_kinds
+from precios_del_dia import rows as day_rows, kinds as price_kinds, EXTRA_FROM
 SHOP_START = defaultdict(str)  # first day each shop counts ("" = from the start)
 for (s_, _k), b_ in basket.items():
     SHOP_START[s_] = min(SHOP_START.get(s_, "9999"), (b_.get("from_date") or "").strip())
@@ -84,6 +84,11 @@ if os.path.exists("notas/excluir.csv"):
 # Basket prices for every day (price paid, in stock only), and how many prices were collected
 prices = defaultdict(dict)    # date -> (shop, sku) -> price
 regular = defaultdict(dict)   # date -> (shop, sku) -> regular price (list price, or the price paid)
+# The same, also on the days BEFORE a product's from_date: a product added on 1 Dec 2026 counts in December's
+# month-against-month comparison, and its November prices are the "before" side (Ramon's OK, 6 Dec 2026).
+# Used only to compare two windows (week_compare, last_price); the daily index and promo counts use the ones above.
+prices_all = defaultdict(dict)
+regular_all = defaultdict(dict)
 collected = defaultdict(int)  # date -> number of prices saved that day
 # The cheapest-supermarket ranking stays on the 4 Buenos Aires chains with barcodes and promotions (Coto's saved
 # price has no promotions, Cordiez is in Córdoba, Vea has the same owner and prices as Jumbo).
@@ -94,8 +99,9 @@ for path in sorted(glob.glob("data/????-??-??.csv.gz")):
     date = os.path.basename(path)[:10]
     if True:
         for r in day_rows(date, all_extra=True):
-            collected[date] += 1
-            if r["shop"] in ("Disco", "Toledo"):
+            if date >= EXTRA_FROM or r["shop"] in ("Carrefour", "Jumbo", "ChangoMas", "Dia", "Coto"):
+                collected[date] += 1  # data-extra/ shops only count as collected from 1 Dec 2026 (as published)
+            if r["shop"] in ("Disco", "Toledo", "Josimar", "ModoMarket"):
                 continue  # collected, never counted
             key = (r["shop"], str(r["sku_id"]))
             if (r["shop"] in RANK_SHOPS and r.get("ean") and r.get("available") == "True"
@@ -107,6 +113,12 @@ for path in sorted(glob.glob("data/????-??-??.csv.gz")):
                 if pe > 0:
                     ean_price[date][(r["ean"], r["shop"])] = pe
                     ean_name.setdefault(r["ean"], []).append(r["name"] or "")
+            if key in basket:
+                k_ = price_kinds(r)
+                if "paid" in k_ and (date, key[0], key[1]) not in EXCL_PAID:
+                    prices_all[date][key] = k_["paid"]
+                if "regular" in k_ and (date, key[0], key[1]) not in EXCL_REG:
+                    regular_all[date][key] = k_["regular"]
             if key in basket and (basket[key].get("from_date") or "").strip() <= date:
                 # which price of each shop counts (Jumbo and Vea: no regular price; Coto: no price paid)
                 k_ = price_kinds(r)
@@ -121,8 +133,8 @@ for path in sorted(glob.glob("data/????-??-??.csv.gz")):
 def last_price(key, upto, since):
     """Last in-stock price of a product between two dates (both included)."""
     for d in sorted(prices, reverse=True):
-        if since <= d <= upto and key in prices[d]:
-            return prices[d][key]
+        if since <= d <= upto and key in prices_all[d]:
+            return prices_all[d][key]
     return None
 
 
@@ -149,7 +161,7 @@ def week_compare(now_days, before_days, min_stock=MIN_IN_STOCK):
     for key, b in basket.items():
         if (b.get("from_date") or "").strip() > now_days[0]:
             continue  # added later: followed before its from_date, but not counted (same rule as the index)
-        for kind, src in (("paid", prices), ("regular", regular)):
+        for kind, src in (("paid", prices_all), ("regular", regular_all)):
             pn = [src[d][key] for d in now_days if key in src[d]]
             pb = [src[d][key] for d in before_days if key in src[d]]
             if len(pn) < min_stock or len(pb) < min_stock:
@@ -271,6 +283,8 @@ for i, m in enumerate(months):
     for key, b in ([] if use_week else basket.items()):
         if key[0] not in shops:
             continue  # Coto is not in the index
+        if (b.get("from_date") or "").strip() > month_start:
+            continue  # only products that count this month
         now = last_price(key, end["date"], month_start)
         before = last_price(key, base["date"], prev_start) if prev else last_price(key, rows[0]["date"], month_start)
         if not now or not before or not (1 / MAX_JUMP <= now / before <= MAX_JUMP):

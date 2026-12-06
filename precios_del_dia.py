@@ -32,11 +32,14 @@ def _number(x):
 
 
 def rows(date, all_extra=False):
-    """Every saved row of that day. Extra shops only from EXTRA_FROM (all four with all_extra, for counting)."""
+    """Every saved row of that day, with Cordiez and Vea from data-extra/ (all its shops with all_extra, for counting)."""
     with gzip.open(f"data/{date}.csv.gz", "rt", newline="", encoding="utf-8") as f:
         yield from csv.DictReader(f)
     p = f"data-extra/{date}.csv.gz"
-    if date >= EXTRA_FROM and os.path.exists(p):
+    # Cordiez and Vea are read on every day that has their file (collected since 11 Nov 2026), so their November
+    # prices can be the "before" side of December's month-against-month report (Ramon's OK, 6 Dec 2026).
+    # They still only COUNT from their from_date in basket.csv (2026-12-01), like every other product.
+    if os.path.exists(p):
         with gzip.open(p, "rt", newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 if all_extra or r["shop"] in EXTRA_SHOPS:

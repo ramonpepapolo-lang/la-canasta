@@ -49,7 +49,7 @@ days = {}
 for path in sorted(glob.glob("data/????-??-??.csv.gz")):
     d = os.path.basename(path)[:10]
     t = {}
-    for r in day_rows(d):  # data/ and, from 1 Dec 2026, Cordiez and Vea from data-extra/
+    for r in day_rows(d):  # data/ and Cordiez and Vea from data-extra/ (they count from 1 Dec 2026)
         key = (r["shop"], str(r["sku_id"]))
         if key not in basket:
             continue

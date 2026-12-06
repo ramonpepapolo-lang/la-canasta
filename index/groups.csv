@@ -531,73 +531,73 @@ date,group,group_name,in_headline_index,index_paid,index_regular
 2026-11-30,alcohol,Alcoholic drinks,yes,102.204,102.232
 2026-11-30,limpieza,Cleaning products,yes,99.029,101.043
 2026-11-30,cuidado_personal,Personal care,no (weight pending),103.22,101.498
-2026-12-01,pan_cereales,Bread and cereals,yes,106.551,101.438
-2026-12-01,carne_vacuna,Beef,yes,102.929,100.454
-2026-12-01,carne_ave,Chicken,yes,95.079,98.722
-2026-12-01,lacteos,Dairy and eggs,yes,103.947,100.665
-2026-12-01,aceites,Oils,yes,98.536,100.587
-2026-12-01,frutas,Fruit,yes,99.641,106.18
-2026-12-01,verduras,Vegetables,yes,76.015,82.138
-2026-12-01,azucar,Sugar and sweets,yes,100.893,101.592
-2026-12-01,otros_alimentos,Other food,yes,104.333,101.636
-2026-12-01,cafe_te_yerba,"Coffee, tea and yerba",yes,101.508,101.041
-2026-12-01,aguas_gaseosas,Water and soft drinks,yes,103.534,102.525
-2026-12-01,alcohol,Alcoholic drinks,yes,104.8,102.135
-2026-12-01,limpieza,Cleaning products,yes,104.233,101.049
-2026-12-01,cuidado_personal,Personal care,no (weight pending),107.515,101.498
-2026-12-02,pan_cereales,Bread and cereals,yes,106.31,101.438
-2026-12-02,carne_vacuna,Beef,yes,102.67,100.513
-2026-12-02,carne_ave,Chicken,yes,95.079,98.722
-2026-12-02,lacteos,Dairy and eggs,yes,103.173,100.948
-2026-12-02,aceites,Oils,yes,97.998,100.587
-2026-12-02,frutas,Fruit,yes,97.892,106.284
-2026-12-02,verduras,Vegetables,yes,73.08,76.8
-2026-12-02,azucar,Sugar and sweets,yes,99.922,101.592
-2026-12-02,otros_alimentos,Other food,yes,102.852,101.725
-2026-12-02,cafe_te_yerba,"Coffee, tea and yerba",yes,101.363,101.13
-2026-12-02,aguas_gaseosas,Water and soft drinks,yes,104.203,103.629
-2026-12-02,alcohol,Alcoholic drinks,yes,104.006,102.209
-2026-12-02,limpieza,Cleaning products,yes,102.739,101.31
-2026-12-02,cuidado_personal,Personal care,no (weight pending),106.371,101.608
-2026-12-03,pan_cereales,Bread and cereals,yes,106.73,101.526
-2026-12-03,carne_vacuna,Beef,yes,102.572,100.588
-2026-12-03,carne_ave,Chicken,yes,95.079,98.722
-2026-12-03,lacteos,Dairy and eggs,yes,103.174,101.015
-2026-12-03,aceites,Oils,yes,98.01,100.587
-2026-12-03,frutas,Fruit,yes,98.827,108.674
-2026-12-03,verduras,Vegetables,yes,72.867,76.065
-2026-12-03,azucar,Sugar and sweets,yes,100.892,102.603
-2026-12-03,otros_alimentos,Other food,yes,103.117,101.951
-2026-12-03,cafe_te_yerba,"Coffee, tea and yerba",yes,101.551,101.25
-2026-12-03,aguas_gaseosas,Water and soft drinks,yes,104.971,103.922
-2026-12-03,alcohol,Alcoholic drinks,yes,104.04,102.276
-2026-12-03,limpieza,Cleaning products,yes,102.717,101.287
-2026-12-03,cuidado_personal,Personal care,no (weight pending),106.327,101.653
-2026-12-04,pan_cereales,Bread and cereals,yes,105.412,101.813
-2026-12-04,carne_vacuna,Beef,yes,102.294,100.588
-2026-12-04,carne_ave,Chicken,yes,92.052,98.722
-2026-12-04,lacteos,Dairy and eggs,yes,102.178,101.202
-2026-12-04,aceites,Oils,yes,96.396,100.967
-2026-12-04,frutas,Fruit,yes,99.779,108.674
-2026-12-04,verduras,Vegetables,yes,72.432,76.577
-2026-12-04,azucar,Sugar and sweets,yes,98.813,102.59
-2026-12-04,otros_alimentos,Other food,yes,100.864,101.944
-2026-12-04,cafe_te_yerba,"Coffee, tea and yerba",yes,98.986,101.359
-2026-12-04,aguas_gaseosas,Water and soft drinks,yes,104.791,104.203
-2026-12-04,alcohol,Alcoholic drinks,yes,104.894,102.728
-2026-12-04,limpieza,Cleaning products,yes,100.966,101.274
-2026-12-04,cuidado_personal,Personal care,no (weight pending),105.953,101.653
-2026-12-05,pan_cereales,Bread and cereals,yes,105.543,100.533
-2026-12-05,carne_vacuna,Beef,yes,101.671,100.588
-2026-12-05,carne_ave,Chicken,yes,92.052,98.722
-2026-12-05,lacteos,Dairy and eggs,yes,101.46,101.146
-2026-12-05,aceites,Oils,yes,96.769,100.967
-2026-12-05,frutas,Fruit,yes,99.238,108.674
-2026-12-05,verduras,Vegetables,yes,71.203,75.369
-2026-12-05,azucar,Sugar and sweets,yes,98.723,102.55
-2026-12-05,otros_alimentos,Other food,yes,100.788,101.944
-2026-12-05,cafe_te_yerba,"Coffee, tea and yerba",yes,99.084,101.434
-2026-12-05,aguas_gaseosas,Water and soft drinks,yes,104.996,104.246
-2026-12-05,alcohol,Alcoholic drinks,yes,104.894,102.728
-2026-12-05,limpieza,Cleaning products,yes,101.651,101.447
-2026-12-05,cuidado_personal,Personal care,no (weight pending),106.407,101.409
+2026-12-01,pan_cereales,Bread and cereals,yes,105.849,101.418
+2026-12-01,carne_vacuna,Beef,yes,102.878,100.451
+2026-12-01,carne_ave,Chicken,yes,97.38,98.722
+2026-12-01,lacteos,Dairy and eggs,yes,103.795,100.66
+2026-12-01,aceites,Oils,yes,98.137,100.587
+2026-12-01,frutas,Fruit,yes,99.718,106.18
+2026-12-01,verduras,Vegetables,yes,76.291,82.138
+2026-12-01,azucar,Sugar and sweets,yes,100.856,101.69
+2026-12-01,otros_alimentos,Other food,yes,104.262,101.616
+2026-12-01,cafe_te_yerba,"Coffee, tea and yerba",yes,101.225,101.086
+2026-12-01,aguas_gaseosas,Water and soft drinks,yes,103.103,102.306
+2026-12-01,alcohol,Alcoholic drinks,yes,103.928,102.159
+2026-12-01,limpieza,Cleaning products,yes,102.525,101.022
+2026-12-01,cuidado_personal,Personal care,no (weight pending),106.358,101.498
+2026-12-02,pan_cereales,Bread and cereals,yes,105.611,101.419
+2026-12-02,carne_vacuna,Beef,yes,102.619,100.51
+2026-12-02,carne_ave,Chicken,yes,97.38,98.722
+2026-12-02,lacteos,Dairy and eggs,yes,103.022,100.943
+2026-12-02,aceites,Oils,yes,97.601,100.587
+2026-12-02,frutas,Fruit,yes,97.969,106.284
+2026-12-02,verduras,Vegetables,yes,73.41,76.8
+2026-12-02,azucar,Sugar and sweets,yes,99.886,101.69
+2026-12-02,otros_alimentos,Other food,yes,102.781,101.705
+2026-12-02,cafe_te_yerba,"Coffee, tea and yerba",yes,101.163,101.274
+2026-12-02,aguas_gaseosas,Water and soft drinks,yes,103.768,103.408
+2026-12-02,alcohol,Alcoholic drinks,yes,103.14,102.233
+2026-12-02,limpieza,Cleaning products,yes,101.056,101.282
+2026-12-02,cuidado_personal,Personal care,no (weight pending),105.226,101.608
+2026-12-03,pan_cereales,Bread and cereals,yes,106.027,101.506
+2026-12-03,carne_vacuna,Beef,yes,102.522,100.585
+2026-12-03,carne_ave,Chicken,yes,97.38,98.722
+2026-12-03,lacteos,Dairy and eggs,yes,103.098,101.01
+2026-12-03,aceites,Oils,yes,97.613,100.587
+2026-12-03,frutas,Fruit,yes,98.904,108.674
+2026-12-03,verduras,Vegetables,yes,73.196,76.065
+2026-12-03,azucar,Sugar and sweets,yes,100.855,102.702
+2026-12-03,otros_alimentos,Other food,yes,103.046,101.931
+2026-12-03,cafe_te_yerba,"Coffee, tea and yerba",yes,101.351,101.395
+2026-12-03,aguas_gaseosas,Water and soft drinks,yes,104.534,103.701
+2026-12-03,alcohol,Alcoholic drinks,yes,103.174,102.3
+2026-12-03,limpieza,Cleaning products,yes,101.035,101.259
+2026-12-03,cuidado_personal,Personal care,no (weight pending),105.183,101.653
+2026-12-04,pan_cereales,Bread and cereals,yes,104.718,101.793
+2026-12-04,carne_vacuna,Beef,yes,102.244,100.585
+2026-12-04,carne_ave,Chicken,yes,94.28,98.722
+2026-12-04,lacteos,Dairy and eggs,yes,102.103,101.197
+2026-12-04,aceites,Oils,yes,96.006,100.967
+2026-12-04,frutas,Fruit,yes,99.857,108.674
+2026-12-04,verduras,Vegetables,yes,72.759,76.577
+2026-12-04,azucar,Sugar and sweets,yes,98.777,102.69
+2026-12-04,otros_alimentos,Other food,yes,100.795,101.924
+2026-12-04,cafe_te_yerba,"Coffee, tea and yerba",yes,98.79,101.504
+2026-12-04,aguas_gaseosas,Water and soft drinks,yes,104.355,103.981
+2026-12-04,alcohol,Alcoholic drinks,yes,104.021,102.753
+2026-12-04,limpieza,Cleaning products,yes,99.312,101.246
+2026-12-04,cuidado_personal,Personal care,no (weight pending),104.813,101.653
+2026-12-05,pan_cereales,Bread and cereals,yes,104.848,100.513
+2026-12-05,carne_vacuna,Beef,yes,101.621,100.585
+2026-12-05,carne_ave,Chicken,yes,94.28,98.722
+2026-12-05,lacteos,Dairy and eggs,yes,101.385,101.14
+2026-12-05,aceites,Oils,yes,96.377,100.967
+2026-12-05,frutas,Fruit,yes,99.315,108.674
+2026-12-05,verduras,Vegetables,yes,71.525,75.369
+2026-12-05,azucar,Sugar and sweets,yes,98.688,102.649
+2026-12-05,otros_alimentos,Other food,yes,100.719,101.924
+2026-12-05,cafe_te_yerba,"Coffee, tea and yerba",yes,98.889,101.579
+2026-12-05,aguas_gaseosas,Water and soft drinks,yes,104.558,104.024
+2026-12-05,alcohol,Alcoholic drinks,yes,104.021,102.753
+2026-12-05,limpieza,Cleaning products,yes,99.986,101.419
+2026-12-05,cuidado_personal,Personal care,no (weight pending),105.262,101.409

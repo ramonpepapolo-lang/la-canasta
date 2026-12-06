@@ -1,0 +1,71 @@
+{
+ "total": 32.761,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "El mismo changuito de panchos y hamburguesas.",
+   "say": "El mismo changuito de panchos y hamburguesas.",
+   "start": 0.12,
+   "end": 2.479,
+   "dur": 2.359,
+   "ps": "el mˈismo ʧaŋɡˈito ðe pˈanʧos i ˌambuɾɣˈesas."
+  },
+  {
+   "k": "h2",
+   "sub": "$115.628 en ChangoMás… o $136.630 en Jumbo.",
+   "say": "Ciento quince mil seiscientos en ChangoMás, o ciento treinta y seis mil seiscientos en Jumbo.",
+   "gap": 0.3,
+   "start": 2.699,
+   "end": 7.819,
+   "dur": 5.12,
+   "ps": "sjˈɛnto kˈinse mˈil sAsjˈɛntos en ʧˈaŋɡo mˈas, o sjˈɛnto tɾˈAnta i sˈAs mˈil sAsjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "34 productos iguales: salchichas, panes, aderezos y papas fritas.",
+   "say": "Treinta y cuatro productos iguales: salchichas, panes, aderezos y papas fritas.",
+   "start": 8.119,
+   "end": 12.553,
+   "dur": 4.433,
+   "ps": "tɾˈAnta i kwˈatɾo pɾoðˈuktos iɣwˈales: salʧˈiʧas, pˈanes, ˌaðeɾˈesos i pˈapas fɾˈitas."
+  },
+  {
+   "k": "w2",
+   "sub": "Día $121.611. Carrefour $127.803. Jumbo, $21.002 más.",
+   "say": "Día, ciento veintiún mil. Carrefour, ciento veintisiete mil ochocientos. Y Jumbo, veintiún mil pesos más.",
+   "start": 12.773,
+   "end": 18.202,
+   "dur": 5.429,
+   "ps": "dˈia, sjˈɛnto βAntjˈun mˈil. kˌarefˈowɾ, sjˈɛnto βˌAntisjˈete mˈil ˌoʧosjˈɛntos. i xˈumbo, bAntjˈun mˈil pˈesos mˈas."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 11 de los 34 están en oferta en ChangoMás.",
+   "say": "Pero ojo: once de los treinta y cuatro están en oferta en ChangoMás.",
+   "gap": 0.3,
+   "start": 18.422,
+   "end": 22.184,
+   "dur": 3.763,
+   "ps": "pˌeɾo ˈoxo: ˈonse ðe los tɾˈAnta i kwˈatɾo estˈan en ofˈeɾta en ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin esas ofertas, pagarías $128.685: más que en Carrefour.",
+   "say": "Sin esas ofertas, pagarías ciento veintiocho mil setecientos: más que en Carrefour.",
+   "start": 22.484,
+   "end": 27.056,
+   "dur": 4.572,
+   "ps": "sin ˈesas ofˈeɾtas, pˌaɣaɾˈias sjˈɛnto βAntjˈoʧo mˈil sˌetesjˈɛntos: mˈas ke en kˌarefˈowɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $21.002. Al año, $252.029.",
+   "say": "Por mes son veintiún mil pesos. Al año, doscientos cincuenta y dos mil.",
+   "start": 27.276,
+   "end": 31.241,
+   "dur": 3.965,
+   "ps": "poɾ mˈes sˈom bAntjˈun mˈil pˈesos. al ˈaɲo, dosjˈɛntos sinkwˈɛnta i ðˈos mˈil."
+  }
+ ]
+}

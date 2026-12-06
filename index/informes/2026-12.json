@@ -3,49 +3,49 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.93,
+ "inflation": -0.89,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -1.29,
- "inflation_core": 0.83,
+ "inflation_other": -1.23,
+ "inflation_core": 0.79,
  "base_date": "2026-11-30",
- "end_date": "2026-12-05",
- "days_of_data": 5,
- "prices_collected": 216184,
+ "end_date": "2026-12-06",
+ "days_of_data": 6,
+ "prices_collected": 262416,
  "headline": {
-  "end_to_end_paid": -0.96,
-  "end_to_end_regular": -0.46,
+  "end_to_end_paid": -0.89,
+  "end_to_end_regular": -0.37,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -1.29,
-  "week_regular": -0.93,
-  "week_paid_core": 2.33,
-  "week_regular_core": 0.83,
+  "week_paid": -1.23,
+  "week_regular": -0.89,
+  "week_paid_core": 2.3,
+  "week_regular_core": 0.79,
   "week_now": [
    "2026-12-01",
-   "2026-12-05"
+   "2026-12-06"
   ],
   "week_before": [
    "2026-11-01",
-   "2026-11-05"
+   "2026-11-06"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -1.43
+   "pct": -1.19
   },
   {
    "shop": "ChangoMas",
-   "pct": -0.46
+   "pct": -0.75
   },
   {
    "shop": "Dia",
-   "pct": -0.4
+   "pct": -0.34
   },
   {
    "shop": "Jumbo",
-   "pct": -3.09
+   "pct": -2.82
   },
   {
    "shop": "Cordiez",
@@ -60,47 +60,42 @@
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 5.22
+   "pct": 5.11
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 2.94
+   "pct": 2.92
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.24
+   "pct": 2.2
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 1.29
+   "pct": 1.33
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.91
+   "pct": 0.88
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 0.91
-  },
-  {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": 0.83
+   "pct": 0.88
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.75
+   "pct": 0.73
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 0.49
+   "pct": 0.48
   },
   {
    "group": "carne_vacuna",
@@ -108,30 +103,35 @@
    "pct": 0.16
   },
   {
-   "group": "otros_alimentos",
-   "in_headline": true,
-   "pct": 0.05
-  },
-  {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.04
+   "pct": 0.03
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 0.03
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": 0.02
   },
   {
    "group": "carne_ave",
    "in_headline": true,
-   "pct": -0.17
+   "pct": -0.15
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -20.17
+   "pct": -19.36
   }
  ],
- "products_compared": 1103,
- "products_up": 449,
- "products_down": 184,
- "products_same": 470,
+ "products_compared": 1119,
+ "products_up": 461,
+ "products_down": 185,
+ "products_same": 473,
  "top_up": [
   {
    "type": "banana",
@@ -145,7 +145,7 @@
    "regular_pct": 44.02,
    "regular_before": 2499.0,
    "regular_now": 3599.0,
-   "paid_pct": -3.77
+   "paid_pct": -7.81
   },
   {
    "type": "detergente",
@@ -159,7 +159,7 @@
    "regular_pct": 20.75,
    "regular_before": 4559.0,
    "regular_now": 5505.0,
-   "paid_pct": 77.57
+   "paid_pct": 81.13
   },
   {
    "type": "arroz",
@@ -173,7 +173,7 @@
    "regular_pct": 17.46,
    "regular_before": 1489.0,
    "regular_now": 1749.0,
-   "paid_pct": -3.73
+   "paid_pct": 1.29
   },
   {
    "type": "mayonesa",
@@ -195,13 +195,13 @@
    "shop": "Carrefour",
    "sku_id": "92296",
    "name": "Yerba mate Natura 500 g.",
-   "before": 1884.2,
+   "before": 1921.0,
    "now": 2200.0,
-   "pct": 16.76,
-   "regular_pct": 16.76,
-   "regular_before": 1884.2,
+   "pct": 14.52,
+   "regular_pct": 14.52,
+   "regular_before": 1921.0,
    "regular_now": 2200.0,
-   "paid_pct": 16.76
+   "paid_pct": 14.52
   }
  ],
  "top_down": [
@@ -211,13 +211,13 @@
    "shop": "Dia",
    "sku_id": "90141",
    "name": "Cebolla Elegida Premium x Kg.",
-   "before": 3170.0,
-   "now": 1770.0,
-   "pct": -44.16,
-   "regular_pct": -44.16,
-   "regular_before": 3170.0,
-   "regular_now": 1770.0,
-   "paid_pct": -44.16
+   "before": 3140.0,
+   "now": 1740.0,
+   "pct": -44.59,
+   "regular_pct": -44.59,
+   "regular_before": 3140.0,
+   "regular_now": 1740.0,
+   "paid_pct": -44.59
   },
   {
    "type": "cebolla",
@@ -225,41 +225,13 @@
    "shop": "Dia",
    "sku_id": "90063",
    "name": "Cebolla Comercial en bolsa malla x Kg.",
-   "before": 2870.0,
-   "now": 1710.0,
-   "pct": -40.42,
-   "regular_pct": -40.42,
-   "regular_before": 2870.0,
-   "regular_now": 1710.0,
-   "paid_pct": -40.42
-  },
-  {
-   "type": "queso_cremoso",
-   "type_en": "Soft cheese (cremoso)",
-   "shop": "Carrefour",
-   "sku_id": "204361",
-   "name": "Queso cuartirolo Tremblay 300 g.",
-   "before": 4471.8,
-   "now": 3190.0,
-   "pct": -28.66,
-   "regular_pct": -28.66,
-   "regular_before": 4471.8,
-   "regular_now": 3190.0,
-   "paid_pct": -28.66
-  },
-  {
-   "type": "cebolla",
-   "type_en": "Onions",
-   "shop": "Carrefour",
-   "sku_id": "7968",
-   "name": "Cebolla x kg.",
-   "before": 3479.0,
-   "now": 2499.0,
-   "pct": -28.17,
-   "regular_pct": -28.17,
-   "regular_before": 3479.0,
-   "regular_now": 2499.0,
-   "paid_pct": -45.13
+   "before": 2840.0,
+   "now": 1690.0,
+   "pct": -40.49,
+   "regular_pct": -40.49,
+   "regular_before": 2840.0,
+   "regular_now": 1690.0,
+   "paid_pct": -40.49
   },
   {
    "type": "cebolla",
@@ -267,13 +239,41 @@
    "shop": "ChangoMas",
    "sku_id": "203195",
    "name": "Cebolla 350 G Cebolla 350g",
-   "before": 2899.0,
-   "now": 2099.0,
-   "pct": -27.6,
-   "regular_pct": -27.6,
-   "regular_before": 2899.0,
-   "regular_now": 2099.0,
-   "paid_pct": -42.08
+   "before": 2882.33,
+   "now": 2065.67,
+   "pct": -28.33,
+   "regular_pct": -28.33,
+   "regular_before": 2882.33,
+   "regular_now": 2065.67,
+   "paid_pct": -43.22
+  },
+  {
+   "type": "queso_cremoso",
+   "type_en": "Soft cheese (cremoso)",
+   "shop": "Carrefour",
+   "sku_id": "204361",
+   "name": "Queso cuartirolo Tremblay 300 g.",
+   "before": 4379.67,
+   "now": 3190.0,
+   "pct": -27.16,
+   "regular_pct": -27.16,
+   "regular_before": 4379.67,
+   "regular_now": 3190.0,
+   "paid_pct": -27.16
+  },
+  {
+   "type": "cebolla",
+   "type_en": "Onions",
+   "shop": "Carrefour",
+   "sku_id": "7968",
+   "name": "Cebolla x kg.",
+   "before": 3349.0,
+   "now": 2499.0,
+   "pct": -25.38,
+   "regular_pct": -25.38,
+   "regular_before": 3349.0,
+   "regular_now": 2499.0,
+   "paid_pct": -43.6
   }
  ],
  "top_kind": "regular",
@@ -319,6 +319,13 @@
    "regular": 99.044,
    "paid7": 99.122,
    "regular7": 99.316
+  },
+  {
+   "date": "2026-12-06",
+   "paid": 98.511,
+   "regular": 99.14,
+   "paid7": 99.273,
+   "regular7": 99.256
   }
  ]
 }

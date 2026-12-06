@@ -1,12 +1,12 @@
 {
- "date": "2026-12-05",
- "previous": "2026-12-04",
+ "date": "2026-12-06",
+ "previous": "2026-12-05",
  "index": {
-  "date": "2026-12-05",
-  "paid": 98.499,
-  "regular": 99.06,
-  "day_change": -0.29,
-  "days_of_data": 43,
+  "date": "2026-12-06",
+  "paid": 98.511,
+  "regular": 99.14,
+  "day_change": 0.08,
+  "days_of_data": 44,
   "series": [
    [
     "2026-10-24",
@@ -200,40 +200,45 @@
    ],
    [
     "2026-12-01",
-    100.495,
-    99.476
+    100.412,
+    99.458
    ],
    [
     "2026-12-02",
-    99.692,
-    99.091
+    99.619,
+    99.075
    ],
    [
     "2026-12-03",
-    99.88,
-    99.219
+    99.816,
+    99.203
    ],
    [
     "2026-12-04",
-    98.79,
-    99.383
+    98.727,
+    99.367
    ],
    [
     "2026-12-05",
-    98.499,
-    99.06
+    98.436,
+    99.044
+   ],
+   [
+    "2026-12-06",
+    98.511,
+    99.14
    ]
   ],
   "mode": "week",
-  "week_paid": -0.08,
-  "week_regular": -0.55,
+  "week_paid": -0.01,
+  "week_regular": -0.66,
   "now": [
-   "2026-11-29",
-   "2026-12-05"
+   "2026-11-30",
+   "2026-12-06"
   ],
   "before": [
-   "2026-11-22",
-   "2026-11-28"
+   "2026-11-23",
+   "2026-11-29"
   ]
  },
  "ranking": {
@@ -241,216 +246,153 @@
   "label_en": "Week of 1 to 7 December 2026",
   "days": [
    "2026-12-01",
-   "2026-12-05"
+   "2026-12-06"
   ],
-  "n_products": 295,
+  "n_products": 315,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1260012.86,
+    "total": 1338594.73,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1323150.35,
-    "pct": 5.01
+    "shop": "ChangoMas",
+    "total": 1404783.88,
+    "pct": 4.94
    },
    {
-    "shop": "ChangoMas",
-    "total": 1327124.53,
-    "pct": 5.33
+    "shop": "Carrefour",
+    "total": 1416503.81,
+    "pct": 5.82
    },
    {
     "shop": "Jumbo",
-    "total": 1482426.0,
-    "pct": 17.65
+    "total": 1585977.1,
+    "pct": 18.48
    }
   ]
  },
  "down": [
   {
-   "shop": "Carrefour",
-   "name": "Rollo de cocina Elegante x3 50 paños",
-   "type": "rollo_cocina",
-   "before": 3000.0,
-   "now": 1989.0,
-   "pct": -33.7,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Asado De Tira De Novillito 1 Kg",
-   "type": "asado",
-   "before": 17299.0,
-   "now": 11989.0,
-   "pct": -30.7,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Queso Cremoso Aliada 600 G",
-   "type": "queso_cremoso",
-   "before": 12639.0,
-   "now": 8990.0,
-   "pct": -28.9,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Queso Provoleta La Serenísima 180 G",
-   "type": "provoleta",
-   "before": 8689.0,
-   "now": 6516.75,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Queso Provoleta Nuestra Fiambreria Santa Rosa Trozada 200g",
-   "type": "provoleta",
-   "before": 48729.0,
-   "now": 36546.75,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Queso Provoleta Vacalin 320g",
-   "type": "provoleta",
-   "before": 10419.0,
-   "now": 7814.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
    "shop": "Dia",
-   "name": "Caldo De Verdura Maggi X 12 Ud.",
-   "type": "caldo",
-   "before": 1465.8,
-   "now": 1099.0,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Batata x Kg.",
-   "type": "batata",
-   "before": 3790.0,
-   "now": 2990.0,
-   "pct": -21.1,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pepino x Kg.",
-   "type": "pepino",
-   "before": 2490.0,
-   "now": 1990.0,
+   "name": "Palta X 1 Ud.",
+   "type": "palta",
+   "before": 1490.0,
+   "now": 1190.0,
    "pct": -20.1,
    "why": "list_down"
   },
   {
    "shop": "ChangoMas",
-   "name": "Zanahoria 250 G",
-   "type": "zanahoria",
-   "before": 1599.0,
-   "now": 1299.0,
-   "pct": -18.8,
-   "why": "promo_start"
+   "name": "Zapallo Coreano 500g Zapallo Coreano 1kg",
+   "type": "zapallo",
+   "before": 2549.25,
+   "now": 2099.25,
+   "pct": -17.7,
+   "why": "list_down"
   },
   {
    "shop": "ChangoMas",
-   "name": "Banana 1 Kg",
-   "type": "banana",
-   "before": 2249.25,
-   "now": 1849.0,
-   "pct": -17.8,
-   "why": "promo_start"
+   "name": "Papa 500 G",
+   "type": "papa",
+   "before": 2024.25,
+   "now": 1724.25,
+   "pct": -14.8,
+   "why": "list_down"
   },
   {
-   "shop": "Dia",
-   "name": "Anco x Kg.",
-   "type": "zapallo",
-   "before": 2990.0,
-   "now": 2490.0,
-   "pct": -16.7,
+   "shop": "ChangoMas",
+   "name": "Cebolla 350 G Cebolla 350g",
+   "type": "cebolla",
+   "before": 1574.25,
+   "now": 1424.25,
+   "pct": -9.5,
    "why": "list_down"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Batata 500 G",
+   "type": "batata",
+   "before": 3499.0,
+   "now": 3299.0,
+   "pct": -5.7,
+   "why": "list_down"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Papa cepillada x kg.",
+   "type": "papa",
+   "before": 2049.0,
+   "now": 2299.0,
+   "pct": 12.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Tomate Redondo 500 G",
+   "type": "tomate",
+   "before": 2999.25,
+   "now": 3749.25,
+   "pct": 25.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Ricota Silvia 500 g.",
+   "type": "ricota",
+   "before": 2679.0,
+   "now": 3649.0,
+   "pct": 36.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Choclo 500 G",
+   "type": "choclo",
+   "before": 1999.0,
+   "now": 3899.0,
+   "pct": 95.0,
+   "why": "list_up"
   }
  ],
  "up": [
   {
+   "shop": "ChangoMas",
+   "name": "Choclo 500 G",
+   "type": "choclo",
+   "before": 1999.0,
+   "now": 3899.0,
+   "pct": 95.0,
+   "why": "list_up"
+  },
+  {
    "shop": "Carrefour",
-   "name": "Tomate x kg.",
+   "name": "Ricota Silvia 500 g.",
+   "type": "ricota",
+   "before": 2679.0,
+   "now": 3649.0,
+   "pct": 36.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Tomate Redondo 500 G",
    "type": "tomate",
-   "before": 3499.0,
-   "now": 4790.0,
-   "pct": 36.9,
+   "before": 2999.25,
+   "now": 3749.25,
+   "pct": 25.0,
    "why": "list_up"
   },
   {
-   "shop": "Jumbo",
-   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
-   "type": "tomate",
-   "before": 4799.0,
-   "now": 5499.0,
-   "pct": 14.6,
-   "why": "price"
-  },
-  {
-   "shop": "Dia",
-   "name": "Polenta Prestopronta 490 Gr.",
-   "type": "polenta",
-   "before": 1590.0,
-   "now": 1769.0,
-   "pct": 11.3,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Harina 0000 Maxima Mp",
-   "type": "harina_000",
-   "before": 1200.0,
-   "now": 1300.0,
-   "pct": 8.3,
-   "why": "price"
-  },
-  {
-   "shop": "Dia",
-   "name": "Yerba Mate Mañanita 4 Flex 1 Kg.",
-   "type": "yerba",
-   "before": 5700.0,
-   "now": 6140.0,
-   "pct": 7.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Yerba Mate Unión 4 Flex 1 Kg.",
-   "type": "yerba",
-   "before": 5700.0,
-   "now": 6140.0,
-   "pct": 7.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Zapallito Redondo Por Kg",
-   "type": "zapallito",
-   "before": 1599.0,
-   "now": 1699.0,
-   "pct": 6.3,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Berenjena Violeta Por Kg",
-   "type": "berenjena",
-   "before": 3799.0,
-   "now": 3999.0,
-   "pct": 5.3,
-   "why": "price"
+   "shop": "Carrefour",
+   "name": "Papa cepillada x kg.",
+   "type": "papa",
+   "before": 2049.0,
+   "now": 2299.0,
+   "pct": 12.2,
+   "why": "promo_end"
   }
  ],
- "n_down": 26,
- "n_up": 8
+ "n_down": 5,
+ "n_up": 4
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 16742.43,
+     "total": 17223.74,
      "complete": false,
      "missing": [
       "pan"
@@ -160,10 +160,10 @@
        "ing": "provoleta",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 22900.0,
-       "cost": 1832.0,
-       "name": "Queso provoleta Vaquero fraccionado",
-       "sku_id": "219783",
+       "unit_price": 18900.0,
+       "cost": 1512.0,
+       "name": "Queso provolone hilado Lucrecia x kg.",
+       "sku_id": "120927",
        "promo": true
       },
       {
@@ -210,10 +210,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2520.0,
-       "cost": 1260.0,
-       "name": "Cerveza Mecklenburger Pilsener 500 ml",
-       "sku_id": "9760",
+       "unit_price": 4122.62,
+       "cost": 2061.31,
+       "name": "Cerveza rubia Imperial 473 ml",
+       "sku_id": "11752",
        "promo": true
       },
       {
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 16881.95,
+     "total": 17495.61,
      "complete": false,
      "missing": [
       "pan",
@@ -491,8 +491,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 2999.25,
-       "cost": 359.91,
+       "unit_price": 3749.25,
+       "cost": 449.91,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
        "promo": true
@@ -501,8 +501,8 @@
        "ing": "cebolla",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 1574.25,
-       "cost": 125.94,
+       "unit_price": 1424.25,
+       "cost": 113.94,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": true
@@ -527,10 +527,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3697.67,
-       "cost": 1848.84,
-       "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
-       "sku_id": "244065",
+       "unit_price": 4769.0,
+       "cost": 2384.5,
+       "name": "Cerveza Clasica Quilmes Retornable 1 L",
+       "sku_id": "545",
        "promo": false
       },
       {
@@ -862,7 +862,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 41008.98,
+     "total": 35925.65,
      "complete": false,
      "missing": [
       "pollo"
@@ -1019,8 +1019,8 @@
        "ing": "papa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2049.0,
-       "cost": 2049.0,
+       "unit_price": 2299.0,
+       "cost": 2299.0,
        "name": "Papa cepillada x kg.",
        "sku_id": "34549",
        "promo": true
@@ -1062,7 +1062,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 47194.63,
+     "total": 42047.13,
      "complete": false,
      "missing": [
       "leche"
@@ -1089,10 +1089,10 @@
        "ing": "yogur",
        "qty": 1,
        "fixed": false,
-       "unit_price": 5500.0,
-       "cost": 5500.0,
-       "name": "Yogur Milkaut Zero Vainilla Sachet 900g",
-       "sku_id": "3094001",
+       "unit_price": 5111.11,
+       "cost": 5111.11,
+       "name": "Yogur Frutilla Sachet X 900 Gr Ilolay",
+       "sku_id": "3066301",
        "promo": false
       },
       {
@@ -1229,10 +1229,10 @@
        "ing": "queso",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 12490.0,
-       "cost": 3122.5,
-       "name": "Queso Cremoso Cremac-sob-kg-1",
-       "sku_id": "45158",
+       "unit_price": 13900.0,
+       "cost": 3475.0,
+       "name": "Queso Cremoso Cuisine & Co Por Kilo",
+       "sku_id": "1360596",
        "promo": false
       },
       {
@@ -1262,7 +1262,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 35967.93,
+     "total": 30819.04,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1291,10 +1291,10 @@
        "ing": "yogur",
        "qty": 1,
        "fixed": false,
-       "unit_price": 5298.89,
-       "cost": 5298.89,
-       "name": "Yogur Entero La Serenísima Frutilla 900g",
-       "sku_id": "213667",
+       "unit_price": 4506.92,
+       "cost": 4506.92,
+       "name": "Yogur Entero La Serenísima Frutilla 1300g",
+       "sku_id": "241566",
        "promo": false
       },
       {
@@ -1391,8 +1391,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 2999.25,
-       "cost": 2099.47,
+       "unit_price": 3749.25,
+       "cost": 2624.47,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
        "promo": true
@@ -1411,8 +1411,8 @@
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1574.25,
-       "cost": 787.12,
+       "unit_price": 1424.25,
+       "cost": 712.12,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": true
@@ -1421,8 +1421,8 @@
        "ing": "papa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2024.25,
-       "cost": 2024.25,
+       "unit_price": 1724.25,
+       "cost": 1724.25,
        "name": "Papa 500 G",
        "sku_id": "203532",
        "promo": true
@@ -1462,10 +1462,12 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 41062.57,
-     "complete": true,
-     "missing": [],
-     "kcal": 19267,
+     "total": 35701.46,
+     "complete": false,
+     "missing": [
+      "yogur"
+     ],
+     "kcal": 18667,
      "items": [
       {
        "ing": "avena",
@@ -1491,11 +1493,7 @@
        "ing": "yogur",
        "qty": 1,
        "fixed": false,
-       "unit_price": 5361.11,
-       "cost": 5361.11,
-       "name": "Yogur Entero Milkaut Sachet Sabor Frutilla 900 Gr.",
-       "sku_id": "12747",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "huevos",
@@ -1658,20 +1656,21 @@
        "promo": true
       }
      ],
-     "lacks": [],
+     "lacks": [
+      "yogur"
+     ],
      "fixed_total": 0
     }
    },
    "ranking": [
     "ChangoMas",
-    "Carrefour",
     "Dia",
+    "Carrefour",
     "Jumbo"
    ],
    "cheapest": "ChangoMas",
    "common": [
     "avena",
-    "yogur",
     "huevos",
     "atun",
     "lentejas",
@@ -1792,7 +1791,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 40847.33,
+     "total": 40826.33,
      "complete": false,
      "missing": [
       "carne_picada",
@@ -1896,8 +1895,8 @@
        "ing": "papa",
        "qty": 2,
        "fixed": false,
-       "unit_price": 2049.0,
-       "cost": 4098.0,
+       "unit_price": 2299.0,
+       "cost": 4598.0,
        "name": "Papa cepillada x kg.",
        "sku_id": "34549",
        "promo": true
@@ -1956,10 +1955,10 @@
        "ing": "mayonesa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1600.0,
-       "cost": 1600.0,
-       "name": "Mayonesa Natura 237 g.",
-       "sku_id": "4438",
+       "unit_price": 1079.0,
+       "cost": 1079.0,
+       "name": "Mayonesa Fiesta 237 grs",
+       "sku_id": "148675",
        "promo": false
       },
       {
@@ -1980,7 +1979,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 42147.33,
+     "total": 42499.83,
      "complete": false,
      "missing": [
       "leche"
@@ -2137,10 +2136,10 @@
        "ing": "queso",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 12490.0,
-       "cost": 3122.5,
-       "name": "Queso Cremoso Cremac-sob-kg-1",
-       "sku_id": "45158",
+       "unit_price": 13900.0,
+       "cost": 3475.0,
+       "name": "Queso Cremoso Cuisine & Co Por Kilo",
+       "sku_id": "1360596",
        "promo": false
       },
       {
@@ -2170,7 +2169,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 37736.05,
+     "total": 37061.05,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2279,8 +2278,8 @@
        "ing": "papa",
        "qty": 2,
        "fixed": false,
-       "unit_price": 2024.25,
-       "cost": 4048.5,
+       "unit_price": 1724.25,
+       "cost": 3448.5,
        "name": "Papa 500 G",
        "sku_id": "203532",
        "promo": true
@@ -2289,8 +2288,8 @@
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1574.25,
-       "cost": 787.12,
+       "unit_price": 1424.25,
+       "cost": 712.12,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": true
@@ -2501,8 +2500,8 @@
        "fixed": false,
        "unit_price": 970.0,
        "cost": 2910.0,
-       "name": "Galletitas Crackers Dia 303 Gr.",
-       "sku_id": "299065",
+       "name": "Galletitas Crackers Clásicas Cuquets 330 Gr.",
+       "sku_id": "133971",
        "promo": true
       },
       {

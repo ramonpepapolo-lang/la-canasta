@@ -1,27 +1,39 @@
 {
- "when_utc": "2026-12-07 14:42",
+ "when_utc": "2026-12-07 20:59",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6060,
-  "/": 5766,
+  "TOTAL": 6066,
+  "/": 5770,
   "/precios/": 32,
   "/canastas/": 30,
-  "/informes.html": 65,
+  "/informes.html": 66,
   "/metodo.html": 37,
   "/articulos.html": 17,
   "/ramon-pepa.html": 33,
-  "/prensa.html": 10,
+  "/prensa.html": 11,
   "/precios/supermercado-mas-barato.html": 13
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "922",
-  "views_total_text": "256,268",
-  "views_sum_of_videos": 256732,
-  "videos": 69,
+  "views_total_text": "256,723",
+  "views_sum_of_videos": 116971,
+  "videos": 70,
   "list": [
+   {
+    "id": "42xc_NTMm48",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Misma higiene personal: $38.654 más cara en Jumbo que en Día",
+    "published": "2026-12-07",
+    "views": 0,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "hyN9eLiTdog",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "Panchos y hamburguesas: $21.002 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-06",
-    "views": 38,
+    "views": 41,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -140,7 +152,7 @@
     "views": 413,
     "views_exact": true,
     "likes": 3,
-    "comments": null
+    "comments": 7
    },
    {
     "id": "Fb0hBLEmMkc",
@@ -194,21 +206,21 @@
     "id": "5eCrrPv6Gbg",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
-    "published": "2026-11-29",
+    "published": "",
     "views": 23,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
     "id": "hV9sRcc0Gq8",
-    "debug": "https://www.youtube.com/watch?v=hV9sRcc0Gq8&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
-    "published": "2026-11-29",
+    "published": "",
     "views": 13,
     "views_exact": true,
     "likes": null,
@@ -300,11 +312,11 @@
    },
    {
     "id": "2wkxKbiHD8Q",
-    "debug": "https://www.youtube.com/watch?v=2wkxKbiHD8Q&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
-    "published": "2026-11-22",
+    "published": "",
     "views": 24,
     "views_exact": true,
     "likes": null,
@@ -312,14 +324,14 @@
    },
    {
     "id": "J8cL6VaFq00",
-    "debug": "https://www.youtube.com/watch?v=J8cL6VaFq00&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
-    "published": "2026-11-22",
+    "published": "",
     "views": 20,
     "views_exact": true,
-    "likes": null,
+    "likes": 1,
     "comments": null
    },
    {
@@ -353,7 +365,7 @@
     "player_status": null,
     "title": "Cerveza Brahma 710 ml: $2.080 en Día, $4.200 en Jumbo",
     "published": "2026-11-19",
-    "views": 58,
+    "views": 59,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -372,50 +384,50 @@
    },
    {
     "id": "jIYG_hhlfwA",
-    "debug": "https://www.youtube.com/watch?v=jIYG_hhlfwA&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
-    "published": "2026-11-17",
+    "published": "",
     "views": 23,
     "views_exact": true,
-    "likes": null,
+    "likes": 1,
     "comments": null
    },
    {
     "id": "LQS8enkY2BA",
-    "debug": "https://www.youtube.com/watch?v=LQS8enkY2BA&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "Reporte semanal: misma cerveza, +43% en un súper y −21% en otro | Semana del 8 al 14 de noviembre",
-    "published": "2026-11-17",
+    "published": "",
     "views": 20,
     "views_exact": true,
-    "likes": null,
+    "likes": 1,
     "comments": null
    },
    {
     "id": "fAwE77ipmCM",
-    "debug": "https://www.youtube.com/watch?v=fAwE77ipmCM&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
-    "published": "2026-11-17",
+    "published": "",
     "views": 18,
     "views_exact": true,
-    "likes": null,
+    "likes": 1,
     "comments": null
    },
    {
     "id": "cSz2RWeW-xM",
-    "debug": "https://www.youtube.com/watch?v=cSz2RWeW-xM&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
-    "published": "2026-11-17",
+    "published": "",
     "views": 6,
     "views_exact": true,
-    "likes": null,
+    "likes": 1,
     "comments": null
    },
    {
@@ -624,26 +636,26 @@
    },
    {
     "id": "Y9JkCvIlXLk",
-    "debug": "https://www.youtube.com/watch?v=Y9JkCvIlXLk&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "What is La Canasta? Argentina's supermarket price index, measured every day",
-    "published": "2026-11-04",
+    "published": "",
     "views": 57,
     "views_exact": true,
-    "likes": null,
+    "likes": 2,
     "comments": null
    },
    {
     "id": "JjtoCbpvaQg",
-    "debug": "https://www.youtube.com/watch?v=JjtoCbpvaQg&amp;hl=en",
+    "debug": " - YouTube",
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
-    "published": "2026-11-04",
-    "views": 6701,
-    "views_exact": true,
-    "likes": null,
+    "published": "",
+    "views": null,
+    "views_exact": false,
+    "likes": 12,
     "comments": null
    },
    {
@@ -691,8 +703,8 @@
     "published": "2026-11-02",
     "views": 2580,
     "views_exact": true,
-    "likes": 216,
-    "comments": null
+    "likes": 215,
+    "comments": 1
    },
    {
     "id": "uYOS0ICnMvA",
@@ -728,7 +740,7 @@
     "views": 21,
     "views_exact": true,
     "likes": 2,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "XoBQeQhf8Aw",
@@ -740,7 +752,7 @@
     "views": 24152,
     "views_exact": true,
     "likes": 326,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "L1E_gsxHEb8",
@@ -752,7 +764,7 @@
     "views": 30,
     "views_exact": true,
     "likes": 2,
-    "comments": null
+    "comments": 3
    },
    {
     "id": "sq4QiYlzBHI",
@@ -775,8 +787,8 @@
     "published": "2026-10-29",
     "views": 11374,
     "views_exact": true,
-    "likes": 749,
-    "comments": null
+    "likes": 748,
+    "comments": 2
    },
    {
     "id": "EimZGNWwnkQ",
@@ -797,34 +809,34 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 12353,
+    "views": 12382,
     "views_exact": true,
     "likes": 7,
     "comments": null
    },
    {
     "id": "Sg7xwPm2cvA",
-    "debug": "https://www.youtube.com/watch?v=Sg7xwPm2cvA&amp;hl=en",
+    "debug": null,
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
-    "published": "2026-10-28",
+    "published": "",
     "views": 46,
     "views_exact": true,
-    "likes": null,
+    "likes": 3,
     "comments": null
    },
    {
     "id": "fKmu-LsOw64",
-    "debug": "https://www.youtube.com/watch?v=fKmu-LsOw64&amp;hl=en",
+    "debug": " - YouTube",
     "views_text": null,
-    "player_status": "UNPLAYABLE",
+    "player_status": "error Expecting value: line 1 column 1 (char 0)",
     "title": "La Canasta: medimos los precios del súper en Argentina todos los días - (Supermarket Inflation)",
-    "published": "2026-10-28",
-    "views": 133114,
-    "views_exact": true,
-    "likes": null,
-    "comments": null
+    "published": "",
+    "views": null,
+    "views_exact": false,
+    "likes": 8,
+    "comments": 1
    },
    {
     "id": "tlgFxGkcb_Y",
@@ -836,7 +848,7 @@
     "views": 275,
     "views_exact": true,
     "likes": 4,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "EyudS8G5EmA",
@@ -845,10 +857,10 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 22901,
+    "views": 22922,
     "views_exact": true,
     "likes": 5,
-    "comments": null
+    "comments": 2
    }
   ]
  },
@@ -860,10 +872,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 86,
-  "tweet_count": 115,
+  "media_count": 88,
+  "tweet_count": 117,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-07",
+    "text": "Semana del 1 al 7/12, los mismos 296 productos: Día fue el más barato y Jumbo, 19% más car",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-07",
+    "text": "Misma higiene personal, los mismos 19 productos con el mismo código de barras: $112.524 en",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-06",
     "text": "Los mismos 204 productos, día por día. ChangoMás bajó 9,5% el viernes 4 ($88.707 menos en ",
@@ -879,26 +911,6 @@
     "text": "El mismo changuito de panchos y hamburguesas, 34 productos con el mismo código de barras: ",
     "bookmark_count": 0,
     "impression_count": 2,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Weekly report 🛒 Nov 29 to Dec 5\n\n374 products went up, 138 went down. Yet groceries overal",
-    "bookmark_count": 0,
-    "impression_count": 2,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-06",
-    "text": "Reporte semanal 🛒 29/11 al 5/12\n\nSubieron 374 productos y bajaron 138. Pero el súper en to",
-    "bookmark_count": 0,
-    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

@@ -5,40 +5,40 @@
   "end": "2026-12-07",
   "label_es": "Semana del 1 al 7 de diciembre de 2026",
   "label_en": "Week of 1 to 7 December 2026",
-  "complete": false,
+  "complete": true,
   "days": [
    "2026-12-01",
-   "2026-12-06"
+   "2026-12-07"
   ],
-  "days_of_data": 6,
-  "n_products": 315,
+  "days_of_data": 7,
+  "n_products": 296,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1338594.73,
+    "total": 1224539.32,
     "pct": 0.0
    },
    {
     "shop": "ChangoMas",
-    "total": 1404783.88,
-    "pct": 4.94
+    "total": 1281979.55,
+    "pct": 4.69
    },
    {
     "shop": "Carrefour",
-    "total": 1416503.81,
-    "pct": 5.82
+    "total": 1308521.18,
+    "pct": 6.86
    },
    {
     "shop": "Jumbo",
-    "total": 1585977.1,
-    "pct": 18.48
+    "total": 1459141.22,
+    "pct": 19.16
    }
   ],
   "cheapest_count": {
-   "Carrefour": 118,
+   "Carrefour": 106,
    "Jumbo": 3,
-   "ChangoMas": 120,
-   "Dia": 119
+   "ChangoMas": 115,
+   "Dia": 111
   },
   "examples": [
    {
@@ -54,19 +54,19 @@
     "ean": "7794626012846",
     "name": "Pañales Huggies Soft Comfort G X 40 Ud.",
     "low_shop": "Dia",
-    "low": 15833.33,
+    "low": 15742.86,
     "high_shop": "ChangoMas",
     "high": 31639.0,
-    "pct": 99.8
+    "pct": 101.0
    },
    {
     "ean": "8445291121881",
     "name": "Cacao en Polvo 360 Grs Nesquik",
     "low_shop": "Carrefour",
-    "low": 3533.33,
+    "low": 3465.71,
     "high_shop": "Jumbo",
     "high": 6427.0,
-    "pct": 81.9
+    "pct": 85.4
    }
   ]
  },

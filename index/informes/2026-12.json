@@ -3,49 +3,49 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.89,
+ "inflation": -0.87,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -1.23,
- "inflation_core": 0.79,
+ "inflation_other": -1.34,
+ "inflation_core": 0.75,
  "base_date": "2026-11-30",
- "end_date": "2026-12-06",
- "days_of_data": 6,
- "prices_collected": 262416,
+ "end_date": "2026-12-07",
+ "days_of_data": 7,
+ "prices_collected": 308686,
  "headline": {
-  "end_to_end_paid": -0.89,
-  "end_to_end_regular": -0.37,
+  "end_to_end_paid": -0.41,
+  "end_to_end_regular": -0.35,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -1.23,
-  "week_regular": -0.89,
-  "week_paid_core": 2.3,
-  "week_regular_core": 0.79,
+  "week_paid": -1.34,
+  "week_regular": -0.87,
+  "week_paid_core": 2.08,
+  "week_regular_core": 0.75,
   "week_now": [
    "2026-12-01",
-   "2026-12-06"
+   "2026-12-07"
   ],
   "week_before": [
    "2026-11-01",
-   "2026-11-06"
+   "2026-11-07"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -1.19
+   "pct": -0.92
   },
   {
    "shop": "ChangoMas",
-   "pct": -0.75
+   "pct": -0.82
   },
   {
    "shop": "Dia",
-   "pct": -0.34
+   "pct": -0.53
   },
   {
    "shop": "Jumbo",
-   "pct": -2.82
+   "pct": -2.53
   },
   {
    "shop": "Cordiez",
@@ -60,42 +60,42 @@
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 5.11
+   "pct": 5.04
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 2.92
+   "pct": 2.89
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.2
+   "pct": 2.18
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 1.33
+   "pct": 1.21
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.88
+   "pct": 0.95
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 0.88
+   "pct": 0.85
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.73
+   "pct": 0.66
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 0.48
+   "pct": 0.44
   },
   {
    "group": "carne_vacuna",
@@ -110,28 +110,28 @@
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 0.03
+   "pct": 0.01
   },
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": 0.02
+   "pct": -0.09
   },
   {
    "group": "carne_ave",
    "in_headline": true,
-   "pct": -0.15
+   "pct": -0.13
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -19.36
+   "pct": -18.79
   }
  ],
- "products_compared": 1119,
- "products_up": 461,
- "products_down": 185,
- "products_same": 473,
+ "products_compared": 1141,
+ "products_up": 471,
+ "products_down": 183,
+ "products_same": 487,
  "top_up": [
   {
    "type": "banana",
@@ -145,7 +145,7 @@
    "regular_pct": 44.02,
    "regular_before": 2499.0,
    "regular_now": 3599.0,
-   "paid_pct": -7.81
+   "paid_pct": -10.52
   },
   {
    "type": "detergente",
@@ -153,13 +153,13 @@
    "shop": "Dia",
    "sku_id": "307689",
    "name": "Detergente Magistral Ultra Limon Botella 500 Ml.",
-   "before": 4559.0,
+   "before": 4656.14,
    "now": 5505.0,
-   "pct": 20.75,
-   "regular_pct": 20.75,
-   "regular_before": 4559.0,
+   "pct": 18.23,
+   "regular_pct": 18.23,
+   "regular_before": 4656.14,
    "regular_now": 5505.0,
-   "paid_pct": 81.13
+   "paid_pct": 80.24
   },
   {
    "type": "arroz",
@@ -173,7 +173,7 @@
    "regular_pct": 17.46,
    "regular_before": 1489.0,
    "regular_now": 1749.0,
-   "paid_pct": 1.29
+   "paid_pct": 5.22
   },
   {
    "type": "mayonesa",
@@ -190,18 +190,18 @@
    "paid_pct": 16.99
   },
   {
-   "type": "yerba",
-   "type_en": "Yerba mate",
+   "type": "cacao",
+   "type_en": "Cocoa",
    "shop": "Carrefour",
-   "sku_id": "92296",
-   "name": "Yerba mate Natura 500 g.",
-   "before": 1921.0,
-   "now": 2200.0,
-   "pct": 14.52,
-   "regular_pct": 14.52,
-   "regular_before": 1921.0,
-   "regular_now": 2200.0,
-   "paid_pct": 14.52
+   "sku_id": "108227",
+   "name": "Cacao en polvo Arcor en bolsa 180 g.",
+   "before": 2029.0,
+   "now": 2294.0,
+   "pct": 13.06,
+   "regular_pct": 13.06,
+   "regular_before": 2029.0,
+   "regular_now": 2294.0,
+   "paid_pct": 13.06
   }
  ],
  "top_down": [
@@ -211,13 +211,13 @@
    "shop": "Dia",
    "sku_id": "90141",
    "name": "Cebolla Elegida Premium x Kg.",
-   "before": 3140.0,
-   "now": 1740.0,
-   "pct": -44.59,
-   "regular_pct": -44.59,
-   "regular_before": 3140.0,
-   "regular_now": 1740.0,
-   "paid_pct": -44.59
+   "before": 3118.57,
+   "now": 1718.57,
+   "pct": -44.89,
+   "regular_pct": -44.89,
+   "regular_before": 3118.57,
+   "regular_now": 1718.57,
+   "paid_pct": -44.89
   },
   {
    "type": "cebolla",
@@ -225,13 +225,13 @@
    "shop": "Dia",
    "sku_id": "90063",
    "name": "Cebolla Comercial en bolsa malla x Kg.",
-   "before": 2840.0,
-   "now": 1690.0,
-   "pct": -40.49,
-   "regular_pct": -40.49,
-   "regular_before": 2840.0,
-   "regular_now": 1690.0,
-   "paid_pct": -40.49
+   "before": 2818.57,
+   "now": 1675.71,
+   "pct": -40.55,
+   "regular_pct": -40.55,
+   "regular_before": 2818.57,
+   "regular_now": 1675.71,
+   "paid_pct": -40.55
   },
   {
    "type": "cebolla",
@@ -239,13 +239,13 @@
    "shop": "ChangoMas",
    "sku_id": "203195",
    "name": "Cebolla 350 G Cebolla 350g",
-   "before": 2882.33,
-   "now": 2065.67,
-   "pct": -28.33,
-   "regular_pct": -28.33,
-   "regular_before": 2882.33,
-   "regular_now": 2065.67,
-   "paid_pct": -43.22
+   "before": 2870.43,
+   "now": 2041.86,
+   "pct": -28.87,
+   "regular_pct": -28.87,
+   "regular_before": 2870.43,
+   "regular_now": 2041.86,
+   "paid_pct": -44.04
   },
   {
    "type": "queso_cremoso",
@@ -253,27 +253,27 @@
    "shop": "Carrefour",
    "sku_id": "204361",
    "name": "Queso cuartirolo Tremblay 300 g.",
-   "before": 4379.67,
+   "before": 4313.86,
    "now": 3190.0,
-   "pct": -27.16,
-   "regular_pct": -27.16,
-   "regular_before": 4379.67,
+   "pct": -26.05,
+   "regular_pct": -26.05,
+   "regular_before": 4313.86,
    "regular_now": 3190.0,
-   "paid_pct": -27.16
+   "paid_pct": -26.05
   },
   {
-   "type": "cebolla",
-   "type_en": "Onions",
-   "shop": "Carrefour",
-   "sku_id": "7968",
-   "name": "Cebolla x kg.",
-   "before": 3349.0,
-   "now": 2499.0,
-   "pct": -25.38,
-   "regular_pct": -25.38,
-   "regular_before": 3349.0,
-   "regular_now": 2499.0,
-   "paid_pct": -43.6
+   "type": "papa",
+   "type_en": "Potatoes",
+   "shop": "Dia",
+   "sku_id": "90094",
+   "name": "Papa Negra x Kg.",
+   "before": 3118.57,
+   "now": 2390.0,
+   "pct": -23.36,
+   "regular_pct": -23.36,
+   "regular_before": 3118.57,
+   "regular_now": 2390.0,
+   "paid_pct": -23.36
   }
  ],
  "top_kind": "regular",
@@ -326,6 +326,13 @@
    "regular": 99.14,
    "paid7": 99.273,
    "regular7": 99.256
+  },
+  {
+   "date": "2026-12-07",
+   "paid": 98.982,
+   "regular": 99.159,
+   "paid7": 99.215,
+   "regular7": 99.207
   }
  ]
 }

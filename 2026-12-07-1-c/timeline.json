@@ -1,0 +1,71 @@
+{
+ "total": 27.271,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Misma higiene personal. 19 productos iguales.",
+   "say": "Misma higiene personal. Diecinueve productos iguales.",
+   "start": 0.12,
+   "end": 3.278,
+   "dur": 3.158,
+   "ps": "mˈisma ixjˈene pˌeɾsonˈal. djˌesinwˈeβe pɾoðˈuktos iɣwˈales."
+  },
+  {
+   "k": "h2",
+   "sub": "$112.524 en Día, o $151.178 en Jumbo.",
+   "say": "Ciento doce mil en Día, o ciento cincuenta y un mil en Jumbo.",
+   "gap": 0.25,
+   "start": 3.478,
+   "end": 6.817,
+   "dur": 3.339,
+   "ps": "sjˈɛnto ðˈose mˈil en dˈia, o sjˈɛnto sinkwˈɛnta i ˈun mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás $123.110. Carrefour $137.806.",
+   "say": "ChangoMás, ciento veintitrés mil. Carrefour, ciento treinta y ocho.",
+   "start": 7.067,
+   "end": 10.643,
+   "dur": 3.575,
+   "ps": "ʧˈaŋɡo mˈas, sjˈɛnto βˌAntitɾˈes mˈil. kˌarefˈowɾ, sjˈɛnto tɾˈAnta i ˈoʧo."
+  },
+  {
+   "k": "w2",
+   "sub": "En Jumbo pagás un 34% más.",
+   "say": "En Jumbo pagás un treinta y cuatro por ciento más.",
+   "start": 10.842,
+   "end": 13.83,
+   "dur": 2.988,
+   "ps": "en xˈumbo paɣˈas ˈun tɾˈAnta i kwˈatɾo poɾ sjˈɛnto mˈas."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 11 de los 19 están en oferta en Día.",
+   "say": "Pero ojo: once de los diecinueve están en oferta en Día.",
+   "gap": 0.25,
+   "start": 14.03,
+   "end": 17.068,
+   "dur": 3.038,
+   "ps": "pˌeɾo ˈoxo: ˈonse ðe los ðjˌesinwˈeβe estˈan en ofˈeɾta en dˈia."
+  },
+  {
+   "k": "b2",
+   "sub": "La mayoría, desde el miércoles 2. Sin ofertas, Día costaría $141.940.",
+   "say": "La mayoría, desde el miércoles dos. Sin ofertas, Día costaría ciento cuarenta y dos mil.",
+   "start": 17.318,
+   "end": 22.209,
+   "dur": 4.89,
+   "ps": "la mˌaʃoɾˈia, dˌesðe el mjˈeɾkoles ðˈos. sin ofˈeɾtas, dˈia kˌostaɾˈia sjˈɛnto kwaɾˈɛnta i ðˈos mˈil."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $38.654 de diferencia.",
+   "say": "Por mes son treinta y ocho mil seiscientos pesos de diferencia.",
+   "start": 22.409,
+   "end": 25.771,
+   "dur": 3.363,
+   "ps": "poɾ mˈes sˈon tɾˈAnta i ˈoʧo mˈil sAsjˈɛntos pˈesos ðe ðˌifeɾˈɛnsja."
+  }
+ ]
+}

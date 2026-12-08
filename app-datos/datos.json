@@ -1,12 +1,12 @@
 {
- "date": "2026-12-07",
- "previous": "2026-12-06",
+ "date": "2026-12-08",
+ "previous": "2026-12-07",
  "index": {
-  "date": "2026-12-07",
-  "paid": 98.982,
-  "regular": 99.159,
-  "day_change": 0.48,
-  "days_of_data": 45,
+  "date": "2026-12-08",
+  "paid": 99.699,
+  "regular": 99.378,
+  "day_change": 0.72,
+  "days_of_data": 46,
   "series": [
    [
     "2026-10-24",
@@ -232,271 +232,276 @@
     "2026-12-07",
     98.982,
     99.159
+   ],
+   [
+    "2026-12-08",
+    99.699,
+    99.378
    ]
   ],
   "mode": "week",
-  "week_paid": 0.53,
-  "week_regular": -0.18,
+  "week_paid": 0.2,
+  "week_regular": -0.21,
   "now": [
-   "2026-12-01",
-   "2026-12-07"
+   "2026-12-02",
+   "2026-12-08"
   ],
   "before": [
-   "2026-11-24",
-   "2026-11-30"
+   "2026-11-25",
+   "2026-12-01"
   ]
  },
  "ranking": {
-  "label_es": "Semana del 1 al 7 de diciembre de 2026",
-  "label_en": "Week of 1 to 7 December 2026",
+  "label_es": "Semana del 8 al 14 de diciembre de 2026",
+  "label_en": "Week of 8 to 14 December 2026",
   "days": [
-   "2026-12-01",
-   "2026-12-07"
+   "2026-12-08",
+   "2026-12-08"
   ],
-  "n_products": 296,
+  "n_products": 279,
   "shops": [
    {
-    "shop": "Dia",
-    "total": 1224539.32,
+    "shop": "ChangoMas",
+    "total": 1120307.05,
     "pct": 0.0
    },
    {
-    "shop": "ChangoMas",
-    "total": 1281979.55,
-    "pct": 4.69
+    "shop": "Carrefour",
+    "total": 1201313.97,
+    "pct": 7.23
    },
    {
-    "shop": "Carrefour",
-    "total": 1308521.18,
-    "pct": 6.86
+    "shop": "Dia",
+    "total": 1226170.5,
+    "pct": 9.45
    },
    {
     "shop": "Jumbo",
-    "total": 1459141.22,
-    "pct": 19.16
+    "total": 1326599.0,
+    "pct": 18.41
    }
   ]
  },
  "down": [
   {
    "shop": "Jumbo",
-   "name": "Palta Hass Elegida X Un",
-   "type": "palta",
-   "before": 1199.0,
-   "now": 999.0,
-   "pct": -16.7,
+   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
+   "type": "tomate",
+   "before": 5499.0,
+   "now": 4299.0,
+   "pct": -21.8,
    "why": "price"
   },
   {
-   "shop": "Carrefour",
-   "name": "Dulce de membrillo Esnaola x kg",
-   "type": "dulce_membrillo",
-   "before": 7169.0,
-   "now": 6095.0,
-   "pct": -15.0,
-   "why": "list_down"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Ñoquis de semolin Bulnez fp 1 kg.",
-   "type": "noquis",
-   "before": 3490.0,
-   "now": 3090.0,
+   "shop": "Jumbo",
+   "name": "Pepino Por Kg Pepino x Kg",
+   "type": "pepino",
+   "before": 2599.0,
+   "now": 2299.0,
    "pct": -11.5,
+   "why": "price"
+  },
+  {
+   "shop": "Dia",
+   "name": "Agua DIA Mineralizada 2 Lt.",
+   "type": "agua",
+   "before": 1250.0,
+   "now": 1150.0,
+   "pct": -8.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Papel Higienico Elegante Simple Hoja Aloe Vera 6x30m",
+   "type": "papel_higienico",
+   "before": 4350.0,
+   "now": 4650.0,
+   "pct": 6.9,
+   "why": "price"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pan para Pancho 390 Gr.",
+   "type": "pan_pancho",
+   "before": 2990.0,
+   "now": 3290.0,
+   "pct": 10.0,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Berenjena Negra Por Kg",
+   "type": "berenjena",
+   "before": 2999.0,
+   "now": 3299.0,
+   "pct": 10.0,
+   "why": "price"
+  },
+  {
+   "shop": "Dia",
+   "name": "Leche Entera en Polvo DIA 400 Gr.",
+   "type": "leche_polvo",
+   "before": 6000.0,
+   "now": 6649.0,
+   "pct": 10.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Azúcar Ledesma Refinado Superior 1 Kg.",
+   "type": "azucar",
+   "before": 1450.0,
+   "now": 1635.0,
+   "pct": 12.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Queso Cremoso Vacalin 400 Gr.",
+   "type": "queso_cremoso",
+   "before": 6190.0,
+   "now": 7069.0,
+   "pct": 14.2,
    "why": "list_down"
   },
   {
-   "shop": "Jumbo",
-   "name": "Queso Cremon Cremoso La Serenisima Fraccionado Aprox 1 Kg",
-   "type": "queso_cremoso",
-   "before": 18900.0,
-   "now": 17900.0,
-   "pct": -5.3,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Matambre Medio Novillito",
-   "type": "matambre",
-   "before": 16999.0,
-   "now": 17895.0,
-   "pct": 5.3,
-   "why": "price"
-  },
-  {
    "shop": "Carrefour",
-   "name": "Leche clásica UAT Bulnez 1 lt",
-   "type": "leche",
-   "before": 1790.0,
-   "now": 1890.0,
-   "pct": 5.6,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Puré de tomates Bulnez 520 g.",
-   "type": "pure_tomate",
-   "before": 809.0,
-   "now": 859.0,
-   "pct": 6.2,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Vacio Medio Envasado Al Vacio La Hacienda",
-   "type": "vacio",
-   "before": 19999.0,
-   "now": 22289.0,
-   "pct": 11.5,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Suprema De Pollo Granel Fresca",
-   "type": "suprema",
-   "before": 8999.0,
-   "now": 12449.0,
-   "pct": 38.3,
-   "why": "price"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Espinaca x atado",
-   "type": "espinaca",
-   "before": 1349.0,
-   "now": 1899.0,
-   "pct": 40.8,
+   "name": "Zanahoria Huella Natural x kg.",
+   "type": "zanahoria",
+   "before": 1999.0,
+   "now": 2299.0,
+   "pct": 15.0,
    "why": "promo_end"
   },
   {
-   "shop": "Carrefour",
-   "name": "Desodorante Aerosol Axe Aqua Citrus 150 ml",
-   "type": "desodorante",
-   "before": 3777.0,
-   "now": 6295.0,
-   "pct": 66.7,
+   "shop": "Dia",
+   "name": "Té en saquitos DIA 50 Ud.",
+   "type": "te",
+   "before": 1290.0,
+   "now": 1490.0,
+   "pct": 15.5,
    "why": "promo_end"
   },
   {
-   "shop": "Carrefour",
-   "name": "Desodorante Antitranspirante Rexona Hombre en Aerosol 150 ml",
-   "type": "desodorante",
-   "before": 3060.0,
-   "now": 5100.0,
-   "pct": 66.7,
+   "shop": "Dia",
+   "name": "Agua Mineral sin gas DIA 2 Lt.",
+   "type": "agua",
+   "before": 1150.0,
+   "now": 1350.0,
+   "pct": 17.4,
    "why": "promo_end"
   }
  ],
  "up": [
   {
-   "shop": "Carrefour",
-   "name": "Desodorante Aerosol Axe Aqua Citrus 150 ml",
-   "type": "desodorante",
-   "before": 3777.0,
-   "now": 6295.0,
+   "shop": "Dia",
+   "name": "Zanahoria x Kg.",
+   "type": "zanahoria",
+   "before": 1390.0,
+   "now": 2990.0,
+   "pct": 115.1,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cerveza Heineken Lata 473 ml.",
+   "type": "cerveza",
+   "before": 2400.0,
+   "now": 4290.0,
+   "pct": 78.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Harina de Trigo 0000 DIA 1 Kg.",
+   "type": "harina_000",
+   "before": 750.0,
+   "now": 1275.0,
+   "pct": 70.0,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Spaghetti N3 Matarazzo 500 Gr.",
+   "type": "fideos",
+   "before": 1295.0,
+   "now": 2200.0,
+   "pct": 69.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Tirabuzon N28 Matarazzo 500 Gr.",
+   "type": "fideos",
+   "before": 1295.0,
+   "now": 2200.0,
+   "pct": 69.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cerveza Heineken lata 710 Ml.",
+   "type": "cerveza",
+   "before": 3690.0,
+   "now": 6190.0,
+   "pct": 67.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Rollo de Cocina 120 Paños 2 Ud.",
+   "type": "rollo_cocina",
+   "before": 2065.0,
+   "now": 3445.0,
+   "pct": 66.8,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
+   "type": "papel_higienico",
+   "before": 3180.0,
+   "now": 5300.0,
    "pct": 66.7,
    "why": "promo_end"
   },
   {
-   "shop": "Carrefour",
-   "name": "Desodorante Antitranspirante Rexona Hombre en Aerosol 150 ml",
-   "type": "desodorante",
-   "before": 3060.0,
-   "now": 5100.0,
+   "shop": "Dia",
+   "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
+   "type": "shampoo",
+   "before": 7194.0,
+   "now": 11990.0,
    "pct": 66.7,
    "why": "promo_end"
   },
   {
-   "shop": "Carrefour",
-   "name": "Desodorante Antitranspirante Rexona Nutritive en Aerosol 150 ml",
-   "type": "desodorante",
-   "before": 3060.0,
-   "now": 5100.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "shop": "Dia",
+   "name": "Cerveza Brahma Lata 473 ml.",
+   "type": "cerveza",
+   "before": 1750.0,
+   "now": 2820.0,
+   "pct": 61.1,
+   "why": "list_down"
   },
   {
-   "shop": "Carrefour",
-   "name": "Desodorante Antitranspirante Rexona Sensitive en Aerosol 150 ml",
-   "type": "desodorante",
-   "before": 3060.0,
-   "now": 5100.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "shop": "Dia",
+   "name": "Manteca Tonadita Extra calidad 200 Gr.",
+   "type": "manteca",
+   "before": 2860.0,
+   "now": 4600.0,
+   "pct": 60.8,
+   "why": "list_up"
   },
   {
-   "shop": "Carrefour",
-   "name": "Desodorante Antitranspirante Rexona V8 en Aerosol 150 ml",
-   "type": "desodorante",
-   "before": 3060.0,
-   "now": 5100.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Desodorante Antitranspirante Rexona V8 en Aerosol 250 ml",
-   "type": "desodorante",
-   "before": 4080.0,
-   "now": 6800.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Desodorante Antitraspirante Rexona Antibacterial en Aerosol 150 ml",
-   "type": "desodorante",
-   "before": 3060.0,
-   "now": 5100.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Desodorante Rexona Invisible en Aerosol 150 ml",
-   "type": "desodorante",
-   "before": 3060.0,
-   "now": 5100.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Desodorante en aerosol Axe White Vetiver 150 ml",
-   "type": "desodorante",
-   "before": 3777.0,
-   "now": 6295.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Espinaca x atado",
-   "type": "espinaca",
-   "before": 1349.0,
-   "now": 1899.0,
-   "pct": 40.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Suprema De Pollo Granel Fresca",
-   "type": "suprema",
-   "before": 8999.0,
-   "now": 12449.0,
-   "pct": 38.3,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Vacio Medio Envasado Al Vacio La Hacienda",
-   "type": "vacio",
-   "before": 19999.0,
-   "now": 22289.0,
-   "pct": 11.5,
-   "why": "price"
+   "shop": "Dia",
+   "name": "Cebolla Elegida Premium x Kg.",
+   "type": "cebolla",
+   "before": 1590.0,
+   "now": 2490.0,
+   "pct": 56.6,
+   "why": "list_up"
   }
  ],
- "n_down": 4,
- "n_up": 15
+ "n_down": 3,
+ "n_up": 118
 }

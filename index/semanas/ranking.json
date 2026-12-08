@@ -1,5 +1,76 @@
 [
  {
+  "id": "2026-12-08",
+  "start": "2026-12-08",
+  "end": "2026-12-14",
+  "label_es": "Semana del 8 al 14 de diciembre de 2026",
+  "label_en": "Week of 8 to 14 December 2026",
+  "complete": false,
+  "days": [
+   "2026-12-08",
+   "2026-12-08"
+  ],
+  "days_of_data": 1,
+  "n_products": 279,
+  "shops": [
+   {
+    "shop": "ChangoMas",
+    "total": 1120307.05,
+    "pct": 0.0
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1201313.97,
+    "pct": 7.23
+   },
+   {
+    "shop": "Dia",
+    "total": 1226170.5,
+    "pct": 9.45
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1326599.0,
+    "pct": 18.41
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 107,
+   "Jumbo": 13,
+   "ChangoMas": 154,
+   "Dia": 79
+  },
+  "examples": [
+   {
+    "ean": "7791290796898",
+    "name": "Suavizante Comfort Concentrado Lavanda 380ml",
+    "low_shop": "Dia",
+    "low": 2890.0,
+    "high_shop": "Jumbo",
+    "high": 6400.0,
+    "pct": 121.5
+   },
+   {
+    "ean": "7891000345528",
+    "name": "Caldo Maggi® Verdura 12u 114g",
+    "low_shop": "Dia",
+    "low": 1099.0,
+    "high_shop": "Jumbo",
+    "high": 2250.0,
+    "pct": 104.7
+   },
+   {
+    "ean": "7793147000752",
+    "name": "Cerveza Imperial Lata 473 ml.",
+    "low_shop": "Carrefour",
+    "low": 1950.0,
+    "high_shop": "Jumbo",
+    "high": 3750.0,
+    "pct": 92.3
+   }
+  ]
+ },
+ {
   "id": "2026-12-01",
   "start": "2026-12-01",
   "end": "2026-12-07",

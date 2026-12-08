@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-08 20:36",
+ "when_utc": "2026-12-08 22:49",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6092,
-  "/": 5792,
+  "TOTAL": 6100,
+  "/": 5800,
   "/precios/": 32,
   "/canastas/": 31,
   "/informes.html": 67,
@@ -17,9 +17,9 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "918",
+  "subscribers_text": "917",
   "views_total_text": "257,721",
-  "views_sum_of_videos": 118119,
+  "views_sum_of_videos": 118178,
   "videos": 71,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismo domingo de fideos: $6.717 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-08",
-    "views": 6,
+    "views": 15,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -53,7 +53,7 @@
     "player_status": null,
     "title": "Panchos y hamburguesas: $21.002 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-06",
-    "views": 49,
+    "views": 50,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -307,7 +307,7 @@
     "published": "2026-11-23",
     "views": 85,
     "views_exact": true,
-    "likes": 2,
+    "likes": 941,
     "comments": null
    },
    {
@@ -317,7 +317,7 @@
     "player_status": null,
     "title": "Fernet Branca Menta 750: $13.650 en Carrefour, $21.000 en Jumbo",
     "published": "2026-11-22",
-    "views": 51,
+    "views": 52,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -391,7 +391,7 @@
     "published": "2026-11-18",
     "views": 39,
     "views_exact": true,
-    "likes": 2,
+    "likes": 941,
     "comments": null
    },
    {
@@ -559,7 +559,7 @@
     "published": "2026-11-13",
     "views": 12,
     "views_exact": true,
-    "likes": 2,
+    "likes": 941,
     "comments": null
    },
    {
@@ -751,7 +751,7 @@
     "published": "2026-10-31",
     "views": 21,
     "views_exact": true,
-    "likes": 2,
+    "likes": 660,
     "comments": 1
    },
    {
@@ -821,7 +821,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 12962,
+    "views": 13010,
     "views_exact": true,
     "likes": 7,
     "comments": null

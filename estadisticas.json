@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-08 19:44",
+ "when_utc": "2026-12-08 20:36",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -18,8 +18,8 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "918",
-  "views_total_text": "256,820",
-  "views_sum_of_videos": 118080,
+  "views_total_text": "257,721",
+  "views_sum_of_videos": 118119,
   "videos": 71,
   "list": [
    {
@@ -821,7 +821,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 12936,
+    "views": 12962,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -869,7 +869,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 23412,
+    "views": 23425,
     "views_exact": true,
     "likes": 5,
     "comments": 2

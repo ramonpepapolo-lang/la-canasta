@@ -1,25 +1,25 @@
 {
- "when_utc": "2026-12-08 22:49",
+ "when_utc": "2026-12-09 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6100,
-  "/": 5800,
+  "TOTAL": 6115,
+  "/": 5813,
   "/precios/": 32,
   "/canastas/": 31,
   "/informes.html": 67,
-  "/metodo.html": 37,
+  "/metodo.html": 38,
   "/articulos.html": 17,
-  "/ramon-pepa.html": 33,
+  "/ramon-pepa.html": 34,
   "/prensa.html": 13,
   "/precios/supermercado-mas-barato.html": 13
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "917",
-  "views_total_text": "257,721",
-  "views_sum_of_videos": 118178,
+  "views_total_text": "258,097",
+  "views_sum_of_videos": 118865,
   "videos": 71,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismo domingo de fideos: $6.717 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-08",
-    "views": 15,
+    "views": 35,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -307,7 +307,7 @@
     "published": "2026-11-23",
     "views": 85,
     "views_exact": true,
-    "likes": 941,
+    "likes": 2,
     "comments": null
    },
    {
@@ -317,7 +317,7 @@
     "player_status": null,
     "title": "Fernet Branca Menta 750: $13.650 en Carrefour, $21.000 en Jumbo",
     "published": "2026-11-22",
-    "views": 52,
+    "views": 53,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -391,7 +391,7 @@
     "published": "2026-11-18",
     "views": 39,
     "views_exact": true,
-    "likes": 941,
+    "likes": 2,
     "comments": null
    },
    {
@@ -425,7 +425,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
     "published": "",
-    "views": 18,
+    "views": 19,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -559,7 +559,7 @@
     "published": "2026-11-13",
     "views": 12,
     "views_exact": true,
-    "likes": 941,
+    "likes": 2,
     "comments": null
    },
    {
@@ -617,7 +617,7 @@
     "player_status": null,
     "title": "El pollo de ChangoMás tuvo 5 precios en 13 días 🍗 #finanzas #negocios #dinero #invertir #inversiones",
     "published": "2026-11-05",
-    "views": 67,
+    "views": 68,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -641,7 +641,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40856,
+    "views": 40851,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -713,7 +713,7 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 2578,
+    "views": 2577,
     "views_exact": true,
     "likes": 214,
     "comments": 1
@@ -751,7 +751,7 @@
     "published": "2026-10-31",
     "views": 21,
     "views_exact": true,
-    "likes": 660,
+    "likes": 2,
     "comments": 1
    },
    {
@@ -821,7 +821,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 13010,
+    "views": 13355,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -869,7 +869,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 23425,
+    "views": 23750,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -892,7 +892,7 @@
     "date": "2026-12-08",
     "text": "Día cortó sus ofertas de un día al otro: el lunes tenía 691 productos en oferta, hoy 302. ",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

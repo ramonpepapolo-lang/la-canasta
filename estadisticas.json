@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-09 15:11",
+ "when_utc": "2026-12-09 21:13",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6115,
-  "/": 5813,
+  "TOTAL": 6118,
+  "/": 5816,
   "/precios/": 32,
   "/canastas/": 31,
   "/informes.html": 67,
@@ -18,10 +18,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "917",
-  "views_total_text": "258,097",
-  "views_sum_of_videos": 118874,
-  "videos": 71,
+  "views_total_text": "258,659",
+  "views_sum_of_videos": 119082,
+  "videos": 72,
   "list": [
+   {
+    "id": "itYw_9J25HI",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Misma picada: $16.238 más cara en Jumbo que en Día",
+    "published": "2026-12-09",
+    "views": 2,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "2qEL8EuKrbs",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "Mismo domingo de fideos: $6.717 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-08",
-    "views": 35,
+    "views": 38,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -641,7 +653,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40851,
+    "views": 40852,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -821,7 +833,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 13358,
+    "views": 13461,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -869,7 +881,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 23756,
+    "views": 23855,
     "views_exact": true,
     "likes": 5,
     "comments": 2
@@ -884,10 +896,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 90,
-  "tweet_count": 119,
+  "media_count": 92,
+  "tweet_count": 121,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-09",
+    "text": "Miramos 277 productos con el mismo código de barras en Día, ChangoMás, Carrefour y Jumbo (",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-09",
+    "text": "La misma picada para las fiestas, 23 productos con el mismo código de barras: $148.084 en ",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-08",
     "text": "Día cortó sus ofertas de un día al otro: el lunes tenía 691 productos en oferta, hoy 302. ",
@@ -901,26 +933,6 @@
    {
     "date": "2026-12-08",
     "text": "Mismo domingo de fideos, 14 productos con el mismo código de barras: $35.705 en ChangoMás,",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Semana del 1 al 7/12, los mismos 296 productos: Día fue el más barato y Jumbo, 19% más car",
-    "bookmark_count": 0,
-    "impression_count": 2,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-07",
-    "text": "Misma higiene personal, los mismos 19 productos con el mismo código de barras: $112.524 en",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,

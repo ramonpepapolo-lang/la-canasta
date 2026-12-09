@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-08",
-   "2026-12-08"
+   "2026-12-09"
   ],
-  "days_of_data": 1,
-  "n_products": 279,
+  "days_of_data": 2,
+  "n_products": 306,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1120307.05,
+    "total": 1326863.82,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1201313.97,
-    "pct": 7.23
+    "shop": "Dia",
+    "total": 1332320.5,
+    "pct": 0.41
    },
    {
-    "shop": "Dia",
-    "total": 1226170.5,
-    "pct": 9.45
+    "shop": "Carrefour",
+    "total": 1345346.47,
+    "pct": 1.39
    },
    {
     "shop": "Jumbo",
-    "total": 1326599.0,
-    "pct": 18.41
+    "total": 1489901.0,
+    "pct": 12.29
    }
   ],
   "cheapest_count": {
-   "Carrefour": 107,
-   "Jumbo": 13,
-   "ChangoMas": 154,
-   "Dia": 79
+   "Carrefour": 106,
+   "Jumbo": 11,
+   "ChangoMas": 140,
+   "Dia": 110
   },
   "examples": [
    {
@@ -51,22 +51,22 @@
     "pct": 121.5
    },
    {
-    "ean": "7891000345528",
-    "name": "Caldo Maggi® Verdura 12u 114g",
-    "low_shop": "Dia",
-    "low": 1099.0,
-    "high_shop": "Jumbo",
-    "high": 2250.0,
-    "pct": 104.7
+    "ean": "8445291121881",
+    "name": "Cacao en Polvo 360 Grs Nesquik",
+    "low_shop": "Carrefour",
+    "low": 3060.0,
+    "high_shop": "ChangoMas",
+    "high": 6649.0,
+    "pct": 117.3
    },
    {
-    "ean": "7793147000752",
-    "name": "Cerveza Imperial Lata 473 ml.",
+    "ean": "7891024034897",
+    "name": "Jabón De Tocador Palmolive Nutrimilk 85gr",
     "low_shop": "Carrefour",
-    "low": 1950.0,
+    "low": 1214.85,
     "high_shop": "Jumbo",
-    "high": 3750.0,
-    "pct": 92.3
+    "high": 2150.0,
+    "pct": 77.0
    }
   ]
  },

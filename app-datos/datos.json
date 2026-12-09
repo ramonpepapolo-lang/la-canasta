@@ -1,12 +1,12 @@
 {
- "date": "2026-12-08",
- "previous": "2026-12-07",
+ "date": "2026-12-09",
+ "previous": "2026-12-08",
  "index": {
-  "date": "2026-12-08",
-  "paid": 99.699,
-  "regular": 99.378,
-  "day_change": 0.72,
-  "days_of_data": 46,
+  "date": "2026-12-09",
+  "paid": 100.152,
+  "regular": 99.329,
+  "day_change": 0.45,
+  "days_of_data": 47,
   "series": [
    [
     "2026-10-24",
@@ -237,18 +237,23 @@
     "2026-12-08",
     99.699,
     99.378
+   ],
+   [
+    "2026-12-09",
+    100.152,
+    99.329
    ]
   ],
   "mode": "week",
   "week_paid": 0.2,
-  "week_regular": -0.21,
+  "week_regular": -0.2,
   "now": [
-   "2026-12-02",
-   "2026-12-08"
+   "2026-12-03",
+   "2026-12-09"
   ],
   "before": [
-   "2026-11-25",
-   "2026-12-01"
+   "2026-11-26",
+   "2026-12-02"
   ]
  },
  "ranking": {
@@ -256,252 +261,252 @@
   "label_en": "Week of 8 to 14 December 2026",
   "days": [
    "2026-12-08",
-   "2026-12-08"
+   "2026-12-09"
   ],
-  "n_products": 279,
+  "n_products": 306,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1120307.05,
+    "total": 1326863.82,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1201313.97,
-    "pct": 7.23
+    "shop": "Dia",
+    "total": 1332320.5,
+    "pct": 0.41
    },
    {
-    "shop": "Dia",
-    "total": 1226170.5,
-    "pct": 9.45
+    "shop": "Carrefour",
+    "total": 1345346.47,
+    "pct": 1.39
    },
    {
     "shop": "Jumbo",
-    "total": 1326599.0,
-    "pct": 18.41
+    "total": 1489901.0,
+    "pct": 12.29
    }
   ]
  },
  "down": [
   {
-   "shop": "Jumbo",
-   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
-   "type": "tomate",
-   "before": 5499.0,
-   "now": 4299.0,
-   "pct": -21.8,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Pepino Por Kg Pepino x Kg",
-   "type": "pepino",
-   "before": 2599.0,
-   "now": 2299.0,
-   "pct": -11.5,
-   "why": "price"
-  },
-  {
-   "shop": "Dia",
-   "name": "Agua DIA Mineralizada 2 Lt.",
-   "type": "agua",
-   "before": 1250.0,
-   "now": 1150.0,
-   "pct": -8.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Papel Higienico Elegante Simple Hoja Aloe Vera 6x30m",
-   "type": "papel_higienico",
-   "before": 4350.0,
-   "now": 4650.0,
-   "pct": 6.9,
-   "why": "price"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pan para Pancho 390 Gr.",
-   "type": "pan_pancho",
-   "before": 2990.0,
-   "now": 3290.0,
-   "pct": 10.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Berenjena Negra Por Kg",
-   "type": "berenjena",
-   "before": 2999.0,
-   "now": 3299.0,
-   "pct": 10.0,
-   "why": "price"
-  },
-  {
-   "shop": "Dia",
-   "name": "Leche Entera en Polvo DIA 400 Gr.",
-   "type": "leche_polvo",
-   "before": 6000.0,
-   "now": 6649.0,
-   "pct": 10.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Azúcar Ledesma Refinado Superior 1 Kg.",
-   "type": "azucar",
-   "before": 1450.0,
-   "now": 1635.0,
-   "pct": 12.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Queso Cremoso Vacalin 400 Gr.",
-   "type": "queso_cremoso",
-   "before": 6190.0,
-   "now": 7069.0,
-   "pct": 14.2,
-   "why": "list_down"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Zanahoria Huella Natural x kg.",
-   "type": "zanahoria",
-   "before": 1999.0,
-   "now": 2299.0,
-   "pct": 15.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Té en saquitos DIA 50 Ud.",
-   "type": "te",
-   "before": 1290.0,
-   "now": 1490.0,
-   "pct": 15.5,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Agua Mineral sin gas DIA 2 Lt.",
-   "type": "agua",
-   "before": 1150.0,
-   "now": 1350.0,
-   "pct": 17.4,
-   "why": "promo_end"
-  }
- ],
- "up": [
-  {
    "shop": "Dia",
    "name": "Zanahoria x Kg.",
    "type": "zanahoria",
-   "before": 1390.0,
-   "now": 2990.0,
-   "pct": 115.1,
-   "why": "list_up"
+   "before": 2990.0,
+   "now": 1390.0,
+   "pct": -53.5,
+   "why": "list_down"
   },
   {
    "shop": "Dia",
-   "name": "Cerveza Heineken Lata 473 ml.",
-   "type": "cerveza",
-   "before": 2400.0,
-   "now": 4290.0,
-   "pct": 78.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Harina de Trigo 0000 DIA 1 Kg.",
+   "name": "Harina 0000 con Vitaminas Favorita 1 Kg.",
    "type": "harina_000",
-   "before": 750.0,
-   "now": 1275.0,
-   "pct": 70.0,
-   "why": "promo_end"
+   "before": 1836.0,
+   "now": 1050.0,
+   "pct": -42.8,
+   "why": "list_down"
   },
   {
    "shop": "Dia",
-   "name": "Fideos Spaghetti N3 Matarazzo 500 Gr.",
+   "name": "Fideos Spaghetti N7 Luchetti 500 Gr.",
    "type": "fideos",
-   "before": 1295.0,
-   "now": 2200.0,
-   "pct": 69.9,
-   "why": "promo_end"
+   "before": 1850.0,
+   "now": 1060.0,
+   "pct": -42.7,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Fideos Tirabuzon N28 Matarazzo 500 Gr.",
+   "name": "Fideos Tallarin N5 Luchetti 500 Gr.",
    "type": "fideos",
-   "before": 1295.0,
-   "now": 2200.0,
-   "pct": 69.9,
-   "why": "promo_end"
+   "before": 1850.0,
+   "now": 1060.0,
+   "pct": -42.7,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Cerveza Heineken lata 710 Ml.",
-   "type": "cerveza",
-   "before": 3690.0,
-   "now": 6190.0,
-   "pct": 67.8,
-   "why": "promo_end"
+   "name": "Fideos Letritas Lucchetti 500 Gr.",
+   "type": "fideos",
+   "before": 1850.0,
+   "now": 1110.0,
+   "pct": -40.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Rollo de Cocina 120 Paños 2 Ud.",
-   "type": "rollo_cocina",
-   "before": 2065.0,
-   "now": 3445.0,
-   "pct": 66.8,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
-   "type": "papel_higienico",
-   "before": 3180.0,
-   "now": 5300.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "name": "Fideos Lucchetti Dedalitos 500 Gr.",
+   "type": "fideos",
+   "before": 1850.0,
+   "now": 1110.0,
+   "pct": -40.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
    "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
    "type": "shampoo",
-   "before": 7194.0,
-   "now": 11990.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "before": 11990.0,
+   "now": 7194.0,
+   "pct": -40.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Cerveza Brahma Lata 473 ml.",
+   "name": "Shampoo Oil Control Fructis 350 Ml.",
+   "type": "shampoo",
+   "before": 8990.0,
+   "now": 5394.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
+   "type": "shampoo",
+   "before": 11880.0,
+   "now": 7128.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Yogur Tregar Natural Sin Azúcar 140g",
+   "type": "yogur",
+   "before": 2159.0,
+   "now": 1299.0,
+   "pct": -39.8,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cerveza Schneider Rubia 710 Ml.",
    "type": "cerveza",
-   "before": 1750.0,
-   "now": 2820.0,
-   "pct": 61.1,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Manteca Tonadita Extra calidad 200 Gr.",
-   "type": "manteca",
-   "before": 2860.0,
-   "now": 4600.0,
-   "pct": 60.8,
+   "before": 3890.0,
+   "now": 2450.0,
+   "pct": -37.0,
    "why": "list_up"
   },
   {
    "shop": "Dia",
    "name": "Cebolla Elegida Premium x Kg.",
    "type": "cebolla",
-   "before": 1590.0,
-   "now": 2490.0,
-   "pct": 56.6,
-   "why": "list_up"
+   "before": 2490.0,
+   "now": 1590.0,
+   "pct": -36.1,
+   "why": "list_down"
   }
  ],
- "n_down": 3,
- "n_up": 118
+ "up": [
+  {
+   "shop": "Carrefour",
+   "name": "Lechuga Capuchina x kg.",
+   "type": "lechuga",
+   "before": 2490.0,
+   "now": 5999.0,
+   "pct": 140.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik® Original 150g",
+   "type": "cacao",
+   "before": 1739.4,
+   "now": 2899.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Jabón En Polvo Ariel Limpieza Profunda 800g",
+   "type": "jabon_ropa",
+   "before": 2867.4,
+   "now": 4779.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Suavizante Ecovita Lirios E Ylang 3 Lts.",
+   "type": "suavizante",
+   "before": 5093.4,
+   "now": 8489.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Suavizante Ecovita Único 900ml",
+   "type": "suavizante",
+   "before": 2021.4,
+   "now": 3369.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Banana 1 Kg",
+   "type": "banana",
+   "before": 1849.0,
+   "now": 2999.0,
+   "pct": 62.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse Triple 55 G",
+   "type": "alfajor",
+   "before": 1455.35,
+   "now": 2239.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Oreo Triple 61 G",
+   "type": "alfajor",
+   "before": 1455.35,
+   "now": 2239.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Oreo Triple 56g",
+   "type": "alfajor",
+   "before": 1455.35,
+   "now": 2239.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Blanco Triple 60 G",
+   "type": "alfajor",
+   "before": 1455.35,
+   "now": 2239.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Con Maní Triple 60 G",
+   "type": "alfajor",
+   "before": 1455.35,
+   "now": 2239.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Terrabusi Clásico Triple 70 G",
+   "type": "alfajor",
+   "before": 1455.35,
+   "now": 2239.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  }
+ ],
+ "n_down": 112,
+ "n_up": 147
 }

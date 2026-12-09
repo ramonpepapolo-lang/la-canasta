@@ -3,49 +3,49 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.76,
+ "inflation": 0.18,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -1.14,
- "inflation_core": 0.78,
+ "inflation_other": 0.37,
+ "inflation_core": 0.95,
  "base_date": "2026-11-30",
- "end_date": "2026-12-08",
- "days_of_data": 8,
- "prices_collected": 354919,
+ "end_date": "2026-12-09",
+ "days_of_data": 9,
+ "prices_collected": 401189,
  "headline": {
-  "end_to_end_paid": 0.31,
-  "end_to_end_regular": -0.13,
+  "end_to_end_paid": 0.76,
+  "end_to_end_regular": -0.18,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -1.14,
-  "week_regular": -0.76,
-  "week_paid_core": 2.3,
-  "week_regular_core": 0.78,
+  "week_paid": 0.37,
+  "week_regular": 0.18,
+  "week_paid_core": 2.09,
+  "week_regular_core": 0.95,
   "week_now": [
-   "2026-12-02",
-   "2026-12-08"
+   "2026-12-03",
+   "2026-12-09"
   ],
   "week_before": [
-   "2026-11-02",
-   "2026-11-08"
+   "2026-11-03",
+   "2026-11-09"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -0.19
+   "pct": 2.56
   },
   {
    "shop": "ChangoMas",
-   "pct": -1.43
+   "pct": -0.38
   },
   {
    "shop": "Dia",
-   "pct": -0.23
+   "pct": 0.63
   },
   {
    "shop": "Jumbo",
-   "pct": -2.61
+   "pct": -1.16
   },
   {
    "shop": "Cordiez",
@@ -60,52 +60,62 @@
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 5.26
+   "pct": 11.13
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 3.03
+   "pct": 2.94
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 2.6
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.18
+   "pct": 2.12
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 1.23
+   "pct": 1.2
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.94
+   "pct": 0.99
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 0.8
+   "pct": 0.84
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.67
-  },
-  {
-   "group": "limpieza",
-   "in_headline": true,
-   "pct": 0.37
+   "pct": 0.66
   },
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.17
+   "pct": 0.36
+  },
+  {
+   "group": "limpieza",
+   "in_headline": true,
+   "pct": 0.26
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": 0.07
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.02
+   "pct": 0.01
   },
   {
    "group": "carne_ave",
@@ -113,26 +123,44 @@
    "pct": 0.0
   },
   {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": -0.04
-  },
-  {
-   "group": "otros_alimentos",
-   "in_headline": true,
-   "pct": -0.07
-  },
-  {
    "group": "verduras",
    "in_headline": true,
-   "pct": -17.98
+   "pct": -11.84
   }
  ],
- "products_compared": 1144,
- "products_up": 453,
- "products_down": 179,
- "products_same": 512,
+ "products_compared": 1242,
+ "products_up": 473,
+ "products_down": 206,
+ "products_same": 563,
  "top_up": [
+  {
+   "type": "lechuga",
+   "type_en": "Lettuce",
+   "shop": "Carrefour",
+   "sku_id": "7878",
+   "name": "Lechuga Capuchina x kg.",
+   "before": 2999.0,
+   "now": 5999.0,
+   "pct": 100.03,
+   "regular_pct": 100.03,
+   "regular_before": 2999.0,
+   "regular_now": 5999.0,
+   "paid_pct": -0.26
+  },
+  {
+   "type": "naranja",
+   "type_en": "Orange",
+   "shop": "Carrefour",
+   "sku_id": "95664",
+   "name": "Naranja ombligo premiun x kg.",
+   "before": 1199.0,
+   "now": 1799.0,
+   "pct": 50.04,
+   "regular_pct": 50.04,
+   "regular_before": 1199.0,
+   "regular_now": 1799.0,
+   "paid_pct": 50.04
+  },
   {
    "type": "banana",
    "type_en": "Bananas",
@@ -148,46 +176,18 @@
    "paid_pct": -13.21
   },
   {
-   "type": "arroz",
-   "type_en": "Rice",
-   "shop": "ChangoMas",
-   "sku_id": "16210",
-   "name": "Arroz Check Largo Fino 1 Kg",
-   "before": 1489.0,
-   "now": 1749.0,
-   "pct": 17.46,
-   "regular_pct": 17.46,
-   "regular_before": 1489.0,
-   "regular_now": 1749.0,
-   "paid_pct": 20.48
-  },
-  {
-   "type": "mayonesa",
-   "type_en": "Mayonnaise",
-   "shop": "Carrefour",
-   "sku_id": "297247",
-   "name": "Mayonesa clásica Hellmans dp 275.5 grs",
-   "before": 1795.0,
-   "now": 2100.0,
-   "pct": 16.99,
-   "regular_pct": 16.99,
-   "regular_before": 1795.0,
-   "regular_now": 2100.0,
-   "paid_pct": 16.99
-  },
-  {
-   "type": "detergente",
-   "type_en": "Dish soap",
+   "type": "naranja",
+   "type_en": "Orange",
    "shop": "Dia",
-   "sku_id": "307689",
-   "name": "Detergente Magistral Ultra Limon Botella 500 Ml.",
-   "before": 4753.29,
-   "now": 5505.0,
-   "pct": 15.81,
-   "regular_pct": 15.81,
-   "regular_before": 4753.29,
-   "regular_now": 5505.0,
-   "paid_pct": 93.02
+   "sku_id": "90118",
+   "name": "Naranja Ombligo x Kg.",
+   "before": 1990.0,
+   "now": 2490.0,
+   "pct": 25.13,
+   "regular_pct": 25.13,
+   "regular_before": 1990.0,
+   "regular_now": 2490.0,
+   "paid_pct": 25.13
   },
   {
    "type": "cacao",
@@ -196,12 +196,12 @@
    "sku_id": "108227",
    "name": "Cacao en polvo Arcor en bolsa 180 g.",
    "before": 2029.0,
-   "now": 2347.0,
-   "pct": 15.67,
-   "regular_pct": 15.67,
+   "now": 2400.0,
+   "pct": 18.28,
+   "regular_pct": 18.28,
    "regular_before": 2029.0,
-   "regular_now": 2347.0,
-   "paid_pct": 15.67
+   "regular_now": 2400.0,
+   "paid_pct": 18.28
   }
  ],
  "top_down": [
@@ -211,13 +211,27 @@
    "shop": "Dia",
    "sku_id": "90141",
    "name": "Cebolla Elegida Premium x Kg.",
-   "before": 3075.71,
+   "before": 3032.86,
    "now": 1718.57,
-   "pct": -44.12,
-   "regular_pct": -44.12,
-   "regular_before": 3075.71,
+   "pct": -43.33,
+   "regular_pct": -43.33,
+   "regular_before": 3032.86,
    "regular_now": 1718.57,
-   "paid_pct": -44.12
+   "paid_pct": -43.33
+  },
+  {
+   "type": "zanahoria",
+   "type_en": "Carrot",
+   "shop": "Dia",
+   "sku_id": "90122",
+   "name": "Zanahoria x Kg.",
+   "before": 2690.0,
+   "now": 1618.57,
+   "pct": -39.83,
+   "regular_pct": -39.83,
+   "regular_before": 2690.0,
+   "regular_now": 1618.57,
+   "paid_pct": -18.66
   },
   {
    "type": "cebolla",
@@ -225,13 +239,13 @@
    "shop": "Dia",
    "sku_id": "90063",
    "name": "Cebolla Comercial en bolsa malla x Kg.",
-   "before": 2775.71,
+   "before": 2732.86,
    "now": 1675.71,
-   "pct": -39.63,
-   "regular_pct": -39.63,
-   "regular_before": 2775.71,
+   "pct": -38.68,
+   "regular_pct": -38.68,
+   "regular_before": 2732.86,
    "regular_now": 1675.71,
-   "paid_pct": -39.63
+   "paid_pct": -38.68
   },
   {
    "type": "cebolla",
@@ -240,40 +254,26 @@
    "sku_id": "203195",
    "name": "Cebolla 350 G Cebolla 350g",
    "before": 2870.43,
-   "now": 2013.29,
-   "pct": -29.86,
-   "regular_pct": -29.86,
+   "now": 1984.71,
+   "pct": -30.86,
+   "regular_pct": -30.86,
    "regular_before": 2870.43,
-   "regular_now": 2013.29,
-   "paid_pct": -47.4
+   "regular_now": 1984.71,
+   "paid_pct": -45.78
   },
   {
-   "type": "queso_cremoso",
-   "type_en": "Soft cheese (cremoso)",
-   "shop": "Carrefour",
-   "sku_id": "204361",
-   "name": "Queso cuartirolo Tremblay 300 g.",
-   "before": 4215.14,
-   "now": 3190.0,
-   "pct": -24.32,
-   "regular_pct": -24.32,
-   "regular_before": 4215.14,
-   "regular_now": 3190.0,
-   "paid_pct": -24.32
-  },
-  {
-   "type": "papa",
-   "type_en": "Potatoes",
+   "type": "lechuga",
+   "type_en": "Lettuce",
    "shop": "Dia",
-   "sku_id": "90094",
-   "name": "Papa Negra x Kg.",
-   "before": 3075.71,
-   "now": 2390.0,
-   "pct": -22.29,
-   "regular_pct": -22.29,
-   "regular_before": 3075.71,
-   "regular_now": 2390.0,
-   "paid_pct": -22.29
+   "sku_id": "311874",
+   "name": "Lechuga Capuchina Vivi 1 Ud.",
+   "before": 2590.0,
+   "now": 1990.0,
+   "pct": -23.17,
+   "regular_pct": -23.17,
+   "regular_before": 2590.0,
+   "regular_now": 1990.0,
+   "paid_pct": -23.17
   }
  ],
  "top_kind": "regular",
@@ -340,6 +340,13 @@
    "regular": 99.378,
    "paid7": 99.113,
    "regular7": 99.195
+  },
+  {
+   "date": "2026-12-09",
+   "paid": 100.152,
+   "regular": 99.329,
+   "paid7": 99.189,
+   "regular7": 99.231
   }
  ]
 }

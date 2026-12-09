@@ -1,0 +1,71 @@
+{
+ "total": 25.611,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Misma picada para las fiestas.",
+   "say": "Misma picada para las fiestas.",
+   "start": 0.12,
+   "end": 1.882,
+   "dur": 1.762,
+   "ps": "mˈisma pikˈaða pˌaɾa las fjˈestas."
+  },
+  {
+   "k": "h2",
+   "sub": "$148.084 en Día, o $164.322 en Jumbo.",
+   "say": "Ciento cuarenta y ocho mil en Día, o ciento sesenta y cuatro mil en Jumbo.",
+   "gap": 0.3,
+   "start": 2.082,
+   "end": 6.153,
+   "dur": 4.07,
+   "ps": "sjˈɛnto kwaɾˈɛnta i ˈoʧo mˈil en dˈia, o sjˈɛnto sesˈɛnta i kwˈatɾo mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás y Carrefour, en el medio.",
+   "say": "ChangoMás y Carrefour, en el medio.",
+   "start": 6.453,
+   "end": 8.442,
+   "dur": 1.989,
+   "ps": "ʧˈaŋɡo mˈas i kˌarefˈowɾ, en el mˈeðjo."
+  },
+  {
+   "k": "w2",
+   "sub": "Jumbo, $16.238 más.",
+   "say": "Jumbo, dieciséis mil doscientos treinta y ocho más.",
+   "start": 8.642,
+   "end": 11.495,
+   "dur": 2.853,
+   "ps": "xˈumbo, djˌesisˈeis mˈil ðosjˈɛntos tɾˈAnta i ˈoʧo mˈas."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer, la más barata era ChangoMás.",
+   "say": "Pero ojo: ayer, la más barata era ChangoMás.",
+   "gap": 0.3,
+   "start": 11.695,
+   "end": 14.209,
+   "dur": 2.514,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ, la mˈas βaɾˈata ˈeɾa ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy Día puso 4 ofertas, y pasó adelante. Pueden terminar cualquier día.",
+   "say": "Hoy Día puso cuatro ofertas, y pasó adelante. Pueden terminar cualquier día.",
+   "start": 14.509,
+   "end": 18.672,
+   "dur": 4.163,
+   "ps": "ˈoɪ ðˈia pˈuso kwˈatɾo ofˈeɾtas, i pasˈo ˌaðelˈante. pwˈeðen tˌeɾminˈaɾ kwalkjˈeɾ ðˈia."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $16.238. Al año, casi $195 mil.",
+   "say": "Por mes son dieciséis mil doscientos treinta y ocho. Al año, casi ciento noventa y cinco mil.",
+   "start": 18.872,
+   "end": 24.111,
+   "dur": 5.239,
+   "ps": "poɾ mˈes sˈon djˌesisˈeis mˈil ðosjˈɛntos tɾˈAnta i ˈoʧo. al ˈaɲo, kˈasi sjˈɛnto noβˈɛnta i sˈinko mˈil."
+  }
+ ]
+}

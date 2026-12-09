@@ -1,0 +1,62 @@
+{
+ "total": 31.196,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo domingo de fideos. 14 productos iguales.",
+   "say": "Mismo domingo de fideos. Catorce productos iguales.",
+   "start": 0.12,
+   "end": 3.1,
+   "dur": 2.98,
+   "ps": "mˈismo ðomˈiŋɡo ðe fiðˈeos. katˈoɾse pɾoðˈuktos iɣwˈales."
+  },
+  {
+   "k": "h2",
+   "sub": "$35.705 en ChangoMás, o $42.422 en Jumbo.",
+   "say": "Treinta y cinco mil setecientos cinco en ChangoMás, o cuarenta y dos mil cuatrocientos veintidós en Jumbo.",
+   "gap": 0.3,
+   "start": 3.32,
+   "end": 9.266,
+   "dur": 5.945,
+   "ps": "tɾˈAnta i sˈinko mˈil sˌetesjˈɛntos sˈinko en ʧˈaŋɡo mˈas, o kwaɾˈɛnta i ðˈos mˈil kwˌatɾosjˈɛntos βˌAntiðˈos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour, $39.564. Día, $40.950.",
+   "say": "Carrefour, treinta y nueve mil quinientos sesenta y cuatro. Día, cuarenta mil novecientos cincuenta.",
+   "start": 9.566,
+   "end": 15.154,
+   "dur": 5.588,
+   "ps": "kˌarefˈowɾ, tɾˈAnta i nwˈeβe mˈil kinjˈɛntos sesˈɛnta i kwˈatɾo. dˈia, kwaɾˈɛnta mˈil nˌoβesjˈɛntos sinkwˈɛnta."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 9 de los 14 están en oferta en ChangoMás.",
+   "say": "Pero ojo: nueve de los catorce están en oferta en ChangoMás.",
+   "gap": 0.3,
+   "start": 15.374,
+   "end": 18.712,
+   "dur": 3.338,
+   "ps": "pˌeɾo ˈoxo: nwˈeβe ðe los katˈoɾse estˈan en ofˈeɾta en ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "b2",
+   "sub": "A precio de lista, serían $41.676. Más que en Carrefour y en Día.",
+   "say": "A precio de lista, serían cuarenta y un mil seiscientos setenta y seis. Más que en Carrefour y en Día.",
+   "start": 19.012,
+   "end": 24.447,
+   "dur": 5.435,
+   "ps": "a pɾˈesjo ðe lˈista, seɾˈian kwaɾˈɛnta i ˈun mˈil sAsjˈɛntos setˈɛnta i sˈAs. mˈas ke en kˌarefˈowɾ i en dˈia."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $6.717. Al año, $80.601.",
+   "say": "Por mes son seis mil setecientos diecisiete pesos. Al año, ochenta mil seiscientos uno.",
+   "start": 24.667,
+   "end": 29.676,
+   "dur": 5.009,
+   "ps": "poɾ mˈes sˈon sˈAs mˈil sˌetesjˈɛntos ðjˌesisjˈete pˈesos. al ˈaɲo, oʧˈɛnta mˈil sAsjˈɛntos ˈuno."
+  }
+ ]
+}

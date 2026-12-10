@@ -1,0 +1,71 @@
+{
+ "total": 25.24,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo desayuno y merienda: 30 productos iguales.",
+   "say": "Mismo desayuno y merienda: treinta productos iguales.",
+   "start": 0.12,
+   "end": 3.079,
+   "dur": 2.959,
+   "ps": "mˈismo ðˌesaʃˈuno i meɾjˈɛnda: tɾˈAnta pɾoðˈuktos iɣwˈales."
+  },
+  {
+   "k": "h2",
+   "sub": "$108.545 en Día. $126.579 en Jumbo.",
+   "say": "Ciento ocho mil quinientos en Día. Ciento veintiséis mil quinientos en Jumbo.",
+   "gap": 0.25,
+   "start": 3.279,
+   "end": 7.574,
+   "dur": 4.296,
+   "ps": "sjˈɛnto ˈoʧo mˈil kinjˈɛntos en dˈia. sjˈɛnto βˌAntisˈeis mˈil kinjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour y ChangoMás, en el medio.",
+   "say": "Carrefour y ChangoMás, en el medio.",
+   "start": 7.824,
+   "end": 9.798,
+   "dur": 1.974,
+   "ps": "kˌarefˈowɾ i ʧˈaŋɡo mˈas, en el mˈeðjo."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero un solo producto explica más de un tercio.",
+   "say": "Pero un solo producto explica más de un tercio.",
+   "gap": 0.25,
+   "start": 9.998,
+   "end": 12.537,
+   "dur": 2.539,
+   "ps": "pˌeɾo ˈun sˈolo pɾoðˈukto eksplˈika mˈas ðe ˈun tˈeɾsjo."
+  },
+  {
+   "k": "b2",
+   "sub": "Nesquik 800 g: en Día $8.286; en Jumbo $14.900.",
+   "say": "Nesquik de ochocientos gramos: en Día, ocho mil doscientos; en Jumbo, catorce mil novecientos.",
+   "start": 12.787,
+   "end": 17.741,
+   "dur": 4.955,
+   "ps": "neskˈik ðe ˌoʧosjˈɛntos ɣɾˈamos: en dˈia, ˈoʧo mˈil ðosjˈɛntos; en xˈumbo, katˈoɾse mˈil nˌoβesjˈɛntos."
+  },
+  {
+   "k": "b3",
+   "sub": "Y en Día es oferta desde ayer.",
+   "say": "Y en Día es oferta desde ayer.",
+   "start": 17.941,
+   "end": 19.832,
+   "dur": 1.891,
+   "ps": "i en dˈia ˈes ofˈeɾta ðˌesðe aʃˈeɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $18.034. Al año, $216.408.",
+   "say": "Por mes son dieciocho mil pesos. Al año, doscientos dieciséis mil.",
+   "start": 20.032,
+   "end": 23.74,
+   "dur": 3.708,
+   "ps": "poɾ mˈes sˈon djesjˈoʧo mˈil pˈesos. al ˈaɲo, dosjˈɛntos ðjˌesisˈeis mˈil."
+  }
+ ]
+}

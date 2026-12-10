@@ -1,12 +1,12 @@
 {
- "date": "2026-12-09",
- "previous": "2026-12-08",
+ "date": "2026-12-10",
+ "previous": "2026-12-09",
  "index": {
-  "date": "2026-12-09",
-  "paid": 100.152,
-  "regular": 99.329,
-  "day_change": 0.45,
-  "days_of_data": 47,
+  "date": "2026-12-10",
+  "paid": 99.95,
+  "regular": 98.948,
+  "day_change": -0.2,
+  "days_of_data": 48,
   "series": [
    [
     "2026-10-24",
@@ -242,18 +242,23 @@
     "2026-12-09",
     100.152,
     99.329
+   ],
+   [
+    "2026-12-10",
+    99.95,
+    98.948
    ]
   ],
   "mode": "week",
-  "week_paid": 0.2,
+  "week_paid": 0.17,
   "week_regular": -0.2,
   "now": [
-   "2026-12-03",
-   "2026-12-09"
+   "2026-12-04",
+   "2026-12-10"
   ],
   "before": [
-   "2026-11-26",
-   "2026-12-02"
+   "2026-11-27",
+   "2026-12-03"
   ]
  },
  "ranking": {
@@ -261,252 +266,252 @@
   "label_en": "Week of 8 to 14 December 2026",
   "days": [
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-10"
   ],
-  "n_products": 306,
+  "n_products": 283,
   "shops": [
    {
-    "shop": "ChangoMas",
-    "total": 1326863.82,
+    "shop": "Dia",
+    "total": 1227881.83,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1332320.5,
-    "pct": 0.41
+    "shop": "Carrefour",
+    "total": 1246391.45,
+    "pct": 1.51
    },
    {
-    "shop": "Carrefour",
-    "total": 1345346.47,
-    "pct": 1.39
+    "shop": "ChangoMas",
+    "total": 1251410.79,
+    "pct": 1.92
    },
    {
     "shop": "Jumbo",
-    "total": 1489901.0,
-    "pct": 12.29
+    "total": 1381098.67,
+    "pct": 12.48
    }
   ]
  },
  "down": [
   {
-   "shop": "Dia",
-   "name": "Zanahoria x Kg.",
-   "type": "zanahoria",
-   "before": 2990.0,
-   "now": 1390.0,
-   "pct": -53.5,
+   "shop": "Carrefour",
+   "name": "Vino blanco Chardonnay Aimé 750 ml",
+   "type": "vino_blanco",
+   "before": 6700.0,
+   "now": 3200.0,
+   "pct": -52.2,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Ketchup La Campagnola 250 g.",
+   "type": "ketchup",
+   "before": 2100.0,
+   "now": 1260.0,
+   "pct": -40.0,
    "why": "list_down"
   },
   {
-   "shop": "Dia",
-   "name": "Harina 0000 con Vitaminas Favorita 1 Kg.",
-   "type": "harina_000",
-   "before": 1836.0,
-   "now": 1050.0,
-   "pct": -42.8,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Spaghetti N7 Luchetti 500 Gr.",
-   "type": "fideos",
-   "before": 1850.0,
-   "now": 1060.0,
-   "pct": -42.7,
+   "shop": "Carrefour",
+   "name": "Lavandina clásica desinfectante Ayudín 2 lts.",
+   "type": "lavandina",
+   "before": 3129.0,
+   "now": 2033.85,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Fideos Tallarin N5 Luchetti 500 Gr.",
-   "type": "fideos",
-   "before": 1850.0,
-   "now": 1060.0,
-   "pct": -42.7,
+   "shop": "Carrefour",
+   "name": "Manteca La Serenísima extra para untar 200 g.",
+   "type": "manteca",
+   "before": 5210.0,
+   "now": 3386.5,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Fideos Letritas Lucchetti 500 Gr.",
-   "type": "fideos",
-   "before": 1850.0,
-   "now": 1110.0,
-   "pct": -40.0,
+   "shop": "Carrefour",
+   "name": "Manteca La serenisima clásica 100 g.",
+   "type": "manteca",
+   "before": 2949.0,
+   "now": 1916.85,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Fideos Lucchetti Dedalitos 500 Gr.",
-   "type": "fideos",
-   "before": 1850.0,
-   "now": 1110.0,
-   "pct": -40.0,
+   "shop": "Carrefour",
+   "name": "Pasta Dental Colgate Luminous White Brilliant 140 grs",
+   "type": "pasta_dental",
+   "before": 11900.0,
+   "now": 7735.0,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
-   "type": "shampoo",
-   "before": 11990.0,
-   "now": 7194.0,
-   "pct": -40.0,
+   "shop": "Carrefour",
+   "name": "Pasta dental Colgate Luminous White Brilliant 90 grs",
+   "type": "pasta_dental",
+   "before": 8100.0,
+   "now": 5265.0,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Shampoo Oil Control Fructis 350 Ml.",
-   "type": "shampoo",
-   "before": 8990.0,
-   "now": 5394.0,
-   "pct": -40.0,
+   "shop": "Carrefour",
+   "name": "Pasta dental Colgate Luminous White charcoal 90 grs",
+   "type": "pasta_dental",
+   "before": 8100.0,
+   "now": 5265.0,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
-   "type": "shampoo",
-   "before": 11880.0,
-   "now": 7128.0,
-   "pct": -40.0,
+   "shop": "Carrefour",
+   "name": "Pañales Babysec premium soft M 48 uni",
+   "type": "panales",
+   "before": 22450.0,
+   "now": 14592.5,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Yogur Tregar Natural Sin Azúcar 140g",
-   "type": "yogur",
-   "before": 2159.0,
-   "now": 1299.0,
-   "pct": -39.8,
+   "shop": "Carrefour",
+   "name": "Pañales Babysec super premium G 60 uni",
+   "type": "panales",
+   "before": 41050.0,
+   "now": 26682.5,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Cerveza Schneider Rubia 710 Ml.",
-   "type": "cerveza",
-   "before": 3890.0,
-   "now": 2450.0,
-   "pct": -37.0,
-   "why": "list_up"
+   "shop": "Carrefour",
+   "name": "Pañales Babysec super premium P 30 uni",
+   "type": "panales",
+   "before": 29000.0,
+   "now": 18850.0,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Cebolla Elegida Premium x Kg.",
-   "type": "cebolla",
-   "before": 2490.0,
-   "now": 1590.0,
-   "pct": -36.1,
-   "why": "list_down"
+   "shop": "Carrefour",
+   "name": "Pañales Babysec talle G ultrasoft 8 uni",
+   "type": "panales",
+   "before": 5000.0,
+   "now": 3250.0,
+   "pct": -35.0,
+   "why": "promo_start"
   }
  ],
  "up": [
   {
    "shop": "Carrefour",
-   "name": "Lechuga Capuchina x kg.",
-   "type": "lechuga",
-   "before": 2490.0,
-   "now": 5999.0,
-   "pct": 140.9,
+   "name": "Queso provoleta Vaquero fraccionado",
+   "type": "provoleta",
+   "before": 22900.0,
+   "now": 43999.0,
+   "pct": 92.1,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik® Original 150g",
-   "type": "cacao",
-   "before": 1739.4,
-   "now": 2899.0,
-   "pct": 66.7,
+   "shop": "Carrefour",
+   "name": "Jabón de tocador Palmolive nutrimilk 85 g.",
+   "type": "jabon_tocador",
+   "before": 1214.85,
+   "now": 2000.0,
+   "pct": 64.6,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Jabón de tocador Palmolive Naturals Karite 85 grs",
+   "type": "jabon_tocador",
+   "before": 636.35,
+   "now": 1000.0,
+   "pct": 57.1,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Jabón de tocador Palmolive Naturals toque nutritivo 125 grs",
+   "type": "jabon_tocador",
+   "before": 1105.0,
+   "now": 1700.0,
+   "pct": 53.8,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Jabón En Polvo Ariel Limpieza Profunda 800g",
-   "type": "jabon_ropa",
-   "before": 2867.4,
-   "now": 4779.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Suavizante Ecovita Lirios E Ylang 3 Lts.",
+   "shop": "Carrefour",
+   "name": "Suavizante concentrado Downy brisa de verano en botella 350 ml",
    "type": "suavizante",
-   "before": 5093.4,
-   "now": 8489.0,
-   "pct": 66.7,
+   "before": 4605.25,
+   "now": 7085.0,
+   "pct": 53.8,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Suavizante Ecovita Único 900ml",
+   "shop": "Carrefour",
+   "name": "Suavizante concentrado Downy brisa suave en botella 350 ml",
    "type": "suavizante",
-   "before": 2021.4,
-   "now": 3369.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Banana 1 Kg",
-   "type": "banana",
-   "before": 1849.0,
-   "now": 2999.0,
-   "pct": 62.2,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Mousse Triple 55 G",
-   "type": "alfajor",
-   "before": 1455.35,
-   "now": 2239.0,
+   "before": 4605.25,
+   "now": 7085.0,
    "pct": 53.8,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Oreo Triple 61 G",
-   "type": "alfajor",
-   "before": 1455.35,
-   "now": 2239.0,
+   "shop": "Carrefour",
+   "name": "Suavizante concentrado Downy brisa suave en botella 500 cc.",
+   "type": "suavizante",
+   "before": 6678.75,
+   "now": 10275.0,
    "pct": 53.8,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Alfajor Oreo Triple 56g",
-   "type": "alfajor",
-   "before": 1455.35,
-   "now": 2239.0,
-   "pct": 53.8,
+   "shop": "Carrefour",
+   "name": "Caldo de Carne Maggi 12 uni",
+   "type": "caldo",
+   "before": 1470.0,
+   "now": 2100.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Alfajor Shot Blanco Triple 60 G",
-   "type": "alfajor",
-   "before": 1455.35,
-   "now": 2239.0,
-   "pct": 53.8,
+   "shop": "Carrefour",
+   "name": "Caldo de Gallina Maggi 12 uni",
+   "type": "caldo",
+   "before": 1470.0,
+   "now": 2100.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Alfajor Shot Con Maní Triple 60 G",
-   "type": "alfajor",
-   "before": 1455.35,
-   "now": 2239.0,
-   "pct": 53.8,
+   "shop": "Carrefour",
+   "name": "Caldo de Gallina Maggi 6 uni",
+   "type": "caldo",
+   "before": 840.0,
+   "now": 1200.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Alfajor Terrabusi Clásico Triple 70 G",
-   "type": "alfajor",
-   "before": 1455.35,
-   "now": 2239.0,
-   "pct": 53.8,
+   "shop": "Carrefour",
+   "name": "Caldo de Verdura Maggi 12 uni",
+   "type": "caldo",
+   "before": 1470.0,
+   "now": 2100.0,
+   "pct": 42.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Caldo de Verdura Maggi 6 uni",
+   "type": "caldo",
+   "before": 840.0,
+   "now": 1200.0,
+   "pct": 42.9,
    "why": "promo_end"
   }
  ],
- "n_down": 112,
- "n_up": 147
+ "n_down": 68,
+ "n_up": 82
 }

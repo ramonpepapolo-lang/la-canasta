@@ -8,65 +8,65 @@
   "complete": false,
   "days": [
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-10"
   ],
-  "days_of_data": 2,
-  "n_products": 306,
+  "days_of_data": 3,
+  "n_products": 283,
   "shops": [
    {
-    "shop": "ChangoMas",
-    "total": 1326863.82,
+    "shop": "Dia",
+    "total": 1227881.83,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1332320.5,
-    "pct": 0.41
+    "shop": "Carrefour",
+    "total": 1246391.45,
+    "pct": 1.51
    },
    {
-    "shop": "Carrefour",
-    "total": 1345346.47,
-    "pct": 1.39
+    "shop": "ChangoMas",
+    "total": 1251410.79,
+    "pct": 1.92
    },
    {
     "shop": "Jumbo",
-    "total": 1489901.0,
-    "pct": 12.29
+    "total": 1381098.67,
+    "pct": 12.48
    }
   ],
   "cheapest_count": {
-   "Carrefour": 106,
-   "Jumbo": 11,
-   "ChangoMas": 140,
-   "Dia": 110
+   "Carrefour": 102,
+   "Jumbo": 10,
+   "ChangoMas": 112,
+   "Dia": 112
   },
   "examples": [
    {
-    "ean": "7791290796898",
-    "name": "Suavizante Comfort Concentrado Lavanda 380ml",
-    "low_shop": "Dia",
-    "low": 2890.0,
+    "ean": "7799155000333",
+    "name": "Agua Saborizada Levite Manzana 2.25l",
+    "low_shop": "Carrefour",
+    "low": 2329.0,
     "high_shop": "Jumbo",
-    "high": 6400.0,
-    "pct": 121.5
+    "high": 4000.0,
+    "pct": 71.7
    },
    {
-    "ean": "8445291121881",
-    "name": "Cacao en Polvo 360 Grs Nesquik",
+    "ean": "7799155000340",
+    "name": "Agua Saborizada Levite Naranja 2.25l",
     "low_shop": "Carrefour",
-    "low": 3060.0,
-    "high_shop": "ChangoMas",
-    "high": 6649.0,
-    "pct": 117.3
+    "low": 2329.0,
+    "high_shop": "Jumbo",
+    "high": 4000.0,
+    "pct": 71.7
    },
    {
-    "ean": "7891024034897",
-    "name": "Jabón De Tocador Palmolive Nutrimilk 85gr",
+    "ean": "7799155000463",
+    "name": "Agua Saborizada Levite Pera 2.25l",
     "low_shop": "Carrefour",
-    "low": 1214.85,
+    "low": 2329.0,
     "high_shop": "Jumbo",
-    "high": 2150.0,
-    "pct": 77.0
+    "high": 4000.0,
+    "pct": 71.7
    }
   ]
  },

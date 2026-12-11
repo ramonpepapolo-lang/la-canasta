@@ -1,14 +1,14 @@
 {
- "when_utc": "2026-12-11 14:42",
+ "when_utc": "2026-12-11 21:47",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6154,
-  "/": 5847,
+  "TOTAL": 6161,
+  "/": 5853,
   "/precios/": 33,
   "/canastas/": 31,
-  "/informes.html": 67,
+  "/informes.html": 68,
   "/metodo.html": 40,
   "/articulos.html": 17,
   "/ramon-pepa.html": 34,
@@ -18,10 +18,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "917",
-  "views_total_text": "259,919",
-  "views_sum_of_videos": 120617,
-  "videos": 72,
+  "views_total_text": "260,398",
+  "views_sum_of_videos": 127521,
+  "videos": 73,
   "list": [
+   {
+    "id": "Oz8fIsTutfU",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismo changuito de cocina: $25.824 más caro en Jumbo que en ChangoMás",
+    "published": "2026-12-11",
+    "views": 22,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "itYw_9J25HI",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "Misma picada: $16.238 más cara en Jumbo que en Día",
     "published": "2026-12-09",
-    "views": 38,
+    "views": 40,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +77,7 @@
     "player_status": null,
     "title": "Panchos y hamburguesas: $21.002 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-06",
-    "views": 52,
+    "views": 53,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -149,7 +161,7 @@
     "player_status": null,
     "title": "Súper argentino en noviembre: −0,5%. Hay deflación. ¿Por qué?",
     "published": "2026-12-01",
-    "views": 21,
+    "views": 25,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -389,7 +401,7 @@
     "player_status": null,
     "title": "Cerveza Brahma 710 ml: $2.080 en Día, $4.200 en Jumbo",
     "published": "2026-11-19",
-    "views": 60,
+    "views": 61,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -410,9 +422,9 @@
     "id": "jIYG_hhlfwA",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": "OK",
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
-    "published": "",
+    "published": "2026-11-17",
     "views": 23,
     "views_exact": true,
     "likes": 1,
@@ -446,9 +458,9 @@
     "id": "cSz2RWeW-xM",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": "OK",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
-    "published": "",
+    "published": "2026-11-17",
     "views": 6,
     "views_exact": true,
     "likes": 1,
@@ -605,7 +617,7 @@
     "player_status": null,
     "title": "Asado para 6: hoy ChangoMás le ganó a Carrefour 🥩 #finanzas #supermercado #dinero #inflación",
     "published": "2026-11-06",
-    "views": 42,
+    "views": 43,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -674,11 +686,11 @@
     "id": "JjtoCbpvaQg",
     "debug": " - YouTube",
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": "OK",
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
-    "published": "",
-    "views": null,
-    "views_exact": false,
+    "published": "2026-11-04",
+    "views": 6701,
+    "views_exact": true,
     "likes": 12,
     "comments": null
    },
@@ -761,7 +773,7 @@
     "player_status": null,
     "title": "Imprimimos el ticket de las promos del súper 🧾 #Shorts #argentina #supermercado #precios #inflación",
     "published": "2026-10-31",
-    "views": 21,
+    "views": 22,
     "views_exact": true,
     "likes": 2,
     "comments": 1
@@ -833,7 +845,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 14215,
+    "views": 14274,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -842,9 +854,9 @@
     "id": "Sg7xwPm2cvA",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": "OK",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
-    "published": "",
+    "published": "2026-10-28",
     "views": 46,
     "views_exact": true,
     "likes": 3,
@@ -881,7 +893,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 24580,
+    "views": 24692,
     "views_exact": true,
     "likes": 6,
     "comments": 2
@@ -889,8 +901,58 @@
   ]
  },
  "x": {
-  "me_status": 403,
-  "me_error": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+  "me_status": 200,
+  "username": "LaCanastaIndex",
+  "created_at": "2026-10-29T01:01:21.000Z",
+  "followers_count": 0,
+  "following_count": 3,
+  "like_count": 39,
+  "listed_count": 0,
+  "media_count": 94,
+  "tweet_count": 123,
+  "tweets_status": 200,
+  "last_posts": [
+   {
+    "date": "2026-12-11",
+    "text": "Los mismos 308 productos, del 8 al 11/12: Día gana el total por 1% y Jumbo queda 13,2% arr",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-11",
+    "text": "Los mismos 53 productos de cocina (aceite, harina, aderezos), mismo código de barras, hoy ",
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-09",
+    "text": "Miramos 277 productos con el mismo código de barras en Día, ChangoMás, Carrefour y Jumbo (",
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-09",
+    "text": "La misma picada para las fiestas, 23 productos con el mismo código de barras: $148.084 en ",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   }
+  ]
  },
  "email": {
   "status": 200,

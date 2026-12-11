@@ -1,12 +1,12 @@
 {
- "date": "2026-12-10",
- "previous": "2026-12-09",
+ "date": "2026-12-11",
+ "previous": "2026-12-10",
  "index": {
-  "date": "2026-12-10",
-  "paid": 99.95,
-  "regular": 98.948,
-  "day_change": -0.2,
-  "days_of_data": 48,
+  "date": "2026-12-11",
+  "paid": 98.789,
+  "regular": 98.816,
+  "day_change": -1.16,
+  "days_of_data": 49,
   "series": [
    [
     "2026-10-24",
@@ -247,18 +247,23 @@
     "2026-12-10",
     99.95,
     98.948
+   ],
+   [
+    "2026-12-11",
+    98.789,
+    98.816
    ]
   ],
   "mode": "week",
-  "week_paid": 0.17,
-  "week_regular": -0.2,
+  "week_paid": 0.1,
+  "week_regular": -0.28,
   "now": [
-   "2026-12-04",
-   "2026-12-10"
+   "2026-12-05",
+   "2026-12-11"
   ],
   "before": [
-   "2026-11-27",
-   "2026-12-03"
+   "2026-11-28",
+   "2026-12-04"
   ]
  },
  "ranking": {
@@ -266,252 +271,252 @@
   "label_en": "Week of 8 to 14 December 2026",
   "days": [
    "2026-12-08",
-   "2026-12-10"
+   "2026-12-11"
   ],
-  "n_products": 283,
+  "n_products": 308,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1227881.83,
+    "total": 1336671.75,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1246391.45,
-    "pct": 1.51
+    "shop": "ChangoMas",
+    "total": 1350189.06,
+    "pct": 1.01
    },
    {
-    "shop": "ChangoMas",
-    "total": 1251410.79,
-    "pct": 1.92
+    "shop": "Carrefour",
+    "total": 1358063.28,
+    "pct": 1.6
    },
    {
     "shop": "Jumbo",
-    "total": 1381098.67,
-    "pct": 12.48
+    "total": 1513338.5,
+    "pct": 13.22
    }
   ]
  },
  "down": [
   {
    "shop": "Carrefour",
-   "name": "Vino blanco Chardonnay Aimé 750 ml",
-   "type": "vino_blanco",
-   "before": 6700.0,
-   "now": 3200.0,
-   "pct": -52.2,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Ketchup La Campagnola 250 g.",
-   "type": "ketchup",
-   "before": 2100.0,
-   "now": 1260.0,
+   "name": "Shampoo Fructis Hydraliss 350 ml",
+   "type": "shampoo",
+   "before": 8990.0,
+   "now": 5394.0,
    "pct": -40.0,
-   "why": "list_down"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Lavandina clásica desinfectante Ayudín 2 lts.",
-   "type": "lavandina",
-   "before": 3129.0,
-   "now": 2033.85,
-   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Manteca La Serenísima extra para untar 200 g.",
-   "type": "manteca",
-   "before": 5210.0,
-   "now": 3386.5,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 360 G",
+   "type": "cacao",
+   "before": 6649.0,
+   "now": 3989.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Manteca La serenisima clásica 100 g.",
-   "type": "manteca",
-   "before": 2949.0,
-   "now": 1916.85,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 800 G",
+   "type": "cacao",
+   "before": 14089.0,
+   "now": 8453.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pasta Dental Colgate Luminous White Brilliant 140 grs",
-   "type": "pasta_dental",
-   "before": 11900.0,
-   "now": 7735.0,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik® Original 150g",
+   "type": "cacao",
+   "before": 2899.0,
+   "now": 1739.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pasta dental Colgate Luminous White Brilliant 90 grs",
-   "type": "pasta_dental",
-   "before": 8100.0,
-   "now": 5265.0,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Detergente Cif Active Gel Limón 400 Ml",
+   "type": "detergente",
+   "before": 4289.0,
+   "now": 2573.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pasta dental Colgate Luminous White charcoal 90 grs",
-   "type": "pasta_dental",
-   "before": 8100.0,
-   "now": 5265.0,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Detergente Cif Active Gel Limón 750 Ml",
+   "type": "detergente",
+   "before": 8239.0,
+   "now": 4943.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pañales Babysec premium soft M 48 uni",
-   "type": "panales",
-   "before": 22450.0,
-   "now": 14592.5,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Detergente Cif Concentrado Active Gel 400ml",
+   "type": "detergente",
+   "before": 4289.0,
+   "now": 2573.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pañales Babysec super premium G 60 uni",
-   "type": "panales",
-   "before": 41050.0,
-   "now": 26682.5,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Detergente Héroe Limón Ultra 500 Ml",
+   "type": "detergente",
+   "before": 2639.0,
+   "now": 1583.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pañales Babysec super premium P 30 uni",
-   "type": "panales",
-   "before": 29000.0,
-   "now": 18850.0,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Detergente Líquido Ala Concentrado Pomelo 300ml",
+   "type": "detergente",
+   "before": 2519.0,
+   "now": 1511.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pañales Babysec talle G ultrasoft 8 uni",
-   "type": "panales",
-   "before": 5000.0,
-   "now": 3250.0,
-   "pct": -35.0,
+   "shop": "ChangoMas",
+   "name": "Detergente Magistral Ultra Limón 300 Ml",
+   "type": "detergente",
+   "before": 3419.0,
+   "now": 2051.4,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Magistral Ultra Limón 450 Ml",
+   "type": "detergente",
+   "before": 4709.0,
+   "now": 2825.4,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Magistral Ultra Limón 500 Ml",
+   "type": "detergente",
+   "before": 5509.0,
+   "now": 3305.4,
+   "pct": -40.0,
    "why": "promo_start"
   }
  ],
  "up": [
   {
    "shop": "Carrefour",
-   "name": "Queso provoleta Vaquero fraccionado",
-   "type": "provoleta",
-   "before": 22900.0,
-   "now": 43999.0,
-   "pct": 92.1,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Jabón de tocador Palmolive nutrimilk 85 g.",
-   "type": "jabon_tocador",
-   "before": 1214.85,
-   "now": 2000.0,
-   "pct": 64.6,
+   "name": "Espinaca x atado",
+   "type": "espinaca",
+   "before": 1899.0,
+   "now": 2890.0,
+   "pct": 52.2,
    "why": "list_up"
   },
   {
+   "shop": "ChangoMas",
+   "name": "Queso Cremoso Aliada 600 G",
+   "type": "queso_cremoso",
+   "before": 8990.0,
+   "now": 12639.0,
+   "pct": 40.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Pollo Fresco Con Menudos",
+   "type": "pollo_entero",
+   "before": 3199.0,
+   "now": 4499.0,
+   "pct": 40.6,
+   "why": "price"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Blanco Elementos Torrontés 750 Ml",
+   "type": "vino_blanco",
+   "before": 5399.0,
+   "now": 7319.0,
+   "pct": 35.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Elementos Malbec 750 Ml",
+   "type": "vino",
+   "before": 5399.0,
+   "now": 7319.0,
+   "pct": 35.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Elementos Syrah 750ml",
+   "type": "vino",
+   "before": 5399.0,
+   "now": 7319.0,
+   "pct": 35.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Portillo Merlot 750ml",
+   "type": "vino",
+   "before": 5199.0,
+   "now": 6989.0,
+   "pct": 34.4,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Papa Cepillada Granel Por Kg",
+   "type": "papa",
+   "before": 2199.0,
+   "now": 2499.0,
+   "pct": 13.6,
+   "why": "price"
+  },
+  {
    "shop": "Carrefour",
-   "name": "Jabón de tocador Palmolive Naturals Karite 85 grs",
-   "type": "jabon_tocador",
-   "before": 636.35,
-   "now": 1000.0,
-   "pct": 57.1,
+   "name": "Zanahoria Huella Natural x kg.",
+   "type": "zanahoria",
+   "before": 2299.0,
+   "now": 2590.0,
+   "pct": 12.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Mermelada Bc Arandanos 390gr",
+   "type": "mermelada",
+   "before": 5435.0,
+   "now": 6014.0,
+   "pct": 10.7,
+   "why": "price"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Limpiador de pisos Pino Luz aroma pino (botella) 1800 ml.",
+   "type": "limpiador_piso",
+   "before": 4250.0,
+   "now": 4650.0,
+   "pct": 9.4,
    "why": "list_up"
   },
   {
-   "shop": "Carrefour",
-   "name": "Jabón de tocador Palmolive Naturals toque nutritivo 125 grs",
-   "type": "jabon_tocador",
-   "before": 1105.0,
-   "now": 1700.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Suavizante concentrado Downy brisa de verano en botella 350 ml",
-   "type": "suavizante",
-   "before": 4605.25,
-   "now": 7085.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Suavizante concentrado Downy brisa suave en botella 350 ml",
-   "type": "suavizante",
-   "before": 4605.25,
-   "now": 7085.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Suavizante concentrado Downy brisa suave en botella 500 cc.",
-   "type": "suavizante",
-   "before": 6678.75,
-   "now": 10275.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Carne Maggi 12 uni",
-   "type": "caldo",
-   "before": 1470.0,
-   "now": 2100.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Gallina Maggi 12 uni",
-   "type": "caldo",
-   "before": 1470.0,
-   "now": 2100.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Gallina Maggi 6 uni",
-   "type": "caldo",
-   "before": 840.0,
-   "now": 1200.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Verdura Maggi 12 uni",
-   "type": "caldo",
-   "before": 1470.0,
-   "now": 2100.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Verdura Maggi 6 uni",
-   "type": "caldo",
-   "before": 840.0,
-   "now": 1200.0,
-   "pct": 42.9,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Mermelada Sabor Durazno 454 Grs Arcor Mermeladas Arcor Durazno 454gr",
+   "type": "mermelada",
+   "before": 3700.0,
+   "now": 4000.0,
+   "pct": 8.1,
+   "why": "price"
   }
  ],
- "n_down": 68,
- "n_up": 82
+ "n_down": 187,
+ "n_up": 19
 }

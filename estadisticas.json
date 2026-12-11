@@ -1,15 +1,15 @@
 {
- "when_utc": "2026-12-10 15:52",
+ "when_utc": "2026-12-11 00:37",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6130,
-  "/": 5827,
-  "/precios/": 32,
+  "TOTAL": 6146,
+  "/": 5839,
+  "/precios/": 33,
   "/canastas/": 31,
   "/informes.html": 67,
-  "/metodo.html": 38,
+  "/metodo.html": 40,
   "/articulos.html": 17,
   "/ramon-pepa.html": 34,
   "/prensa.html": 13,
@@ -18,8 +18,8 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "917",
-  "views_total_text": "258,974",
-  "views_sum_of_videos": 119733,
+  "views_total_text": "259,509",
+  "views_sum_of_videos": 120150,
   "videos": 72,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Misma picada: $16.238 más cara en Jumbo que en Día",
     "published": "2026-12-09",
-    "views": 34,
+    "views": 37,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +41,7 @@
     "player_status": null,
     "title": "Mismo domingo de fideos: $6.717 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-08",
-    "views": 48,
+    "views": 49,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +65,7 @@
     "player_status": null,
     "title": "Panchos y hamburguesas: $21.002 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-06",
-    "views": 51,
+    "views": 52,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -113,7 +113,7 @@
     "player_status": null,
     "title": "Mismo changuito del mate: $9.212 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-04",
-    "views": 51,
+    "views": 53,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -389,9 +389,9 @@
     "player_status": null,
     "title": "Cerveza Brahma 710 ml: $2.080 en Día, $4.200 en Jumbo",
     "published": "2026-11-19",
-    "views": 59,
+    "views": 60,
     "views_exact": true,
-    "likes": 0,
+    "likes": 700,
     "comments": null
    },
    {
@@ -833,7 +833,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 13790,
+    "views": 13995,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -881,7 +881,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 24131,
+    "views": 24335,
     "views_exact": true,
     "likes": 6,
     "comments": 2

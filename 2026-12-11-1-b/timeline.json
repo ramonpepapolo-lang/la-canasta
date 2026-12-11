@@ -1,0 +1,71 @@
+{
+ "total": 26.459,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma cocina: 53 productos iguales.",
+   "say": "La misma cocina: cincuenta y tres productos iguales.",
+   "start": 0.12,
+   "end": 3.226,
+   "dur": 3.106,
+   "ps": "la mˈisma kosˈina: sinkwˈɛnta i tɾˈes pɾoðˈuktos iɣwˈales."
+  },
+  {
+   "k": "h2",
+   "sub": "$173.327 en ChangoMás. $199.151 en Jumbo.",
+   "say": "Ciento setenta y tres mil en ChangoMás. Ciento noventa y nueve mil en Jumbo.",
+   "gap": 0.25,
+   "start": 3.426,
+   "end": 7.771,
+   "dur": 4.345,
+   "ps": "sjˈɛnto setˈɛnta i tɾˈes mˈil en ʧˈaŋɡo mˈas. sjˈɛnto noβˈɛnta i nwˈeβe mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día y Carrefour, en el medio.",
+   "say": "Día y Carrefour, en el medio.",
+   "start": 8.021,
+   "end": 9.642,
+   "dur": 1.621,
+   "ps": "dˈia i kˌarefˈowɾ, en el mˈeðjo."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer ChangoMás cobraba $188.947, más que Día.",
+   "say": "Pero ojo: ayer ChangoMás cobraba ciento ochenta y nueve mil, más que Día.",
+   "gap": 0.25,
+   "start": 9.842,
+   "end": 13.844,
+   "dur": 4.002,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ ʧˈaŋɡo mˈas koβɾˈaβa sjˈɛnto oʧˈɛnta i nwˈeβe mˈil, mˈas ke ðˈia."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy bajó 22 precios, de 20 a 30%.",
+   "say": "Hoy bajó veintidós precios, de veinte a treinta por ciento.",
+   "start": 14.094,
+   "end": 17.257,
+   "dur": 3.163,
+   "ps": "ˈoɪ βaxˈo βˌAntiðˈos pɾˈesjos, de βˈAnte a tɾˈAnta poɾ sjˈɛnto."
+  },
+  {
+   "k": "b3",
+   "sub": "El viernes pasado hizo lo mismo, y duró hasta el martes.",
+   "say": "El viernes pasado hizo lo mismo, y duró hasta el martes.",
+   "start": 17.457,
+   "end": 20.442,
+   "dur": 2.985,
+   "ps": "el βjˈeɾnes pasˈaðo ˈiso lo mˈismo, i ðuɾˈo ˌasta el mˈaɾtes."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $25.824. Al año, $309.885.",
+   "say": "Por mes son veinticinco mil ochocientos pesos. Al año, trescientos nueve mil.",
+   "start": 20.642,
+   "end": 24.96,
+   "dur": 4.317,
+   "ps": "poɾ mˈes sˈom bˌAntisˈinko mˈil ˌoʧosjˈɛntos pˈesos. al ˈaɲo, tɾesjˈɛntos nwˈeβe mˈil."
+  }
+ ]
+}

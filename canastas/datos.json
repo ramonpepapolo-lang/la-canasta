@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17423.6,
+     "total": 17333.6,
      "complete": false,
      "missing": [
       "pan"
@@ -150,10 +150,10 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 1725.0,
-       "cost": 1035.0,
-       "name": "Carbón de leña 4 kg.",
-       "sku_id": "17650",
+       "unit_price": 1575.0,
+       "cost": 945.0,
+       "name": "Carbon vegetal asados x 4 kg",
+       "sku_id": "123760",
        "promo": false
       },
       {
@@ -174,7 +174,7 @@
        "cost": 394.8,
        "name": "Tomate x kg.",
        "sku_id": "8051",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
@@ -253,7 +253,7 @@
      "fixed_total": 2858.0
     },
     "Jumbo": {
-     "total": 20718.22,
+     "total": 21164.54,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -272,10 +272,10 @@
        "ing": "vacio",
        "qty": 0.15,
        "fixed": false,
-       "unit_price": 18999.0,
-       "cost": 2849.85,
-       "name": "Vacio",
-       "sku_id": "348402",
+       "unit_price": 22289.0,
+       "cost": 3343.35,
+       "name": "Vacio De Novillito Ca-cong.",
+       "sku_id": "311326",
        "promo": false
       },
       {
@@ -372,10 +372,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 5394.37,
-       "cost": 2697.18,
-       "name": "Cerveza Quilmes Clasica 710cc",
-       "sku_id": "1370442",
+       "unit_price": 5300.0,
+       "cost": 2650.0,
+       "name": "Cerveza Lager 1 Lts Amstel",
+       "sku_id": "318177",
        "promo": false
       },
       {
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 19626.18,
+     "total": 19467.62,
      "complete": false,
      "missing": [
       "pan",
@@ -527,11 +527,11 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4014.8,
-       "cost": 2007.4,
-       "name": "Cerveza Clásica Quilmes 473ml",
-       "sku_id": "178",
-       "promo": true
+       "unit_price": 3697.67,
+       "cost": 1848.84,
+       "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
+       "sku_id": "244065",
+       "promo": false
       },
       {
        "ing": "gaseosa",
@@ -862,7 +862,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 38827.42,
+     "total": 38632.42,
      "complete": false,
      "missing": [
       "pollo"
@@ -929,10 +929,10 @@
        "ing": "lentejas",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4390.0,
-       "cost": 2195.0,
-       "name": "Lentejas x kg",
-       "sku_id": "249975",
+       "unit_price": 4000.0,
+       "cost": 2000.0,
+       "name": "Lentejas Olinto bolsa 400 g",
+       "sku_id": "14815",
        "promo": false
       },
       {
@@ -993,7 +993,7 @@
        "cost": 2303.0,
        "name": "Tomate x kg.",
        "sku_id": "8051",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "zanahoria",
@@ -1003,7 +1003,7 @@
        "cost": 699.5,
        "name": "Zanahoria x kg.",
        "sku_id": "50067",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
@@ -2170,7 +2170,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 42674.67,
+     "total": 42594.67,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2249,10 +2249,10 @@
        "ing": "azucar",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1639.0,
-       "cost": 819.5,
-       "name": "Azúcar Ledesma Superior Refinada 1 Kg",
-       "sku_id": "34042",
+       "unit_price": 1479.0,
+       "cost": 739.5,
+       "name": "Azúcar Azucel 1kg",
+       "sku_id": "41373",
        "promo": false
       },
       {

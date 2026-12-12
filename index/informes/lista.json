@@ -24,12 +24,12 @@
  {
   "month": "2026-12",
   "complete": false,
-  "days_of_data": 11,
+  "days_of_data": 12,
   "publishable": false,
-  "inflation": -0.72,
+  "inflation": -0.69,
   "method": "week",
   "main_kind": "regular",
-  "inflation_other": -0.09,
-  "inflation_core": 0.63
+  "inflation_other": -0.12,
+  "inflation_core": 0.65
  }
 ]

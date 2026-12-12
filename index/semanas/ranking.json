@@ -8,39 +8,48 @@
   "complete": false,
   "days": [
    "2026-12-08",
-   "2026-12-11"
+   "2026-12-12"
   ],
-  "days_of_data": 4,
-  "n_products": 308,
+  "days_of_data": 5,
+  "n_products": 300,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1336671.75,
+    "total": 1281109.5,
     "pct": 0.0
    },
    {
     "shop": "ChangoMas",
-    "total": 1350189.06,
-    "pct": 1.01
+    "total": 1289012.95,
+    "pct": 0.62
    },
    {
     "shop": "Carrefour",
-    "total": 1358063.28,
-    "pct": 1.6
+    "total": 1303649.43,
+    "pct": 1.76
    },
    {
     "shop": "Jumbo",
-    "total": 1513338.5,
-    "pct": 13.22
+    "total": 1458765.67,
+    "pct": 13.87
    }
   ],
   "cheapest_count": {
-   "Carrefour": 93,
-   "Jumbo": 8,
-   "ChangoMas": 139,
-   "Dia": 108
+   "Carrefour": 90,
+   "Jumbo": 7,
+   "ChangoMas": 137,
+   "Dia": 105
   },
   "examples": [
+   {
+    "ean": "7793147118860",
+    "name": "Cerveza Rubia 473 Ml Schneider",
+    "low_shop": "Dia",
+    "low": 1728.0,
+    "high_shop": "Jumbo",
+    "high": 3050.0,
+    "pct": 76.5
+   },
    {
     "ean": "7799155000333",
     "name": "Agua Saborizada Levite Manzana 2.25l",
@@ -53,15 +62,6 @@
    {
     "ean": "7799155000340",
     "name": "Agua Saborizada Levite Naranja 2.25l",
-    "low_shop": "Carrefour",
-    "low": 2329.0,
-    "high_shop": "Jumbo",
-    "high": 4000.0,
-    "pct": 71.7
-   },
-   {
-    "ean": "7799155000463",
-    "name": "Agua Saborizada Levite Pera 2.25l",
     "low_shop": "Carrefour",
     "low": 2329.0,
     "high_shop": "Jumbo",

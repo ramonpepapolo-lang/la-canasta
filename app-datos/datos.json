@@ -1,12 +1,12 @@
 {
- "date": "2026-12-11",
- "previous": "2026-12-10",
+ "date": "2026-12-12",
+ "previous": "2026-12-11",
  "index": {
-  "date": "2026-12-11",
-  "paid": 98.789,
-  "regular": 98.816,
-  "day_change": -1.16,
-  "days_of_data": 49,
+  "date": "2026-12-12",
+  "paid": 98.776,
+  "regular": 99.087,
+  "day_change": -0.01,
+  "days_of_data": 50,
   "series": [
    [
     "2026-10-24",
@@ -246,24 +246,29 @@
    [
     "2026-12-10",
     99.95,
-    98.948
+    98.99
    ],
    [
     "2026-12-11",
     98.789,
-    98.816
+    98.813
+   ],
+   [
+    "2026-12-12",
+    98.776,
+    99.087
    ]
   ],
   "mode": "week",
   "week_paid": 0.1,
-  "week_regular": -0.28,
+  "week_regular": -0.22,
   "now": [
-   "2026-12-05",
-   "2026-12-11"
+   "2026-12-06",
+   "2026-12-12"
   ],
   "before": [
-   "2026-11-28",
-   "2026-12-04"
+   "2026-11-29",
+   "2026-12-05"
   ]
  },
  "ranking": {
@@ -271,252 +276,252 @@
   "label_en": "Week of 8 to 14 December 2026",
   "days": [
    "2026-12-08",
-   "2026-12-11"
+   "2026-12-12"
   ],
-  "n_products": 308,
+  "n_products": 300,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1336671.75,
+    "total": 1281109.5,
     "pct": 0.0
    },
    {
     "shop": "ChangoMas",
-    "total": 1350189.06,
-    "pct": 1.01
+    "total": 1289012.95,
+    "pct": 0.62
    },
    {
     "shop": "Carrefour",
-    "total": 1358063.28,
-    "pct": 1.6
+    "total": 1303649.43,
+    "pct": 1.76
    },
    {
     "shop": "Jumbo",
-    "total": 1513338.5,
-    "pct": 13.22
+    "total": 1458765.67,
+    "pct": 13.87
    }
   ]
  },
  "down": [
   {
+   "shop": "Jumbo",
+   "name": "Ajo Coloso Por Unidad",
+   "type": "ajo",
+   "before": 1199.0,
+   "now": 999.0,
+   "pct": -16.7,
+   "why": "price"
+  },
+  {
    "shop": "Carrefour",
-   "name": "Shampoo Fructis Hydraliss 350 ml",
-   "type": "shampoo",
-   "before": 8990.0,
-   "now": 5394.0,
-   "pct": -40.0,
+   "name": "Lentejas Olinto bolsa 400 g",
+   "type": "legumbres",
+   "before": 1900.0,
+   "now": 1600.0,
+   "pct": -15.8,
+   "why": "list_down"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Pepino Por Kg Pepino x Kg",
+   "type": "pepino",
+   "before": 2299.0,
+   "now": 1999.0,
+   "pct": -13.0,
+   "why": "price"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Alfajor triple Terrabusi clásico 70 g.",
+   "type": "alfajor",
+   "before": 1903.15,
+   "now": 1679.25,
+   "pct": -11.8,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 360 G",
+   "shop": "Jumbo",
+   "name": "Zapallo Coreano Por Kg",
+   "type": "zapallo",
+   "before": 2999.0,
+   "now": 2699.0,
+   "pct": -10.0,
+   "why": "price"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Pan rallado Cañuelas 500 g.",
+   "type": "pan_rallado",
+   "before": 1550.0,
+   "now": 1400.0,
+   "pct": -9.7,
+   "why": "list_down"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Avena tradicional Morixe 400 g.",
+   "type": "avena",
+   "before": 2400.0,
+   "now": 2200.0,
+   "pct": -8.3,
+   "why": "list_down"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Cacao en polvo Exquisita 150 g.",
    "type": "cacao",
-   "before": 6649.0,
-   "now": 3989.4,
-   "pct": -40.0,
-   "why": "promo_start"
+   "before": 2500.0,
+   "now": 2300.0,
+   "pct": -8.0,
+   "why": "list_down"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 800 G",
+   "shop": "Carrefour",
+   "name": "Cacao en polvo Chocolino bolsa 360 g.",
    "type": "cacao",
-   "before": 14089.0,
-   "now": 8453.4,
-   "pct": -40.0,
-   "why": "promo_start"
+   "before": 5050.0,
+   "now": 4700.0,
+   "pct": -6.9,
+   "why": "list_down"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik® Original 150g",
-   "type": "cacao",
-   "before": 2899.0,
-   "now": 1739.4,
-   "pct": -40.0,
-   "why": "promo_start"
+   "shop": "Carrefour",
+   "name": "Arvejas secas remojadas Arcor 300 g.",
+   "type": "legumbres",
+   "before": 1500.0,
+   "now": 1400.0,
+   "pct": -6.7,
+   "why": "list_down"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Detergente Cif Active Gel Limón 400 Ml",
-   "type": "detergente",
-   "before": 4289.0,
-   "now": 2573.4,
-   "pct": -40.0,
-   "why": "promo_start"
+   "shop": "Carrefour",
+   "name": "Chimichurri disecado La campagnola en sobre 23 g.",
+   "type": "chimichurri",
+   "before": 1500.0,
+   "now": 1400.0,
+   "pct": -6.7,
+   "why": "list_down"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Detergente Cif Active Gel Limón 750 Ml",
-   "type": "detergente",
-   "before": 8239.0,
-   "now": 4943.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Cif Concentrado Active Gel 400ml",
-   "type": "detergente",
-   "before": 4289.0,
-   "now": 2573.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Héroe Limón Ultra 500 Ml",
-   "type": "detergente",
-   "before": 2639.0,
-   "now": 1583.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Líquido Ala Concentrado Pomelo 300ml",
-   "type": "detergente",
-   "before": 2519.0,
-   "now": 1511.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Magistral Ultra Limón 300 Ml",
-   "type": "detergente",
-   "before": 3419.0,
-   "now": 2051.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Magistral Ultra Limón 450 Ml",
-   "type": "detergente",
-   "before": 4709.0,
-   "now": 2825.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Magistral Ultra Limón 500 Ml",
-   "type": "detergente",
-   "before": 5509.0,
-   "now": 3305.4,
-   "pct": -40.0,
-   "why": "promo_start"
+   "shop": "Carrefour",
+   "name": "Pan rallado Morixe 500 g.",
+   "type": "pan_rallado",
+   "before": 1900.0,
+   "now": 1800.0,
+   "pct": -5.3,
+   "why": "list_down"
   }
  ],
  "up": [
   {
+   "shop": "Jumbo",
+   "name": "Berenjena Negra Por Kg",
+   "type": "berenjena",
+   "before": 3599.0,
+   "now": 4599.0,
+   "pct": 27.8,
+   "why": "price"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Berenjena Violeta Por Kg",
+   "type": "berenjena",
+   "before": 3999.0,
+   "now": 4999.0,
+   "pct": 25.0,
+   "why": "price"
+  },
+  {
    "shop": "Carrefour",
-   "name": "Espinaca x atado",
-   "type": "espinaca",
-   "before": 1899.0,
-   "now": 2890.0,
-   "pct": 52.2,
+   "name": "Ketchup original Heinz pet 397 grs",
+   "type": "ketchup",
+   "before": 5300.0,
+   "now": 6100.0,
+   "pct": 15.1,
    "why": "list_up"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Queso Cremoso Aliada 600 G",
-   "type": "queso_cremoso",
-   "before": 8990.0,
-   "now": 12639.0,
-   "pct": 40.6,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Pollo Fresco Con Menudos",
-   "type": "pollo_entero",
-   "before": 3199.0,
-   "now": 4499.0,
-   "pct": 40.6,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Blanco Elementos Torrontés 750 Ml",
-   "type": "vino_blanco",
-   "before": 5399.0,
-   "now": 7319.0,
-   "pct": 35.6,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Tinto Elementos Malbec 750 Ml",
-   "type": "vino",
-   "before": 5399.0,
-   "now": 7319.0,
-   "pct": 35.6,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Tinto Elementos Syrah 750ml",
-   "type": "vino",
-   "before": 5399.0,
-   "now": 7319.0,
-   "pct": 35.6,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Tinto Portillo Merlot 750ml",
-   "type": "vino",
-   "before": 5199.0,
-   "now": 6989.0,
-   "pct": 34.4,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Papa Cepillada Granel Por Kg",
-   "type": "papa",
-   "before": 2199.0,
-   "now": 2499.0,
-   "pct": 13.6,
-   "why": "price"
-  },
-  {
    "shop": "Carrefour",
-   "name": "Zanahoria Huella Natural x kg.",
-   "type": "zanahoria",
-   "before": 2299.0,
-   "now": 2590.0,
-   "pct": 12.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Mermelada Bc Arandanos 390gr",
-   "type": "mermelada",
-   "before": 5435.0,
-   "now": 6014.0,
-   "pct": 10.7,
-   "why": "price"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Limpiador de pisos Pino Luz aroma pino (botella) 1800 ml.",
-   "type": "limpiador_piso",
-   "before": 4250.0,
-   "now": 4650.0,
-   "pct": 9.4,
+   "name": "Sal gruesa Celusal caja 1 kg.",
+   "type": "sal",
+   "before": 2895.0,
+   "now": 3200.0,
+   "pct": 10.5,
    "why": "list_up"
   },
   {
-   "shop": "Jumbo",
-   "name": "Mermelada Sabor Durazno 454 Grs Arcor Mermeladas Arcor Durazno 454gr",
-   "type": "mermelada",
-   "before": 3700.0,
-   "now": 4000.0,
+   "shop": "Carrefour",
+   "name": "Tostadas Tosti clásicas 200 g.",
+   "type": "tostadas",
+   "before": 2139.0,
+   "now": 2350.0,
+   "pct": 9.9,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Harina de trigo 0000 Caserita 1 kg.",
+   "type": "harina_000",
+   "before": 1459.0,
+   "now": 1600.0,
+   "pct": 9.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Sal gruesa Celusal paquete 1 kg.",
+   "type": "sal",
+   "before": 2749.0,
+   "now": 3000.0,
+   "pct": 9.1,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Berenjena negra x kg.",
+   "type": "berenjena",
+   "before": 3299.0,
+   "now": 3590.0,
+   "pct": 8.8,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Edulcorante en sobres Hileret con stevia 100 u.",
+   "type": "edulcorante",
+   "before": 6385.0,
+   "now": 6900.0,
    "pct": 8.1,
-   "why": "price"
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Edulcorante en sobres Hileret con stevia 50 u.",
+   "type": "edulcorante",
+   "before": 3705.0,
+   "now": 4000.0,
+   "pct": 8.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Edulcorante en sobres Hileret con stevia 200 u.",
+   "type": "edulcorante",
+   "before": 11589.0,
+   "now": 12500.0,
+   "pct": 7.9,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Té Morenita en saquitos la x 25 uni",
+   "type": "te",
+   "before": 1019.0,
+   "now": 1100.0,
+   "pct": 7.9,
+   "why": "list_up"
   }
  ],
- "n_down": 187,
- "n_up": 19
+ "n_down": 12,
+ "n_up": 30
 }

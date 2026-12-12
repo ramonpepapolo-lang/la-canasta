@@ -3,49 +3,49 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.72,
+ "inflation": -0.69,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -0.09,
- "inflation_core": 0.63,
+ "inflation_other": -0.12,
+ "inflation_core": 0.65,
  "base_date": "2026-11-30",
- "end_date": "2026-12-11",
- "days_of_data": 11,
- "prices_collected": 493722,
+ "end_date": "2026-12-12",
+ "days_of_data": 12,
+ "prices_collected": 539927,
  "headline": {
-  "end_to_end_paid": -0.61,
-  "end_to_end_regular": -0.7,
+  "end_to_end_paid": -0.62,
+  "end_to_end_regular": -0.42,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -0.09,
-  "week_regular": -0.72,
-  "week_paid_core": 1.53,
-  "week_regular_core": 0.63,
+  "week_paid": -0.12,
+  "week_regular": -0.69,
+  "week_paid_core": 1.45,
+  "week_regular_core": 0.65,
   "week_now": [
-   "2026-12-05",
-   "2026-12-11"
+   "2026-12-06",
+   "2026-12-12"
   ],
   "week_before": [
-   "2026-11-05",
-   "2026-11-11"
+   "2026-11-06",
+   "2026-11-12"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 1.05
+   "pct": 1.01
   },
   {
    "shop": "ChangoMas",
-   "pct": -0.08
+   "pct": 0.14
   },
   {
    "shop": "Dia",
-   "pct": -0.56
+   "pct": -0.57
   },
   {
    "shop": "Jumbo",
-   "pct": -1.13
+   "pct": -0.87
   },
   {
    "shop": "Cordiez",
@@ -60,7 +60,7 @@
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 9.94
+   "pct": 9.65
   },
   {
    "group": "aguas_gaseosas",
@@ -70,37 +70,37 @@
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 1.37
-  },
-  {
-   "group": "cafe_te_yerba",
-   "in_headline": true,
-   "pct": 1.25
+   "pct": 1.33
   },
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 1.17
+   "pct": 1.2
   },
   {
-   "group": "otros_alimentos",
+   "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.86
+   "pct": 1.0
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 0.85
+   "pct": 0.95
   },
   {
-   "group": "cuidado_personal",
-   "in_headline": false,
-   "pct": 0.83
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": 0.89
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.78
+   "pct": 0.83
+  },
+  {
+   "group": "cuidado_personal",
+   "in_headline": false,
+   "pct": 0.82
   },
   {
    "group": "carne_vacuna",
@@ -110,7 +110,7 @@
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.1
+   "pct": 0.12
   },
   {
    "group": "carne_ave",
@@ -120,18 +120,18 @@
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": -0.51
+   "pct": -0.45
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -17.89
+   "pct": -17.72
   }
  ],
- "products_compared": 2357,
- "products_up": 837,
- "products_down": 507,
- "products_same": 1013,
+ "products_compared": 2344,
+ "products_up": 869,
+ "products_down": 500,
+ "products_same": 975,
  "top_up": [
   {
    "type": "lechuga",
@@ -145,7 +145,7 @@
    "regular_pct": 100.03,
    "regular_before": 2999.0,
    "regular_now": 5999.0,
-   "paid_pct": 33.17
+   "paid_pct": 49.89
   },
   {
    "type": "limon",
@@ -154,12 +154,12 @@
    "sku_id": "90114",
    "name": "Limón x Kg.",
    "before": 1990.0,
-   "now": 3075.71,
-   "pct": 54.56,
-   "regular_pct": 54.56,
+   "now": 3118.57,
+   "pct": 56.71,
+   "regular_pct": 56.71,
    "regular_before": 1990.0,
-   "regular_now": 3075.71,
-   "paid_pct": 54.56
+   "regular_now": 3118.57,
+   "paid_pct": 56.71
   },
   {
    "type": "naranja",
@@ -176,20 +176,6 @@
    "paid_pct": 50.04
   },
   {
-   "type": "banana",
-   "type_en": "Bananas",
-   "shop": "Carrefour",
-   "sku_id": "185818",
-   "name": "Banana selección x kg.",
-   "before": 2470.43,
-   "now": 3141.86,
-   "pct": 27.18,
-   "regular_pct": 27.18,
-   "regular_before": 2470.43,
-   "regular_now": 3141.86,
-   "paid_pct": -18.71
-  },
-  {
    "type": "naranja",
    "type_en": "Orange",
    "shop": "Dia",
@@ -202,6 +188,20 @@
    "regular_before": 1990.0,
    "regular_now": 2490.0,
    "paid_pct": 25.13
+  },
+  {
+   "type": "edulcorante",
+   "type_en": "Sweetener",
+   "shop": "Dia",
+   "sku_id": "300090",
+   "name": "Edulcorante Stevia Hileret 40 Gr.",
+   "before": 3096.67,
+   "now": 3830.0,
+   "pct": 23.68,
+   "regular_pct": 23.68,
+   "regular_before": 3096.67,
+   "regular_now": 3830.0,
+   "paid_pct": 57.25
   }
  ],
  "top_down": [
@@ -211,13 +211,13 @@
    "shop": "Carrefour",
    "sku_id": "10947",
    "name": "Zapallito redondo x kg.",
-   "before": 4999.0,
-   "now": 1841.86,
-   "pct": -63.16,
-   "regular_pct": -63.16,
-   "regular_before": 4999.0,
-   "regular_now": 1841.86,
-   "paid_pct": -63.16
+   "before": 4732.33,
+   "now": 1813.29,
+   "pct": -61.68,
+   "regular_pct": -61.68,
+   "regular_before": 4732.33,
+   "regular_now": 1813.29,
+   "paid_pct": -61.68
   },
   {
    "type": "ajo",
@@ -234,32 +234,32 @@
    "paid_pct": -56.22
   },
   {
-   "type": "zapallito",
-   "type_en": "Round courgette (zapallito)",
-   "shop": "Carrefour",
-   "sku_id": "9106",
-   "name": "Zapallito largo x kg.",
-   "before": 4999.0,
-   "now": 2441.86,
-   "pct": -51.15,
-   "regular_pct": -51.15,
-   "regular_before": 4999.0,
-   "regular_now": 2441.86,
-   "paid_pct": -51.15
-  },
-  {
    "type": "zapallo",
    "type_en": "Squash (zapallo, calabaza)",
    "shop": "Dia",
    "sku_id": "90120",
    "name": "Anco x Kg.",
    "before": 4890.0,
-   "now": 2447.14,
-   "pct": -49.96,
-   "regular_pct": -49.96,
+   "now": 2404.29,
+   "pct": -50.83,
+   "regular_pct": -50.83,
    "regular_before": 4890.0,
-   "regular_now": 2447.14,
-   "paid_pct": -49.96
+   "regular_now": 2404.29,
+   "paid_pct": -50.83
+  },
+  {
+   "type": "zapallito",
+   "type_en": "Round courgette (zapallito)",
+   "shop": "Carrefour",
+   "sku_id": "9106",
+   "name": "Zapallito largo x kg.",
+   "before": 4799.0,
+   "now": 2413.29,
+   "pct": -49.71,
+   "regular_pct": -49.71,
+   "regular_before": 4799.0,
+   "regular_now": 2413.29,
+   "paid_pct": -49.71
   },
   {
    "type": "pepino",
@@ -361,6 +361,13 @@
    "regular": 98.813,
    "paid7": 99.217,
    "regular7": 99.122
+  },
+  {
+   "date": "2026-12-12",
+   "paid": 98.776,
+   "regular": 99.087,
+   "paid7": 99.266,
+   "regular7": 99.128
   }
  ]
 }

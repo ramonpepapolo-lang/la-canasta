@@ -1,0 +1,46 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.3,
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo lavado de ropa. 13 productos iguales.",
+   "say": "Mismo lavado de ropa. Trece productos iguales."
+  },
+  {
+   "k": "h2",
+   "sub": "$57.172 en ChangoMás… o $102.600 en Jumbo.",
+   "say": "Cincuenta y siete mil en ChangoMás, o ciento dos mil seiscientos en Jumbo.",
+   "gap": 0.3
+  },
+  {
+   "k": "w1",
+   "sub": "En el medio: Día $74.501 y Carrefour $76.279.",
+   "say": "En el medio: Día, setenta y cuatro mil quinientos, y Carrefour, setenta y seis mil."
+  },
+  {
+   "k": "w2",
+   "sub": "Solo los 6 suavizantes Comfort: $58.450 en Jumbo, $32.648 en ChangoMás.",
+   "say": "Solo los seis suavizantes Comfort: cincuenta y ocho mil cuatrocientos en Jumbo, treinta y dos mil seiscientos en ChangoMás."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ChangoMás tiene los 13 con 40% de descuento. Desde ayer.",
+   "say": "Pero ojo: ChangoMás tiene los trece con cuarenta por ciento de descuento. Desde ayer.",
+   "gap": 0.3
+  },
+  {
+   "k": "b2",
+   "sub": "A precio de lista serían $95.287: más que en Día y Carrefour.",
+   "say": "A precio de lista serían noventa y cinco mil: más que en Día y Carrefour."
+  },
+  {
+   "k": "p1",
+   "sub": "Hoy, por mes son $45.428 de diferencia.",
+   "say": "Hoy, por mes son cuarenta y cinco mil cuatrocientos pesos de diferencia."
+  }
+ ]
+}

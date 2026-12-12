@@ -14,7 +14,7 @@
  "prices_collected": 493722,
  "headline": {
   "end_to_end_paid": -0.61,
-  "end_to_end_regular": -0.69,
+  "end_to_end_regular": -0.7,
   "avg_paid": null,
   "avg_regular": null,
   "week_paid": -0.09,
@@ -60,7 +60,7 @@
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 9.89
+   "pct": 9.94
   },
   {
    "group": "aguas_gaseosas",
@@ -85,12 +85,12 @@
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": 0.84
+   "pct": 0.86
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 0.83
+   "pct": 0.85
   },
   {
    "group": "cuidado_personal",
@@ -105,7 +105,7 @@
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.24
+   "pct": 0.25
   },
   {
    "group": "aceites",
@@ -351,16 +351,16 @@
   {
    "date": "2026-12-10",
    "paid": 99.95,
-   "regular": 98.948,
+   "regular": 98.99,
    "paid7": 99.208,
-   "regular7": 99.195
+   "regular7": 99.201
   },
   {
    "date": "2026-12-11",
    "paid": 98.789,
-   "regular": 98.816,
+   "regular": 98.813,
    "paid7": 99.217,
-   "regular7": 99.116
+   "regular7": 99.122
   }
  ]
 }

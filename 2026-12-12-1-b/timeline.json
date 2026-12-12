@@ -1,0 +1,71 @@
+{
+ "total": 33.345,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo lavado de ropa. 13 productos iguales.",
+   "say": "Mismo lavado de ropa. Trece productos iguales.",
+   "start": 0.12,
+   "end": 2.733,
+   "dur": 2.613,
+   "ps": "mˈismo laβˈaðo ðe rˈopa. tɾˈese pɾoðˈuktos iɣwˈales."
+  },
+  {
+   "k": "h2",
+   "sub": "$57.172 en ChangoMás… o $102.600 en Jumbo.",
+   "say": "Cincuenta y siete mil en ChangoMás, o ciento dos mil seiscientos en Jumbo.",
+   "gap": 0.3,
+   "start": 2.953,
+   "end": 7.048,
+   "dur": 4.095,
+   "ps": "sinkwˈɛnta i sjˈete mˈil en ʧˈaŋɡo mˈas, o sjˈɛnto ðˈos mˈil sAsjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "En el medio: Día $74.501 y Carrefour $76.279.",
+   "say": "En el medio: Día, setenta y cuatro mil quinientos, y Carrefour, setenta y seis mil.",
+   "start": 7.348,
+   "end": 11.586,
+   "dur": 4.238,
+   "ps": "en el mˈeðjo: dˈia, setˈɛnta i kwˈatɾo mˈil kinjˈɛntos, i kˌarefˈowɾ, setˈɛnta i sˈAs mˈil."
+  },
+  {
+   "k": "w2",
+   "sub": "Solo los 6 suavizantes Comfort: $58.450 en Jumbo, $32.648 en ChangoMás.",
+   "say": "Solo los seis suavizantes Comfort: cincuenta y ocho mil cuatrocientos en Jumbo, treinta y dos mil seiscientos en ChangoMás.",
+   "start": 11.806,
+   "end": 18.66,
+   "dur": 6.854,
+   "ps": "sˈolo los sˈAs swˌaβisˈantes komfˈoɾt: sinkwˈɛnta i ˈoʧo mˈil kwˌatɾosjˈɛntos en xˈumbo, tɾˈAnta i ðˈos mˈil sAsjˈɛntos en ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ChangoMás tiene los 13 con 40% de descuento. Desde ayer.",
+   "say": "Pero ojo: ChangoMás tiene los trece con cuarenta por ciento de descuento. Desde ayer.",
+   "gap": 0.3,
+   "start": 18.88,
+   "end": 23.513,
+   "dur": 4.633,
+   "ps": "pˌeɾo ˈoxo: ʧˈaŋɡo mˈas tjˈene los tɾˈese kon kwaɾˈɛnta poɾ sjˈɛnto ðe ðeskwˈɛnto. dˌesðe aʃˈeɾ."
+  },
+  {
+   "k": "b2",
+   "sub": "A precio de lista serían $95.287: más que en Día y Carrefour.",
+   "say": "A precio de lista serían noventa y cinco mil: más que en Día y Carrefour.",
+   "start": 23.813,
+   "end": 27.816,
+   "dur": 4.003,
+   "ps": "a pɾˈesjo ðe lˈista seɾˈian noβˈɛnta i sˈinko mˈil: mˈas ke en dˈia i kˌarefˈowɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Hoy, por mes son $45.428 de diferencia.",
+   "say": "Hoy, por mes son cuarenta y cinco mil cuatrocientos pesos de diferencia.",
+   "start": 28.036,
+   "end": 31.825,
+   "dur": 3.788,
+   "ps": "ˈoɪ, poɾ mˈes sˈon kwaɾˈɛnta i sˈinko mˈil kwˌatɾosjˈɛntos pˈesos ðe ðˌifeɾˈɛnsja."
+  }
+ ]
+}

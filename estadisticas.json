@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-11 21:47",
+ "when_utc": "2026-12-12 00:48",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,7 +19,7 @@
   "source": "public pages",
   "subscribers_text": "917",
   "views_total_text": "260,398",
-  "views_sum_of_videos": 127521,
+  "views_sum_of_videos": 121061,
   "videos": 73,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismo changuito de cocina: $25.824 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-11",
-    "views": 22,
+    "views": 24,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -271,7 +271,7 @@
     "published": "2026-11-28",
     "views": 47,
     "views_exact": true,
-    "likes": 1,
+    "likes": 977,
     "comments": null
    },
    {
@@ -422,9 +422,9 @@
     "id": "jIYG_hhlfwA",
     "debug": null,
     "views_text": null,
-    "player_status": "OK",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
-    "published": "2026-11-17",
+    "published": "",
     "views": 23,
     "views_exact": true,
     "likes": 1,
@@ -458,9 +458,9 @@
     "id": "cSz2RWeW-xM",
     "debug": null,
     "views_text": null,
-    "player_status": "OK",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
-    "published": "2026-11-17",
+    "published": "",
     "views": 6,
     "views_exact": true,
     "likes": 1,
@@ -619,7 +619,7 @@
     "published": "2026-11-06",
     "views": 43,
     "views_exact": true,
-    "likes": 2,
+    "likes": 771,
     "comments": null
    },
    {
@@ -686,11 +686,11 @@
     "id": "JjtoCbpvaQg",
     "debug": " - YouTube",
     "views_text": null,
-    "player_status": "OK",
+    "player_status": "LOGIN_REQUIRED",
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
-    "published": "2026-11-04",
-    "views": 6701,
-    "views_exact": true,
+    "published": "",
+    "views": null,
+    "views_exact": false,
     "likes": 12,
     "comments": null
    },
@@ -845,7 +845,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 14274,
+    "views": 14448,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -854,9 +854,9 @@
     "id": "Sg7xwPm2cvA",
     "debug": null,
     "views_text": null,
-    "player_status": "OK",
+    "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
-    "published": "2026-10-28",
+    "published": "",
     "views": 46,
     "views_exact": true,
     "likes": 3,
@@ -893,7 +893,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 24692,
+    "views": 24757,
     "views_exact": true,
     "likes": 6,
     "comments": 2

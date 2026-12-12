@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-12 13:42",
+ "when_utc": "2026-12-12 23:20",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6182,
-  "/": 5869,
+  "TOTAL": 6189,
+  "/": 5876,
   "/precios/": 33,
   "/canastas/": 31,
   "/informes.html": 69,
@@ -18,10 +18,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "917",
-  "views_total_text": "260,805",
-  "views_sum_of_videos": 121529,
-  "videos": 73,
+  "views_total_text": "261,322",
+  "views_sum_of_videos": 122014,
+  "videos": 74,
   "list": [
+   {
+    "id": "li86F1W5_nU",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismo lavado de ropa: $45.428 más caro en Jumbo que en ChangoMás",
+    "published": "2026-12-12",
+    "views": 2,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "Oz8fIsTutfU",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "Mismo changuito de cocina: $25.824 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-11",
-    "views": 43,
+    "views": 51,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +77,7 @@
     "player_status": null,
     "title": "Misma higiene personal: $38.654 más cara en Jumbo que en Día",
     "published": "2026-12-07",
-    "views": 53,
+    "views": 54,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -113,7 +125,7 @@
     "player_status": null,
     "title": "Misma limpieza de la casa: $12.489 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-05",
-    "views": 35,
+    "views": 36,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -194,12 +206,12 @@
     "id": "Fb0hBLEmMkc",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
-    "published": "2026-12-01",
+    "published": "",
     "views": 11,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -571,7 +583,7 @@
     "published": "2026-11-14",
     "views": 25,
     "views_exact": true,
-    "likes": 1,
+    "likes": 542,
     "comments": null
    },
    {
@@ -845,7 +857,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 14696,
+    "views": 15008,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -893,7 +905,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 24958,
+    "views": 25119,
     "views_exact": true,
     "likes": 6,
     "comments": 2
@@ -908,10 +920,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 94,
-  "tweet_count": 123,
+  "media_count": 96,
+  "tweet_count": 125,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-12",
+    "text": "Cerveza Imperial 473: en 8 días el súper más barato cambió 2 veces. Carrefour $1.950 hasta",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-12",
+    "text": "Mismo lavado de ropa, 13 productos iguales: $57.172 en ChangoMás, $102.600 en Jumbo (sáb 1",
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-11",
     "text": "Los mismos 308 productos, del 8 al 11/12: Día gana el total por 1% y Jumbo queda 13,2% arr",
@@ -927,26 +959,6 @@
     "text": "Los mismos 53 productos de cocina (aceite, harina, aderezos), mismo código de barras, hoy ",
     "bookmark_count": 0,
     "impression_count": 1,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-09",
-    "text": "Miramos 277 productos con el mismo código de barras en Día, ChangoMás, Carrefour y Jumbo (",
-    "bookmark_count": 0,
-    "impression_count": 2,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-09",
-    "text": "La misma picada para las fiestas, 23 productos con el mismo código de barras: $148.084 en ",
-    "bookmark_count": 0,
-    "impression_count": 0,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

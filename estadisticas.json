@@ -1,15 +1,15 @@
 {
- "when_utc": "2026-12-12 00:48",
+ "when_utc": "2026-12-12 13:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6161,
-  "/": 5853,
+  "TOTAL": 6182,
+  "/": 5869,
   "/precios/": 33,
   "/canastas/": 31,
-  "/informes.html": 68,
-  "/metodo.html": 40,
+  "/informes.html": 69,
+  "/metodo.html": 42,
   "/articulos.html": 17,
   "/ramon-pepa.html": 34,
   "/prensa.html": 13,
@@ -18,8 +18,8 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "917",
-  "views_total_text": "260,398",
-  "views_sum_of_videos": 121061,
+  "views_total_text": "260,805",
+  "views_sum_of_videos": 121529,
   "videos": 73,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismo changuito de cocina: $25.824 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-11",
-    "views": 24,
+    "views": 43,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -271,7 +271,7 @@
     "published": "2026-11-28",
     "views": 47,
     "views_exact": true,
-    "likes": 977,
+    "likes": 1,
     "comments": null
    },
    {
@@ -619,7 +619,7 @@
     "published": "2026-11-06",
     "views": 43,
     "views_exact": true,
-    "likes": 771,
+    "likes": 2,
     "comments": null
    },
    {
@@ -845,7 +845,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 14448,
+    "views": 14696,
     "views_exact": true,
     "likes": 7,
     "comments": null
@@ -893,7 +893,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 24757,
+    "views": 24958,
     "views_exact": true,
     "likes": 6,
     "comments": 2

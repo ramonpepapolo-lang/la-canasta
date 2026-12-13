@@ -3,24 +3,24 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.69,
+ "inflation": -0.67,
  "main_kind": "regular",
  "other_kind": "paid",
  "inflation_other": -0.12,
- "inflation_core": 0.65,
+ "inflation_core": 0.67,
  "base_date": "2026-11-30",
  "end_date": "2026-12-12",
  "days_of_data": 12,
  "prices_collected": 539927,
  "headline": {
   "end_to_end_paid": -0.62,
-  "end_to_end_regular": -0.42,
+  "end_to_end_regular": -0.43,
   "avg_paid": null,
   "avg_regular": null,
   "week_paid": -0.12,
-  "week_regular": -0.69,
+  "week_regular": -0.67,
   "week_paid_core": 1.45,
-  "week_regular_core": 0.65,
+  "week_regular_core": 0.67,
   "week_now": [
    "2026-12-06",
    "2026-12-12"
@@ -88,14 +88,14 @@
    "pct": 0.95
   },
   {
+   "group": "lacteos",
+   "in_headline": true,
+   "pct": 0.91
+  },
+  {
    "group": "otros_alimentos",
    "in_headline": true,
    "pct": 0.89
-  },
-  {
-   "group": "lacteos",
-   "in_headline": true,
-   "pct": 0.83
   },
   {
    "group": "cuidado_personal",
@@ -125,7 +125,7 @@
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -17.72
+   "pct": -17.54
   }
  ],
  "products_compared": 2344,
@@ -351,23 +351,23 @@
   {
    "date": "2026-12-10",
    "paid": 99.95,
-   "regular": 98.99,
+   "regular": 98.993,
    "paid7": 99.208,
    "regular7": 99.201
   },
   {
    "date": "2026-12-11",
    "paid": 98.789,
-   "regular": 98.813,
+   "regular": 98.973,
    "paid7": 99.217,
-   "regular7": 99.122
+   "regular7": 99.145
   },
   {
    "date": "2026-12-12",
    "paid": 98.776,
-   "regular": 99.087,
+   "regular": 99.082,
    "paid7": 99.266,
-   "regular7": 99.128
+   "regular7": 99.151
   }
  ]
 }

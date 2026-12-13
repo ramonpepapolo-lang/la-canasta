@@ -1,0 +1,194 @@
+{
+ "voice": "em_alex",
+ "speed": 1.02,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Reporte semanal. Semana del 6 al 12 de diciembre.",
+   "say": "Reporte semanal. Semana del seis al doce de diciembre.",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "Esta semana, el mismo detergente subió 18% en un súper…",
+   "say": "Esta semana, el mismo detergente, con el mismo código de barras, subió dieciocho por ciento en un súper."
+  },
+  {
+   "k": "i3",
+   "sub": "…y bajó 18% en otro.",
+   "say": "Y bajó dieciocho en otro.",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "Y el súper en total, después de cinco semanas en baja, cortó la racha. ¿Por qué? Vamos por partes.",
+   "say": "Y el súper en total, después de cinco semanas en baja, cortó la racha. ¿Por qué? Vamos por partes.",
+   "gap": 0.7
+  },
+  {
+   "k": "n1",
+   "sub": "Cada producto, en el mismo súper, contra la semana anterior (29 de noviembre al 5 de diciembre).",
+   "say": "Comparamos cada producto, en el mismo súper, contra su precio de la semana anterior, del veintinueve de noviembre al cinco de diciembre."
+  },
+  {
+   "k": "n2",
+   "sub": "3.249 productos comparados.",
+   "say": "Tres mil doscientos cuarenta y nueve productos."
+  },
+  {
+   "k": "n3",
+   "sub": "Resultado: +0,10%. Casi plano, pero para arriba.",
+   "say": "Resultado: más cero coma diez por ciento. Casi plano, pero para arriba."
+  },
+  {
+   "k": "n4",
+   "sub": "Con el precio de lista, sin promociones: −0,19%.",
+   "say": "Con el precio de lista, sin promociones, menos cero coma diecinueve."
+  },
+  {
+   "k": "n5",
+   "sub": "885 subieron. 577 bajaron. 1.787 quedaron igual.",
+   "say": "Ochocientos ochenta y cinco productos subieron. Quinientos setenta y siete bajaron. Y mil setecientos ochenta y siete quedaron igual."
+  },
+  {
+   "k": "n6",
+   "sub": "Día a día, el índice sube y baja con las promos.",
+   "say": "Día a día, el índice sube y baja con las promos."
+  },
+  {
+   "k": "n7",
+   "sub": "Las cinco semanas anteriores habían bajado. Esta, por primera vez en seis semanas, subió un poquito.",
+   "say": "Las cinco semanas anteriores, el súper había bajado. Esta semana, por primera vez en seis semanas, subió un poquito.",
+   "gap": 0.7
+  },
+  {
+   "k": "g1",
+   "sub": "¿Qué empujó para arriba? El pollo: +3,37%. Después, aguas y gaseosas: +1,2%.",
+   "say": "¿Qué empujó para arriba? Sobre todo el pollo: más tres coma treinta y siete por ciento. Y después, aguas y gaseosas, más uno coma dos."
+  },
+  {
+   "k": "g2",
+   "sub": "Lo que más bajó, otra vez: las verduras. −2,27%.",
+   "say": "Lo que más bajó, otra vez, fueron las verduras. Menos dos coma veintisiete."
+  },
+  {
+   "k": "g3",
+   "sub": "La carne vacuna, lo que más pesa en la canasta: casi igual (−0,15%).",
+   "say": "Y la carne vacuna, lo que más pesa en la canasta, casi no se movió: menos cero coma quince.",
+   "gap": 0.7
+  },
+  {
+   "k": "u1",
+   "sub": "¿Cómo sube lo que pagás si la lista baja? Suprema de pollo Que Rico, en Carrefour: de $17.999 a $22.500 el kilo.",
+   "say": "¿Cómo puede subir lo que pagás, si el precio de lista baja? Mirá esto. Suprema de pollo Que Rico, en Carrefour. De diecisiete mil novecientos noventa y nueve pesos el kilo, a veintidós mil quinientos."
+  },
+  {
+   "k": "u2",
+   "sub": "Su precio de lista no cambió. Era una oferta que terminó el viernes 4.",
+   "say": "Pero su precio de lista no cambió. Era una oferta, que terminó el viernes cuatro."
+  },
+  {
+   "k": "u3",
+   "sub": "Desodorante Axe 150 ml, en Carrefour: de $3.777 a $6.295 desde el lunes 7. Lista igual. Otra oferta que se fue.",
+   "say": "Lo mismo con el desodorante Aks de ciento cincuenta mililitros, en Carrefour. De tres mil setecientos setenta y siete pesos, a seis mil doscientos noventa y cinco, desde el lunes siete. Lista igual. Otra oferta que se fue."
+  },
+  {
+   "k": "u4",
+   "sub": "En Jumbo, el pollo entero: de $3.199 a $4.499 el kilo desde el viernes 11. En Día, igual toda la semana: $4.390.",
+   "say": "Y en Jumbo, el pollo entero pasó de tres mil ciento noventa y nueve pesos el kilo, a cuatro mil cuatrocientos noventa y nueve, desde el viernes once. En Día, el pollo no se movió en toda la semana: cuatro mil trescientos noventa.",
+   "gap": 0.7
+  },
+  {
+   "k": "d1",
+   "sub": "¿Y qué bajó? Zapallo anco en Día: de $3.990 el kilo (domingo 29) a $2.190 (sábado 12).",
+   "say": "¿Y qué bajó? El zapallo anco, en Día. De tres mil novecientos noventa pesos el kilo, el domingo veintinueve, a dos mil ciento noventa este sábado."
+  },
+  {
+   "k": "d2",
+   "sub": "Acá bajó también el precio de lista: es una baja de verdad, no una promo.",
+   "say": "Y acá bajó también el precio de lista. Es una baja de verdad, no una promo."
+  },
+  {
+   "k": "d3",
+   "sub": "Fideos Lucchetti 500 g en Día: de $1.850 a $1.060 desde el miércoles 9. Oferta nueva: −43%.",
+   "say": "Y los fideos Luquetti de medio kilo, en Día. De mil ochocientos cincuenta pesos, a mil sesenta, desde el miércoles nueve. Una oferta nueva: cuarenta y tres por ciento menos.",
+   "gap": 0.7
+  },
+  {
+   "k": "b1",
+   "sub": "Ahora, el detergente del principio. Magistral Ultra Limón, 500 ml. Mismo código de barras.",
+   "say": "Ahora, el detergente del principio. Magistral Ultra Limón, de quinientos mililitros. Mismo código de barras."
+  },
+  {
+   "k": "b2",
+   "sub": "Carrefour, precio promedio: de $4.676 a $5.502. +17,7%.",
+   "say": "En Carrefour, el precio promedio pasó de cuatro mil seiscientos setenta y seis pesos, a cinco mil quinientos dos. Diecisiete coma siete por ciento más."
+  },
+  {
+   "k": "b3",
+   "sub": "ChangoMás: de $4.958 a $4.053. −18,3%.",
+   "say": "En ChangoMás, de cuatro mil novecientos cincuenta y ocho, a cuatro mil cincuenta y tres. Dieciocho coma tres por ciento menos."
+  },
+  {
+   "k": "b4",
+   "sub": "La semana anterior convenía Carrefour. Esta semana, ChangoMás.",
+   "say": "La semana anterior convenía Carrefour. Esta semana, ChangoMás."
+  },
+  {
+   "k": "b5",
+   "sub": "Sábado 12: ChangoMás $3.305, Día $3.578, Carrefour $5.505. El mismo producto.",
+   "say": "Y el sábado doce: ChangoMás, tres mil trescientos cinco. Día, tres mil quinientos setenta y ocho. Carrefour, cinco mil quinientos cinco. El mismo producto.",
+   "gap": 0.7
+  },
+  {
+   "k": "s1",
+   "sub": "¿Qué cadena subió más? Carrefour: +1,73%. Después, Jumbo: +0,82%.",
+   "say": "¿Qué cadena subió más esta semana? Carrefour: más uno coma setenta y tres por ciento. Después, Jumbo, más cero coma ochenta y dos."
+  },
+  {
+   "k": "s2",
+   "sub": "ChangoMás y Día bajaron: −0,49% y −0,60%.",
+   "say": "En cambio, ChangoMás y Día bajaron. Menos cero coma cuarenta y nueve, y menos cero coma sesenta."
+  },
+  {
+   "k": "s3",
+   "sub": "Una pista: ChangoMás casi duplicó sus ofertas. De 70 productos en promo por día, a 123.",
+   "say": "Una pista: ChangoMás casi duplicó sus ofertas. De setenta productos en promoción por día, a ciento veintitrés.",
+   "gap": 0.6
+  },
+  {
+   "k": "s4",
+   "sub": "¿Dónde salió más barato? Los mismos 287 productos en los cuatro súper. Día: $1.213.963.",
+   "say": "¿Y dónde salió más barato llenar el changuito? Tomamos los mismos doscientos ochenta y siete productos, en los cuatro súper. Día: un millón doscientos trece mil pesos. El más barato."
+  },
+  {
+   "k": "s5",
+   "sub": "ChangoMás, apenas 0,5% más. Carrefour, +3,2%. Jumbo, +15,1% por lo mismo.",
+   "say": "ChangoMás, apenas cero coma cinco por ciento más. Carrefour, tres coma dos más. Y Jumbo, quince coma uno por ciento más, por lo mismo."
+  },
+  {
+   "k": "s6",
+   "sub": "Pero producto por producto, ChangoMás fue el más barato en 136; Día, en 109 (con empates).",
+   "say": "Pero ojo: producto por producto, ChangoMás fue el más barato en ciento treinta y seis. Y Día, en ciento nueve.",
+   "gap": 0.7
+  },
+  {
+   "k": "e1",
+   "sub": "En resumen: se cortó la racha (+0,10%), el pollo subió, las verduras bajaron y ChangoMás casi duplicó sus ofertas.",
+   "say": "En resumen: después de cinco semanas en baja, el súper subió apenas cero coma diez. El pollo, para arriba. Las verduras, para abajo. Y ChangoMás, con casi el doble de ofertas."
+  },
+  {
+   "k": "e2",
+   "sub": "El 1 de enero: el informe de diciembre, la inflación del súper del mes.",
+   "say": "El uno de enero sale el informe de diciembre: la inflación del súper del mes."
+  },
+  {
+   "k": "e3",
+   "sub": "Un reporte nuevo cada domingo. Suscribite. Datos en lacanastaindex.com",
+   "say": "Un reporte nuevo cada domingo. Suscribite. Todos los datos, en la canasta index punto com."
+  }
+ ]
+}

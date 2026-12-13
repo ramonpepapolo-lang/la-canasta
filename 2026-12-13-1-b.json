@@ -1,0 +1,46 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.3,
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 30 lácteos. Mismo código de barras.",
+   "say": "Los mismos treinta lácteos. Mismo código de barras."
+  },
+  {
+   "k": "h2",
+   "sub": "$126.294 en Día… o $142.828 en Jumbo.",
+   "say": "Ciento veintiséis mil en Día, o ciento cuarenta y dos mil en Jumbo.",
+   "gap": 0.3
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, $127.317: casi empata con Día.",
+   "say": "ChangoMás, ciento veintisiete mil: casi empata con Día."
+  },
+  {
+   "k": "w2",
+   "sub": "Carrefour, $134.461.",
+   "say": "Carrefour, ciento treinta y cuatro mil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 10 de los 30 están en oferta en Día desde el miércoles 9.",
+   "say": "Pero ojo: diez de los treinta están en oferta en Día desde el miércoles nueve.",
+   "gap": 0.3
+  },
+  {
+   "k": "b2",
+   "sub": "A precio de lista, Día sería $140.273: casi como Jumbo.",
+   "say": "A precio de lista, Día sería ciento cuarenta mil: casi como Jumbo."
+  },
+  {
+   "k": "p1",
+   "sub": "Mientras dure: $16.534 menos por mes. Casi $200.000 al año.",
+   "say": "Mientras dure: dieciséis mil quinientos treinta y cuatro pesos menos por mes. Casi doscientos mil al año."
+  }
+ ]
+}

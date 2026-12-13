@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17333.6,
+     "total": 17138.6,
      "complete": false,
      "missing": [
       "pan"
@@ -150,10 +150,10 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 1575.0,
-       "cost": 945.0,
-       "name": "Carbon vegetal asados x 4 kg",
-       "sku_id": "123760",
+       "unit_price": 1250.0,
+       "cost": 750.0,
+       "name": "Carbón vegetal 4 kg.",
+       "sku_id": "19873",
        "promo": false
       },
       {
@@ -190,10 +190,10 @@
        "ing": "lechuga",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 5490.0,
-       "cost": 1372.5,
-       "name": "Lechuga mantecosa Huella Natural 200 grs",
-       "sku_id": "228298",
+       "unit_price": 5799.0,
+       "cost": 1449.75,
+       "name": "Lechuga mantecosa Rocky 200 grs",
+       "sku_id": "79776",
        "promo": false
       },
       {
@@ -230,11 +230,11 @@
        "ing": "chimichurri",
        "qty": 1,
        "fixed": true,
-       "unit_price": 1363.0,
-       "cost": 1363.0,
-       "name": "Condimento chimichurri Carrefour Classic en sobre 25 g.",
-       "sku_id": "172762",
-       "promo": true
+       "unit_price": 1575.0,
+       "cost": 1575.0,
+       "name": "Especias parrilla chimichurri Alicante 25 grs",
+       "sku_id": "248259",
+       "promo": false
       },
       {
        "ing": "sal_gruesa",
@@ -250,7 +250,7 @@
      "lacks": [
       "pan"
      ],
-     "fixed_total": 2858.0
+     "fixed_total": 3070.0
     },
     "Jumbo": {
      "total": 21164.54,
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 19467.62,
+     "total": 19255.62,
      "complete": false,
      "missing": [
       "pan",
@@ -491,8 +491,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 4299.0,
-       "cost": 515.88,
+       "unit_price": 2799.0,
+       "cost": 335.88,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
        "promo": false
@@ -501,8 +501,8 @@
        "ing": "cebolla",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 159.92,
+       "unit_price": 1599.0,
+       "cost": 127.92,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": false
@@ -1262,7 +1262,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 49247.8,
+     "total": 47897.8,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1391,8 +1391,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 4299.0,
-       "cost": 3009.3,
+       "unit_price": 2799.0,
+       "cost": 1959.3,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
        "promo": false
@@ -1401,8 +1401,8 @@
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1799.0,
-       "cost": 899.5,
+       "unit_price": 1599.0,
+       "cost": 799.5,
        "name": "Zanahoria 250 G",
        "sku_id": "204533",
        "promo": false
@@ -1411,8 +1411,8 @@
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 999.5,
+       "unit_price": 1599.0,
+       "cost": 799.5,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": false
@@ -2170,7 +2170,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 42594.67,
+     "total": 42394.67,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2289,8 +2289,8 @@
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 999.5,
+       "unit_price": 1599.0,
+       "cost": 799.5,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": false

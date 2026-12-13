@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -284,8 +284,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Carbon vegetal asados x 4 kg",
-      "unit_price": 1575.0,
+      "name": "Carbón vegetal 4 kg.",
+      "unit_price": 1250.0,
       "promo": false
      },
      "quality": null
@@ -331,9 +331,9 @@
       "promo": true
      },
      "quality": {
-      "name": "Queso provolone La Paulina horma x kg.",
-      "unit_price": 37999.0,
-      "promo": true
+      "name": "Queso provolone La Serenísima sin lactosa fraccionado x kg",
+      "unit_price": 44470.0,
+      "promo": false
      }
     },
     "Jumbo": {
@@ -393,7 +393,7 @@
     "ChangoMas": {
      "cheap": {
       "name": "Tomate Redondo 500 G",
-      "unit_price": 4299.0,
+      "unit_price": 2799.0,
       "promo": false
      },
      "quality": null
@@ -435,7 +435,7 @@
     "ChangoMas": {
      "cheap": {
       "name": "Cebolla 350 G Cebolla 350g",
-      "unit_price": 1999.0,
+      "unit_price": 1599.0,
       "promo": false
      },
      "quality": null
@@ -460,8 +460,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Lechuga mantecosa Huella Natural 200 grs",
-      "unit_price": 5490.0,
+      "name": "Lechuga mantecosa Rocky 200 grs",
+      "unit_price": 5799.0,
       "promo": false
      },
      "quality": null
@@ -648,9 +648,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Condimento chimichurri Carrefour Classic en sobre 25 g.",
-      "unit_price": 1363.0,
-      "promo": true
+      "name": "Especias parrilla chimichurri Alicante 25 grs",
+      "unit_price": 1575.0,
+      "promo": false
      },
      "quality": {
       "name": "Especias parrilla chimichurri Alicante 25 grs",
@@ -1383,7 +1383,7 @@
     "ChangoMas": {
      "cheap": {
       "name": "Zanahoria 250 G",
-      "unit_price": 1799.0,
+      "unit_price": 1599.0,
       "promo": false
      },
      "quality": null
@@ -1464,7 +1464,7 @@
      },
      "quality": {
       "name": "Queso Cremon Cremoso La Serenisima Fraccionado Aprox 1 Kg",
-      "unit_price": 17900.0,
+      "unit_price": 18900.0,
       "promo": false
      }
     },
@@ -2798,6 +2798,14 @@
      },
      "quality": null
     },
+    "Jumbo": {
+     "cheap": {
+      "name": "Lomo Premium",
+      "unit_price": 48999.0,
+      "promo": false
+     },
+     "quality": null
+    },
     "ChangoMas": {
      "cheap": {
       "name": "Lomo De Novillito Envasado Al Vacío 1.8 Kg",
@@ -2828,6 +2836,14 @@
      "cheap": {
       "name": "Entraña Etiqueta Negra x kg",
       "unit_price": 35900.0,
+      "promo": false
+     },
+     "quality": null
+    },
+    "Jumbo": {
+     "cheap": {
+      "name": "Entraña Premium",
+      "unit_price": 48999.0,
       "promo": false
      },
      "quality": null
@@ -2960,8 +2976,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Roast Beef De Novillo En Churrasco x Kg.",
-      "unit_price": 14990.0,
+      "name": "Roast Beef en Churrasco Envasado al Vacío x Kg.",
+      "unit_price": 18990.0,
       "promo": false
      },
      "quality": null
@@ -3163,14 +3179,6 @@
       "promo": false
      },
      "quality": null
-    },
-    "ChangoMas": {
-     "cheap": {
-      "name": "Chinchulín Fresco 1 Kg",
-      "unit_price": 7899.0,
-      "promo": false
-     },
-     "quality": null
     }
    }
   },
@@ -3203,6 +3211,14 @@
      "cheap": {
       "name": "Bondiola De Cerdo - Magret",
       "unit_price": 22849.0,
+      "promo": false
+     },
+     "quality": null
+    },
+    "ChangoMas": {
+     "cheap": {
+      "name": "Bondiola Campo Austral 600 G",
+      "unit_price": 18089.0,
       "promo": false
      },
      "quality": null
@@ -3355,8 +3371,8 @@
       "promo": true
      },
      "quality": {
-      "name": "Hamburguesas Paty Te Quiero 20u 1600g",
-      "unit_price": 21112.03,
+      "name": "Hamburguesas Paty Finas 2u 110g",
+      "unit_price": 22212.27,
       "promo": true
      }
     },
@@ -3397,8 +3413,8 @@
       "promo": false
      },
      "quality": {
-      "name": "Salchichas Cocidas sin Piel x 6 Un 190 Grs La Blanca Salchichas La Blanca 190 Gr",
-      "unit_price": 11842.11,
+      "name": "Salchichas Viena Clasicas x 12 Un 460 Grs Paty",
+      "unit_price": 13043.48,
       "promo": false
      }
     },
@@ -3493,12 +3509,12 @@
     "Jumbo": {
      "cheap": {
       "name": "Jamón Cocido Tripack Máxima X Kg",
-      "unit_price": 17490.0,
+      "unit_price": 17990.0,
       "promo": false
      },
      "quality": {
-      "name": "Jamón Cocido Paladini Feteado 1 Kg",
-      "unit_price": 31890.0,
+      "name": "Jamon Cocido Campo Austral Tradicional Feteado Sobre 1 Kg",
+      "unit_price": 29190.0,
       "promo": false
      }
     },
@@ -3555,7 +3571,7 @@
       "promo": false
      },
      "quality": {
-      "name": "Queso Tybo en Fetas 0.180 Kg La Paulina Queso En Feta La Paulina Tybo X 180 Gr",
+      "name": "Queso Muzzarella en Fetas 180 Gr La Paulina",
       "unit_price": 34388.89,
       "promo": false
      }
@@ -3601,9 +3617,9 @@
       "promo": false
      },
      "quality": {
-      "name": "Salame milan Cagnoli x kg.",
-      "unit_price": 38999.0,
-      "promo": true
+      "name": "Salame baston Cagnoli picado fino x kg.",
+      "unit_price": 45890.0,
+      "promo": false
      }
     },
     "Jumbo": {
@@ -3862,9 +3878,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Queso crema Tonadita cremette 290 g.",
-      "unit_price": 12758.62,
-      "promo": false
+      "name": "Queso untable clásico Carrefour Classic 180 grs",
+      "unit_price": 13283.78,
+      "promo": true
      },
      "quality": {
       "name": "Queso blanco untable La Serenísima original 460 grs",
@@ -3990,8 +4006,8 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Tapas Para Empanadas Amici 300 Gr",
-      "unit_price": 1300.0,
+      "name": "Tapas Empanadas Horno x 12 Un 270 Grs Maxima",
+      "unit_price": 1250.0,
       "promo": false
      },
      "quality": {
@@ -4124,8 +4140,8 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Ravioles Pastas Frescas 1 Kg Sabor 4 Quesos Mendia",
-      "unit_price": 5350.0,
+      "name": "Ravioles de Pollo y Espinaca Frescas 1 Un 1 Kg Villa D'Agri",
+      "unit_price": 4350.0,
       "promo": false
      },
      "quality": {
@@ -4338,9 +4354,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Ajo suelto x kg.",
-      "unit_price": 7999.0,
-      "promo": false
+      "name": "Ajo x kg.",
+      "unit_price": 8999.0,
+      "promo": true
      },
      "quality": null
     },
@@ -4364,7 +4380,7 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Limón x kg.",
+      "name": "Limón comercial x kg.",
       "unit_price": 2299.0,
       "promo": false
      },
@@ -4736,6 +4752,14 @@
      },
      "quality": null
     },
+    "ChangoMas": {
+     "cheap": {
+      "name": "Berenjena Negra 500 G",
+      "unit_price": 3399.0,
+      "promo": false
+     },
+     "quality": null
+    },
     "Dia": {
      "cheap": {
       "name": "Berenjena x Kg.",
@@ -4856,9 +4880,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Garbanzos secos remojados Carrefour classic en lata 300 g.",
-      "unit_price": 2688.67,
-      "promo": true
+      "name": "Garbanzos Inalpa secos remojados lata 300 g.",
+      "unit_price": 3833.33,
+      "promo": false
      },
      "quality": null
     },
@@ -4922,9 +4946,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Porotos Tetra Vigente 340 Gr.",
-      "unit_price": 3382.35,
-      "promo": false
+      "name": "Porotos Secos Remojados Dia 340 Gr.",
+      "unit_price": 2500.0,
+      "promo": true
      },
      "quality": null
     }
@@ -4948,8 +4972,8 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Arvejas sin sal agregada 300 Grs Cuisine & Co",
-      "unit_price": 3800.0,
+      "name": "Arvejas 300 Grs Cuisine & Co",
+      "unit_price": 4166.67,
       "promo": false
      },
      "quality": null
@@ -5327,8 +5351,8 @@
       "promo": true
      },
      "quality": {
-      "name": "Mostaza Savora Original 250 G",
-      "unit_price": 5577.0,
+      "name": "Mostaza Natura 500 G",
+      "unit_price": 3463.5,
       "promo": true
      }
     },
@@ -5461,20 +5485,20 @@
       "promo": false
      },
      "quality": {
-      "name": "Cacao en polvo Chocolino bolsa 800 g.",
-      "unit_price": 10453.75,
-      "promo": true
+      "name": "Cacao en polvo Toddy extremo bolsa 800 g.",
+      "unit_price": 11412.5,
+      "promo": false
      }
     },
     "Jumbo": {
      "cheap": {
-      "name": "Cacao Extremo 360 Grs Toddy Cacao Extremo Toddy 360 Gr",
-      "unit_price": 12916.67,
+      "name": "Cacao Chocolino 800g",
+      "unit_price": 13937.5,
       "promo": false
      },
      "quality": {
-      "name": "Cacao Extremo 360 Grs Toddy Cacao Extremo Toddy 360 Gr",
-      "unit_price": 12916.67,
+      "name": "Cacao Chocolino 800g",
+      "unit_price": 13937.5,
       "promo": false
      }
     },
@@ -5538,7 +5562,7 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Tostadas Gaona Alamesa Light 200 G",
+      "name": "Tostadas Gaona A La Mesa Clásica 200 G",
       "unit_price": 7195.0,
       "promo": false
      },
@@ -5763,8 +5787,8 @@
       "promo": false
      },
      "quality": {
-      "name": "Papas Fritas Pehuamar Acanaladas 135 G",
-      "unit_price": 33703.7,
+      "name": "Papas Fritas Acanaladas 230 Grs Pehuamar Papas Fritas Acanaladas 250 Grs Pehuamar",
+      "unit_price": 29600.0,
       "promo": false
      }
     },
@@ -5952,14 +5976,14 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Galletitas Crackers Sandwich Traviata 324 Gr.",
-      "unit_price": 5308.64,
-      "promo": true
+      "name": "Galletitas Crackers Dia 303 Gr.",
+      "unit_price": 6452.15,
+      "promo": false
      },
      "quality": {
-      "name": "Galletitas Crackers Sandwich Traviata 324 Gr.",
-      "unit_price": 5308.64,
-      "promo": true
+      "name": "Galletitas De Agua x 5 Traviata 540 Gr.",
+      "unit_price": 6574.07,
+      "promo": false
      }
     }
    }
@@ -6207,20 +6231,20 @@
       "promo": true
      },
      "quality": {
-      "name": "Pan de panchos Lactal 6 uni",
-      "unit_price": 2025.0,
-      "promo": true
+      "name": "Pan para panchos Veneziana 6 u.",
+      "unit_price": 2300.0,
+      "promo": false
      }
     },
     "Jumbo": {
      "cheap": {
-      "name": "Pan de Pancho Lactal 210 Grs x 6 Un",
-      "unit_price": 2950.0,
+      "name": "Pan para Panchos x 6 Un 220 Grs La Perla Pan Para Panchos La Perla 220 Gr",
+      "unit_price": 3000.0,
       "promo": false
      },
      "quality": {
-      "name": "Pan de Pancho Lactal 210 Grs x 6 Un",
-      "unit_price": 2950.0,
+      "name": "Pan para Panchos x 6 Un 220 Grs La Perla Pan Para Panchos La Perla 220 Gr",
+      "unit_price": 3000.0,
       "promo": false
      }
     },
@@ -6492,9 +6516,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Soda Bulnez 2,25 lts",
-      "unit_price": 706.67,
-      "promo": false
+      "name": "Soda Carrefour Classic 2,25 lts",
+      "unit_price": 723.96,
+      "promo": true
      },
      "quality": null
     },
@@ -6696,12 +6720,12 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Vino blanco Toro 750 ml",
-      "unit_price": 3865.33,
-      "promo": false
+      "name": "Vino blanco Chardonnay Aimé 750 ml",
+      "unit_price": 4266.67,
+      "promo": true
      },
      "quality": {
-      "name": "Vino blanco Torrentés Benjamín 750 ml",
+      "name": "Vino blanco Chardonnay Benjamín 750 ml",
       "unit_price": 6400.0,
       "promo": true
      }
@@ -6754,9 +6778,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Suavizante para ropa Ecovita lirios y lavang 900 cc.",
-      "unit_price": 3532.22,
-      "promo": false
+      "name": "Suavizante para ropa Carrefour Sol de verano 900 cc.",
+      "unit_price": 3645.11,
+      "promo": true
      },
      "quality": {
       "name": "Suavizante para ropa Vivere Plancha Fácil 900 ml",
@@ -6766,8 +6790,8 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Suavizante para Ropa Violetas del Campo 900 Ml Suave Federal",
-      "unit_price": 3777.78,
+      "name": "Suavizante para Ropa Aromas del Bosque 900 Ml Home Care",
+      "unit_price": 3888.89,
       "promo": false
      },
      "quality": {
@@ -6790,8 +6814,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Suavizante Para Ropa Flores Silvestres Doypack 900 Ml.",
-      "unit_price": 3533.33,
+      "name": "Suavizante Para Ropa Vivere Plancha Facil 900 Ml.",
+      "unit_price": 3844.44,
       "promo": false
      },
      "quality": {
@@ -6887,8 +6911,8 @@
       "promo": false
      },
      "quality": {
-      "name": "Limpiador Líquido Procenex Pisos Lavanda 1.8l",
-      "unit_price": 2888.89,
+      "name": "Limpiador De Piso Huellitas De Frescura 1.8lt Poett",
+      "unit_price": 2861.11,
       "promo": false
      }
     },
@@ -6899,9 +6923,9 @@
       "promo": false
      },
      "quality": {
-      "name": "Limpiador Líquido Multisuperficies Glade Floral Perfection Bidón 4l",
-      "unit_price": 1983.56,
-      "promo": true
+      "name": "Limpiador Pisos Procenex Brisa Floral 1.8l",
+      "unit_price": 2699.44,
+      "promo": false
      }
     },
     "Dia": {
@@ -7036,36 +7060,36 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Desodorante Original 50 Ml Dove",
+      "name": "Desodorante Bolilla Dove Men Care Invisible 50ml",
       "unit_price": 4050.0,
       "promo": false
      },
      "quality": {
-      "name": "Desodorante Original 50 Ml Dove",
+      "name": "Desodorante Bolilla Dove Men Care Invisible 50ml",
       "unit_price": 4050.0,
       "promo": false
      }
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Desodorante Antitranspirante Masculino Nivea Derma Control Sensitive Roll-On 50 Ml",
-      "unit_price": 2511.75,
+      "name": "Desodorante Nivea Tono Natural 50ml",
+      "unit_price": 2504.25,
       "promo": true
      },
      "quality": {
-      "name": "Desodorante Antitranspirante Masculino Nivea Derma Control Sensitive Roll-On 50 Ml",
-      "unit_price": 2511.75,
+      "name": "Desodorante Nivea Tono Natural 50ml",
+      "unit_price": 2504.25,
       "promo": true
      }
     },
     "Dia": {
      "cheap": {
-      "name": "Desodorante Femenino Nivea Invisible B&W Roll On 50 Ml.",
+      "name": "Desodorante Tono Natural Roll On Nivea 50 Ml.",
       "unit_price": 2500.0,
       "promo": true
      },
      "quality": {
-      "name": "Desodorante Femenino Nivea Invisible B&W Roll On 50 Ml.",
+      "name": "Desodorante Tono Natural Roll On Nivea 50 Ml.",
       "unit_price": 2500.0,
       "promo": true
      }
@@ -7106,13 +7130,13 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Pañales Toddler Deluxe Talle P 12 U",
-      "unit_price": 421.58,
+      "name": "Pañales Duffy Talle P 40u",
+      "unit_price": 392.23,
       "promo": false
      },
      "quality": {
-      "name": "Pañales Estrella Hiperpack M 44un",
-      "unit_price": 466.34,
+      "name": "Pañales Duffy Talle P 40u",
+      "unit_price": 392.23,
       "promo": false
      }
     },

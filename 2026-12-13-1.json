@@ -1,0 +1,46 @@
+{
+    "voice": "em_alex",
+    "speed": 1.08,
+    "pre": 0.12,
+    "gap": 0.22,
+    "tail": 1.3,
+    "lines": [
+        {
+            "k": "h1",
+            "sub": "Los mismos 30 l\u00e1cteos. Mismo c\u00f3digo de barras.",
+            "say": "Los mismos treinta l\u00e1cteos. Mismo c\u00f3digo de barras."
+        },
+        {
+            "k": "h2",
+            "sub": "$126.294 en D\u00eda\u2026 o $142.828 en Jumbo.",
+            "say": "Ciento veintis\u00e9is mil en D\u00eda, o ciento cuarenta y dos mil en Jumbo.",
+            "gap": 0.3
+        },
+        {
+            "k": "w1",
+            "sub": "ChangoM\u00e1s, $127.317: casi empata con D\u00eda.",
+            "say": "ChangoM\u00e1s, ciento veintisiete mil: casi empata con D\u00eda."
+        },
+        {
+            "k": "w2",
+            "sub": "Carrefour, $134.461.",
+            "say": "Carrefour, ciento treinta y cuatro mil."
+        },
+        {
+            "k": "b1",
+            "sub": "Pero ojo: 10 de los 30 est\u00e1n en oferta en D\u00eda desde el mi\u00e9rcoles 9.",
+            "say": "Pero ojo: diez de los treinta est\u00e1n en oferta en D\u00eda desde el mi\u00e9rcoles nueve.",
+            "gap": 0.3
+        },
+        {
+            "k": "b2",
+            "sub": "A precio de lista, D\u00eda ser\u00eda $140.273: casi como Jumbo.",
+            "say": "A precio de lista, D\u00eda ser\u00eda ciento cuarenta mil: casi como Jumbo."
+        },
+        {
+            "k": "p1",
+            "sub": "Mientras dure, por mes son $16.534 menos. Casi $200.000 en un a\u00f1o.",
+            "say": "Mientras dure, por mes son diecis\u00e9is mil quinientos treinta y cuatro pesos menos. Casi doscientos mil en un a\u00f1o."
+        }
+    ]
+}

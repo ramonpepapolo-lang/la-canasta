@@ -1,0 +1,62 @@
+{
+ "total": 24.281,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Las mismas 49 bebidas, en 4 súper.",
+   "say": "Las mismas cuarenta y nueve bebidas, en cuatro súper.",
+   "start": 0.12,
+   "end": 3.047,
+   "dur": 2.927,
+   "ps": "las mˈismas kwaɾˈɛnta i nwˈeβe βeβˈiðas, en kwˈatɾo sˈupeɾ."
+  },
+  {
+   "k": "h2",
+   "sub": "$174.006 en Día, $188.298 en Jumbo.",
+   "say": "Ciento setenta y cuatro mil en Día, ciento ochenta y ocho mil en Jumbo.",
+   "gap": 0.25,
+   "start": 3.247,
+   "end": 7.036,
+   "dur": 3.788,
+   "ps": "sjˈɛnto setˈɛnta i kwˈatɾo mˈil en dˈia, sjˈɛnto oʧˈɛnta i ˈoʧo mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, a solo $149 de Día.",
+   "say": "ChangoMás, a solo ciento cuarenta y nueve pesos de Día.",
+   "start": 7.286,
+   "end": 10.436,
+   "dur": 3.15,
+   "ps": "ʧˈaŋɡo mˈas, a sˈolo sjˈɛnto kwaɾˈɛnta i nwˈeβe pˈesos ðe ðˈia."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ayer ganaba ChangoMás: Coca de 2,25 a $4.762.",
+   "say": "Pero ayer ganaba ChangoMás: Coca de dos litros y cuarto a cuatro mil setecientos.",
+   "gap": 0.25,
+   "start": 10.636,
+   "end": 15.069,
+   "dur": 4.433,
+   "ps": "pˌeɾo aʃˈeɾ ɣanˈaβa ʧˈaŋɡo mˈas: kˈoka ðe ðˈos lˈitɾos i kwˈaɾto a kwˈatɾo mˈil sˌetesjˈɛntos."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy terminó la oferta: $6.349, como en los 4.",
+   "say": "Hoy terminó la oferta: vuelve a seis mil trescientos, como en los cuatro.",
+   "start": 15.319,
+   "end": 19.178,
+   "dur": 3.859,
+   "ps": "ˈoɪ tˌeɾminˈo la ofˈeɾta: bwˈelβe a sˈAs mˈil tɾesjˈɛntos, kˌomo en los kwˈatɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Una vez por mes, en Jumbo pagás $14.292 más.",
+   "say": "Una vez por mes, en Jumbo pagás catorce mil trescientos más.",
+   "start": 19.378,
+   "end": 22.781,
+   "dur": 3.403,
+   "ps": "ˈuna βˈes poɾ mˈes, en xˈumbo paɣˈas katˈoɾse mˈil tɾesjˈɛntos mˈas."
+  }
+ ]
+}

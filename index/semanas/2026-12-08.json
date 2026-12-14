@@ -1,0 +1,441 @@
+{
+ "id": "2026-12-08",
+ "start": "2026-12-08",
+ "end": "2026-12-14",
+ "label_es": "Semana del 8 al 14 de diciembre de 2026",
+ "label_en": "Week of 8 to 14 December 2026",
+ "before_start": "2026-12-01",
+ "before_end": "2026-12-07",
+ "days_now": [
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13",
+  "2026-12-14"
+ ],
+ "days_before": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06",
+  "2026-12-07"
+ ],
+ "min_in_stock": 4,
+ "paid": 0.26,
+ "regular": -0.08,
+ "shops": [
+  {
+   "shop": "Carrefour",
+   "pct": 0.92
+  },
+  {
+   "shop": "Jumbo",
+   "pct": 0.77
+  },
+  {
+   "shop": "ChangoMas",
+   "pct": 2.1
+  },
+  {
+   "shop": "Dia",
+   "pct": -0.43
+  },
+  {
+   "shop": "Cordiez",
+   "pct": 0.1
+  },
+  {
+   "shop": "Vea",
+   "pct": -0.23
+  }
+ ],
+ "groups": [
+  {
+   "group": "frutas",
+   "name_es": "Frutas",
+   "name_en": "Fruit",
+   "in_headline": true,
+   "pct": 2.8
+  },
+  {
+   "group": "carne_ave",
+   "name_es": "Pollo",
+   "name_en": "Chicken",
+   "in_headline": true,
+   "pct": 2.48
+  },
+  {
+   "group": "otros_alimentos",
+   "name_es": "Otros alimentos",
+   "name_en": "Other food",
+   "in_headline": true,
+   "pct": 1.53
+  },
+  {
+   "group": "azucar",
+   "name_es": "Azúcar y dulces",
+   "name_en": "Sugar and sweets",
+   "in_headline": true,
+   "pct": 1.49
+  },
+  {
+   "group": "lacteos",
+   "name_es": "Lácteos y huevos",
+   "name_en": "Dairy and eggs",
+   "in_headline": true,
+   "pct": 0.63
+  },
+  {
+   "group": "limpieza",
+   "name_es": "Limpieza",
+   "name_en": "Cleaning products",
+   "in_headline": true,
+   "pct": 0.52
+  },
+  {
+   "group": "carne_vacuna",
+   "name_es": "Carne vacuna",
+   "name_en": "Beef",
+   "in_headline": true,
+   "pct": 0.11
+  },
+  {
+   "group": "aguas_gaseosas",
+   "name_es": "Aguas y gaseosas",
+   "name_en": "Water and soft drinks",
+   "in_headline": true,
+   "pct": 0.09
+  },
+  {
+   "group": "cuidado_personal",
+   "name_es": "Cuidado personal",
+   "name_en": "Personal care",
+   "in_headline": false,
+   "pct": 0.04
+  },
+  {
+   "group": "alcohol",
+   "name_es": "Bebidas alcohólicas",
+   "name_en": "Alcoholic drinks",
+   "in_headline": true,
+   "pct": -0.15
+  },
+  {
+   "group": "aceites",
+   "name_es": "Aceites",
+   "name_en": "Oils",
+   "in_headline": true,
+   "pct": -0.28
+  },
+  {
+   "group": "cafe_te_yerba",
+   "name_es": "Café, té y yerba",
+   "name_en": "Coffee, tea and yerba",
+   "in_headline": true,
+   "pct": -0.44
+  },
+  {
+   "group": "verduras",
+   "name_es": "Verduras",
+   "name_en": "Vegetables",
+   "in_headline": true,
+   "pct": -1.17
+  },
+  {
+   "group": "pan_cereales",
+   "name_es": "Pan y cereales",
+   "name_en": "Bread and cereals",
+   "in_headline": true,
+   "pct": -1.62
+  }
+ ],
+ "products_compared": 3240,
+ "products_up": 804,
+ "products_down": 448,
+ "products_same": 1988,
+ "top_up": [
+  {
+   "type": "lechuga",
+   "type_en": "Lettuce",
+   "shop": "Carrefour",
+   "sku_id": "7878",
+   "name": "Lechuga Capuchina x kg.",
+   "before": 2991.29,
+   "now": 5497.71,
+   "pct": 83.79,
+   "regular_pct": 0.0,
+   "regular_before": 5999.0,
+   "regular_now": 5999.0
+  },
+  {
+   "type": "cerveza",
+   "type_en": "Beer",
+   "shop": "Dia",
+   "sku_id": "202696",
+   "name": "Cerveza Heineken Lata 473 ml.",
+   "before": 2670.0,
+   "now": 4290.0,
+   "pct": 60.67,
+   "regular_pct": 0.0,
+   "regular_before": 4290.0,
+   "regular_now": 4290.0
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "38576",
+   "name": "Fideos Spaghetti N3 Matarazzo 500 Gr.",
+   "before": 1424.29,
+   "now": 2215.71,
+   "pct": 55.57,
+   "regular_pct": 0.71,
+   "regular_before": 2200.0,
+   "regular_now": 2215.71
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "38574",
+   "name": "Fideos Tirabuzon N28 Matarazzo 500 Gr.",
+   "before": 1424.29,
+   "now": 2215.71,
+   "pct": 55.57,
+   "regular_pct": 0.71,
+   "regular_before": 2200.0,
+   "regular_now": 2215.71
+  },
+  {
+   "type": "harina_000",
+   "type_en": "Wheat flour 000 / 0000",
+   "shop": "Dia",
+   "sku_id": "24273",
+   "name": "Harina de Trigo 0000 DIA 1 Kg.",
+   "before": 825.0,
+   "now": 1275.0,
+   "pct": 54.55,
+   "regular_pct": 0.0,
+   "regular_before": 1275.0,
+   "regular_now": 1275.0
+  }
+ ],
+ "top_down": [
+  {
+   "type": "vino_blanco",
+   "type_en": "White wine",
+   "shop": "Carrefour",
+   "sku_id": "127170",
+   "name": "Vino blanco Chardonnay Aimé 750 ml",
+   "before": 6700.0,
+   "now": 4200.0,
+   "pct": -37.31,
+   "regular_pct": 0.0,
+   "regular_before": 6700.0,
+   "regular_now": 6700.0
+  },
+  {
+   "type": "harina_000",
+   "type_en": "Wheat flour 000 / 0000",
+   "shop": "Dia",
+   "sku_id": "300779",
+   "name": "Harina 0000 con Vitaminas Favorita 1 Kg.",
+   "before": 1836.0,
+   "now": 1162.29,
+   "pct": -36.69,
+   "regular_pct": -6.35,
+   "regular_before": 1836.0,
+   "regular_now": 1719.43
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "299670",
+   "name": "Fideos Tallarin N5 Luchetti 500 Gr.",
+   "before": 1850.0,
+   "now": 1172.86,
+   "pct": -36.6,
+   "regular_pct": 0.0,
+   "regular_before": 1850.0,
+   "regular_now": 1850.0
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "40877",
+   "name": "Fideos Spaghetti N7 Luchetti 500 Gr.",
+   "before": 1850.0,
+   "now": 1172.86,
+   "pct": -36.6,
+   "regular_pct": 0.0,
+   "regular_before": 1850.0,
+   "regular_now": 1850.0
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "287522",
+   "name": "Fideos Lucchetti Dedalitos 500 Gr.",
+   "before": 1850.0,
+   "now": 1215.71,
+   "pct": -34.29,
+   "regular_pct": 0.0,
+   "regular_before": 1850.0,
+   "regular_now": 1850.0
+  }
+ ],
+ "promos_now": {
+  "Carrefour": 92.4,
+  "ChangoMas": 110.1,
+  "Dia": 129.3
+ },
+ "promos_before": {
+  "Carrefour": 89.4,
+  "ChangoMas": 103.9,
+  "Dia": 139.0
+ },
+ "series": [
+  {
+   "date": "2026-12-01",
+   "paid": 100.412,
+   "regular": 99.458
+  },
+  {
+   "date": "2026-12-02",
+   "paid": 99.619,
+   "regular": 99.075
+  },
+  {
+   "date": "2026-12-03",
+   "paid": 99.816,
+   "regular": 99.203
+  },
+  {
+   "date": "2026-12-04",
+   "paid": 98.727,
+   "regular": 99.367
+  },
+  {
+   "date": "2026-12-05",
+   "paid": 98.436,
+   "regular": 99.044
+  },
+  {
+   "date": "2026-12-06",
+   "paid": 98.511,
+   "regular": 99.14
+  },
+  {
+   "date": "2026-12-07",
+   "paid": 98.982,
+   "regular": 99.159
+  },
+  {
+   "date": "2026-12-08",
+   "paid": 99.699,
+   "regular": 99.378
+  },
+  {
+   "date": "2026-12-09",
+   "paid": 100.152,
+   "regular": 99.329
+  },
+  {
+   "date": "2026-12-10",
+   "paid": 99.95,
+   "regular": 98.993
+  },
+  {
+   "date": "2026-12-11",
+   "paid": 98.789,
+   "regular": 99.04
+  },
+  {
+   "date": "2026-12-12",
+   "paid": 98.776,
+   "regular": 99.149
+  },
+  {
+   "date": "2026-12-13",
+   "paid": 98.741,
+   "regular": 99.017
+  },
+  {
+   "date": "2026-12-14",
+   "paid": 99.517,
+   "regular": 99.144
+  }
+ ],
+ "ranking": {
+  "days": [
+   "2026-12-08",
+   "2026-12-14"
+  ],
+  "days_of_data": 7,
+  "n_products": 319,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1365720.68,
+    "pct": 0.0
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1378724.23,
+    "pct": 0.95
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1389036.49,
+    "pct": 1.71
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1558402.64,
+    "pct": 14.11
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 104,
+   "Jumbo": 7,
+   "ChangoMas": 144,
+   "Dia": 108
+  },
+  "examples": [
+   {
+    "ean": "7793147118860",
+    "name": "Cerveza Rubia 473 Ml Schneider",
+    "low_shop": "Dia",
+    "low": 1660.0,
+    "high_shop": "Jumbo",
+    "high": 3050.0,
+    "pct": 83.7
+   },
+   {
+    "ean": "7799155000333",
+    "name": "Agua Saborizada Levite Manzana 2.25l",
+    "low_shop": "Carrefour",
+    "low": 2329.0,
+    "high_shop": "Jumbo",
+    "high": 4000.0,
+    "pct": 71.7
+   },
+   {
+    "ean": "7799155000340",
+    "name": "Agua Saborizada Levite Naranja 2.25l",
+    "low_shop": "Carrefour",
+    "low": 2329.0,
+    "high_shop": "Jumbo",
+    "high": 4000.0,
+    "pct": 71.7
+   }
+  ]
+ }
+}

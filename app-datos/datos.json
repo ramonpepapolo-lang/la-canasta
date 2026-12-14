@@ -1,12 +1,12 @@
 {
- "date": "2026-12-13",
- "previous": "2026-12-12",
+ "date": "2026-12-14",
+ "previous": "2026-12-13",
  "index": {
-  "date": "2026-12-13",
-  "paid": 98.741,
-  "regular": 99.017,
-  "day_change": -0.04,
-  "days_of_data": 51,
+  "date": "2026-12-14",
+  "paid": 99.517,
+  "regular": 99.144,
+  "day_change": 0.79,
+  "days_of_data": 52,
   "series": [
    [
     "2026-10-24",
@@ -251,29 +251,34 @@
    [
     "2026-12-11",
     98.789,
-    98.973
+    99.04
    ],
    [
     "2026-12-12",
     98.776,
-    99.082
+    99.149
    ],
    [
     "2026-12-13",
     98.741,
     99.017
+   ],
+   [
+    "2026-12-14",
+    99.517,
+    99.144
    ]
   ],
   "mode": "week",
-  "week_paid": 0.1,
-  "week_regular": -0.16,
+  "week_paid": 0.26,
+  "week_regular": -0.08,
   "now": [
-   "2026-12-07",
-   "2026-12-13"
+   "2026-12-08",
+   "2026-12-14"
   ],
   "before": [
-   "2026-11-30",
-   "2026-12-06"
+   "2026-12-01",
+   "2026-12-07"
   ]
  },
  "ranking": {
@@ -281,126 +286,252 @@
   "label_en": "Week of 8 to 14 December 2026",
   "days": [
    "2026-12-08",
-   "2026-12-13"
+   "2026-12-14"
   ],
-  "n_products": 327,
+  "n_products": 319,
   "shops": [
    {
-    "shop": "ChangoMas",
-    "total": 1402560.24,
+    "shop": "Dia",
+    "total": 1365720.68,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1404299.58,
-    "pct": 0.12
+    "shop": "ChangoMas",
+    "total": 1378724.23,
+    "pct": 0.95
    },
    {
     "shop": "Carrefour",
-    "total": 1427770.5,
-    "pct": 1.8
+    "total": 1389036.49,
+    "pct": 1.71
    },
    {
     "shop": "Jumbo",
-    "total": 1600716.0,
-    "pct": 14.13
+    "total": 1558402.64,
+    "pct": 14.11
    }
   ]
  },
  "down": [
   {
    "shop": "ChangoMas",
-   "name": "Tomate Redondo 500 G",
-   "type": "tomate",
-   "before": 4299.0,
-   "now": 2799.0,
-   "pct": -34.9,
-   "why": "list_down"
+   "name": "Shampoo Tresemme Hydra 500ml",
+   "type": "shampoo",
+   "before": 13669.0,
+   "now": 8201.4,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Suprema De Pollo Granel Fresca",
+   "type": "suprema",
+   "before": 12449.0,
+   "now": 8999.0,
+   "pct": -27.7,
+   "why": "price"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Pollo Fresco Con Menudos",
+   "type": "pollo_entero",
+   "before": 4499.0,
+   "now": 3299.0,
+   "pct": -26.7,
+   "why": "price"
   },
   {
    "shop": "ChangoMas",
-   "name": "Cebolla 350 G Cebolla 350g",
-   "type": "cebolla",
-   "before": 1999.0,
-   "now": 1599.0,
+   "name": "Vino Blanco Elementos Torrontés 750 Ml",
+   "type": "vino_blanco",
+   "before": 7319.0,
+   "now": 5399.0,
+   "pct": -26.2,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Elementos Malbec 750 Ml",
+   "type": "vino",
+   "before": 7319.0,
+   "now": 5399.0,
+   "pct": -26.2,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Elementos Syrah 750ml",
+   "type": "vino",
+   "before": 7319.0,
+   "now": 5399.0,
+   "pct": -26.2,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Portillo Merlot 750ml",
+   "type": "vino",
+   "before": 6989.0,
+   "now": 5199.0,
+   "pct": -25.6,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Callia Malbec 750ml",
+   "type": "vino",
+   "before": 5999.0,
+   "now": 4499.25,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Papa Cepillada Granel Por Kg",
+   "type": "papa",
+   "before": 2499.0,
+   "now": 1999.0,
    "pct": -20.0,
-   "why": "list_down"
+   "why": "price"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Zanahoria 250 G",
-   "type": "zanahoria",
-   "before": 1799.0,
-   "now": 1599.0,
-   "pct": -11.1,
-   "why": "list_down"
+   "shop": "Carrefour",
+   "name": "Provoleta parrillera Wapi x kg.",
+   "type": "provoleta",
+   "before": 54175.0,
+   "now": 44900.0,
+   "pct": -17.1,
+   "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Zapallo Coreano 500g Zapallo Coreano 1kg",
-   "type": "zapallo",
-   "before": 2899.0,
-   "now": 2599.0,
-   "pct": -10.3,
+   "shop": "Carrefour",
+   "name": "Dulce de membrillo Esnaola x kg",
+   "type": "dulce_membrillo",
+   "before": 6095.0,
+   "now": 5180.0,
+   "pct": -15.0,
    "why": "list_down"
   },
   {
    "shop": "Jumbo",
    "name": "Queso Cremon Cremoso La Serenisima Fraccionado Aprox 1 Kg",
    "type": "queso_cremoso",
-   "before": 17900.0,
-   "now": 18900.0,
-   "pct": 5.6,
+   "before": 18900.0,
+   "now": 17900.0,
+   "pct": -5.3,
    "why": "price"
-  },
-  {
-   "shop": "Dia",
-   "name": "Palta X 1 Ud.",
-   "type": "palta",
-   "before": 990.0,
-   "now": 1190.0,
-   "pct": 20.2,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Roast Beef en Churrasco Envasado al Vacío x Kg.",
-   "type": "roast_paleta",
-   "before": 14990.0,
-   "now": 18990.0,
-   "pct": 26.7,
-   "why": "list_up"
   }
  ],
  "up": [
   {
-   "shop": "Dia",
-   "name": "Roast Beef en Churrasco Envasado al Vacío x Kg.",
-   "type": "roast_paleta",
-   "before": 14990.0,
-   "now": 18990.0,
-   "pct": 26.7,
-   "why": "list_up"
+   "shop": "Carrefour",
+   "name": "Shampoo Fructis Hydraliss 350 ml",
+   "type": "shampoo",
+   "before": 5394.0,
+   "now": 8990.0,
+   "pct": 66.7,
+   "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Palta X 1 Ud.",
-   "type": "palta",
-   "before": 990.0,
-   "now": 1190.0,
-   "pct": 20.2,
-   "why": "list_up"
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 360 G",
+   "type": "cacao",
+   "before": 3989.4,
+   "now": 6649.0,
+   "pct": 66.7,
+   "why": "promo_end"
   },
   {
-   "shop": "Jumbo",
-   "name": "Queso Cremon Cremoso La Serenisima Fraccionado Aprox 1 Kg",
-   "type": "queso_cremoso",
-   "before": 17900.0,
-   "now": 18900.0,
-   "pct": 5.6,
-   "why": "price"
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 800 G",
+   "type": "cacao",
+   "before": 8453.4,
+   "now": 14089.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik® Original 150g",
+   "type": "cacao",
+   "before": 1739.4,
+   "now": 2899.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Cif Active Gel Limón 400 Ml",
+   "type": "detergente",
+   "before": 2573.4,
+   "now": 4289.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Cif Concentrado Active Gel 400ml",
+   "type": "detergente",
+   "before": 2573.4,
+   "now": 4289.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Héroe Limón Ultra 500 Ml",
+   "type": "detergente",
+   "before": 1583.4,
+   "now": 2639.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Líquido Ala Concentrado Pomelo 300ml",
+   "type": "detergente",
+   "before": 1511.4,
+   "now": 2519.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Magistral Ultra Limón 300 Ml",
+   "type": "detergente",
+   "before": 2051.4,
+   "now": 3419.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Magistral Ultra Limón 450 Ml",
+   "type": "detergente",
+   "before": 2825.4,
+   "now": 4709.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Detergente Magistral Ultra Limón 500 Ml",
+   "type": "detergente",
+   "before": 3305.4,
+   "now": 5509.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Jabon En Polvo Ala Lavado A Mano Ecolavado 400 Gr",
+   "type": "jabon_ropa",
+   "before": 1319.4,
+   "now": 2199.0,
+   "pct": 66.7,
+   "why": "promo_end"
   }
  ],
- "n_down": 4,
- "n_up": 3
+ "n_down": 12,
+ "n_up": 197
 }

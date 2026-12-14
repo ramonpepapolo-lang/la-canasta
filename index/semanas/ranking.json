@@ -5,63 +5,63 @@
   "end": "2026-12-14",
   "label_es": "Semana del 8 al 14 de diciembre de 2026",
   "label_en": "Week of 8 to 14 December 2026",
-  "complete": false,
+  "complete": true,
   "days": [
    "2026-12-08",
-   "2026-12-13"
+   "2026-12-14"
   ],
-  "days_of_data": 6,
-  "n_products": 327,
+  "days_of_data": 7,
+  "n_products": 319,
   "shops": [
    {
-    "shop": "ChangoMas",
-    "total": 1402560.24,
+    "shop": "Dia",
+    "total": 1365720.68,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1404299.58,
-    "pct": 0.12
+    "shop": "ChangoMas",
+    "total": 1378724.23,
+    "pct": 0.95
    },
    {
     "shop": "Carrefour",
-    "total": 1427770.5,
-    "pct": 1.8
+    "total": 1389036.49,
+    "pct": 1.71
    },
    {
     "shop": "Jumbo",
-    "total": 1600716.0,
-    "pct": 14.13
+    "total": 1558402.64,
+    "pct": 14.11
    }
   ],
   "cheapest_count": {
-   "Carrefour": 98,
+   "Carrefour": 104,
    "Jumbo": 7,
-   "ChangoMas": 153,
-   "Dia": 112
+   "ChangoMas": 144,
+   "Dia": 108
   },
   "examples": [
    {
     "ean": "7793147118860",
     "name": "Cerveza Rubia 473 Ml Schneider",
     "low_shop": "Dia",
-    "low": 1688.33,
+    "low": 1660.0,
     "high_shop": "Jumbo",
     "high": 3050.0,
-    "pct": 80.7
-   },
-   {
-    "ean": "7891150000971",
-    "name": "Suavizante Comfort Frescor Intenso 500ml",
-    "low_shop": "ChangoMas",
-    "low": 5441.4,
-    "high_shop": "Jumbo",
-    "high": 9700.0,
-    "pct": 78.3
+    "pct": 83.7
    },
    {
     "ean": "7799155000333",
     "name": "Agua Saborizada Levite Manzana 2.25l",
+    "low_shop": "Carrefour",
+    "low": 2329.0,
+    "high_shop": "Jumbo",
+    "high": 4000.0,
+    "pct": 71.7
+   },
+   {
+    "ean": "7799155000340",
+    "name": "Agua Saborizada Levite Naranja 2.25l",
     "low_shop": "Carrefour",
     "low": 2329.0,
     "high_shop": "Jumbo",

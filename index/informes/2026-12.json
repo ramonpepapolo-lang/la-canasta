@@ -3,114 +3,114 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.7,
+ "inflation": -0.55,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -0.24,
- "inflation_core": 0.71,
+ "inflation_other": -0.28,
+ "inflation_core": 0.88,
  "base_date": "2026-11-30",
- "end_date": "2026-12-13",
- "days_of_data": 13,
- "prices_collected": 586071,
+ "end_date": "2026-12-14",
+ "days_of_data": 14,
+ "prices_collected": 632270,
  "headline": {
-  "end_to_end_paid": -0.66,
-  "end_to_end_regular": -0.49,
+  "end_to_end_paid": 0.12,
+  "end_to_end_regular": -0.36,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -0.24,
-  "week_regular": -0.7,
-  "week_paid_core": 1.35,
-  "week_regular_core": 0.71,
+  "week_paid": -0.28,
+  "week_regular": -0.55,
+  "week_paid_core": 1.21,
+  "week_regular_core": 0.88,
   "week_now": [
-   "2026-12-07",
-   "2026-12-13"
+   "2026-12-08",
+   "2026-12-14"
   ],
   "week_before": [
-   "2026-11-07",
-   "2026-11-13"
+   "2026-11-08",
+   "2026-11-14"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 0.75
+   "pct": 0.46
   },
   {
    "shop": "ChangoMas",
-   "pct": 0.05
+   "pct": 0.93
   },
   {
    "shop": "Dia",
-   "pct": -0.99
+   "pct": -1.01
   },
   {
    "shop": "Jumbo",
-   "pct": -0.6
+   "pct": -0.62
   },
   {
    "shop": "Cordiez",
-   "pct": null
+   "pct": -0.58
   },
   {
    "shop": "Vea",
-   "pct": null
+   "pct": -2.36
   }
  ],
  "groups": [
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 9.9
+   "pct": 10.24
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 3.0
+   "pct": 3.21
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 1.31
-  },
-  {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": 1.29
+   "pct": 1.56
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 1.04
+   "pct": 1.49
   },
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": 0.96
+   "pct": 1.43
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 1.39
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 0.94
+   "pct": 1.34
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.92
-  },
-  {
-   "group": "cuidado_personal",
-   "in_headline": false,
-   "pct": 0.81
-  },
-  {
-   "group": "carne_vacuna",
-   "in_headline": true,
-   "pct": 0.39
+   "pct": 0.78
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.14
+   "pct": 0.47
+  },
+  {
+   "group": "cuidado_personal",
+   "in_headline": false,
+   "pct": 0.47
+  },
+  {
+   "group": "carne_vacuna",
+   "in_headline": true,
+   "pct": 0.38
   },
   {
    "group": "carne_ave",
@@ -120,18 +120,18 @@
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": -0.46
+   "pct": -0.07
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -18.39
+   "pct": -18.5
   }
  ],
- "products_compared": 2354,
- "products_up": 868,
- "products_down": 494,
- "products_same": 992,
+ "products_compared": 3205,
+ "products_up": 1232,
+ "products_down": 601,
+ "products_same": 1372,
  "top_up": [
   {
    "type": "lechuga",
@@ -145,7 +145,7 @@
    "regular_pct": 100.03,
    "regular_before": 2999.0,
    "regular_now": 5999.0,
-   "paid_pct": 66.6
+   "paid_pct": 83.32
   },
   {
    "type": "limon",
@@ -154,12 +154,12 @@
    "sku_id": "90114",
    "name": "Limón x Kg.",
    "before": 1990.0,
-   "now": 3161.43,
-   "pct": 58.87,
-   "regular_pct": 58.87,
+   "now": 3204.29,
+   "pct": 61.02,
+   "regular_pct": 61.02,
    "regular_before": 1990.0,
-   "regular_now": 3161.43,
-   "paid_pct": 58.87
+   "regular_now": 3204.29,
+   "paid_pct": 61.02
   },
   {
    "type": "naranja",
@@ -176,32 +176,32 @@
    "paid_pct": 50.04
   },
   {
-   "type": "naranja",
-   "type_en": "Orange",
-   "shop": "Dia",
-   "sku_id": "90118",
-   "name": "Naranja Ombligo x Kg.",
-   "before": 1990.0,
-   "now": 2490.0,
-   "pct": 25.13,
-   "regular_pct": 25.13,
-   "regular_before": 1990.0,
-   "regular_now": 2490.0,
-   "paid_pct": 25.13
+   "type": "agua",
+   "type_en": "Still mineral water",
+   "shop": "Cordiez",
+   "sku_id": "562",
+   "name": "Agua Mineral Sin Gas Villa Del Sur 2.25 Lt",
+   "before": 2249.0,
+   "now": 2899.0,
+   "pct": 28.9,
+   "regular_pct": 28.9,
+   "regular_before": 2249.0,
+   "regular_now": 2899.0,
+   "paid_pct": 22.23
   },
   {
-   "type": "edulcorante",
-   "type_en": "Sweetener",
-   "shop": "Dia",
-   "sku_id": "300090",
-   "name": "Edulcorante Stevia Hileret 40 Gr.",
-   "before": 3075.71,
-   "now": 3830.0,
-   "pct": 24.52,
-   "regular_pct": 24.52,
-   "regular_before": 3075.71,
-   "regular_now": 3830.0,
-   "paid_pct": 64.19
+   "type": "espinaca",
+   "type_en": "Spinach",
+   "shop": "Carrefour",
+   "sku_id": "8436",
+   "name": "Espinaca x atado",
+   "before": 1990.0,
+   "now": 2559.67,
+   "pct": 28.63,
+   "regular_pct": 28.63,
+   "regular_before": 1990.0,
+   "regular_now": 2559.67,
+   "paid_pct": 28.63
   }
  ],
  "top_down": [
@@ -211,13 +211,13 @@
    "shop": "Dia",
    "sku_id": "90121",
    "name": "Zapallito Redondo x Kg.",
-   "before": 4761.43,
+   "before": 4447.14,
    "now": 1590.0,
-   "pct": -66.61,
-   "regular_pct": -66.61,
-   "regular_before": 4761.43,
+   "pct": -64.25,
+   "regular_pct": -64.25,
+   "regular_before": 4447.14,
    "regular_now": 1590.0,
-   "paid_pct": -66.61
+   "paid_pct": -64.25
   },
   {
    "type": "zapallito",
@@ -225,13 +225,13 @@
    "shop": "Carrefour",
    "sku_id": "10947",
    "name": "Zapallito redondo x kg.",
-   "before": 4541.86,
-   "now": 1784.71,
-   "pct": -60.71,
-   "regular_pct": -60.71,
-   "regular_before": 4541.86,
-   "regular_now": 1784.71,
-   "paid_pct": -60.71
+   "before": 4313.29,
+   "now": 1756.14,
+   "pct": -59.29,
+   "regular_pct": -59.29,
+   "regular_before": 4313.29,
+   "regular_now": 1756.14,
+   "paid_pct": -59.29
   },
   {
    "type": "ajo",
@@ -254,12 +254,12 @@
    "sku_id": "90120",
    "name": "Anco x Kg.",
    "before": 4890.0,
-   "now": 2361.43,
-   "pct": -51.71,
-   "regular_pct": -51.71,
+   "now": 2318.57,
+   "pct": -52.59,
+   "regular_pct": -52.59,
    "regular_before": 4890.0,
-   "regular_now": 2361.43,
-   "paid_pct": -51.71
+   "regular_now": 2318.57,
+   "paid_pct": -52.59
   },
   {
    "type": "zapallito",
@@ -267,13 +267,13 @@
    "shop": "Carrefour",
    "sku_id": "9106",
    "name": "Zapallito largo x kg.",
-   "before": 4656.14,
-   "now": 2384.71,
-   "pct": -48.78,
-   "regular_pct": -48.78,
-   "regular_before": 4656.14,
-   "regular_now": 2384.71,
-   "paid_pct": -48.78
+   "before": 4484.71,
+   "now": 2356.14,
+   "pct": -47.46,
+   "regular_pct": -47.46,
+   "regular_before": 4484.71,
+   "regular_now": 2356.14,
+   "paid_pct": -47.46
   }
  ],
  "top_kind": "regular",
@@ -375,6 +375,13 @@
    "regular": 99.017,
    "paid7": 99.298,
    "regular7": 99.152
+  },
+  {
+   "date": "2026-12-14",
+   "paid": 99.517,
+   "regular": 99.144,
+   "paid7": 99.375,
+   "regular7": 99.15
   }
  ]
 }

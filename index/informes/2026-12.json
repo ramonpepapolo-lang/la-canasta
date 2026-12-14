@@ -3,11 +3,11 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.72,
+ "inflation": -0.7,
  "main_kind": "regular",
  "other_kind": "paid",
  "inflation_other": -0.24,
- "inflation_core": 0.69,
+ "inflation_core": 0.71,
  "base_date": "2026-11-30",
  "end_date": "2026-12-13",
  "days_of_data": 13,
@@ -18,9 +18,9 @@
   "avg_paid": null,
   "avg_regular": null,
   "week_paid": -0.24,
-  "week_regular": -0.72,
+  "week_regular": -0.7,
   "week_paid_core": 1.35,
-  "week_regular_core": 0.69,
+  "week_regular_core": 0.71,
   "week_now": [
    "2026-12-07",
    "2026-12-13"
@@ -105,7 +105,7 @@
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.28
+   "pct": 0.39
   },
   {
    "group": "aceites",
@@ -358,23 +358,23 @@
   {
    "date": "2026-12-11",
    "paid": 98.789,
-   "regular": 98.973,
+   "regular": 99.04,
    "paid7": 99.217,
-   "regular7": 99.145
+   "regular7": 99.155
   },
   {
    "date": "2026-12-12",
    "paid": 98.776,
-   "regular": 99.082,
+   "regular": 99.149,
    "paid7": 99.266,
-   "regular7": 99.151
+   "regular7": 99.17
   },
   {
    "date": "2026-12-13",
    "paid": 98.741,
    "regular": 99.017,
    "paid7": 99.298,
-   "regular7": 99.133
+   "regular7": 99.152
   }
  ]
 }

@@ -1,0 +1,62 @@
+{
+ "total": 32.433,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismos 10 congelados. Mismo código de barras.",
+   "say": "Mismos diez congelados. Mismo código de barras.",
+   "start": 0.12,
+   "end": 2.679,
+   "dur": 2.559,
+   "ps": "mˈismos ðjˈes kˌoŋxelˈaðos. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$66.719 en Carrefour. $77.250 en Jumbo.",
+   "say": "Sesenta y seis mil setecientos diecinueve en Carrefour. Setenta y siete mil doscientos cincuenta en Jumbo.",
+   "gap": 0.3,
+   "start": 2.899,
+   "end": 8.794,
+   "dur": 5.895,
+   "ps": "sesˈɛnta i sˈAs mˈil sˌetesjˈɛntos ðjˌesinwˈeβe en kˌarefˈowɾ. setˈɛnta i sjˈete mˈil ðosjˈɛntos sinkwˈɛnta en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, $73.342. Día, $74.700.",
+   "say": "ChangoMás, setenta y tres mil trescientos cuarenta y dos. Día, setenta y cuatro mil setecientos.",
+   "start": 9.094,
+   "end": 14.647,
+   "dur": 5.553,
+   "ps": "ʧˈaŋɡo mˈas, setˈɛnta i tɾˈes mˈil tɾesjˈɛntos kwaɾˈɛnta i ðˈos. dˈia, setˈɛnta i kwˈatɾo mˈil sˌetesjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer el más barato era Día, con $60.820.",
+   "say": "Pero ojo: ayer el más barato era Día, con sesenta mil ochocientos veinte.",
+   "gap": 0.3,
+   "start": 14.867,
+   "end": 18.932,
+   "dur": 4.065,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ el mˈas βaɾˈato ˈeɾa ðˈia, kon sesˈɛnta mˈil ˌoʧosjˈɛntos βˈAnte."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy terminaron 5 ofertas de hasta 40%, y subió $13.881.",
+   "say": "Hoy terminaron cinco ofertas de hasta cuarenta por ciento, y subió trece mil ochocientos ochenta y uno.",
+   "start": 19.232,
+   "end": 24.935,
+   "dur": 5.703,
+   "ps": "ˈoɪ tˌeɾminˈaɾon sˈinko ofˈeɾtas ðe ˌasta kwaɾˈɛnta poɾ sjˈɛnto, i suβjˈo tɾˈese mˈil ˌoʧosjˈɛntos oʧˈɛnta i ˈuno."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $10.531. En un año, $126.369.",
+   "say": "Por mes son diez mil quinientos treinta y uno. En un año, ciento veintiséis mil trescientos sesenta y nueve.",
+   "start": 25.155,
+   "end": 30.913,
+   "dur": 5.758,
+   "ps": "poɾ mˈes sˈon djˈes mˈil kinjˈɛntos tɾˈAnta i ˈuno. en ˈun ˈaɲo, sjˈɛnto βˌAntisˈeis mˈil tɾesjˈɛntos sesˈɛnta i nwˈeβe."
+  }
+ ]
+}

@@ -1,5 +1,76 @@
 [
  {
+  "id": "2026-12-15",
+  "start": "2026-12-15",
+  "end": "2026-12-21",
+  "label_es": "Semana del 15 al 21 de diciembre de 2026",
+  "label_en": "Week of 15 to 21 December 2026",
+  "complete": false,
+  "days": [
+   "2026-12-15",
+   "2026-12-15"
+  ],
+  "days_of_data": 1,
+  "n_products": 315,
+  "shops": [
+   {
+    "shop": "Carrefour",
+    "total": 1418749.3,
+    "pct": 0.0
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1469453.2,
+    "pct": 3.57
+   },
+   {
+    "shop": "Dia",
+    "total": 1506733.0,
+    "pct": 6.2
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1618370.0,
+    "pct": 14.07
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 163,
+   "Jumbo": 16,
+   "ChangoMas": 129,
+   "Dia": 96
+  },
+  "examples": [
+   {
+    "ean": "7790189021028",
+    "name": "Vino Tinto Elementos Malbec 750 Cc",
+    "low_shop": "ChangoMas",
+    "low": 4391.4,
+    "high_shop": "Dia",
+    "high": 7979.0,
+    "pct": 81.7
+   },
+   {
+    "ean": "7790704167637",
+    "name": "Vino Tinto Suter Malbec 750ml",
+    "low_shop": "ChangoMas",
+    "low": 2897.4,
+    "high_shop": "Dia",
+    "high": 5259.0,
+    "pct": 81.5
+   },
+   {
+    "ean": "8445291121904",
+    "name": "Cacao en Polvo 800 Grs Nesquik",
+    "low_shop": "Dia",
+    "low": 8286.0,
+    "high_shop": "Jumbo",
+    "high": 14900.0,
+    "pct": 79.8
+   }
+  ]
+ },
+ {
   "id": "2026-12-08",
   "start": "2026-12-08",
   "end": "2026-12-14",

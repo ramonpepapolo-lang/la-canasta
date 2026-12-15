@@ -1,12 +1,12 @@
 {
- "date": "2026-12-14",
- "previous": "2026-12-13",
+ "date": "2026-12-15",
+ "previous": "2026-12-14",
  "index": {
-  "date": "2026-12-14",
-  "paid": 99.517,
-  "regular": 99.144,
-  "day_change": 0.79,
-  "days_of_data": 52,
+  "date": "2026-12-15",
+  "paid": 99.938,
+  "regular": 99.3,
+  "day_change": 0.42,
+  "days_of_data": 53,
   "series": [
    [
     "2026-10-24",
@@ -251,12 +251,12 @@
    [
     "2026-12-11",
     98.789,
-    99.04
+    99.059
    ],
    [
     "2026-12-12",
     98.776,
-    99.149
+    99.168
    ],
    [
     "2026-12-13",
@@ -267,165 +267,224 @@
     "2026-12-14",
     99.517,
     99.144
+   ],
+   [
+    "2026-12-15",
+    99.938,
+    99.3
    ]
   ],
   "mode": "week",
-  "week_paid": 0.26,
+  "week_paid": 0.39,
   "week_regular": -0.08,
   "now": [
-   "2026-12-08",
-   "2026-12-14"
+   "2026-12-09",
+   "2026-12-15"
   ],
   "before": [
-   "2026-12-01",
-   "2026-12-07"
+   "2026-12-02",
+   "2026-12-08"
   ]
  },
  "ranking": {
-  "label_es": "Semana del 8 al 14 de diciembre de 2026",
-  "label_en": "Week of 8 to 14 December 2026",
+  "label_es": "Semana del 15 al 21 de diciembre de 2026",
+  "label_en": "Week of 15 to 21 December 2026",
   "days": [
-   "2026-12-08",
-   "2026-12-14"
+   "2026-12-15",
+   "2026-12-15"
   ],
-  "n_products": 319,
+  "n_products": 315,
   "shops": [
    {
-    "shop": "Dia",
-    "total": 1365720.68,
+    "shop": "Carrefour",
+    "total": 1418749.3,
     "pct": 0.0
    },
    {
     "shop": "ChangoMas",
-    "total": 1378724.23,
-    "pct": 0.95
+    "total": 1469453.2,
+    "pct": 3.57
    },
    {
-    "shop": "Carrefour",
-    "total": 1389036.49,
-    "pct": 1.71
+    "shop": "Dia",
+    "total": 1506733.0,
+    "pct": 6.2
    },
    {
     "shop": "Jumbo",
-    "total": 1558402.64,
-    "pct": 14.11
+    "total": 1618370.0,
+    "pct": 14.07
    }
   ]
  },
  "down": [
   {
+   "shop": "Carrefour",
+   "name": "Lechuga Capuchina x kg.",
+   "type": "lechuga",
+   "before": 5999.0,
+   "now": 3490.0,
+   "pct": -41.8,
+   "why": "promo_start"
+  },
+  {
    "shop": "ChangoMas",
-   "name": "Shampoo Tresemme Hydra 500ml",
-   "type": "shampoo",
-   "before": 13669.0,
-   "now": 8201.4,
+   "name": "Café Instantáneo Arlistan 170 G",
+   "type": "cafe",
+   "before": 11999.0,
+   "now": 7149.0,
+   "pct": -40.4,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Suter Malbec 750ml",
+   "type": "vino",
+   "before": 4829.0,
+   "now": 2897.4,
    "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "Jumbo",
-   "name": "Suprema De Pollo Granel Fresca",
-   "type": "suprema",
-   "before": 12449.0,
-   "now": 8999.0,
-   "pct": -27.7,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Pollo Fresco Con Menudos",
-   "type": "pollo_entero",
-   "before": 4499.0,
-   "now": 3299.0,
-   "pct": -26.7,
-   "why": "price"
-  },
-  {
    "shop": "ChangoMas",
-   "name": "Vino Blanco Elementos Torrontés 750 Ml",
-   "type": "vino_blanco",
-   "before": 7319.0,
-   "now": 5399.0,
-   "pct": -26.2,
+   "name": "Banana 1 Kg",
+   "type": "banana",
+   "before": 2999.0,
+   "now": 1849.0,
+   "pct": -38.3,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Vino Tinto Elementos Malbec 750 Ml",
-   "type": "vino",
-   "before": 7319.0,
-   "now": 5399.0,
-   "pct": -26.2,
+   "name": "Esponja Multiuso Virulana 1 U",
+   "type": "esponja",
+   "before": 919.0,
+   "now": 597.35,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Vino Tinto Elementos Syrah 750ml",
-   "type": "vino",
-   "before": 7319.0,
-   "now": 5399.0,
-   "pct": -26.2,
+   "name": "Esponja Virulana Bronce 1 U",
+   "type": "esponja",
+   "before": 2129.0,
+   "now": 1383.85,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Vino Tinto Portillo Merlot 750ml",
-   "type": "vino",
-   "before": 6989.0,
-   "now": 5199.0,
-   "pct": -25.6,
+   "name": "Esponja Virulana Con Fibra 1 U",
+   "type": "esponja",
+   "before": 1269.0,
+   "now": 824.85,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Vino Tinto Callia Malbec 750ml",
-   "type": "vino",
-   "before": 5999.0,
-   "now": 4499.25,
-   "pct": -25.0,
+   "name": "Esponja Virulana Cuadraditos 1u",
+   "type": "esponja",
+   "before": 1009.0,
+   "now": 655.85,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Jumbo",
-   "name": "Papa Cepillada Granel Por Kg",
-   "type": "papa",
-   "before": 2499.0,
-   "now": 1999.0,
-   "pct": -20.0,
-   "why": "price"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Provoleta parrillera Wapi x kg.",
-   "type": "provoleta",
-   "before": 54175.0,
-   "now": 44900.0,
-   "pct": -17.1,
+   "shop": "ChangoMas",
+   "name": "Queso Untable Ricrem Clásico 280 G",
+   "type": "queso_untable",
+   "before": 3229.0,
+   "now": 2199.0,
+   "pct": -31.9,
    "why": "promo_start"
   },
   {
-   "shop": "Carrefour",
-   "name": "Dulce de membrillo Esnaola x kg",
-   "type": "dulce_membrillo",
-   "before": 6095.0,
-   "now": 5180.0,
-   "pct": -15.0,
-   "why": "list_down"
+   "shop": "ChangoMas",
+   "name": "Peceto Entero De Novillito Envasado Al Vacío 1.2 Kg",
+   "type": "cortes_magros",
+   "before": 24899.0,
+   "now": 16999.0,
+   "pct": -31.7,
+   "why": "promo_start"
   },
   {
-   "shop": "Jumbo",
-   "name": "Queso Cremon Cremoso La Serenisima Fraccionado Aprox 1 Kg",
-   "type": "queso_cremoso",
-   "before": 18900.0,
-   "now": 17900.0,
-   "pct": -5.3,
-   "why": "price"
+   "shop": "ChangoMas",
+   "name": "Jugo Cepita Del Valle Manzana 1l",
+   "type": "jugo",
+   "before": 3609.0,
+   "now": 2499.0,
+   "pct": -30.8,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Caldo De Verduras Knorr 114 G 12u",
+   "type": "caldo",
+   "before": 3199.0,
+   "now": 2239.0,
+   "pct": -30.0,
+   "why": "promo_start"
   }
  ],
  "up": [
   {
-   "shop": "Carrefour",
-   "name": "Shampoo Fructis Hydraliss 350 ml",
+   "shop": "Dia",
+   "name": "Zanahoria x Kg.",
+   "type": "zanahoria",
+   "before": 1390.0,
+   "now": 2990.0,
+   "pct": 115.1,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Spaghetti N7 Luchetti 500 Gr.",
+   "type": "fideos",
+   "before": 1060.0,
+   "now": 1950.0,
+   "pct": 84.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Tallarin N5 Luchetti 500 Gr.",
+   "type": "fideos",
+   "before": 1060.0,
+   "now": 1950.0,
+   "pct": 84.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Letritas Lucchetti 500 Gr.",
+   "type": "fideos",
+   "before": 1110.0,
+   "now": 1950.0,
+   "pct": 75.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Lucchetti Dedalitos 500 Gr.",
+   "type": "fideos",
+   "before": 1110.0,
+   "now": 1950.0,
+   "pct": 75.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Harina 0000 con Vitaminas Favorita 1 Kg.",
+   "type": "harina_000",
+   "before": 1050.0,
+   "now": 1836.0,
+   "pct": 74.9,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Sh Oil Control Fruct 350 Ml.",
    "type": "shampoo",
    "before": 5394.0,
    "now": 8990.0,
@@ -433,105 +492,51 @@
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 360 G",
-   "type": "cacao",
-   "before": 3989.4,
-   "now": 6649.0,
+   "shop": "Dia",
+   "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
+   "type": "shampoo",
+   "before": 7194.0,
+   "now": 11990.0,
    "pct": 66.7,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 800 G",
-   "type": "cacao",
-   "before": 8453.4,
-   "now": 14089.0,
+   "shop": "Dia",
+   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
+   "type": "shampoo",
+   "before": 7128.0,
+   "now": 11880.0,
    "pct": 66.7,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik® Original 150g",
-   "type": "cacao",
-   "before": 1739.4,
-   "now": 2899.0,
-   "pct": 66.7,
+   "shop": "Dia",
+   "name": "Cerveza Schneider Rubia 710 Ml.",
+   "type": "cerveza",
+   "before": 2450.0,
+   "now": 3890.0,
+   "pct": 58.8,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Yogur Natural Sin Azúcar Tregar 280 Gr.",
+   "type": "yogur",
+   "before": 2660.0,
+   "now": 4200.0,
+   "pct": 57.9,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Detergente Cif Active Gel Limón 400 Ml",
-   "type": "detergente",
-   "before": 2573.4,
-   "now": 4289.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Cif Concentrado Active Gel 400ml",
-   "type": "detergente",
-   "before": 2573.4,
-   "now": 4289.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Héroe Limón Ultra 500 Ml",
-   "type": "detergente",
-   "before": 1583.4,
-   "now": 2639.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Líquido Ala Concentrado Pomelo 300ml",
-   "type": "detergente",
-   "before": 1511.4,
-   "now": 2519.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Magistral Ultra Limón 300 Ml",
-   "type": "detergente",
-   "before": 2051.4,
-   "now": 3419.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Magistral Ultra Limón 450 Ml",
-   "type": "detergente",
-   "before": 2825.4,
-   "now": 4709.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Detergente Magistral Ultra Limón 500 Ml",
-   "type": "detergente",
-   "before": 3305.4,
-   "now": 5509.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Jabon En Polvo Ala Lavado A Mano Ecolavado 400 Gr",
-   "type": "jabon_ropa",
-   "before": 1319.4,
-   "now": 2199.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "shop": "Dia",
+   "name": "Cebolla Elegida Premium x Kg.",
+   "type": "cebolla",
+   "before": 1590.0,
+   "now": 2490.0,
+   "pct": 56.6,
+   "why": "list_down"
   }
  ],
- "n_down": 12,
- "n_up": 197
+ "n_down": 90,
+ "n_up": 137
 }

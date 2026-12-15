@@ -60,7 +60,7 @@
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 10.24
+   "pct": 10.39
   },
   {
    "group": "aguas_gaseosas",
@@ -358,30 +358,30 @@
   {
    "date": "2026-12-11",
    "paid": 98.789,
-   "regular": 99.04,
+   "regular": 99.059,
    "paid7": 99.217,
-   "regular7": 99.155
+   "regular7": 99.157
   },
   {
    "date": "2026-12-12",
    "paid": 98.776,
-   "regular": 99.149,
+   "regular": 99.168,
    "paid7": 99.266,
-   "regular7": 99.17
+   "regular7": 99.175
   },
   {
    "date": "2026-12-13",
    "paid": 98.741,
    "regular": 99.017,
    "paid7": 99.298,
-   "regular7": 99.152
+   "regular7": 99.158
   },
   {
    "date": "2026-12-14",
    "paid": 99.517,
    "regular": 99.144,
    "paid7": 99.375,
-   "regular7": 99.15
+   "regular7": 99.155
   }
  ]
 }

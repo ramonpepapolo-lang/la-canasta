@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-15 04:00",
+ "when_utc": "2026-12-15 14:41",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6217,
-  "/": 5902,
+  "TOTAL": 6220,
+  "/": 5905,
   "/precios/": 34,
   "/canastas/": 31,
   "/informes.html": 70,
@@ -18,8 +18,8 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "914",
-  "views_total_text": "263,199",
-  "views_sum_of_videos": 123829,
+  "views_total_text": "263,550",
+  "views_sum_of_videos": 124237,
   "videos": 78,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismas 49 bebidas: $14.292 más caras en Jumbo que en Día",
     "published": "2026-12-15",
-    "views": 0,
+    "views": 26,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -295,7 +295,7 @@
     "published": "2026-11-30",
     "views": 42,
     "views_exact": true,
-    "likes": 0,
+    "likes": 737,
     "comments": null
    },
    {
@@ -811,7 +811,7 @@
     "published": "2026-11-01",
     "views": 26,
     "views_exact": true,
-    "likes": 4,
+    "likes": 592,
     "comments": null
    },
    {
@@ -847,7 +847,7 @@
     "published": "2026-10-31",
     "views": 24149,
     "views_exact": true,
-    "likes": 966,
+    "likes": 325,
     "comments": 1
    },
    {
@@ -905,7 +905,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 15981,
+    "views": 16197,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -953,7 +953,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 25862,
+    "views": 26028,
     "views_exact": true,
     "likes": 6,
     "comments": 2

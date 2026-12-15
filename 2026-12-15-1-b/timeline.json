@@ -1,0 +1,62 @@
+{
+ "total": 23.632,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismos 10 congelados, mismo código.",
+   "say": "Mismos diez congelados, mismo código.",
+   "start": 0.12,
+   "end": 2.234,
+   "dur": 2.114,
+   "ps": "mˈismos ðjˈes kˌoŋxelˈaðos, mˈismo kˈoðiɣo."
+  },
+  {
+   "k": "h2",
+   "sub": "$66.719 en Carrefour. $77.250 en Jumbo.",
+   "say": "Sesenta y seis mil setecientos en Carrefour. Setenta y siete mil doscientos en Jumbo.",
+   "gap": 0.28,
+   "start": 2.434,
+   "end": 7.284,
+   "dur": 4.85,
+   "ps": "sesˈɛnta i sˈAs mˈil sˌetesjˈɛntos en kˌarefˈowɾ. setˈɛnta i sjˈete mˈil ðosjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, $73.342. Día, $74.700.",
+   "say": "ChangoMás, setenta y tres mil trescientos. Día, setenta y cuatro mil setecientos.",
+   "start": 7.564,
+   "end": 12.247,
+   "dur": 4.683,
+   "ps": "ʧˈaŋɡo mˈas, setˈɛnta i tɾˈes mˈil tɾesjˈɛntos. dˈia, setˈɛnta i kwˈatɾo mˈil sˌetesjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer el más barato era Día.",
+   "say": "Pero ojo: ayer el más barato era Día.",
+   "gap": 0.25,
+   "start": 12.447,
+   "end": 14.562,
+   "dur": 2.114,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ el mˈas βaɾˈato ˈeɾa ðˈia."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy terminaron 5 ofertas, y subió $13.881.",
+   "say": "Hoy terminaron cinco ofertas, y subió casi catorce mil.",
+   "start": 14.812,
+   "end": 18.08,
+   "dur": 3.268,
+   "ps": "ˈoɪ tˌeɾminˈaɾon sˈinko ofˈeɾtas, i suβjˈo kˈasi katˈoɾse mˈil."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $10.531. En un año, $126.369.",
+   "say": "Por mes son diez mil quinientos. En un año, más de ciento veintiséis mil.",
+   "start": 18.28,
+   "end": 22.132,
+   "dur": 3.852,
+   "ps": "poɾ mˈes sˈon djˈes mˈil kinjˈɛntos. en ˈun ˈaɲo, mˈas ðe sjˈɛnto βˌAntisˈeis mˈil."
+  }
+ ]
+}

@@ -7,7 +7,7 @@
  "main_kind": "regular",
  "other_kind": "paid",
  "inflation_other": -0.37,
- "inflation_core": 0.89,
+ "inflation_core": 0.9,
  "base_date": "2026-11-30",
  "end_date": "2026-12-15",
  "days_of_data": 15,
@@ -20,7 +20,7 @@
   "week_paid": -0.37,
   "week_regular": -0.56,
   "week_paid_core": 1.06,
-  "week_regular_core": 0.89,
+  "week_regular_core": 0.9,
   "week_now": [
    "2026-12-09",
    "2026-12-15"
@@ -80,7 +80,7 @@
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 1.46
+   "pct": 1.47
   },
   {
    "group": "otros_alimentos",
@@ -379,16 +379,16 @@
   {
    "date": "2026-12-14",
    "paid": 99.517,
-   "regular": 99.144,
+   "regular": 99.15,
    "paid7": 99.375,
-   "regular7": 99.155
+   "regular7": 99.156
   },
   {
    "date": "2026-12-15",
    "paid": 99.938,
-   "regular": 99.3,
+   "regular": 99.301,
    "paid7": 99.409,
-   "regular7": 99.144
+   "regular7": 99.145
   }
  ]
 }

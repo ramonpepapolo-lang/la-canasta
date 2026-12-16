@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-16 14:42",
+ "when_utc": "2026-12-16 18:20",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,7 +19,7 @@
   "source": "public pages",
   "subscribers_text": "913",
   "views_total_text": "264,451",
-  "views_sum_of_videos": 125165,
+  "views_sum_of_videos": 125225,
   "videos": 78,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismas 49 bebidas: $14.292 más caras en Jumbo que en Día",
     "published": "2026-12-15",
-    "views": 38,
+    "views": 39,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +41,7 @@
     "player_status": null,
     "title": "Weekly report: same dish soap, +18% and −18% | Week of Dec 6 to 12",
     "published": "2026-12-13",
-    "views": 6,
+    "views": 5,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -89,7 +89,7 @@
     "player_status": null,
     "title": "Mismo changuito de cocina: $25.824 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-11",
-    "views": 56,
+    "views": 57,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -355,7 +355,7 @@
     "published": "2026-11-26",
     "views": 37,
     "views_exact": true,
-    "likes": 356,
+    "likes": 2,
     "comments": null
    },
    {
@@ -571,7 +571,7 @@
     "published": "2026-11-16",
     "views": 49,
     "views_exact": true,
-    "likes": 856,
+    "likes": 1,
     "comments": null
    },
    {
@@ -607,7 +607,7 @@
     "published": "2026-11-15",
     "views": 18,
     "views_exact": true,
-    "likes": 599,
+    "likes": 1,
     "comments": null
    },
    {
@@ -905,7 +905,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 16697,
+    "views": 16716,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -953,7 +953,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 26435,
+    "views": 26475,
     "views_exact": true,
     "likes": 7,
     "comments": 2

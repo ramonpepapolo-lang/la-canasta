@@ -1,0 +1,53 @@
+{
+ "total": 28.429,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Misma limpieza de la casa: $56.700 en Día, $68.227 en Jumbo.",
+   "say": "Misma limpieza de la casa: cincuenta y seis mil setecientos en Día, sesenta y ocho mil doscientos veintisiete en Jumbo.",
+   "gap": 0.25,
+   "start": 0.12,
+   "end": 6.854,
+   "dur": 6.734,
+   "ps": "mˈisma limpjˈesa ðe la kˈasa: sinkwˈɛnta i sˈAs mˈil sˌetesjˈɛntos en dˈia, sesˈɛnta i ˈoʧo mˈil ðosjˈɛntos βˌAntisjˈete en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, $60.105. Carrefour, $63.890.",
+   "say": "ChangoMás, sesenta mil ciento cinco. Carrefour, sesenta y tres mil ochocientos noventa.",
+   "start": 7.104,
+   "end": 12.08,
+   "dur": 4.976,
+   "ps": "ʧˈaŋɡo mˈas, sesˈɛnta mˈil sjˈɛnto sˈinko. kˌarefˈowɾ, sesˈɛnta i tɾˈes mˈil ˌoʧosjˈɛntos noβˈɛnta."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero el 70% de la diferencia son 4 detergentes Magistral.",
+   "say": "Pero el setenta por ciento de la diferencia son cuatro detergentes Magistral.",
+   "gap": 0.25,
+   "start": 12.28,
+   "end": 16.445,
+   "dur": 4.165,
+   "ps": "pˌeɾo el setˈɛnta poɾ sjˈɛnto ðe la ðˌifeɾˈɛnsja sˈon kwˈatɾo ðˌeteɾxˈɛntes mˌaxistɾˈal."
+  },
+  {
+   "k": "b2",
+   "sub": "En Día, tres están 35% más baratos. Ayer, no.",
+   "say": "En Día, tres están treinta y cinco por ciento más baratos. Ayer, no.",
+   "start": 16.695,
+   "end": 20.64,
+   "dur": 3.945,
+   "ps": "en dˈia, tɾˈes estˈan tɾˈAnta i sˈinko poɾ sjˈɛnto mˈas βaɾˈatos. aʃˈeɾ, nˈo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $11.527. En un año, $138.327.",
+   "say": "Por mes son once mil quinientos veintisiete pesos. En un año, ciento treinta y ocho mil trescientos veintisiete.",
+   "start": 20.84,
+   "end": 26.929,
+   "dur": 6.089,
+   "ps": "poɾ mˈes sˈon ˈonse mˈil kinjˈɛntos βˌAntisjˈete pˈesos. en ˈun ˈaɲo, sjˈɛnto tɾˈAnta i ˈoʧo mˈil tɾesjˈɛntos βˌAntisjˈete."
+  }
+ ]
+}

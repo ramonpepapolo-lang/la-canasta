@@ -1,0 +1,71 @@
+{
+ "total": 38.543,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Misma limpieza de la casa. Mismos 14 productos.",
+   "say": "Misma limpieza de la casa. Mismos catorce productos.",
+   "start": 0.12,
+   "end": 3.3,
+   "dur": 3.18,
+   "ps": "mˈisma limpjˈesa ðe la kˈasa. mˈismos katˈoɾse pɾoðˈuktos."
+  },
+  {
+   "k": "h2",
+   "sub": "$56.700 en Día, o $68.227 en Jumbo.",
+   "say": "Cincuenta y seis mil setecientos en Día, o sesenta y ocho mil doscientos veintisiete en Jumbo.",
+   "gap": 0.3,
+   "start": 3.52,
+   "end": 8.665,
+   "dur": 5.145,
+   "ps": "sinkwˈɛnta i sˈAs mˈil sˌetesjˈɛntos en dˈia, o sesˈɛnta i ˈoʧo mˈil ðosjˈɛntos βˌAntisjˈete en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día, $56.700. ChangoMás, $60.105.",
+   "say": "Día, cincuenta y seis mil setecientos. ChangoMás, sesenta mil ciento cinco.",
+   "start": 8.965,
+   "end": 13.225,
+   "dur": 4.26,
+   "ps": "dˈia, sinkwˈɛnta i sˈAs mˈil sˌetesjˈɛntos. ʧˈaŋɡo mˈas, sesˈɛnta mˈil sjˈɛnto sˈinko."
+  },
+  {
+   "k": "w2",
+   "sub": "Carrefour, $63.890. Jumbo, $68.227.",
+   "say": "Carrefour, sesenta y tres mil ochocientos noventa. Jumbo, sesenta y ocho mil doscientos veintisiete.",
+   "start": 13.445,
+   "end": 19.254,
+   "dur": 5.809,
+   "ps": "kˌarefˈowɾ, sesˈɛnta i tɾˈes mˈil ˌoʧosjˈɛntos noβˈɛnta. xˈumbo, sesˈɛnta i ˈoʧo mˈil ðosjˈɛntos βˌAntisjˈete."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: $8.138 de la diferencia son 4 detergentes Magistral.",
+   "say": "Pero ojo: ocho mil ciento treinta y ocho de la diferencia son cuatro detergentes Magistral.",
+   "gap": 0.3,
+   "start": 19.474,
+   "end": 24.575,
+   "dur": 5.101,
+   "ps": "pˌeɾo ˈoxo: ˈoʧo mˈil sjˈɛnto tɾˈAnta i ˈoʧo ðe la ðˌifeɾˈɛnsja sˈon kwˈatɾo ðˌeteɾxˈɛntes mˌaxistɾˈal."
+  },
+  {
+   "k": "b2",
+   "sub": "En Día, tres están 35% más baratos. Ayer, martes, estaban a precio de lista.",
+   "say": "En Día, tres están treinta y cinco por ciento más baratos. Ayer, martes, estaban a precio de lista.",
+   "start": 24.875,
+   "end": 30.713,
+   "dur": 5.838,
+   "ps": "en dˈia, tɾˈes estˈan tɾˈAnta i sˈinko poɾ sjˈɛnto mˈas βaɾˈatos. aʃˈeɾ, mˈaɾtes, estˈaβan a pɾˈesjo ðe lˈista."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $11.527. En un año, $138.327.",
+   "say": "Por mes son once mil quinientos veintisiete pesos. En un año, ciento treinta y ocho mil trescientos veintisiete.",
+   "start": 30.933,
+   "end": 37.023,
+   "dur": 6.089,
+   "ps": "poɾ mˈes sˈon ˈonse mˈil kinjˈɛntos βˌAntisjˈete pˈesos. en ˈun ˈaɲo, sjˈɛnto tɾˈAnta i ˈoʧo mˈil tɾesjˈɛntos βˌAntisjˈete."
+  }
+ ]
+}

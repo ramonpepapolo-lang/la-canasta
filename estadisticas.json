@@ -1,15 +1,15 @@
 {
- "when_utc": "2026-12-15 14:41",
+ "when_utc": "2026-12-16 03:09",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6220,
-  "/": 5905,
-  "/precios/": 34,
+  "TOTAL": 6239,
+  "/": 5920,
+  "/precios/": 35,
   "/canastas/": 31,
   "/informes.html": 70,
-  "/metodo.html": 42,
+  "/metodo.html": 43,
   "/articulos.html": 17,
   "/ramon-pepa.html": 34,
   "/prensa.html": 13,
@@ -17,9 +17,9 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "914",
-  "views_total_text": "263,550",
-  "views_sum_of_videos": 124237,
+  "subscribers_text": "913",
+  "views_total_text": "264,045",
+  "views_sum_of_videos": 124815,
   "videos": 78,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismas 49 bebidas: $14.292 más caras en Jumbo que en Día",
     "published": "2026-12-15",
-    "views": 26,
+    "views": 27,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +41,7 @@
     "player_status": null,
     "title": "Weekly report: same dish soap, +18% and −18% | Week of Dec 6 to 12",
     "published": "2026-12-13",
-    "views": 0,
+    "views": 2,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -89,7 +89,7 @@
     "player_status": null,
     "title": "Mismo changuito de cocina: $25.824 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-11",
-    "views": 57,
+    "views": 56,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -295,7 +295,7 @@
     "published": "2026-11-30",
     "views": 42,
     "views_exact": true,
-    "likes": 737,
+    "likes": 0,
     "comments": null
    },
    {
@@ -367,7 +367,7 @@
     "published": "2026-11-25",
     "views": 33,
     "views_exact": true,
-    "likes": 2,
+    "likes": 692,
     "comments": null
    },
    {
@@ -463,7 +463,7 @@
     "published": "2026-11-19",
     "views": 61,
     "views_exact": true,
-    "likes": 0,
+    "likes": 692,
     "comments": null
    },
    {
@@ -533,7 +533,7 @@
     "player_status": null,
     "title": "Pañales talle G: el mismo paquete, $15.200 o $27.750",
     "published": "2026-11-17",
-    "views": 154,
+    "views": 155,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -619,7 +619,7 @@
     "published": "2026-11-14",
     "views": 42,
     "views_exact": true,
-    "likes": 1,
+    "likes": 693,
     "comments": null
    },
    {
@@ -725,7 +725,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40852,
+    "views": 40853,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -811,7 +811,7 @@
     "published": "2026-11-01",
     "views": 26,
     "views_exact": true,
-    "likes": 592,
+    "likes": 4,
     "comments": null
    },
    {
@@ -905,7 +905,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 16197,
+    "views": 16515,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -953,9 +953,9 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 26028,
+    "views": 26284,
     "views_exact": true,
-    "likes": 6,
+    "likes": 7,
     "comments": 2
    }
   ]

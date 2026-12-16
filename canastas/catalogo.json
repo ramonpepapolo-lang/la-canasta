@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -182,25 +182,25 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Chorizo Bombon Bandeja - 6 U- X Kg - La Criolla",
-      "unit_price": 15490.0,
+      "name": "Chorizo Fresco de Cerdo 400 Grs x 4 Un Cagnoli",
+      "unit_price": 19247.5,
       "promo": false
      },
      "quality": {
       "name": "Chorizo Fresco de Cerdo 400 Grs x 4 Un Cagnoli",
-      "unit_price": 18122.5,
+      "unit_price": 19247.5,
       "promo": false
      }
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Chorizo Tradicional Campo Austral Tradicional Al Vacio 400 Gr",
-      "unit_price": 12589.0,
-      "promo": false
+      "name": "Chorizo Alemán Friolim 3 U 295 G",
+      "unit_price": 13047.46,
+      "promo": true
      },
      "quality": {
-      "name": "Chorizo Tradicional Campo Austral Tradicional Al Vacio 400 Gr",
-      "unit_price": 12589.0,
+      "name": "Chorizos Frescos De Cerdo La Divisa 400 G",
+      "unit_price": 26222.5,
       "promo": false
      }
     },
@@ -232,15 +232,15 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Morcilla Sabor Criolla 320 Grs x 4 Un Cuisine y Co Morcilla Criolla X 320grs Cuisine&co",
-      "unit_price": 14528.12,
+      "name": "Morcilla al Verdeo 445 Grs x 4 Un Cabaña Argentina",
+      "unit_price": 15053.93,
       "promo": false
      },
      "quality": null
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Morcilla Tradicional Campo Austral Al Vacío 400 Gr",
+      "name": "Morcilla Rosca Campo Austral Al Vacío 400 Gr",
       "unit_price": 11089.0,
       "promo": false
      },
@@ -326,9 +326,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Queso provolone en trozo Bulnez 200 grs",
-      "unit_price": 24950.0,
-      "promo": true
+      "name": "Queso provolone hilado Lucrecia x kg.",
+      "unit_price": 26650.0,
+      "promo": false
      },
      "quality": {
       "name": "Queso provolone La Serenísima sin lactosa fraccionado x kg",
@@ -359,8 +359,8 @@
     "Dia": {
      "cheap": {
       "name": "Queso Provoleta Dia 190 Gr.",
-      "unit_price": 36789.47,
-      "promo": false
+      "unit_price": 29421.05,
+      "promo": true
      },
      "quality": null
     }
@@ -377,7 +377,7 @@
     "Carrefour": {
      "cheap": {
       "name": "Tomate x kg.",
-      "unit_price": 3290.0,
+      "unit_price": 2490.0,
       "promo": true
      },
      "quality": null
@@ -443,7 +443,7 @@
     "Dia": {
      "cheap": {
       "name": "Cebolla Comercial en bolsa malla x Kg.",
-      "unit_price": 2190.0,
+      "unit_price": 1390.0,
       "promo": false
      },
      "quality": null
@@ -476,8 +476,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Lechuga Capuchina Vivi 1 Ud.",
-      "unit_price": 1990.0,
+      "name": "Lechuga Mantecosa Sueño Verde 200 Gr.",
+      "unit_price": 4990.0,
       "promo": false
      },
      "quality": null
@@ -520,15 +520,15 @@
      },
      "quality": {
       "name": "Vino Tinto Benjamin Malbec 750 Ml",
-      "unit_price": 8933.33,
+      "unit_price": 9598.67,
       "promo": false
      }
     },
     "Dia": {
      "cheap": {
-      "name": "Vino Tinto Vasco Viejo 750 Ml.",
-      "unit_price": 5713.33,
-      "promo": false
+      "name": "Vino Tinto Nampe Malbec 750 ml.",
+      "unit_price": 4653.33,
+      "promo": true
      },
      "quality": {
       "name": "Vino Tinto Malbec Origen Trapiche 750 Ml.",
@@ -584,13 +584,13 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Cerveza Rubia Maradona 1 Lt.",
-      "unit_price": 3240.0,
+      "name": "Cerveza 1890 Quilmes 354 Ml.",
+      "unit_price": 2966.1,
       "promo": true
      },
      "quality": {
       "name": "Cerveza 1890 Quilmes 354 Ml.",
-      "unit_price": 3248.59,
+      "unit_price": 2966.1,
       "promo": true
      }
     }
@@ -615,7 +615,7 @@
     "Jumbo": {
      "cheap": {
       "name": "Gaseosa Coca-cola Sabor Original 2.25 L Gaseosa Cola Sabor Original 2.25 Lts Coca Cola",
-      "unit_price": 2822.22,
+      "unit_price": 2777.78,
       "promo": false
      },
      "quality": null
@@ -630,9 +630,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Gaseosa Coca-Cola Sabor Original 1,5 Lt.",
-      "unit_price": 2622.0,
-      "promo": false
+      "name": "Gaseosa Coca-Cola Sabor Original 1,25 Lt.",
+      "unit_price": 2414.0,
+      "promo": true
      },
      "quality": null
     }
@@ -648,8 +648,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Chimichurri disecado La campagnola en sobre 23 g.",
-      "unit_price": 1400.0,
+      "name": "Especias parrilla chimichurri Alicante 25 grs",
+      "unit_price": 1575.0,
       "promo": false
      },
      "quality": {
@@ -743,13 +743,13 @@
     "Dia": {
      "cheap": {
       "name": "Sal Gruesa Paquete Celusal 500 Gr.",
-      "unit_price": 1689.0,
-      "promo": false
+      "unit_price": 1266.75,
+      "promo": true
      },
      "quality": {
       "name": "Sal Gruesa Paquete Celusal 500 Gr.",
-      "unit_price": 1689.0,
-      "promo": false
+      "unit_price": 1266.75,
+      "promo": true
      }
     }
    }
@@ -814,20 +814,24 @@
     },
     "Jumbo": {
      "cheap": {
-      "name": "Yogur Frutilla Sachet X 900 Gr Ilolay",
-      "unit_price": 5111.11,
+      "name": "Yogur Milkaut Zero Vainilla Sachet 900g",
+      "unit_price": 5500.0,
       "promo": false
      },
-     "quality": {
-      "name": "Yogur Frutilla Sachet X 900 Gr Ilolay",
-      "unit_price": 5111.11,
-      "promo": false
-     }
+     "quality": null
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Yogur Cremoso Milkaut Natural 500g",
-      "unit_price": 13278.0,
+      "name": "Yogur Tregar Natural Sin Azúcar 900g",
+      "unit_price": 3110.0,
+      "promo": true
+     },
+     "quality": null
+    },
+    "Dia": {
+     "cheap": {
+      "name": "Yogur Entero Milkaut Sachet Sabor Frutilla 900 Gr.",
+      "unit_price": 5361.11,
       "promo": false
      },
      "quality": null
@@ -860,8 +864,8 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Huevos Blancos Check Extra Grandes 6u",
-      "unit_price": 433.17,
+      "name": "Huevos Blancos Check 12 U",
+      "unit_price": 416.58,
       "promo": false
      },
      "quality": null
@@ -1095,13 +1099,13 @@
     "Dia": {
      "cheap": {
       "name": "Arroz Parboil Bolsa Luchetti 1 Kg.",
-      "unit_price": 2867.0,
-      "promo": false
+      "unit_price": 1863.55,
+      "promo": true
      },
      "quality": {
       "name": "Arroz Parboil Bolsa Luchetti 1 Kg.",
-      "unit_price": 2867.0,
-      "promo": false
+      "unit_price": 1863.55,
+      "promo": true
      }
     }
    }
@@ -1158,8 +1162,8 @@
      },
      "quality": {
       "name": "Avena Instantanea Quaker 280 Gr.",
-      "unit_price": 8214.29,
-      "promo": false
+      "unit_price": 5750.0,
+      "promo": true
      }
     }
    }
@@ -1211,13 +1215,13 @@
     "Dia": {
      "cheap": {
       "name": "Pan Blanco Lactal 315 Gr.",
-      "unit_price": 3615.0,
-      "promo": false
+      "unit_price": 2349.0,
+      "promo": true
      },
      "quality": {
       "name": "Pan Blanco Lactal 315 Gr.",
-      "unit_price": 3615.0,
-      "promo": false
+      "unit_price": 2349.0,
+      "promo": true
      }
     }
    }
@@ -1360,6 +1364,14 @@
    "q": 1,
    "has_quality": false,
    "shops": {
+    "Carrefour": {
+     "cheap": {
+      "name": "Zanahoria Huella Natural x kg.",
+      "unit_price": 2590.0,
+      "promo": false
+     },
+     "quality": null
+    },
     "Jumbo": {
      "cheap": {
       "name": "Zanahoria Por Kg",
@@ -1379,7 +1391,7 @@
     "Dia": {
      "cheap": {
       "name": "Zanahoria x Kg.",
-      "unit_price": 2990.0,
+      "unit_price": 1390.0,
       "promo": false
      },
      "quality": null
@@ -1421,7 +1433,7 @@
     "Dia": {
      "cheap": {
       "name": "Papa Negra x Kg.",
-      "unit_price": 2990.0,
+      "unit_price": 1690.0,
       "promo": false
      },
      "quality": null
@@ -1524,14 +1536,14 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Aceite de Girasol Dia 1,5 Lt.",
-      "unit_price": 3966.67,
-      "promo": false
+      "name": "Aceite de Girasol Legítimo 1,5 Lt.",
+      "unit_price": 3133.33,
+      "promo": true
      },
      "quality": {
       "name": "Aceite de Girasol Legítimo 1,5 Lt.",
-      "unit_price": 4543.33,
-      "promo": false
+      "unit_price": 3133.33,
+      "promo": true
      }
     }
    }
@@ -1570,8 +1582,8 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Yerba Mate Chamigo Sin Tacc 500g",
-      "unit_price": 4178.0,
+      "name": "Yerba Mate Chamigo Sin Tacc 1kg",
+      "unit_price": 4009.0,
       "promo": false
      },
      "quality": {
@@ -1640,8 +1652,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Fideos Spaghetti Favorita 500 Gr.",
-      "unit_price": 2398.0,
+      "name": "Fideos Lucchetti Dedalitos 500 Gr.",
+      "unit_price": 3900.0,
       "promo": false
      },
      "quality": {
@@ -1699,8 +1711,8 @@
     "Dia": {
      "cheap": {
       "name": "Puré de Tomate Dia 520 Gr.",
-      "unit_price": 990.0,
-      "promo": false
+      "unit_price": 745.0,
+      "promo": true
      },
      "quality": {
       "name": "Puré de Tomate Alco 520 Gr.",
@@ -1756,9 +1768,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Azucar Cuquets 500 Gr.",
-      "unit_price": 1382.0,
-      "promo": false
+      "name": "Azúcar Común tipo A Domino 1 Kg.",
+      "unit_price": 995.0,
+      "promo": true
      },
      "quality": {
       "name": "Azúcar Ledesma Refinado Superior 1 Kg.",
@@ -2022,13 +2034,13 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Té Negro Don Basilio 25 Saquitos",
-      "unit_price": 1089.0,
+      "name": "Té Negro La Virginia Intenso 20 Saquitos",
+      "unit_price": 1049.0,
       "promo": false
      },
      "quality": {
-      "name": "Té Clásico Green Hills 25 Saquitos",
-      "unit_price": 1569.0,
+      "name": "Té Negro La Virginia Intenso 20 Saquitos",
+      "unit_price": 1049.0,
       "promo": false
      }
     },
@@ -2081,25 +2093,25 @@
     "ChangoMas": {
      "cheap": {
       "name": "Harina 000 Morixe X 1 Kg",
-      "unit_price": 1109.0,
+      "unit_price": 1209.0,
       "promo": false
      },
      "quality": {
       "name": "Harina 000 Morixe X 1 Kg",
-      "unit_price": 1109.0,
+      "unit_price": 1209.0,
       "promo": false
      }
     },
     "Dia": {
      "cheap": {
       "name": "Harina De Trigo 000 Chacabuco 1 Kg.",
-      "unit_price": 1039.0,
-      "promo": false
+      "unit_price": 779.25,
+      "promo": true
      },
      "quality": {
-      "name": "Harina 000 Caserita 1 Kg.",
-      "unit_price": 1100.0,
-      "promo": false
+      "name": "Harina De Trigo Fotivac Morixe 000 1 Kg.",
+      "unit_price": 832.5,
+      "promo": true
      }
     }
    }
@@ -2155,9 +2167,9 @@
       "promo": false
      },
      "quality": {
-      "name": "Manteca La Paulina 200 Gr.",
-      "unit_price": 24695.0,
-      "promo": false
+      "name": "Manteca La Serenísima 200 Gr.",
+      "unit_price": 19500.0,
+      "promo": true
      }
     }
    }
@@ -2213,9 +2225,9 @@
       "promo": false
      },
      "quality": {
-      "name": "Dulce de Leche Clásico Ilolay 400 Gr.",
-      "unit_price": 10412.5,
-      "promo": false
+      "name": "Dulce de Leche La Serenisima Colonial 1 Kg.",
+      "unit_price": 8163.75,
+      "promo": true
      }
     }
    }
@@ -2266,14 +2278,14 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Agua Mineral sin Gas Sierra de los Padres 2 Lts.",
-      "unit_price": 700.0,
-      "promo": true
+      "name": "Agua Mineral Sin Gas Dia 6,25 Lt.",
+      "unit_price": 670.4,
+      "promo": false
      },
      "quality": {
-      "name": "Agua Sin Gas Mineral Villa Del Sur 2,25 Lt.",
-      "unit_price": 1200.0,
-      "promo": false
+      "name": "Agua Mineral sin Gas Eco de los Andes 2 Lts.",
+      "unit_price": 1115.0,
+      "promo": true
      }
     }
    }
@@ -2324,13 +2336,13 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Detergente Magistral Ultra De Limon Doy Pack 450 Ml.",
-      "unit_price": 7755.56,
+      "name": "Detergente Magistral Ultra Limon Botella 750 Ml.",
+      "unit_price": 7132.67,
       "promo": true
      },
      "quality": {
-      "name": "Detergente Magistral Ultra De Limon Doy Pack 450 Ml.",
-      "unit_price": 7755.56,
+      "name": "Detergente Magistral Ultra Limon Botella 750 Ml.",
+      "unit_price": 7132.67,
       "promo": true
      }
     }
@@ -2388,8 +2400,8 @@
      },
      "quality": {
       "name": "Lavandina Ayudín Original 1 Lt.",
-      "unit_price": 1660.0,
-      "promo": false
+      "unit_price": 1390.0,
+      "promo": true
      }
     }
    }
@@ -2428,26 +2440,26 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Jabón En Polvo Zorro Be Clásico 800 G",
-      "unit_price": 4148.75,
+      "name": "Jabón En Polvo Ala Bicarbonato 3kg",
+      "unit_price": 4106.33,
       "promo": false
      },
      "quality": {
-      "name": "Jabón En Polvo Ala Bicarbonato 800g",
-      "unit_price": 4436.25,
+      "name": "Jabón En Polvo Ala Bicarbonato 3kg",
+      "unit_price": 4106.33,
       "promo": false
      }
     },
     "Dia": {
      "cheap": {
       "name": "Jabon en polvo ALA Bicarbonato 800 Gr.",
-      "unit_price": 4437.5,
-      "promo": false
+      "unit_price": 2884.38,
+      "promo": true
      },
      "quality": {
       "name": "Jabon en polvo ALA Bicarbonato 800 Gr.",
-      "unit_price": 4437.5,
-      "promo": false
+      "unit_price": 2884.38,
+      "promo": true
      }
     }
    }
@@ -2486,14 +2498,14 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Shampoo Tresemme Hydra 500ml",
-      "unit_price": 16402.8,
-      "promo": true
+      "name": "Shampoo Sedal Ceramidas 340ml",
+      "unit_price": 18791.18,
+      "promo": false
      },
      "quality": {
-      "name": "Shampoo Tresemme Hydra 500ml",
-      "unit_price": 16402.8,
-      "promo": true
+      "name": "Shampoo Sedal Ceramidas 340ml",
+      "unit_price": 18791.18,
+      "promo": false
      }
     },
     "Dia": {
@@ -2504,8 +2516,8 @@
      },
      "quality": {
       "name": "Shampoo SEDAL Colageno + Vitamina C 340 Ml.",
-      "unit_price": 18764.71,
-      "promo": false
+      "unit_price": 14073.53,
+      "promo": true
      }
     }
    }
@@ -2557,13 +2569,13 @@
     "Dia": {
      "cheap": {
       "name": "Pasta Dental Colgate Maxima Proteccion Anticaries 180 Gr.",
-      "unit_price": 39583.33,
-      "promo": false
+      "unit_price": 29666.67,
+      "promo": true
      },
      "quality": {
       "name": "Pasta Dental Colgate Maxima Proteccion Anticaries 180 Gr.",
-      "unit_price": 39583.33,
-      "promo": false
+      "unit_price": 29666.67,
+      "promo": true
      }
     }
    }
@@ -2630,6 +2642,14 @@
      "cheap": {
       "name": "Milanesa Nalga Novillito",
       "unit_price": 17999.0,
+      "promo": false
+     },
+     "quality": null
+    },
+    "ChangoMas": {
+     "cheap": {
+      "name": "Milanesa De Nalga Unión Ganadera 800g",
+      "unit_price": 18999.0,
       "promo": false
      },
      "quality": null
@@ -2751,14 +2771,6 @@
       "promo": false
      },
      "quality": null
-    },
-    "ChangoMas": {
-     "cheap": {
-      "name": "Bife Ancho De Novillito 700 G",
-      "unit_price": 19499.0,
-      "promo": false
-     },
-     "quality": null
     }
    }
   },
@@ -2774,6 +2786,14 @@
      "cheap": {
       "name": "Lomo Signia x kg",
       "unit_price": 65790.0,
+      "promo": false
+     },
+     "quality": null
+    },
+    "Jumbo": {
+     "cheap": {
+      "name": "Lomo Premium",
+      "unit_price": 48999.0,
       "promo": false
      },
      "quality": null
@@ -2806,8 +2826,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Entraña Etiqueta Negra x kg",
-      "unit_price": 35900.0,
+      "name": "Entraña Signia x kg",
+      "unit_price": 52900.0,
       "promo": false
      },
      "quality": null
@@ -3086,8 +3106,8 @@
    "shops": {
     "Jumbo": {
      "cheap": {
-      "name": "Falda Novillito Especial",
-      "unit_price": 13815.0,
+      "name": "Falda Novillito",
+      "unit_price": 8145.0,
       "promo": false
      },
      "quality": null
@@ -3161,7 +3181,16 @@
    "cat": "carnes",
    "q": 1,
    "has_quality": false,
-   "shops": {}
+   "shops": {
+    "Jumbo": {
+     "cheap": {
+      "name": "Pechito De Cerdo En Tiras",
+      "unit_price": 16599.0,
+      "promo": false
+     },
+     "quality": null
+    }
+   }
   },
   "bondiola": {
    "es": "Bondiola de cerdo",
@@ -3173,8 +3202,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Bondiola Lario trozado x kg",
-      "unit_price": 40560.0,
+      "name": "Bondiola Lario x kg.",
+      "unit_price": 70190.0,
       "promo": false
      },
      "quality": null
@@ -3205,6 +3234,14 @@
    "q": 1,
    "has_quality": false,
    "shops": {
+    "Carrefour": {
+     "cheap": {
+      "name": "Carré de cerdo x kg",
+      "unit_price": 6490.0,
+      "promo": true
+     },
+     "quality": null
+    },
     "Jumbo": {
      "cheap": {
       "name": "Carre De Cerdo Con Hueso Fresco",
@@ -3292,9 +3329,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Milanesas de Pollo Congeladas 500 Gr.",
-      "unit_price": 13580.0,
-      "promo": true
+      "name": "Milanesas de Pollo Union Ganadera x Kg.",
+      "unit_price": 14500.0,
+      "promo": false
      },
      "quality": null
     }
@@ -3322,26 +3359,26 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Hamburguesas Paty Finas 2u 110g",
-      "unit_price": 22212.27,
+      "name": "Hamburguesas Paty 2u 160g",
+      "unit_price": 23743.75,
       "promo": true
      },
      "quality": {
-      "name": "Hamburguesas Paty Finas 2u 110g",
-      "unit_price": 22212.27,
+      "name": "Hamburguesas Paty 2u 160g",
+      "unit_price": 23743.75,
       "promo": true
      }
     },
     "Dia": {
      "cheap": {
       "name": "Hamburguesa De Carne Clasica 4 Ud Swift 320 Gr.",
-      "unit_price": 30000.0,
-      "promo": false
+      "unit_price": 19656.25,
+      "promo": true
      },
      "quality": {
       "name": "Hamburguesa De Carne Clasica 4 Ud Swift 320 Gr.",
-      "unit_price": 30000.0,
-      "promo": false
+      "unit_price": 19656.25,
+      "promo": true
      }
     }
    }
@@ -3393,8 +3430,8 @@
       "promo": false
      },
      "quality": {
-      "name": "Salchichas Swift Kids Sin Piel 190 Gr",
-      "unit_price": 11315.79,
+      "name": "Salchichas Swift 450 Gr.",
+      "unit_price": 9311.11,
       "promo": true
      }
     }
@@ -3435,8 +3472,8 @@
     "Dia": {
      "cheap": {
       "name": "Filet de Merluza Dia 500 Gr.",
-      "unit_price": 33380.0,
-      "promo": false
+      "unit_price": 25440.0,
+      "promo": true
      },
      "quality": null
     }
@@ -3489,8 +3526,8 @@
     "Dia": {
      "cheap": {
       "name": "Jamón Cocido Lario Feteado 150 Gr.",
-      "unit_price": 34926.67,
-      "promo": false
+      "unit_price": 26600.0,
+      "promo": true
      },
      "quality": {
       "name": "Jamón Cocido Paladini Feteado Fino 200 Gr.",
@@ -3546,9 +3583,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Queso Danbo Fetas Tonadita 120 Gr.",
-      "unit_price": 28558.33,
-      "promo": false
+      "name": "Queso Tybo En Fetas Dia 170 Gr.",
+      "unit_price": 27000.0,
+      "promo": true
      },
      "quality": {
       "name": "Queso Danbo Fetas La Paulina 500 Gr.",
@@ -3622,8 +3659,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Mortadela Paladini mini 300 g.",
-      "unit_price": 13333.33,
+      "name": "Mortadela feteada Bulnez 150 grs",
+      "unit_price": 10600.0,
       "promo": true
      },
      "quality": {
@@ -3766,9 +3803,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Queso Rallado La Paulina 450 Gr.",
-      "unit_price": 40744.44,
-      "promo": false
+      "name": "Queso Rallado DIA 40 Gr.",
+      "unit_price": 39750.0,
+      "promo": true
      },
      "quality": {
       "name": "Queso Rallado La Paulina 450 Gr.",
@@ -3870,14 +3907,14 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Queso Crema Clásico Dia 480 Gr.",
-      "unit_price": 10812.5,
+      "name": "Queso Untable Cremette Reducido Tonadita 290 Gr.",
+      "unit_price": 8290.86,
       "promo": true
      },
      "quality": {
-      "name": "Queso Untable La Serenísima Cremón 280 Gr.",
-      "unit_price": 15428.57,
-      "promo": false
+      "name": "Queso Crema Clásico Casancrem 290 Gr.",
+      "unit_price": 13793.1,
+      "promo": true
      }
     }
    }
@@ -3928,9 +3965,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Crema de Leche DIA Larga Vida 200 Ml.",
-      "unit_price": 11750.0,
-      "promo": false
+      "name": "Crema De Leche Para Cocinar Las Tres Niñas 500 Ml.",
+      "unit_price": 10380.0,
+      "promo": true
      },
      "quality": {
       "name": "Crema para Batir La Serenísima 520 Ml.",
@@ -3979,7 +4016,7 @@
       "promo": true
      },
      "quality": {
-      "name": "Tapas De Empanadas La Salteña Hojaldradas 12u 330g",
+      "name": "Tapas Empanadas La Salteña Balance 12u 330g",
       "unit_price": 2016.75,
       "promo": true
      }
@@ -4051,8 +4088,8 @@
     "Carrefour": {
      "cheap": {
       "name": "Prepizza Bulnez de tomate 250 g.",
-      "unit_price": 5596.0,
-      "promo": true
+      "unit_price": 7960.0,
+      "promo": false
      },
      "quality": null
     },
@@ -4113,8 +4150,8 @@
     "Dia": {
      "cheap": {
       "name": "Ravioles 4 Quesos Cuquets 450 Gr.",
-      "unit_price": 4666.67,
-      "promo": false
+      "unit_price": 3333.33,
+      "promo": true
      },
      "quality": {
       "name": "Ravioles 4 Quesos La Salteña 450 Gr.",
@@ -4235,7 +4272,7 @@
     "Carrefour": {
      "cheap": {
       "name": "Zapallito redondo x kg.",
-      "unit_price": 1699.0,
+      "unit_price": 1799.0,
       "promo": false
      },
      "quality": null
@@ -4244,6 +4281,14 @@
      "cheap": {
       "name": "Zapallito Redondo Por Kg",
       "unit_price": 1799.0,
+      "promo": false
+     },
+     "quality": null
+    },
+    "ChangoMas": {
+     "cheap": {
+      "name": "Zapallito Redondo 500 G",
+      "unit_price": 1599.0,
       "promo": false
      },
      "quality": null
@@ -4266,14 +4311,6 @@
    "q": 0.5,
    "has_quality": false,
    "shops": {
-    "Carrefour": {
-     "cheap": {
-      "name": "Pimiento rojo x kg",
-      "unit_price": 8999.0,
-      "promo": false
-     },
-     "quality": null
-    },
     "Jumbo": {
      "cheap": {
       "name": "Pimiento Verde Por Kg",
@@ -4302,9 +4339,9 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Ajo x kg.",
-      "unit_price": 8999.0,
-      "promo": true
+      "name": "Ajo suelto x kg.",
+      "unit_price": 7999.0,
+      "promo": false
      },
      "quality": null
     },
@@ -4445,18 +4482,18 @@
    "q": 2,
    "has_quality": false,
    "shops": {
-    "Jumbo": {
+    "Carrefour": {
      "cheap": {
-      "name": "Choclo X Unidad",
-      "unit_price": 1499.0,
+      "name": "Choclo x uni",
+      "unit_price": 1690.0,
       "promo": false
      },
      "quality": null
     },
-    "Dia": {
+    "Jumbo": {
      "cheap": {
-      "name": "Choclo en Bandeja 1 Un.",
-      "unit_price": 4990.0,
+      "name": "Choclo X Unidad",
+      "unit_price": 1499.0,
       "promo": false
      },
      "quality": null
@@ -4644,7 +4681,7 @@
     "Carrefour": {
      "cheap": {
       "name": "Pepino x kg.",
-      "unit_price": 2299.0,
+      "unit_price": 1999.0,
       "promo": false
      },
      "quality": null
@@ -4677,8 +4714,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Berenjena rayada kg.",
-      "unit_price": 4699.0,
+      "name": "Berenjena negra x kg.",
+      "unit_price": 3499.0,
       "promo": false
      },
      "quality": null
@@ -4719,16 +4756,16 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Brócoli Lucchetti en bolsa 300 g.",
-      "unit_price": 13666.67,
+      "name": "Brócoli x kg.",
+      "unit_price": 5999.0,
       "promo": false
      },
      "quality": null
     },
     "Jumbo": {
      "cheap": {
-      "name": "Brócoli",
-      "unit_price": 6299.0,
+      "name": "Brocoli Green Life 450 Gr",
+      "unit_price": 14666.67,
       "promo": false
      },
      "quality": null
@@ -4995,8 +5032,8 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Sal Fina Aliada 500 G",
-      "unit_price": 2278.0,
+      "name": "Sal Fina Dos Estrellas 500g",
+      "unit_price": 1698.0,
       "promo": false
      },
      "quality": {
@@ -5013,8 +5050,8 @@
      },
      "quality": {
       "name": "Sal Entrefina Paquete Celusal 500 Gr.",
-      "unit_price": 3378.0,
-      "promo": false
+      "unit_price": 2533.5,
+      "promo": true
      }
     }
    }
@@ -5401,9 +5438,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Miel Liquida Aleluya 470 Gr.",
-      "unit_price": 21276.6,
-      "promo": false
+      "name": "Miel de abejas DIA 210 Gr.",
+      "unit_price": 20380.95,
+      "promo": true
      },
      "quality": null
     }
@@ -5456,13 +5493,13 @@
     "Dia": {
      "cheap": {
       "name": "Cacao En Polvo Toddy Extremo 360 Gr.",
-      "unit_price": 12563.89,
-      "promo": false
+      "unit_price": 9422.92,
+      "promo": true
      },
      "quality": {
       "name": "Cacao En Polvo Toddy Extremo 360 Gr.",
-      "unit_price": 12563.89,
-      "promo": false
+      "unit_price": 9422.92,
+      "promo": true
      }
     }
    }
@@ -5651,14 +5688,14 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Alfajor Carrefour classic chocolate negro 50 g.",
-      "unit_price": 909.09,
-      "promo": true
+      "name": "Alfajor triple Guaymallén chocolate 70 grs",
+      "unit_price": 785.0,
+      "promo": false
      },
      "quality": {
-      "name": "Alfajor Terrabusi blanco glaseado 38 g.",
-      "unit_price": 1050.0,
-      "promo": true
+      "name": "Alfajor triple Guaymallén chocolate 70 grs",
+      "unit_price": 785.0,
+      "promo": false
      }
     },
     "Jumbo": {
@@ -5681,7 +5718,7 @@
      },
      "quality": {
       "name": "Alfajor Terrabusi Glaseado 38 G",
-      "unit_price": 1369.0,
+      "unit_price": 1479.0,
       "promo": false
      }
     },
@@ -5795,11 +5832,7 @@
       "unit_price": 6058.0,
       "promo": false
      },
-     "quality": {
-      "name": "Dulce De Membrillo Esnaola 350g",
-      "unit_price": 14854.29,
-      "promo": false
-     }
+     "quality": null
     },
     "Dia": {
      "cheap": {
@@ -5849,8 +5882,8 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Leche En Polvo Apostoles Entera 800 G",
-      "unit_price": 12498.75,
+      "name": "Leche En Polvo Entera Formidable Pouch 800 Gr",
+      "unit_price": 13773.75,
       "promo": false
      },
      "quality": {
@@ -5892,12 +5925,12 @@
     "Jumbo": {
      "cheap": {
       "name": "Galletitas Criollitas 499 Gr",
-      "unit_price": 7214.43,
+      "unit_price": 7414.83,
       "promo": false
      },
      "quality": {
       "name": "Galletitas Criollitas 499 Gr",
-      "unit_price": 7214.43,
+      "unit_price": 7414.83,
       "promo": false
      }
     },
@@ -5915,8 +5948,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Galletitas Crackers Dia 303 Gr.",
-      "unit_price": 6452.15,
+      "name": "Galletitas Crackers Salvado Cuquets 360 Gr.",
+      "unit_price": 6111.11,
       "promo": false
      },
      "quality": {
@@ -6032,8 +6065,8 @@
     "Dia": {
      "cheap": {
       "name": "Edulcorante Líquido Dia 500 Ml.",
-      "unit_price": 8600.0,
-      "promo": false
+      "unit_price": 6460.0,
+      "promo": true
      },
      "quality": {
       "name": "Edulcorante líquido Hileret Clásico 250 Ml.",
@@ -6143,8 +6176,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Pan para Hamburguesa Lactal 4 Ud.",
-      "unit_price": 1890.0,
+      "name": "Pan de Hamburguesa con Sésamo 240 Gr.",
+      "unit_price": 1790.0,
       "promo": true
      },
      "quality": {
@@ -6201,8 +6234,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Pan de Pancho Lactal 6 Ud.",
-      "unit_price": 1890.0,
+      "name": "Pan para Pancho 240 Gr.",
+      "unit_price": 1790.0,
       "promo": true
      },
      "quality": {
@@ -6260,13 +6293,13 @@
     "Dia": {
      "cheap": {
       "name": "Harina Leudante Caserita 1 Kg.",
-      "unit_price": 1187.0,
+      "unit_price": 890.25,
       "promo": true
      },
      "quality": {
       "name": "Harina Leudante Morixe 1 Kg.",
-      "unit_price": 1889.0,
-      "promo": false
+      "unit_price": 1416.75,
+      "promo": true
      }
     }
    }
@@ -6380,8 +6413,8 @@
       "promo": false
      },
      "quality": {
-      "name": "Jugo en Polvo Extraterrestre Tang 15 Gr.",
-      "unit_price": 550.0,
+      "name": "Jugo En Polvo Tang Naranja 15 Gr.",
+      "unit_price": 595.0,
       "promo": false
      }
     }
@@ -6414,7 +6447,7 @@
       "promo": false
      },
      "quality": {
-      "name": "Jugo Sabor Naranja 1 Lts Del Valle Jugo Del Valle Naranja 1 L",
+      "name": "Jugo Del Valle Manzana 1 L Jugo Sabor Manzana 1 Lts Del Valle",
       "unit_price": 2800.0,
       "promo": false
      }
@@ -6484,7 +6517,7 @@
     "Dia": {
      "cheap": {
       "name": "Soda Dia en Botella 2,25 Lt.",
-      "unit_price": 706.67,
+      "unit_price": 577.78,
       "promo": true
      },
      "quality": null
@@ -6519,7 +6552,7 @@
      },
      "quality": {
       "name": "Agua Saborizada Sabor Pomelo Rosado 2,25 Lts Levite",
-      "unit_price": 1777.78,
+      "unit_price": 1689.33,
       "promo": false
      }
     },
@@ -6537,9 +6570,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Agua Saborizada con Gas Dia Naranja y Durazno 2 Lt.",
-      "unit_price": 1125.0,
-      "promo": false
+      "name": "Agua Saborizada Sin Gas Sabor Manzana Dia 1,5 Lt.",
+      "unit_price": 845.0,
+      "promo": true
      },
      "quality": {
       "name": "Agua Saborizada Pera Vds Levite 2,25 Lt.",
@@ -6568,7 +6601,7 @@
     "Jumbo": {
      "cheap": {
       "name": "Gaseosa Sprite Lima-limón 2,25 Lt Gaseosa Sabor Lima y Limón 2.25 Lts Sprite",
-      "unit_price": 2822.22,
+      "unit_price": 2779.11,
       "promo": false
      },
      "quality": null
@@ -6583,9 +6616,9 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Gaseosa Sprite Lima-Limón 1,5 Lt.",
-      "unit_price": 2622.0,
-      "promo": false
+      "name": "Gaseosa Sprite Lima-Limon 1,25 Lt.",
+      "unit_price": 2414.0,
+      "promo": true
      },
      "quality": null
     }
@@ -6625,8 +6658,8 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Fernet Vittone Speciale 750 Ml",
-      "unit_price": 9598.67,
+      "name": "Fernet Buhero Negro 700 Ml",
+      "unit_price": 17270.0,
       "promo": false
      },
      "quality": {
@@ -6638,13 +6671,13 @@
     "Dia": {
      "cheap": {
       "name": "Fernet Negro Buhero 700 Ml.",
-      "unit_price": 17262.86,
-      "promo": false
+      "unit_price": 14271.43,
+      "promo": true
      },
      "quality": {
       "name": "Fernet Negro Buhero 700 Ml.",
-      "unit_price": 17262.86,
-      "promo": false
+      "unit_price": 14271.43,
+      "promo": true
      }
     }
    }
@@ -6689,20 +6722,20 @@
      },
      "quality": {
       "name": "Vino Blanco Benjamin Chardonnay 750 Ml",
-      "unit_price": 8933.33,
+      "unit_price": 9598.67,
       "promo": false
      }
     },
     "Dia": {
      "cheap": {
-      "name": "Vino Blanco Sexy Fish 750 Ml.",
-      "unit_price": 7877.33,
+      "name": "Vino Blanco Trapiche Alaris Sauvignon Blanc 750 ml.",
+      "unit_price": 5584.0,
       "promo": true
      },
      "quality": {
       "name": "Vino Blanco Trapiche Alaris Sauvignon Blanc 750 ml.",
-      "unit_price": 8592.0,
-      "promo": false
+      "unit_price": 5584.0,
+      "promo": true
      }
     }
    }
@@ -6780,9 +6813,9 @@
       "promo": false
      },
      "quality": {
-      "name": "Rollo cocina para cada día Felpita x3 40 paños",
-      "unit_price": 2600.0,
-      "promo": false
+      "name": "Rollo de cocina Sussex clásico 50 paños 3 uni",
+      "unit_price": 2015.0,
+      "promo": true
      }
     },
     "Jumbo": {
@@ -6838,8 +6871,8 @@
       "promo": true
      },
      "quality": {
-      "name": "Limpiador líquido Poett frescura tropical 1.8 lts",
-      "unit_price": 2694.44,
+      "name": "Limpiador líquido aromatizante Poett frescura de lavanda 1.8 lts.",
+      "unit_price": 2666.67,
       "promo": false
      }
     },
@@ -6869,14 +6902,14 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Limpiador Líquido Pisos Procenex 2 en 1 Limón 1,8 Lt.",
-      "unit_price": 2694.44,
-      "promo": false
+      "name": "Limpiador Líquido Pisos Procenex Lavanda 900 Ml.",
+      "unit_price": 2322.22,
+      "promo": true
      },
      "quality": {
-      "name": "Limpiador Líquido Pisos Procenex 2 en 1 Limón 1,8 Lt.",
-      "unit_price": 2694.44,
-      "promo": false
+      "name": "Limpiador Líquido Pisos Procenex Lavanda 900 Ml.",
+      "unit_price": 2322.22,
+      "promo": true
      }
     }
    }
@@ -6915,13 +6948,13 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Esponja Vajilla Inoxidable Virulana 1 U",
-      "unit_price": 694.85,
+      "name": "Esponja Virulana Cuadraditos 1u",
+      "unit_price": 655.85,
       "promo": true
      },
      "quality": {
-      "name": "Esponja Vajilla Inoxidable Virulana 1 U",
-      "unit_price": 694.85,
+      "name": "Esponja Virulana Cuadraditos 1u",
+      "unit_price": 655.85,
       "promo": true
      }
     },
@@ -7023,13 +7056,13 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Desodorante Nivea Men Active Dry Impact Roll On 50 Ml.",
-      "unit_price": 2505.0,
+      "name": "Desodorante Antitranspirante Rexona V8 Roll-On 50 Ml.",
+      "unit_price": 2385.0,
       "promo": true
      },
      "quality": {
-      "name": "Desodorante Nivea Men Active Dry Impact Roll On 50 Ml.",
-      "unit_price": 2505.0,
+      "name": "Desodorante Antitranspirante Rexona V8 Roll-On 50 Ml.",
+      "unit_price": 2385.0,
       "promo": true
      }
     }
@@ -7045,13 +7078,13 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Pañales Babysec ultrasoft P 12 uni",
-      "unit_price": 270.83,
+      "name": "Pañales Babysec ultrasoft G 40 uni",
+      "unit_price": 255.94,
       "promo": true
      },
      "quality": {
-      "name": "Pañales Babysec ultrasoft P 12 uni",
-      "unit_price": 270.83,
+      "name": "Pañales Babysec ultrasoft G 40 uni",
+      "unit_price": 255.94,
       "promo": true
      }
     },
@@ -7244,12 +7277,12 @@
     "ChangoMas": {
      "cheap": {
       "name": "Dulce De Batata Check Trozado 500 G",
-      "unit_price": 4499.0,
+      "unit_price": 4969.0,
       "promo": false
      },
      "quality": {
-      "name": "Dulce De Batata Emeth 500 G",
-      "unit_price": 6598.0,
+      "name": "Dulce De Batata Dulcor 500 G",
+      "unit_price": 6318.0,
       "promo": false
      }
     },
@@ -7260,9 +7293,9 @@
       "promo": false
      },
      "quality": {
-      "name": "Dulce de Batata Arcor 500 Gr.",
-      "unit_price": 6350.0,
-      "promo": false
+      "name": "Dulce De Batata Con Cacao Esnaola 500 Gr.",
+      "unit_price": 5870.0,
+      "promo": true
      }
     }
    }

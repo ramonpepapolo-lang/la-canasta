@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
- "previous": "2026-12-14",
+ "date": "2026-12-16",
+ "previous": "2026-12-15",
  "index": {
-  "date": "2026-12-15",
-  "paid": 99.938,
-  "regular": 99.3,
-  "day_change": 0.42,
-  "days_of_data": 53,
+  "date": "2026-12-16",
+  "paid": 99.28,
+  "regular": 99.201,
+  "day_change": -0.66,
+  "days_of_data": 54,
   "series": [
    [
     "2026-10-24",
@@ -266,24 +266,29 @@
    [
     "2026-12-14",
     99.517,
-    99.144
+    99.15
    ],
    [
     "2026-12-15",
     99.938,
-    99.3
+    99.301
+   ],
+   [
+    "2026-12-16",
+    99.28,
+    99.201
    ]
   ],
   "mode": "week",
-  "week_paid": 0.39,
-  "week_regular": -0.08,
+  "week_paid": 0.19,
+  "week_regular": -0.14,
   "now": [
-   "2026-12-09",
-   "2026-12-15"
+   "2026-12-10",
+   "2026-12-16"
   ],
   "before": [
-   "2026-12-02",
-   "2026-12-08"
+   "2026-12-03",
+   "2026-12-09"
   ]
  },
  "ranking": {
@@ -291,252 +296,252 @@
   "label_en": "Week of 15 to 21 December 2026",
   "days": [
    "2026-12-15",
-   "2026-12-15"
+   "2026-12-16"
   ],
-  "n_products": 315,
+  "n_products": 329,
   "shops": [
    {
     "shop": "Carrefour",
-    "total": 1418749.3,
+    "total": 1479845.8,
     "pct": 0.0
    },
    {
-    "shop": "ChangoMas",
-    "total": 1469453.2,
-    "pct": 3.57
+    "shop": "Dia",
+    "total": 1508562.45,
+    "pct": 1.94
    },
    {
-    "shop": "Dia",
-    "total": 1506733.0,
-    "pct": 6.2
+    "shop": "ChangoMas",
+    "total": 1533471.02,
+    "pct": 3.62
    },
    {
     "shop": "Jumbo",
-    "total": 1618370.0,
-    "pct": 14.07
+    "total": 1685985.0,
+    "pct": 13.93
    }
   ]
  },
  "down": [
   {
-   "shop": "Carrefour",
-   "name": "Lechuga Capuchina x kg.",
-   "type": "lechuga",
-   "before": 5999.0,
-   "now": 3490.0,
-   "pct": -41.8,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Café Instantáneo Arlistan 170 G",
-   "type": "cafe",
-   "before": 11999.0,
-   "now": 7149.0,
-   "pct": -40.4,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Tinto Suter Malbec 750ml",
-   "type": "vino",
-   "before": 4829.0,
-   "now": 2897.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Banana 1 Kg",
-   "type": "banana",
-   "before": 2999.0,
-   "now": 1849.0,
-   "pct": -38.3,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Esponja Multiuso Virulana 1 U",
-   "type": "esponja",
-   "before": 919.0,
-   "now": 597.35,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Esponja Virulana Bronce 1 U",
-   "type": "esponja",
-   "before": 2129.0,
-   "now": 1383.85,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Esponja Virulana Con Fibra 1 U",
-   "type": "esponja",
-   "before": 1269.0,
-   "now": 824.85,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Esponja Virulana Cuadraditos 1u",
-   "type": "esponja",
-   "before": 1009.0,
-   "now": 655.85,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Queso Untable Ricrem Clásico 280 G",
-   "type": "queso_untable",
-   "before": 3229.0,
-   "now": 2199.0,
-   "pct": -31.9,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Peceto Entero De Novillito Envasado Al Vacío 1.2 Kg",
-   "type": "cortes_magros",
-   "before": 24899.0,
-   "now": 16999.0,
-   "pct": -31.7,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Jugo Cepita Del Valle Manzana 1l",
-   "type": "jugo",
-   "before": 3609.0,
-   "now": 2499.0,
-   "pct": -30.8,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Caldo De Verduras Knorr 114 G 12u",
-   "type": "caldo",
-   "before": 3199.0,
-   "now": 2239.0,
-   "pct": -30.0,
-   "why": "promo_start"
-  }
- ],
- "up": [
-  {
    "shop": "Dia",
    "name": "Zanahoria x Kg.",
    "type": "zanahoria",
-   "before": 1390.0,
-   "now": 2990.0,
-   "pct": 115.1,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Spaghetti N7 Luchetti 500 Gr.",
-   "type": "fideos",
-   "before": 1060.0,
-   "now": 1950.0,
-   "pct": 84.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Tallarin N5 Luchetti 500 Gr.",
-   "type": "fideos",
-   "before": 1060.0,
-   "now": 1950.0,
-   "pct": 84.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Letritas Lucchetti 500 Gr.",
-   "type": "fideos",
-   "before": 1110.0,
-   "now": 1950.0,
-   "pct": 75.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Lucchetti Dedalitos 500 Gr.",
-   "type": "fideos",
-   "before": 1110.0,
-   "now": 1950.0,
-   "pct": 75.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Harina 0000 con Vitaminas Favorita 1 Kg.",
-   "type": "harina_000",
-   "before": 1050.0,
-   "now": 1836.0,
-   "pct": 74.9,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Sh Oil Control Fruct 350 Ml.",
-   "type": "shampoo",
-   "before": 5394.0,
-   "now": 8990.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
-   "type": "shampoo",
-   "before": 7194.0,
-   "now": 11990.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
-   "type": "shampoo",
-   "before": 7128.0,
-   "now": 11880.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Cerveza Schneider Rubia 710 Ml.",
-   "type": "cerveza",
-   "before": 2450.0,
-   "now": 3890.0,
-   "pct": 58.8,
+   "before": 2990.0,
+   "now": 1390.0,
+   "pct": -53.5,
    "why": "list_down"
   },
   {
    "shop": "Dia",
-   "name": "Yogur Natural Sin Azúcar Tregar 280 Gr.",
-   "type": "yogur",
-   "before": 2660.0,
-   "now": 4200.0,
-   "pct": 57.9,
-   "why": "promo_end"
+   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
+   "type": "papel_higienico",
+   "before": 5300.0,
+   "now": 2915.0,
+   "pct": -45.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
    "name": "Cebolla Elegida Premium x Kg.",
    "type": "cebolla",
-   "before": 1590.0,
-   "now": 2490.0,
-   "pct": 56.6,
+   "before": 2490.0,
+   "now": 1390.0,
+   "pct": -44.2,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Papa Negra x Kg.",
+   "type": "papa",
+   "before": 2990.0,
+   "now": 1690.0,
+   "pct": -43.5,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cerveza Amstel 710 Ml.",
+   "type": "cerveza",
+   "before": 4100.0,
+   "now": 2400.0,
+   "pct": -41.5,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pañales Deluxe Protection Talle P Pampers 36 Ud.",
+   "type": "panales",
+   "before": 27400.0,
+   "now": 16440.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pañales Pampers Deluxe Protection Talle XG 36 Ud.",
+   "type": "panales",
+   "before": 46370.0,
+   "now": 27822.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pañales Pampers Deluxe Protection Talle XXG 34 Ud.",
+   "type": "panales",
+   "before": 46370.0,
+   "now": 27822.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Shampoo Elvive RT5 Keratin 400 Ml.",
+   "type": "shampoo",
+   "before": 11990.0,
+   "now": 7194.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Spaghetti Favorita 500 Gr.",
+   "type": "fideos",
+   "before": 1199.0,
+   "now": 750.0,
+   "pct": -37.4,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Tirabuzón Favorita 500 Gr.",
+   "type": "fideos",
+   "before": 1199.0,
+   "now": 750.0,
+   "pct": -37.4,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Galletitas Chocolate Chocolinas 250 Gr.",
+   "type": "galletitas",
+   "before": 2985.0,
+   "now": 1890.0,
+   "pct": -36.7,
    "why": "list_down"
   }
  ],
- "n_down": 90,
- "n_up": 137
+ "up": [
+  {
+   "shop": "ChangoMas",
+   "name": "Shampoo Tresemme Hydra 500ml",
+   "type": "shampoo",
+   "before": 8201.4,
+   "now": 13669.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Hamburguesas Paty Finas 2u 110g",
+   "type": "hamburguesas",
+   "before": 2443.35,
+   "now": 3759.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Lechuga mantecosa x kg.",
+   "type": "lechuga",
+   "before": 3999.0,
+   "now": 5499.0,
+   "pct": 37.5,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Brócoli x kg.",
+   "type": "brocoli",
+   "before": 4499.0,
+   "now": 5999.0,
+   "pct": 33.3,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Acelga x paquete",
+   "type": "acelga",
+   "before": 1699.0,
+   "now": 1899.0,
+   "pct": 11.8,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Galletitas Formis Animales Dulce De Leche 54g",
+   "type": "galletitas",
+   "before": 899.0,
+   "now": 999.0,
+   "pct": 11.1,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Galletitas Porteñitas 139gr",
+   "type": "galletitas",
+   "before": 1489.0,
+   "now": 1649.0,
+   "pct": 10.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Harina 000 Morixe X 1 Kg",
+   "type": "harina_000",
+   "before": 1109.0,
+   "now": 1209.0,
+   "pct": 9.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Bon O Bon Blanco 40 G",
+   "type": "alfajor",
+   "before": 1399.0,
+   "now": 1519.0,
+   "pct": 8.6,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Harina 0000 Morixe X 1 Kg",
+   "type": "harina_000",
+   "before": 1559.0,
+   "now": 1689.0,
+   "pct": 8.3,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Jugo en Polvo Extraterrestre Tang 15 Gr.",
+   "type": "jugo_polvo",
+   "before": 550.0,
+   "now": 595.0,
+   "pct": 8.2,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse 42 G",
+   "type": "alfajor",
+   "before": 1599.0,
+   "now": 1729.0,
+   "pct": 8.1,
+   "why": "list_up"
+  }
+ ],
+ "n_down": 120,
+ "n_up": 28
 }

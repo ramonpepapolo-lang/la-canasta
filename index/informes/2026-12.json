@@ -3,135 +3,135 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.56,
+ "inflation": -0.59,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -0.37,
+ "inflation_other": -0.54,
  "inflation_core": 0.9,
  "base_date": "2026-11-30",
- "end_date": "2026-12-15",
- "days_of_data": 15,
- "prices_collected": 678485,
+ "end_date": "2026-12-16",
+ "days_of_data": 16,
+ "prices_collected": 724678,
  "headline": {
-  "end_to_end_paid": 0.55,
-  "end_to_end_regular": -0.21,
+  "end_to_end_paid": -0.11,
+  "end_to_end_regular": -0.31,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -0.37,
-  "week_regular": -0.56,
-  "week_paid_core": 1.06,
+  "week_paid": -0.54,
+  "week_regular": -0.59,
+  "week_paid_core": 0.9,
   "week_regular_core": 0.9,
   "week_now": [
-   "2026-12-09",
-   "2026-12-15"
+   "2026-12-10",
+   "2026-12-16"
   ],
   "week_before": [
-   "2026-11-09",
-   "2026-11-15"
+   "2026-11-10",
+   "2026-11-16"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 0.07
+   "pct": -0.34
   },
   {
    "shop": "ChangoMas",
-   "pct": 1.06
+   "pct": 0.57
   },
   {
    "shop": "Dia",
-   "pct": -0.88
+   "pct": -0.62
   },
   {
    "shop": "Jumbo",
-   "pct": -0.64
+   "pct": -0.67
   },
   {
    "shop": "Cordiez",
-   "pct": -0.64
+   "pct": -0.53
   },
   {
    "shop": "Vea",
-   "pct": -2.37
+   "pct": -2.09
   }
  ],
  "groups": [
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 10.2
+   "pct": 9.98
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 3.19
+   "pct": 3.18
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 1.62
-  },
-  {
-   "group": "alcohol",
-   "in_headline": true,
-   "pct": 1.55
+   "pct": 1.74
   },
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 1.47
+   "pct": 1.56
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": 1.5
   },
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": 1.41
+   "pct": 1.37
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 1.31
+   "pct": 1.35
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.83
+   "pct": 0.84
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.51
+   "pct": 0.59
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 0.47
+   "pct": 0.48
   },
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.34
-  },
-  {
-   "group": "carne_ave",
-   "in_headline": true,
-   "pct": 0.0
+   "pct": 0.31
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": -0.03
+   "pct": 0.02
+  },
+  {
+   "group": "carne_ave",
+   "in_headline": true,
+   "pct": -0.13
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -18.66
+   "pct": -18.88
   }
  ],
- "products_compared": 3212,
- "products_up": 1283,
- "products_down": 574,
- "products_same": 1355,
+ "products_compared": 3226,
+ "products_up": 1266,
+ "products_down": 612,
+ "products_same": 1348,
  "top_up": [
   {
    "type": "lechuga",
@@ -140,12 +140,12 @@
    "sku_id": "7878",
    "name": "Lechuga Capuchina x kg.",
    "before": 2999.0,
-   "now": 5999.0,
-   "pct": 100.03,
-   "regular_pct": 100.03,
+   "now": 5527.57,
+   "pct": 84.31,
+   "regular_pct": 84.31,
    "regular_before": 2999.0,
-   "regular_now": 5999.0,
-   "paid_pct": 88.08
+   "regular_now": 5527.57,
+   "paid_pct": 72.36
   },
   {
    "type": "limon",
@@ -154,12 +154,12 @@
    "sku_id": "90114",
    "name": "Limón x Kg.",
    "before": 1990.0,
-   "now": 3247.14,
-   "pct": 63.17,
-   "regular_pct": 63.17,
+   "now": 3290.0,
+   "pct": 65.33,
+   "regular_pct": 65.33,
    "regular_before": 1990.0,
-   "regular_now": 3247.14,
-   "paid_pct": 63.17
+   "regular_now": 3290.0,
+   "paid_pct": 65.33
   },
   {
    "type": "naranja",
@@ -182,12 +182,12 @@
    "sku_id": "8436",
    "name": "Espinaca x atado",
    "before": 1990.0,
-   "now": 2724.83,
-   "pct": 36.93,
-   "regular_pct": 36.93,
+   "now": 2666.86,
+   "pct": 34.01,
+   "regular_pct": 34.01,
    "regular_before": 1990.0,
-   "regular_now": 2724.83,
-   "paid_pct": 36.93
+   "regular_now": 2666.86,
+   "paid_pct": 34.01
   },
   {
    "type": "banana",
@@ -195,13 +195,13 @@
    "shop": "ChangoMas",
    "sku_id": "204538",
    "name": "Banana 1 Kg",
-   "before": 2313.29,
+   "before": 2284.71,
    "now": 2999.0,
-   "pct": 29.64,
-   "regular_pct": 29.64,
-   "regular_before": 2313.29,
+   "pct": 31.26,
+   "regular_pct": 31.26,
+   "regular_before": 2284.71,
    "regular_now": 2999.0,
-   "paid_pct": 33.41
+   "paid_pct": 27.39
   }
  ],
  "top_down": [
@@ -211,27 +211,13 @@
    "shop": "Dia",
    "sku_id": "90121",
    "name": "Zapallito Redondo x Kg.",
-   "before": 4132.86,
+   "before": 3818.57,
    "now": 1590.0,
-   "pct": -61.53,
-   "regular_pct": -61.53,
-   "regular_before": 4132.86,
+   "pct": -58.36,
+   "regular_pct": -58.36,
+   "regular_before": 3818.57,
    "regular_now": 1590.0,
-   "paid_pct": -61.53
-  },
-  {
-   "type": "zapallito",
-   "type_en": "Round courgette (zapallito)",
-   "shop": "Carrefour",
-   "sku_id": "10947",
-   "name": "Zapallito redondo x kg.",
-   "before": 4084.71,
-   "now": 1727.57,
-   "pct": -57.71,
-   "regular_pct": -57.71,
-   "regular_before": 4084.71,
-   "regular_now": 1727.57,
-   "paid_pct": -57.71
+   "paid_pct": -58.36
   },
   {
    "type": "ajo",
@@ -248,18 +234,32 @@
    "paid_pct": -56.22
   },
   {
+   "type": "zapallito",
+   "type_en": "Round courgette (zapallito)",
+   "shop": "Carrefour",
+   "sku_id": "10947",
+   "name": "Zapallito redondo x kg.",
+   "before": 3856.14,
+   "now": 1713.29,
+   "pct": -55.57,
+   "regular_pct": -55.57,
+   "regular_before": 3856.14,
+   "regular_now": 1713.29,
+   "paid_pct": -55.57
+  },
+  {
    "type": "zapallo",
    "type_en": "Squash (zapallo, calabaza)",
    "shop": "Dia",
    "sku_id": "90120",
    "name": "Anco x Kg.",
    "before": 4890.0,
-   "now": 2275.71,
-   "pct": -53.46,
-   "regular_pct": -53.46,
+   "now": 2204.29,
+   "pct": -54.92,
+   "regular_pct": -54.92,
    "regular_before": 4890.0,
-   "regular_now": 2275.71,
-   "paid_pct": -53.46
+   "regular_now": 2204.29,
+   "paid_pct": -54.92
   },
   {
    "type": "pepino",
@@ -267,13 +267,13 @@
    "shop": "Dia",
    "sku_id": "90145",
    "name": "Pepino x Kg.",
-   "before": 3747.14,
+   "before": 3775.71,
    "now": 1990.0,
-   "pct": -46.89,
-   "regular_pct": -46.89,
-   "regular_before": 3747.14,
+   "pct": -47.29,
+   "regular_pct": -47.29,
+   "regular_before": 3775.71,
    "regular_now": 1990.0,
-   "paid_pct": -46.89
+   "paid_pct": -47.29
   }
  ],
  "top_kind": "regular",
@@ -389,6 +389,13 @@
    "regular": 99.301,
    "paid7": 99.409,
    "regular7": 99.145
+  },
+  {
+   "date": "2026-12-16",
+   "paid": 99.28,
+   "regular": 99.201,
+   "paid7": 99.284,
+   "regular7": 99.127
   }
  ]
 }

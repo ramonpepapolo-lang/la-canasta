@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-15",
-   "2026-12-15"
+   "2026-12-16"
   ],
-  "days_of_data": 1,
-  "n_products": 315,
+  "days_of_data": 2,
+  "n_products": 329,
   "shops": [
    {
     "shop": "Carrefour",
-    "total": 1418749.3,
+    "total": 1479845.8,
     "pct": 0.0
    },
    {
-    "shop": "ChangoMas",
-    "total": 1469453.2,
-    "pct": 3.57
+    "shop": "Dia",
+    "total": 1508562.45,
+    "pct": 1.94
    },
    {
-    "shop": "Dia",
-    "total": 1506733.0,
-    "pct": 6.2
+    "shop": "ChangoMas",
+    "total": 1533471.02,
+    "pct": 3.62
    },
    {
     "shop": "Jumbo",
-    "total": 1618370.0,
-    "pct": 14.07
+    "total": 1685985.0,
+    "pct": 13.93
    }
   ],
   "cheapest_count": {
-   "Carrefour": 163,
-   "Jumbo": 16,
-   "ChangoMas": 129,
-   "Dia": 96
+   "Carrefour": 146,
+   "Jumbo": 15,
+   "ChangoMas": 107,
+   "Dia": 128
   },
   "examples": [
    {
@@ -60,13 +60,13 @@
     "pct": 81.5
    },
    {
-    "ean": "8445291121904",
-    "name": "Cacao en Polvo 800 Grs Nesquik",
+    "ean": "7792590001064",
+    "name": "Harina Caserita Leudante 1 Kg",
     "low_shop": "Dia",
-    "low": 8286.0,
-    "high_shop": "Jumbo",
-    "high": 14900.0,
-    "pct": 79.8
+    "low": 1038.62,
+    "high_shop": "ChangoMas",
+    "high": 1869.0,
+    "pct": 79.9
    }
   ]
  },

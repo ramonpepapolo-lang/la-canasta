@@ -1,12 +1,12 @@
 {
- "when_utc": "2026-12-16 03:09",
+ "when_utc": "2026-12-16 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6239,
-  "/": 5920,
-  "/precios/": 35,
+  "TOTAL": 6244,
+  "/": 5924,
+  "/precios/": 36,
   "/canastas/": 31,
   "/informes.html": 70,
   "/metodo.html": 43,
@@ -18,8 +18,8 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "913",
-  "views_total_text": "264,045",
-  "views_sum_of_videos": 124815,
+  "views_total_text": "264,451",
+  "views_sum_of_videos": 125165,
   "videos": 78,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Mismas 49 bebidas: $14.292 más caras en Jumbo que en Día",
     "published": "2026-12-15",
-    "views": 27,
+    "views": 38,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +41,7 @@
     "player_status": null,
     "title": "Weekly report: same dish soap, +18% and −18% | Week of Dec 6 to 12",
     "published": "2026-12-13",
-    "views": 2,
+    "views": 6,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -355,7 +355,7 @@
     "published": "2026-11-26",
     "views": 37,
     "views_exact": true,
-    "likes": 2,
+    "likes": 356,
     "comments": null
    },
    {
@@ -367,7 +367,7 @@
     "published": "2026-11-25",
     "views": 33,
     "views_exact": true,
-    "likes": 692,
+    "likes": 2,
     "comments": null
    },
    {
@@ -463,7 +463,7 @@
     "published": "2026-11-19",
     "views": 61,
     "views_exact": true,
-    "likes": 692,
+    "likes": 0,
     "comments": null
    },
    {
@@ -571,7 +571,7 @@
     "published": "2026-11-16",
     "views": 49,
     "views_exact": true,
-    "likes": 1,
+    "likes": 856,
     "comments": null
    },
    {
@@ -607,7 +607,7 @@
     "published": "2026-11-15",
     "views": 18,
     "views_exact": true,
-    "likes": 1,
+    "likes": 599,
     "comments": null
    },
    {
@@ -619,7 +619,7 @@
     "published": "2026-11-14",
     "views": 42,
     "views_exact": true,
-    "likes": 693,
+    "likes": 1,
     "comments": null
    },
    {
@@ -725,7 +725,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40853,
+    "views": 40855,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -905,7 +905,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 16515,
+    "views": 16697,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -953,7 +953,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 26284,
+    "views": 26435,
     "views_exact": true,
     "likes": 7,
     "comments": 2

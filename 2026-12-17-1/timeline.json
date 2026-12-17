@@ -1,0 +1,62 @@
+{
+ "total": 29.874,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 11 panes. Mismo código de barras.",
+   "say": "Los mismos once panes. Mismo código de barras.",
+   "start": 0.12,
+   "end": 2.776,
+   "dur": 2.656,
+   "ps": "los mˈismos ˈonse pˈanes. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$37.818 en ChangoMás. $54.650 en Jumbo.",
+   "say": "Treinta y siete mil ochocientos dieciocho en ChangoMás. Cincuenta y cuatro mil seiscientos cincuenta en Jumbo.",
+   "gap": 0.3,
+   "start": 2.996,
+   "end": 8.948,
+   "dur": 5.952,
+   "ps": "tɾˈAnta i sjˈete mˈil ˌoʧosjˈɛntos ðjesjˈoʧo en ʧˈaŋɡo mˈas. sinkwˈɛnta i kwˈatɾo mˈil sAsjˈɛntos sinkwˈɛnta en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día, $38.463. Carrefour, $43.355.",
+   "say": "Día, treinta y ocho mil cuatrocientos sesenta y tres. Carrefour, cuarenta y tres mil trescientos cincuenta y cinco.",
+   "start": 9.248,
+   "end": 15.583,
+   "dur": 6.335,
+   "ps": "dˈia, tɾˈAnta i ˈoʧo mˈil kwˌatɾosjˈɛntos sesˈɛnta i tɾˈes. kˌarefˈowɾ, kwaɾˈɛnta i tɾˈes mˈil tɾesjˈɛntos sinkwˈɛnta i sˈinko."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en ChangoMás, 8 de los 11 están en oferta.",
+   "say": "Pero ojo: en ChangoMás, ocho de los once están en oferta.",
+   "gap": 0.3,
+   "start": 15.803,
+   "end": 18.892,
+   "dur": 3.088,
+   "ps": "pˌeɾo ˈoxo: en ʧˈaŋɡo mˈas, ˈoʧo ðe los ˈonse estˈan en ofˈeɾta."
+  },
+  {
+   "k": "b2",
+   "sub": "A precio de lista, ChangoMás, Día y Carrefour rondan los $51.000.",
+   "say": "A precio de lista, ChangoMás, Día y Carrefour rondan los cincuenta y un mil.",
+   "start": 19.192,
+   "end": 23.257,
+   "dur": 4.065,
+   "ps": "a pɾˈesjo ðe lˈista, ʧˈaŋɡo mˈas, dˈia i kˌarefˈowɾ rˈondan los sinkwˈɛnta i ˈun mˈil."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $16.832. Más de $200.000 al año.",
+   "say": "Por mes son dieciséis mil ochocientos treinta y dos pesos. Más de doscientos mil al año.",
+   "start": 23.477,
+   "end": 28.354,
+   "dur": 4.877,
+   "ps": "poɾ mˈes sˈon djˌesisˈeis mˈil ˌoʧosjˈɛntos tɾˈAnta i ðˈos pˈesos. mˈas ðe ðosjˈɛntos mˈil al ˈaɲo."
+  }
+ ]
+}

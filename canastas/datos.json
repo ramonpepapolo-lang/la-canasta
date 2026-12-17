@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,12 +93,13 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17179.4,
+     "total": 17289.21,
      "complete": false,
      "missing": [
-      "pan"
+      "pan",
+      "tomate"
      ],
-     "kcal": 2696,
+     "kcal": 2674,
      "items": [
       {
        "ing": "asado_tira",
@@ -150,10 +151,10 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 1250.0,
-       "cost": 750.0,
-       "name": "Carbón vegetal 4 kg.",
-       "sku_id": "19873",
+       "unit_price": 1575.0,
+       "cost": 945.0,
+       "name": "Carbon vegetal asados x 4 kg",
+       "sku_id": "123760",
        "promo": false
       },
       {
@@ -170,11 +171,7 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 2490.0,
-       "cost": 298.8,
-       "name": "Tomate x kg.",
-       "sku_id": "8051",
-       "promo": true
+       "missing": true
       },
       {
        "ing": "cebolla",
@@ -200,10 +197,10 @@
        "ing": "vino",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 4266.67,
-       "cost": 1066.67,
-       "name": "Vino tinto Malbec Aime 750 ml",
-       "sku_id": "127156",
+       "unit_price": 5121.13,
+       "cost": 1280.28,
+       "name": "Vino tinto Merlot Alaris 750 ml",
+       "sku_id": "12816",
        "promo": true
       },
       {
@@ -248,12 +245,13 @@
       }
      ],
      "lacks": [
-      "pan"
+      "pan",
+      "tomate"
      ],
      "fixed_total": 3065.0
     },
     "Jumbo": {
-     "total": 22039.63,
+     "total": 21287.08,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -282,20 +280,20 @@
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 19247.5,
-       "cost": 2309.7,
-       "name": "Chorizo Fresco de Cerdo 400 Grs x 4 Un Cagnoli",
-       "sku_id": "258944",
+       "unit_price": 15890.0,
+       "cost": 1906.8,
+       "name": "Chorizo Bombón Gancho X Kg - La Criolla",
+       "sku_id": "41215",
        "promo": false
       },
       {
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "unit_price": 15053.93,
-       "cost": 903.24,
-       "name": "Morcilla al Verdeo 445 Grs x 4 Un Cabaña Argentina",
-       "sku_id": "4459",
+       "unit_price": 14528.12,
+       "cost": 871.69,
+       "name": "Morcilla Sabor Criolla 320 Grs x 4 Un Cuisine y Co Morcilla Criolla X 320grs Cuisine&co",
+       "sku_id": "3068509",
        "promo": false
       },
       {
@@ -382,8 +380,8 @@
        "ing": "gaseosa",
        "qty": 0.4,
        "fixed": false,
-       "unit_price": 2777.78,
-       "cost": 1111.11,
+       "unit_price": 2822.22,
+       "cost": 1128.89,
        "name": "Gaseosa Coca-cola Sabor Original 2.25 L Gaseosa Cola Sabor Original 2.25 Lts Coca Cola",
        "sku_id": "246613",
        "promo": false
@@ -413,7 +411,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 19914.63,
+     "total": 18170.77,
      "complete": false,
      "missing": [
       "pan",
@@ -425,10 +423,10 @@
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 17299.0,
-       "cost": 5189.7,
-       "name": "Asado De Tira De Novillito 1 Kg",
-       "sku_id": "112394",
+       "unit_price": 12799.0,
+       "cost": 3839.7,
+       "name": "Asado Carnicero De Novillito 1kg",
+       "sku_id": "38221",
        "promo": false
       },
       {
@@ -491,21 +489,21 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 2999.0,
-       "cost": 359.88,
+       "unit_price": 2249.25,
+       "cost": 269.91,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 135.92,
+       "unit_price": 1274.25,
+       "cost": 101.94,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "lechuga",
@@ -571,7 +569,7 @@
      "fixed_total": 2988.0
     },
     "Dia": {
-     "total": 17188.66,
+     "total": 16949.86,
      "complete": false,
      "missing": [
       "pan"
@@ -662,7 +660,7 @@
        "cost": 111.2,
        "name": "Cebolla Comercial en bolsa malla x Kg.",
        "sku_id": "90063",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "lechuga",
@@ -745,7 +743,6 @@
     "morcilla",
     "carbon",
     "provoleta",
-    "tomate",
     "cebolla",
     "vino",
     "cerveza",
@@ -862,12 +859,15 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 38672.92,
+     "total": 31982.42,
      "complete": false,
      "missing": [
-      "pollo"
+      "pollo",
+      "banana",
+      "naranja",
+      "tomate"
      ],
-     "kcal": 16792,
+     "kcal": 15071,
      "items": [
       {
        "ing": "avena",
@@ -929,8 +929,8 @@
        "ing": "lentejas",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4000.0,
-       "cost": 2000.0,
+       "unit_price": 3500.0,
+       "cost": 1750.0,
        "name": "Lentejas Olinto bolsa 400 g",
        "sku_id": "14815",
        "promo": false
@@ -959,11 +959,7 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 1999.0,
-       "name": "Banana selección x kg.",
-       "sku_id": "185818",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "manzana",
@@ -979,21 +975,13 @@
        "ing": "naranja",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 1799.0,
-       "cost": 2698.5,
-       "name": "Naranja ombligo premiun x kg.",
-       "sku_id": "95664",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 2490.0,
-       "cost": 1743.0,
-       "name": "Tomate x kg.",
-       "sku_id": "8051",
-       "promo": true
+       "missing": true
       },
       {
        "ing": "zanahoria",
@@ -1057,12 +1045,15 @@
       }
      ],
      "lacks": [
-      "pollo"
+      "pollo",
+      "banana",
+      "naranja",
+      "tomate"
      ],
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 45304.63,
+     "total": 39017.01,
      "complete": false,
      "missing": [
       "leche"
@@ -1129,18 +1120,18 @@
        "ing": "lentejas",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4333.33,
-       "cost": 2166.66,
-       "name": "Lentejas Inalpa Secas X300g",
-       "sku_id": "349145",
+       "unit_price": 5166.67,
+       "cost": 2583.34,
+       "name": "Lentejas 300 Grs Cuisine & Co",
+       "sku_id": "343441",
        "promo": false
       },
       {
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2700.0,
-       "cost": 1350.0,
+       "unit_price": 2900.0,
+       "cost": 1450.0,
        "name": "Arroz Parboil 1 Kg Lucchetti",
        "sku_id": "403671",
        "promo": false
@@ -1179,10 +1170,10 @@
        "ing": "naranja",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 1499.0,
-       "cost": 2248.5,
-       "name": "Naranja Ombligo X Kg",
-       "sku_id": "167706",
+       "unit_price": 2899.0,
+       "cost": 4348.5,
+       "name": "Naranja Ombligo Elegida Por Kg",
+       "sku_id": "10252",
        "promo": false
       },
       {
@@ -1229,10 +1220,10 @@
        "ing": "queso",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 13890.0,
-       "cost": 3472.5,
-       "name": "Queso Cremoso Cuisine & Co Por Kilo",
-       "sku_id": "1360596",
+       "unit_price": 17900.0,
+       "cost": 4475.0,
+       "name": "Queso Cremon Cremoso La Serenisima Fraccionado Aprox 1 Kg",
+       "sku_id": "20218",
        "promo": false
       },
       {
@@ -1262,7 +1253,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 37482.44,
+     "total": 31036.38,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1371,61 +1362,61 @@
        "ing": "manzana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2999.0,
-       "cost": 2999.0,
-       "name": "Manzana En Bolsa 1,5 Kg",
-       "sku_id": "223081",
-       "promo": false
+       "unit_price": 2924.25,
+       "cost": 2924.25,
+       "name": "Manzana Roja 1 Kg",
+       "sku_id": "209772",
+       "promo": true
       },
       {
        "ing": "naranja",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 999.0,
-       "cost": 1498.5,
+       "unit_price": 749.25,
+       "cost": 1123.88,
        "name": "Naranja Valencia 1 Kg",
        "sku_id": "209771",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 2999.0,
-       "cost": 2099.3,
+       "unit_price": 2249.25,
+       "cost": 1574.47,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 849.5,
+       "unit_price": 1274.25,
+       "cost": 637.12,
        "name": "Zanahoria 250 G",
        "sku_id": "204533",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 849.5,
+       "unit_price": 1274.25,
+       "cost": 637.12,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "papa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 1999.0,
+       "unit_price": 1499.25,
+       "cost": 1499.25,
        "name": "Papa 500 G",
        "sku_id": "203532",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "queso",
@@ -1462,7 +1453,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 41069.42,
+     "total": 33151.42,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1605,7 +1596,7 @@
        "cost": 695.0,
        "name": "Zanahoria x Kg.",
        "sku_id": "90122",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
@@ -1615,7 +1606,7 @@
        "cost": 695.0,
        "name": "Cebolla Comercial en bolsa malla x Kg.",
        "sku_id": "90063",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "papa",
@@ -1625,7 +1616,7 @@
        "cost": 1690.0,
        "name": "Papa Negra x Kg.",
        "sku_id": "90094",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "queso",
@@ -1677,10 +1668,7 @@
     "lentejas",
     "arroz",
     "pan_lactal",
-    "banana",
     "manzana",
-    "naranja",
-    "tomate",
     "zanahoria",
     "cebolla",
     "papa",
@@ -1792,13 +1780,13 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 39236.65,
+     "total": 43732.65,
      "complete": false,
      "missing": [
-      "carne_picada",
-      "pollo"
+      "pollo",
+      "banana"
      ],
-     "kcal": 24931,
+     "kcal": 25291,
      "items": [
       {
        "ing": "fideos",
@@ -1884,7 +1872,11 @@
        "ing": "carne_picada",
        "qty": 0.5,
        "fixed": false,
-       "missing": true
+       "unit_price": 12990.0,
+       "cost": 6495.0,
+       "name": "Picada especial de Novillito x kg",
+       "sku_id": "59270",
+       "promo": false
       },
       {
        "ing": "pollo",
@@ -1916,11 +1908,7 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 1999.0,
-       "name": "Banana selección x kg.",
-       "sku_id": "185818",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "galletitas",
@@ -1974,13 +1962,13 @@
       }
      ],
      "lacks": [
-      "carne_picada",
-      "pollo"
+      "pollo",
+      "banana"
      ],
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 41764.35,
+     "total": 43984.33,
      "complete": false,
      "missing": [
       "leche"
@@ -2001,8 +1989,8 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2700.0,
-       "cost": 1350.0,
+       "unit_price": 2900.0,
+       "cost": 1450.0,
        "name": "Arroz Parboil 1 Kg Lucchetti",
        "sku_id": "403671",
        "promo": false
@@ -2011,8 +1999,8 @@
        "ing": "pure_tomate",
        "qty": 2,
        "fixed": false,
-       "unit_price": 850.0,
-       "cost": 1700.0,
+       "unit_price": 866.0,
+       "cost": 1732.0,
        "name": "Puré de Tomate 520 Grs Cuisine y Co Pure De Tomate 520 Gr Cuisine & Co",
        "sku_id": "336191",
        "promo": false
@@ -2137,10 +2125,10 @@
        "ing": "queso",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 13890.0,
-       "cost": 3472.5,
-       "name": "Queso Cremoso Cuisine & Co Por Kilo",
-       "sku_id": "1360596",
+       "unit_price": 17900.0,
+       "cost": 4475.0,
+       "name": "Queso Cremon Cremoso La Serenisima Fraccionado Aprox 1 Kg",
+       "sku_id": "20218",
        "promo": false
       },
       {
@@ -2157,8 +2145,8 @@
        "ing": "gaseosa",
        "qty": 2.25,
        "fixed": false,
-       "unit_price": 2777.78,
-       "cost": 6250.01,
+       "unit_price": 2822.22,
+       "cost": 6349.99,
        "name": "Gaseosa Coca-cola Sabor Original 2.25 L Gaseosa Cola Sabor Original 2.25 Lts Coca Cola",
        "sku_id": "246613",
        "promo": false
@@ -2170,7 +2158,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 43404.71,
+     "total": 48903.33,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2279,21 +2267,21 @@
        "ing": "papa",
        "qty": 2,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 3998.0,
+       "unit_price": 1499.25,
+       "cost": 2998.5,
        "name": "Papa 500 G",
        "sku_id": "203532",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 849.5,
+       "unit_price": 1274.25,
+       "cost": 637.12,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "banana",
@@ -2311,8 +2299,8 @@
        "fixed": false,
        "unit_price": 969.0,
        "cost": 2907.0,
-       "name": "Galletitas Obleas Opera 55 Gr",
-       "sku_id": "26426",
+       "name": "Galletitas Traviata Clásicas 108g",
+       "sku_id": "222427",
        "promo": false
       },
       {
@@ -2339,10 +2327,10 @@
        "ing": "mayonesa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 861.75,
-       "cost": 861.75,
-       "name": "Mayonesa Dánica Dp 250 Cc.",
-       "sku_id": "225068",
+       "unit_price": 1221.75,
+       "cost": 1221.75,
+       "name": "Mayonesa Natura 250 Cc",
+       "sku_id": "14691",
        "promo": true
       },
       {
@@ -2360,7 +2348,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 37440.89,
+     "total": 44640.89,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2473,7 +2461,7 @@
        "cost": 3380.0,
        "name": "Papa Negra x Kg.",
        "sku_id": "90094",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
@@ -2483,7 +2471,7 @@
        "cost": 695.0,
        "name": "Cebolla Comercial en bolsa malla x Kg.",
        "sku_id": "90063",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "banana",
@@ -2551,12 +2539,12 @@
     }
    },
    "ranking": [
-    "Dia",
     "Carrefour",
     "Jumbo",
+    "Dia",
     "ChangoMas"
    ],
-   "cheapest": "Dia",
+   "cheapest": "Carrefour",
    "common": [
     "fideos",
     "arroz",
@@ -2565,9 +2553,9 @@
     "pan_lactal",
     "yerba",
     "azucar",
+    "carne_picada",
     "papa",
     "cebolla",
-    "banana",
     "galletitas",
     "aceite",
     "queso",

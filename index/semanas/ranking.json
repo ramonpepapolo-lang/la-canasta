@@ -8,39 +8,57 @@
   "complete": false,
   "days": [
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-17"
   ],
-  "days_of_data": 2,
-  "n_products": 329,
+  "days_of_data": 3,
+  "n_products": 314,
   "shops": [
    {
     "shop": "Carrefour",
-    "total": 1479845.8,
+    "total": 1403080.28,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1508562.45,
-    "pct": 1.94
+    "total": 1408140.6,
+    "pct": 0.36
    },
    {
     "shop": "ChangoMas",
-    "total": 1533471.02,
-    "pct": 3.62
+    "total": 1447035.72,
+    "pct": 3.13
    },
    {
     "shop": "Jumbo",
-    "total": 1685985.0,
-    "pct": 13.93
+    "total": 1596331.67,
+    "pct": 13.77
    }
   ],
   "cheapest_count": {
-   "Carrefour": 146,
-   "Jumbo": 15,
-   "ChangoMas": 107,
-   "Dia": 128
+   "Carrefour": 135,
+   "Jumbo": 14,
+   "ChangoMas": 103,
+   "Dia": 125
   },
   "examples": [
+   {
+    "ean": "7790070431431",
+    "name": "Arroz doble Gallo 500 g.",
+    "low_shop": "Dia",
+    "low": 1280.33,
+    "high_shop": "Jumbo",
+    "high": 2450.0,
+    "pct": 91.4
+   },
+   {
+    "ean": "7792590001064",
+    "name": "Harina Caserita Leudante 1 Kg",
+    "low_shop": "Dia",
+    "low": 989.17,
+    "high_shop": "ChangoMas",
+    "high": 1869.0,
+    "pct": 88.9
+   },
    {
     "ean": "7790189021028",
     "name": "Vino Tinto Elementos Malbec 750 Cc",
@@ -49,24 +67,6 @@
     "high_shop": "Dia",
     "high": 7979.0,
     "pct": 81.7
-   },
-   {
-    "ean": "7790704167637",
-    "name": "Vino Tinto Suter Malbec 750ml",
-    "low_shop": "ChangoMas",
-    "low": 2897.4,
-    "high_shop": "Dia",
-    "high": 5259.0,
-    "pct": 81.5
-   },
-   {
-    "ean": "7792590001064",
-    "name": "Harina Caserita Leudante 1 Kg",
-    "low_shop": "Dia",
-    "low": 1038.62,
-    "high_shop": "ChangoMas",
-    "high": 1869.0,
-    "pct": 79.9
    }
   ]
  },

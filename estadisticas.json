@@ -1,11 +1,11 @@
 {
- "when_utc": "2026-12-16 18:20",
+ "when_utc": "2026-12-17 14:35",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6244,
-  "/": 5924,
+  "TOTAL": 6256,
+  "/": 5936,
   "/precios/": 36,
   "/canastas/": 31,
   "/informes.html": 70,
@@ -18,10 +18,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "913",
-  "views_total_text": "264,451",
-  "views_sum_of_videos": 125225,
-  "videos": 78,
+  "views_total_text": "265,837",
+  "views_sum_of_videos": 126039,
+  "videos": 79,
   "list": [
+   {
+    "id": "Xl3hHGMO-hE",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Misma limpieza de la casa: $11.527 más cara en Jumbo que en Día",
+    "published": "2026-12-17",
+    "views": 20,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "GyGCTOuzs0A",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "Mismas 49 bebidas: $14.292 más caras en Jumbo que en Día",
     "published": "2026-12-15",
-    "views": 39,
+    "views": 40,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -101,7 +113,7 @@
     "player_status": null,
     "title": "Misma picada: $16.238 más cara en Jumbo que en Día",
     "published": "2026-12-09",
-    "views": 41,
+    "views": 43,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -125,7 +137,7 @@
     "player_status": null,
     "title": "Misma higiene personal: $38.654 más cara en Jumbo que en Día",
     "published": "2026-12-07",
-    "views": 54,
+    "views": 55,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -799,7 +811,7 @@
     "published": "2026-11-02",
     "views": 2577,
     "views_exact": true,
-    "likes": 214,
+    "likes": 213,
     "comments": 1
    },
    {
@@ -847,7 +859,7 @@
     "published": "2026-10-31",
     "views": 24149,
     "views_exact": true,
-    "likes": 325,
+    "likes": 322,
     "comments": 1
    },
    {
@@ -883,7 +895,7 @@
     "published": "2026-10-29",
     "views": 11368,
     "views_exact": true,
-    "likes": 746,
+    "likes": 744,
     "comments": 2
    },
    {
@@ -905,7 +917,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 16716,
+    "views": 17210,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -953,7 +965,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 26475,
+    "views": 26771,
     "views_exact": true,
     "likes": 7,
     "comments": 2
@@ -968,10 +980,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 100,
-  "tweet_count": 129,
+  "media_count": 102,
+  "tweet_count": 131,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-17",
+    "text": "Mismos productos, mismo código de barras, 4 súper, hoy 16/12: en panadería el más caro cob",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-17",
+    "text": "Misma limpieza de la casa, mismos 14 productos, hoy 16/12: $56.700 en Día y $68.227 en Jum",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-13",
     "text": "Weekly report 🛒 Dec 6 to 12, Argentina\n\nSame dish soap: +17.7% at Carrefour, −18.3% at Cha",
@@ -987,26 +1019,6 @@
     "text": "Reporte semanal 🛒 6 al 12/12\n\nEl mismo detergente: +17,7% en Carrefour y −18,3% en ChangoM",
     "bookmark_count": 0,
     "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Las ofertas van y vienen: ChangoMás tenía 24% de sus productos en oferta el 8/12, bajó a 7",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-13",
-    "text": "Los mismos 30 lácteos, mismo código de barras: $126.294 en Día y $142.828 en Jumbo. Chango",
-    "bookmark_count": 0,
-    "impression_count": 2,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

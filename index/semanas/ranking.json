@@ -8,47 +8,56 @@
   "complete": false,
   "days": [
    "2026-12-15",
-   "2026-12-17"
+   "2026-12-18"
   ],
-  "days_of_data": 3,
-  "n_products": 314,
+  "days_of_data": 4,
+  "n_products": 336,
   "shops": [
    {
-    "shop": "Carrefour",
-    "total": 1403080.28,
+    "shop": "Dia",
+    "total": 1497910.9,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1408140.6,
-    "pct": 0.36
+    "shop": "Carrefour",
+    "total": 1509986.78,
+    "pct": 0.81
    },
    {
     "shop": "ChangoMas",
-    "total": 1447035.72,
-    "pct": 3.13
+    "total": 1537070.98,
+    "pct": 2.61
    },
    {
     "shop": "Jumbo",
-    "total": 1596331.67,
-    "pct": 13.77
+    "total": 1700930.33,
+    "pct": 13.55
    }
   ],
   "cheapest_count": {
-   "Carrefour": 135,
-   "Jumbo": 14,
-   "ChangoMas": 103,
-   "Dia": 125
+   "Carrefour": 125,
+   "Jumbo": 11,
+   "ChangoMas": 130,
+   "Dia": 122
   },
   "examples": [
+   {
+    "ean": "7794520868914",
+    "name": "Papas Pay Krachitos 55 Gr",
+    "low_shop": "Dia",
+    "low": 2183.0,
+    "high_shop": "ChangoMas",
+    "high": 5219.0,
+    "pct": 139.1
+   },
    {
     "ean": "7790070431431",
     "name": "Arroz doble Gallo 500 g.",
     "low_shop": "Dia",
-    "low": 1280.33,
+    "low": 1231.62,
     "high_shop": "Jumbo",
     "high": 2450.0,
-    "pct": 91.4
+    "pct": 98.9
    },
    {
     "ean": "7792590001064",
@@ -58,15 +67,6 @@
     "high_shop": "ChangoMas",
     "high": 1869.0,
     "pct": 88.9
-   },
-   {
-    "ean": "7790189021028",
-    "name": "Vino Tinto Elementos Malbec 750 Cc",
-    "low_shop": "ChangoMas",
-    "low": 4391.4,
-    "high_shop": "Dia",
-    "high": 7979.0,
-    "pct": 81.7
    }
   ]
  },

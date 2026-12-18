@@ -1,12 +1,12 @@
 {
- "date": "2026-12-17",
- "previous": "2026-12-16",
+ "date": "2026-12-18",
+ "previous": "2026-12-17",
  "index": {
-  "date": "2026-12-17",
-  "paid": 99.085,
-  "regular": 99.381,
-  "day_change": -0.2,
-  "days_of_data": 55,
+  "date": "2026-12-18",
+  "paid": 98.536,
+  "regular": 99.136,
+  "day_change": -0.55,
+  "days_of_data": 56,
   "series": [
    [
     "2026-10-24",
@@ -276,24 +276,29 @@
    [
     "2026-12-16",
     99.28,
-    99.201
+    99.379
    ],
    [
     "2026-12-17",
     99.085,
-    99.381
+    99.365
+   ],
+   [
+    "2026-12-18",
+    98.536,
+    99.136
    ]
   ],
   "mode": "week",
-  "week_paid": -0.01,
-  "week_regular": -0.07,
+  "week_paid": -0.02,
+  "week_regular": 0.11,
   "now": [
-   "2026-12-11",
-   "2026-12-17"
+   "2026-12-12",
+   "2026-12-18"
   ],
   "before": [
-   "2026-12-04",
-   "2026-12-10"
+   "2026-12-05",
+   "2026-12-11"
   ]
  },
  "ranking": {
@@ -301,252 +306,252 @@
   "label_en": "Week of 15 to 21 December 2026",
   "days": [
    "2026-12-15",
-   "2026-12-17"
+   "2026-12-18"
   ],
-  "n_products": 314,
+  "n_products": 336,
   "shops": [
    {
-    "shop": "Carrefour",
-    "total": 1403080.28,
+    "shop": "Dia",
+    "total": 1497910.9,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1408140.6,
-    "pct": 0.36
+    "shop": "Carrefour",
+    "total": 1509986.78,
+    "pct": 0.81
    },
    {
     "shop": "ChangoMas",
-    "total": 1447035.72,
-    "pct": 3.13
+    "total": 1537070.98,
+    "pct": 2.61
    },
    {
     "shop": "Jumbo",
-    "total": 1596331.67,
-    "pct": 13.77
+    "total": 1700930.33,
+    "pct": 13.55
    }
   ]
  },
  "down": [
   {
-   "shop": "Dia",
-   "name": "Galletitas Rellenas Melba 360 Gr.",
-   "type": "galletitas",
-   "before": 4540.0,
-   "now": 3390.0,
-   "pct": -25.3,
+   "shop": "Carrefour",
+   "name": "Queso provoleta Vaquero fraccionado",
+   "type": "provoleta",
+   "before": 50599.0,
+   "now": 25900.0,
+   "pct": -48.8,
+   "why": "list_down"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 360 G",
+   "type": "cacao",
+   "before": 6649.0,
+   "now": 3989.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Cebolla 350 G Cebolla 350g",
-   "type": "cebolla",
-   "before": 1699.0,
-   "now": 1274.25,
-   "pct": -25.0,
+   "name": "Cacao En Polvo Nesquik Original 800 G",
+   "type": "cacao",
+   "before": 14089.0,
+   "now": 8453.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Limón 1 Kg",
-   "type": "limon",
-   "before": 2299.0,
-   "now": 1724.25,
-   "pct": -25.0,
+   "name": "Cacao En Polvo Nesquik® Original 150g",
+   "type": "cacao",
+   "before": 2899.0,
+   "now": 1739.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Manzana Roja 1 Kg",
-   "type": "manzana",
-   "before": 3899.0,
-   "now": 2924.25,
-   "pct": -25.0,
+   "name": "Shampoo Elvive Colorvive 200ml",
+   "type": "shampoo",
+   "before": 7989.0,
+   "now": 4793.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Naranja Valencia 1 Kg",
-   "type": "naranja",
-   "before": 999.0,
-   "now": 749.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Papa 500 G",
-   "type": "papa",
-   "before": 1999.0,
-   "now": 1499.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Tomate Redondo 500 G",
-   "type": "tomate",
-   "before": 2999.0,
-   "now": 2249.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Zanahoria 250 G",
-   "type": "zanahoria",
-   "before": 1699.0,
-   "now": 1274.25,
-   "pct": -25.0,
+   "name": "Shampoo Elvive Colorvive 200ml",
+   "type": "shampoo",
+   "before": 8989.0,
+   "now": 5393.4,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Lentejas Olinto bolsa 400 g",
-   "type": "legumbres",
-   "before": 1600.0,
-   "now": 1400.0,
-   "pct": -12.5,
-   "why": "list_down"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Aceite de Oliva 250 Ml Cocinero",
-   "type": "aceite_oliva",
-   "before": 7350.0,
-   "now": 6750.0,
-   "pct": -8.2,
-   "why": "price"
+   "name": "Jabón en Polvo Ala Lavado a Mano Máxima Remoción 800 grs",
+   "type": "jabon_ropa",
+   "before": 4200.0,
+   "now": 2730.0,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Caldo de pescado Hondashi 60 g.",
-   "type": "caldo",
-   "before": 3000.0,
-   "now": 2800.0,
-   "pct": -6.7,
-   "why": "list_down"
+   "name": "Jabón en Polvo Ala Matic Máxima Remoción 3 kg",
+   "type": "jabon_ropa",
+   "before": 14500.0,
+   "now": 9425.0,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Yerba Mate Mañanita 4 Flex 1 Kg.",
-   "type": "yerba",
-   "before": 6140.0,
-   "now": 5748.0,
-   "pct": -6.4,
-   "why": "list_down"
+   "shop": "Carrefour",
+   "name": "Jabón en Polvo Ala Matic Máxima Remoción 800 grs",
+   "type": "jabon_ropa",
+   "before": 4200.0,
+   "now": 2730.0,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Jabón en polvo Ala Bicarbonato 800 grs",
+   "type": "jabon_ropa",
+   "before": 3600.0,
+   "now": 2340.0,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Jabón en polvo Ala lavado a mano máxima blancura 400 grs",
+   "type": "jabon_ropa",
+   "before": 2200.0,
+   "now": 1430.0,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse Triple 55 G",
+   "type": "alfajor",
+   "before": 2399.0,
+   "now": 1559.35,
+   "pct": -35.0,
+   "why": "promo_start"
   }
  ],
  "up": [
   {
-   "shop": "Jumbo",
-   "name": "Uva Blanca Cubeta",
-   "type": "uva",
-   "before": 7499.0,
-   "now": 10999.0,
-   "pct": 46.7,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Pimiento Verde Por Kg",
-   "type": "morron",
-   "before": 6599.0,
-   "now": 7599.0,
-   "pct": 15.2,
-   "why": "price"
-  },
-  {
    "shop": "Carrefour",
-   "name": "Porotos colorados Egran bolsa 500 g",
-   "type": "legumbres",
-   "before": 4350.0,
-   "now": 5000.0,
-   "pct": 14.9,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Ketchup original Heinz pet 397 grs",
-   "type": "ketchup",
-   "before": 6100.0,
-   "now": 7000.0,
-   "pct": 14.8,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Esponja Lisa Mortimer 1 Ud.",
-   "type": "esponja",
-   "before": 985.0,
-   "now": 1105.0,
-   "pct": 12.2,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Berenjena Negra Por Kg",
-   "type": "berenjena",
-   "before": 4199.0,
-   "now": 4699.0,
-   "pct": 11.9,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Limpiador Desinfectante Para Pisos Original 750 Ml Cif",
-   "type": "limpiador_piso",
-   "before": 5900.0,
-   "now": 6491.0,
-   "pct": 10.0,
-   "why": "price"
+   "name": "Vino blanco Chardonnay Aimé 750 ml",
+   "type": "vino_blanco",
+   "before": 3200.0,
+   "now": 6700.0,
+   "pct": 109.4,
+   "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
-   "name": "Avena Tradicional Morixe 400 G",
-   "type": "avena",
-   "before": 2199.0,
-   "now": 2399.0,
-   "pct": 9.1,
-   "why": "list_up"
+   "name": "Vino Blanco Elementos Torrontés 750 Ml",
+   "type": "vino_blanco",
+   "before": 4391.4,
+   "now": 7319.0,
+   "pct": 66.7,
+   "why": "promo_end"
   },
   {
-   "shop": "Jumbo",
-   "name": "Detergente Bioactive Limón Botella 300 Ml Cif",
-   "type": "detergente",
-   "before": 2950.0,
-   "now": 3216.0,
-   "pct": 9.0,
-   "why": "price"
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Elementos Malbec 750 Ml",
+   "type": "vino",
+   "before": 4391.4,
+   "now": 7319.0,
+   "pct": 66.7,
+   "why": "promo_end"
   },
   {
-   "shop": "Jumbo",
-   "name": "Suavizante Comfort  Concentrado Energia Floral 500ml",
-   "type": "suavizante",
-   "before": 9700.0,
-   "now": 10477.0,
-   "pct": 8.0,
-   "why": "price"
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Elementos Syrah 750ml",
+   "type": "vino",
+   "before": 4391.4,
+   "now": 7319.0,
+   "pct": 66.7,
+   "why": "promo_end"
   },
   {
-   "shop": "Jumbo",
-   "name": "Suavizante Comfort Concentrado Secrets 48 Ingredientes 500ml",
-   "type": "suavizante",
-   "before": 9700.0,
-   "now": 10477.0,
-   "pct": 8.0,
-   "why": "price"
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Suter Malbec 750ml",
+   "type": "vino",
+   "before": 2897.4,
+   "now": 4829.0,
+   "pct": 66.7,
+   "why": "promo_end"
   },
   {
-   "shop": "Jumbo",
-   "name": "Suavizante Concentrado Óleo de Argán 500 Ml Comfort Suavizante Comfort Concentrado Fiber Protect 500ml",
-   "type": "suavizante",
-   "before": 9700.0,
-   "now": 10477.0,
-   "pct": 8.0,
-   "why": "price"
+   "shop": "Carrefour",
+   "name": "Manteca La Serenísima extra para untar 200 g.",
+   "type": "manteca",
+   "before": 3386.5,
+   "now": 5210.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Manteca La serenisima clásica 100 g.",
+   "type": "manteca",
+   "before": 1916.85,
+   "now": 2949.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Pasta Dental Colgate Luminous White Brilliant 140 grs",
+   "type": "pasta_dental",
+   "before": 7735.0,
+   "now": 11900.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Pasta dental Colgate Luminous White Brilliant 90 grs",
+   "type": "pasta_dental",
+   "before": 5265.0,
+   "now": 8100.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Pasta dental Colgate Luminous White charcoal 90 grs",
+   "type": "pasta_dental",
+   "before": 5265.0,
+   "now": 8100.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Pañales Babysec premium soft M 48 uni",
+   "type": "panales",
+   "before": 14592.5,
+   "now": 22450.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Pañales Babysec super premium G 60 uni",
+   "type": "panales",
+   "before": 26682.5,
+   "now": 41050.0,
+   "pct": 53.8,
+   "why": "promo_end"
   }
  ],
- "n_down": 16,
- "n_up": 26
+ "n_down": 171,
+ "n_up": 113
 }

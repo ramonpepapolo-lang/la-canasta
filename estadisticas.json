@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-18 14:21",
+ "when_utc": "2026-12-18 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],

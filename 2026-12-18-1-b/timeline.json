@@ -1,0 +1,62 @@
+{
+ "total": 26.998,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma alacena. Mismo código de barras.",
+   "say": "La misma alacena. Mismo código de barras.",
+   "start": 0.12,
+   "end": 2.458,
+   "dur": 2.338,
+   "ps": "la mˈisma ˌalasˈena. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$40.722 en ChangoMás. $53.807 en Jumbo.",
+   "say": "Cuarenta mil setecientos veintidós en ChangoMás. Cincuenta y tres mil ochocientos siete en Jumbo.",
+   "gap": 0.3,
+   "start": 2.678,
+   "end": 8.322,
+   "dur": 5.644,
+   "ps": "kwaɾˈɛnta mˈil sˌetesjˈɛntos βˌAntiðˈos en ʧˈaŋɡo mˈas. sinkwˈɛnta i tɾˈes mˈil ˌoʧosjˈɛntos sjˈete en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "En el medio, Día y Carrefour.",
+   "say": "En el medio, Día y Carrefour.",
+   "start": 8.622,
+   "end": 10.361,
+   "dur": 1.739,
+   "ps": "en el mˈeðjo, dˈia i kˌarefˈowɾ."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer ChangoMás era el tercero, con $50.132.",
+   "say": "Pero ojo: ayer ChangoMás era el tercero, con cincuenta mil ciento treinta y dos.",
+   "gap": 0.3,
+   "start": 10.582,
+   "end": 15.062,
+   "dur": 4.48,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ ʧˈaŋɡo mˈas ˈeɾa el teɾsˈeɾo, kon sinkwˈɛnta mˈil sjˈɛnto tɾˈAnta i ðˈos."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy bajó 10 precios, hasta 35%. Son ofertas: pueden terminar.",
+   "say": "Hoy bajó diez precios, hasta treinta y cinco por ciento. Son ofertas: pueden terminar.",
+   "start": 15.362,
+   "end": 20.12,
+   "dur": 4.759,
+   "ps": "ˈoɪ βaxˈo ðjˈes pɾˈesjos, ˌasta tɾˈAnta i sˈinko poɾ sjˈɛnto. sˈon ofˈeɾtas: pwˈeðen tˌeɾminˈaɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $13.085. Al año, más de $157.000.",
+   "say": "Por mes son trece mil ochenta y cinco pesos. Al año, más de ciento cincuenta y siete mil.",
+   "start": 20.34,
+   "end": 25.478,
+   "dur": 5.137,
+   "ps": "poɾ mˈes sˈon tɾˈese mˈil oʧˈɛnta i sˈinko pˈesos. al ˈaɲo, mˈas ðe sjˈɛnto sinkwˈɛnta i sjˈete mˈil."
+  }
+ ]
+}

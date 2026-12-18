@@ -1,0 +1,62 @@
+{
+ "total": 31.707,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma alacena. Mismo código de barras.",
+   "say": "La misma alacena. Mismo código de barras.",
+   "start": 0.12,
+   "end": 2.458,
+   "dur": 2.338,
+   "ps": "la mˈisma ˌalasˈena. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$40.722 en ChangoMás. $53.807 en Jumbo.",
+   "say": "Cuarenta mil setecientos veintidós en ChangoMás. Cincuenta y tres mil ochocientos siete en Jumbo.",
+   "gap": 0.3,
+   "start": 2.678,
+   "end": 8.322,
+   "dur": 5.644,
+   "ps": "kwaɾˈɛnta mˈil sˌetesjˈɛntos βˌAntiðˈos en ʧˈaŋɡo mˈas. sinkwˈɛnta i tɾˈes mˈil ˌoʧosjˈɛntos sjˈete en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día, $44.260. Carrefour, $49.759.",
+   "say": "Día, cuarenta y cuatro mil doscientos sesenta. Carrefour, cuarenta y nueve mil setecientos cincuenta y nueve.",
+   "start": 8.622,
+   "end": 14.547,
+   "dur": 5.925,
+   "ps": "dˈia, kwaɾˈɛnta i kwˈatɾo mˈil ðosjˈɛntos sesˈɛnta. kˌarefˈowɾ, kwaɾˈɛnta i nwˈeβe mˈil sˌetesjˈɛntos sinkwˈɛnta i nwˈeβe."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer ChangoMás era el tercero, con $50.132.",
+   "say": "Pero ojo: ayer ChangoMás era el tercero, con cincuenta mil ciento treinta y dos.",
+   "gap": 0.3,
+   "start": 14.767,
+   "end": 19.246,
+   "dur": 4.479,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ ʧˈaŋɡo mˈas ˈeɾa el teɾsˈeɾo, kon sinkwˈɛnta mˈil sjˈɛnto tɾˈAnta i ðˈos."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy bajó 10 precios, de 25 a 35%. Son ofertas: pueden terminar.",
+   "say": "Hoy bajó diez precios, de veinticinco a treinta y cinco por ciento. Son ofertas: pueden terminar.",
+   "start": 19.546,
+   "end": 24.829,
+   "dur": 5.284,
+   "ps": "ˈoɪ βaxˈo ðjˈes pɾˈesjos, de βˌAntisˈinko a tɾˈAnta i sˈinko poɾ sjˈɛnto. sˈon ofˈeɾtas: pwˈeðen tˌeɾminˈaɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $13.085. Al año, más de $157.000.",
+   "say": "Por mes son trece mil ochenta y cinco pesos. Al año, más de ciento cincuenta y siete mil.",
+   "start": 25.049,
+   "end": 30.187,
+   "dur": 5.137,
+   "ps": "poɾ mˈes sˈon tɾˈese mˈil oʧˈɛnta i sˈinko pˈesos. al ˈaɲo, mˈas ðe sjˈɛnto sinkwˈɛnta i sjˈete mˈil."
+  }
+ ]
+}

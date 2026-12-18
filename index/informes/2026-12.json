@@ -3,7 +3,7 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.48,
+ "inflation": -0.46,
  "main_kind": "regular",
  "other_kind": "paid",
  "inflation_other": -0.63,
@@ -14,11 +14,11 @@
  "prices_collected": 771115,
  "headline": {
   "end_to_end_paid": -0.31,
-  "end_to_end_regular": -0.12,
+  "end_to_end_regular": -0.14,
   "avg_paid": null,
   "avg_regular": null,
   "week_paid": -0.63,
-  "week_regular": -0.48,
+  "week_regular": -0.46,
   "week_paid_core": 0.79,
   "week_regular_core": 0.95,
   "week_now": [
@@ -125,7 +125,7 @@
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -18.2
+   "pct": -18.03
   }
  ],
  "products_compared": 3231,
@@ -393,16 +393,16 @@
   {
    "date": "2026-12-16",
    "paid": 99.28,
-   "regular": 99.201,
+   "regular": 99.379,
    "paid7": 99.284,
-   "regular7": 99.127
+   "regular7": 99.152
   },
   {
    "date": "2026-12-17",
    "paid": 99.085,
-   "regular": 99.381,
+   "regular": 99.365,
    "paid7": 99.161,
-   "regular7": 99.182
+   "regular7": 99.206
   }
  ]
 }

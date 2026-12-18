@@ -1,15 +1,15 @@
 {
- "when_utc": "2026-12-17 14:42",
+ "when_utc": "2026-12-18 14:21",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6256,
-  "/": 5936,
-  "/precios/": 36,
+  "TOTAL": 6278,
+  "/": 5955,
+  "/precios/": 37,
   "/canastas/": 31,
-  "/informes.html": 70,
-  "/metodo.html": 43,
+  "/informes.html": 71,
+  "/metodo.html": 44,
   "/articulos.html": 17,
   "/ramon-pepa.html": 34,
   "/prensa.html": 13,
@@ -18,8 +18,8 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "913",
-  "views_total_text": "265,331",
-  "views_sum_of_videos": 126039,
+  "views_total_text": "266,674",
+  "views_sum_of_videos": 126880,
   "videos": 79,
   "list": [
    {
@@ -29,7 +29,7 @@
     "player_status": null,
     "title": "Misma limpieza de la casa: $11.527 más cara en Jumbo que en Día",
     "published": "2026-12-17",
-    "views": 20,
+    "views": 22,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -77,7 +77,7 @@
     "player_status": null,
     "title": "Mismos 30 lácteos: $16.534 más caros en Jumbo que en Día",
     "published": "2026-12-13",
-    "views": 44,
+    "views": 45,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -101,7 +101,7 @@
     "player_status": null,
     "title": "Mismo changuito de cocina: $25.824 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-11",
-    "views": 57,
+    "views": 58,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -233,7 +233,7 @@
     "player_status": null,
     "title": "Súper argentino en noviembre: −0,5%. Hay deflación. ¿Por qué?",
     "published": "2026-12-01",
-    "views": 25,
+    "views": 26,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -341,7 +341,7 @@
     "player_status": null,
     "title": "Mismo lavado de ropa: $43.787 más caro en Jumbo que en Día",
     "published": "2026-11-28",
-    "views": 47,
+    "views": 49,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -401,7 +401,7 @@
     "player_status": null,
     "title": "Leche condensada Nestlé: $2.838 en Carrefour, $6.200 en Jumbo",
     "published": "2026-11-23",
-    "views": 85,
+    "views": 87,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -581,7 +581,7 @@
     "player_status": null,
     "title": "Carne en Jumbo: el lunes pagás $11.706 más 🥩",
     "published": "2026-11-16",
-    "views": 49,
+    "views": 50,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -737,7 +737,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40855,
+    "views": 40858,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -763,7 +763,7 @@
     "published": "",
     "views": null,
     "views_exact": false,
-    "likes": 12,
+    "likes": 11,
     "comments": null
    },
    {
@@ -917,7 +917,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 17210,
+    "views": 17711,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -965,7 +965,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 26771,
+    "views": 27098,
     "views_exact": true,
     "likes": 7,
     "comments": 2

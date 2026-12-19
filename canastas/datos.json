@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,22 +93,20 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17324.23,
-     "complete": false,
-     "missing": [
-      "pan"
-     ],
-     "kcal": 2696,
+     "total": 16707.43,
+     "complete": true,
+     "missing": [],
+     "kcal": 2961,
      "items": [
       {
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 12990.0,
-       "cost": 3897.0,
+       "unit_price": 10990.0,
+       "cost": 3297.0,
        "name": "Asado de Novillo x kg",
        "sku_id": "6631",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "vacio",
@@ -118,7 +116,7 @@
        "cost": 2323.5,
        "name": "Vacio de Novillo x kg",
        "sku_id": "13767",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "chorizo",
@@ -144,7 +142,11 @@
        "ing": "pan",
        "qty": 0.1,
        "fixed": false,
-       "missing": true
+       "unit_price": 72000.0,
+       "cost": 7200.0,
+       "name": "Pan frances Schar sin tacc 100 grs",
+       "sku_id": "157132",
+       "promo": false
       },
       {
        "ing": "carbon",
@@ -164,7 +166,7 @@
        "cost": 2072.0,
        "name": "Queso provoleta Vaquero fraccionado",
        "sku_id": "219783",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "tomate",
@@ -180,8 +182,8 @@
        "ing": "cebolla",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 135.92,
+       "unit_price": 1489.0,
+       "cost": 119.12,
        "name": "Cebolla x kg.",
        "sku_id": "7968",
        "promo": true
@@ -247,9 +249,7 @@
        "promo": false
       }
      ],
-     "lacks": [
-      "pan"
-     ],
+     "lacks": [],
      "fixed_total": 3065.0
     },
     "Jumbo": {
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 19081.26,
+     "total": 17731.26,
      "complete": false,
      "missing": [
       "pan",
@@ -425,10 +425,10 @@
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 17299.0,
-       "cost": 5189.7,
-       "name": "Asado De Tira De Novillito 1 Kg",
-       "sku_id": "112394",
+       "unit_price": 12799.0,
+       "cost": 3839.7,
+       "name": "Asado Carnicero De Novillito 1kg",
+       "sku_id": "38221",
        "promo": false
       },
       {
@@ -732,12 +732,12 @@
     }
    },
    "ranking": [
-    "Dia",
     "Carrefour",
-    "Jumbo",
-    "ChangoMas"
+    "Dia",
+    "ChangoMas",
+    "Jumbo"
    ],
-   "cheapest": "Dia",
+   "cheapest": "Carrefour",
    "common": [
     "asado_tira",
     "vacio",
@@ -862,7 +862,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 35726.42,
+     "total": 36588.14,
      "complete": false,
      "missing": [
       "pollo",
@@ -894,8 +894,8 @@
        "ing": "yogur",
        "qty": 1,
        "fixed": false,
-       "unit_price": 5111.11,
-       "cost": 5111.11,
+       "unit_price": 5333.33,
+       "cost": 5333.33,
        "name": "Yogur entero Milkaut frutilla sachet 900 g.",
        "sku_id": "78118",
        "promo": false
@@ -940,10 +940,10 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2300.0,
-       "cost": 1150.0,
-       "name": "Arroz parboil Dos Hermanos bolsa 1 kg.",
-       "sku_id": "53148",
+       "unit_price": 2489.0,
+       "cost": 1244.5,
+       "name": "Arroz parboil Lucchetti 1 kg.",
+       "sku_id": "157166",
        "promo": false
       },
       {
@@ -960,8 +960,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 1999.0,
+       "unit_price": 2499.0,
+       "cost": 2499.0,
        "name": "Banana selección x kg.",
        "sku_id": "185818",
        "promo": false
@@ -974,7 +974,7 @@
        "cost": 3299.0,
        "name": "Manzana roja x kg.",
        "sku_id": "8918",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "naranja",
@@ -1006,8 +1006,8 @@
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 849.5,
+       "unit_price": 1489.0,
+       "cost": 744.5,
        "name": "Cebolla x kg.",
        "sku_id": "7968",
        "promo": true
@@ -1030,7 +1030,7 @@
        "cost": 2122.5,
        "name": "Queso cuartirolo Tremblay x kg.",
        "sku_id": "17378",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "aceite",
@@ -1046,8 +1046,8 @@
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3900.0,
-       "cost": 1950.0,
+       "unit_price": 4200.0,
+       "cost": 2100.0,
        "name": "Yerba mate Chamigo con palo 500 g.",
        "sku_id": "86695",
        "promo": false
@@ -1060,7 +1060,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 44385.31,
+     "total": 44065.27,
      "complete": false,
      "missing": [
       "leche"
@@ -1097,8 +1097,8 @@
        "ing": "huevos",
        "qty": 12,
        "fixed": false,
-       "unit_price": 310.0,
-       "cost": 3720.0,
+       "unit_price": 283.33,
+       "cost": 3399.96,
        "name": "Huevos Blancos Avicoper 30 U",
        "sku_id": "31015",
        "promo": false
@@ -1789,7 +1789,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 45899.15,
+     "total": 46598.65,
      "complete": false,
      "missing": [
       "pollo"
@@ -1810,10 +1810,10 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2300.0,
-       "cost": 1150.0,
-       "name": "Arroz parboil Dos Hermanos bolsa 1 kg.",
-       "sku_id": "53148",
+       "unit_price": 2489.0,
+       "cost": 1244.5,
+       "name": "Arroz parboil Lucchetti 1 kg.",
+       "sku_id": "157166",
        "promo": false
       },
       {
@@ -1860,8 +1860,8 @@
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3900.0,
-       "cost": 1950.0,
+       "unit_price": 4200.0,
+       "cost": 2100.0,
        "name": "Yerba mate Chamigo con palo 500 g.",
        "sku_id": "86695",
        "promo": false
@@ -1906,8 +1906,8 @@
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 849.5,
+       "unit_price": 1489.0,
+       "cost": 744.5,
        "name": "Cebolla x kg.",
        "sku_id": "7968",
        "promo": true
@@ -1916,8 +1916,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1999.0,
-       "cost": 1999.0,
+       "unit_price": 2499.0,
+       "cost": 2499.0,
        "name": "Banana selección x kg.",
        "sku_id": "185818",
        "promo": false
@@ -1926,10 +1926,10 @@
        "ing": "galletitas",
        "qty": 3,
        "fixed": false,
-       "unit_price": 950.0,
-       "cost": 2850.0,
-       "name": "Galletitas Polvorita vainilla rellenas frutilla 81 g.",
-       "sku_id": "118025",
+       "unit_price": 970.0,
+       "cost": 2910.0,
+       "name": "Galletitas sandwich Traviata 108 g.",
+       "sku_id": "194354",
        "promo": false
       },
       {
@@ -1950,7 +1950,7 @@
        "cost": 2122.5,
        "name": "Queso cuartirolo Tremblay x kg.",
        "sku_id": "17378",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "mayonesa",
@@ -1979,7 +1979,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 46798.33,
+     "total": 46328.29,
      "complete": false,
      "missing": [
       "leche"
@@ -2020,8 +2020,8 @@
        "ing": "huevos",
        "qty": 12,
        "fixed": false,
-       "unit_price": 310.0,
-       "cost": 3720.0,
+       "unit_price": 283.33,
+       "cost": 3399.96,
        "name": "Huevos Blancos Avicoper 30 U",
        "sku_id": "31015",
        "promo": false
@@ -2146,10 +2146,10 @@
        "ing": "mayonesa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1900.0,
-       "cost": 1900.0,
-       "name": "Mayonesa 200 Grs Heinz Mayonesa Heinz 200 Gr",
-       "sku_id": "258199",
+       "unit_price": 1750.0,
+       "cost": 1750.0,
+       "name": "Aderezo Mayonesa Natura 237 Gr",
+       "sku_id": "20517",
        "promo": false
       },
       {
@@ -2550,12 +2550,12 @@
     }
    },
    "ranking": [
-    "Carrefour",
     "Jumbo",
+    "Carrefour",
     "Dia",
     "ChangoMas"
    ],
-   "cheapest": "Carrefour",
+   "cheapest": "Jumbo",
    "common": [
     "fideos",
     "arroz",

@@ -3,149 +3,149 @@
  "complete": false,
  "full_month": false,
  "method": "week",
- "inflation": -0.3,
+ "inflation": -0.35,
  "main_kind": "regular",
  "other_kind": "paid",
- "inflation_other": -0.54,
- "inflation_core": 1.05,
+ "inflation_other": -0.62,
+ "inflation_core": 0.98,
  "base_date": "2026-11-30",
- "end_date": "2026-12-18",
- "days_of_data": 18,
- "prices_collected": 817502,
+ "end_date": "2026-12-19",
+ "days_of_data": 19,
+ "prices_collected": 863620,
  "headline": {
-  "end_to_end_paid": -0.86,
-  "end_to_end_regular": -0.37,
+  "end_to_end_paid": -0.73,
+  "end_to_end_regular": 0.12,
   "avg_paid": null,
   "avg_regular": null,
-  "week_paid": -0.54,
-  "week_regular": -0.3,
-  "week_paid_core": 0.87,
-  "week_regular_core": 1.05,
+  "week_paid": -0.62,
+  "week_regular": -0.35,
+  "week_paid_core": 0.78,
+  "week_regular_core": 0.98,
   "week_now": [
-   "2026-12-12",
-   "2026-12-18"
+   "2026-12-13",
+   "2026-12-19"
   ],
   "week_before": [
-   "2026-11-12",
-   "2026-11-18"
+   "2026-11-13",
+   "2026-11-19"
   ]
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": -0.28
+   "pct": -0.48
   },
   {
    "shop": "ChangoMas",
-   "pct": -0.62
+   "pct": -1.67
   },
   {
    "shop": "Dia",
-   "pct": -0.31
+   "pct": -0.34
   },
   {
    "shop": "Jumbo",
-   "pct": -0.77
+   "pct": -0.97
   },
   {
    "shop": "Cordiez",
-   "pct": -0.37
+   "pct": -0.05
   },
   {
    "shop": "Vea",
-   "pct": -1.96
+   "pct": -1.82
   }
  ],
  "groups": [
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": 9.01
+   "pct": 8.79
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 3.12
-  },
-  {
-   "group": "otros_alimentos",
-   "in_headline": true,
-   "pct": 2.29
-  },
-  {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": 1.88
+   "pct": 3.07
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 1.84
+   "pct": 1.99
   },
   {
-   "group": "alcohol",
+   "group": "azucar",
    "in_headline": true,
-   "pct": 1.5
+   "pct": 1.89
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": 1.62
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 1.43
+   "pct": 1.49
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": 1.46
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.96
+   "pct": 1.1
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.69
+   "pct": 0.73
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 0.5
-  },
-  {
-   "group": "carne_vacuna",
-   "in_headline": true,
-   "pct": 0.33
+   "pct": 0.46
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 0.2
+   "pct": 0.25
+  },
+  {
+   "group": "carne_vacuna",
+   "in_headline": true,
+   "pct": 0.21
   },
   {
    "group": "carne_ave",
    "in_headline": true,
-   "pct": -0.37
+   "pct": -0.49
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -17.01
+   "pct": -16.84
   }
  ],
- "products_compared": 3224,
- "products_up": 1303,
- "products_down": 647,
- "products_same": 1274,
+ "products_compared": 3214,
+ "products_up": 1304,
+ "products_down": 660,
+ "products_same": 1250,
  "top_up": [
   {
-   "type": "mostaza",
-   "type_en": "Mustard",
+   "type": "ketchup",
+   "type_en": "Ketchup",
    "shop": "ChangoMas",
-   "sku_id": "116600",
-   "name": "Mostaza Natura 250 Cc",
-   "before": 1151.86,
-   "now": 3046.14,
-   "pct": 164.45,
-   "regular_pct": 164.45,
-   "regular_before": 1151.86,
-   "regular_now": 3046.14,
-   "paid_pct": 146.33
+   "sku_id": "23061",
+   "name": "Ketchup Natura 500 G",
+   "before": 3564.71,
+   "now": 7162.33,
+   "pct": 100.92,
+   "regular_pct": 100.92,
+   "regular_before": 3564.71,
+   "regular_now": 7162.33,
+   "paid_pct": 88.34
   },
   {
    "type": "limon",
@@ -162,34 +162,6 @@
    "paid_pct": 65.33
   },
   {
-   "type": "ketchup",
-   "type_en": "Ketchup",
-   "shop": "ChangoMas",
-   "sku_id": "23061",
-   "name": "Ketchup Natura 500 G",
-   "before": 3540.43,
-   "now": 5733.0,
-   "pct": 61.93,
-   "regular_pct": 61.93,
-   "regular_before": 3540.43,
-   "regular_now": 5733.0,
-   "paid_pct": 46.72
-  },
-  {
-   "type": "naranja",
-   "type_en": "Orange",
-   "shop": "Carrefour",
-   "sku_id": "95664",
-   "name": "Naranja ombligo premiun x kg.",
-   "before": 1299.0,
-   "now": 1799.0,
-   "pct": 38.49,
-   "regular_pct": 38.49,
-   "regular_before": 1299.0,
-   "regular_now": 1799.0,
-   "paid_pct": 38.49
-  },
-  {
    "type": "panales",
    "type_en": "Nappies",
    "shop": "Carrefour",
@@ -202,6 +174,34 @@
    "regular_before": 20949.0,
    "regular_now": 29000.0,
    "paid_pct": 38.43
+  },
+  {
+   "type": "espinaca",
+   "type_en": "Spinach",
+   "shop": "Carrefour",
+   "sku_id": "8436",
+   "name": "Espinaca x atado",
+   "before": 1990.0,
+   "now": 2702.43,
+   "pct": 35.8,
+   "regular_pct": 35.8,
+   "regular_before": 1990.0,
+   "regular_now": 2702.43,
+   "paid_pct": 35.8
+  },
+  {
+   "type": "morron",
+   "type_en": "Bell pepper",
+   "shop": "Dia",
+   "sku_id": "90123",
+   "name": "Morrón Rojo x Kg.",
+   "before": 5790.0,
+   "now": 7590.0,
+   "pct": 31.09,
+   "regular_pct": 31.09,
+   "regular_before": 5790.0,
+   "regular_now": 7590.0,
+   "paid_pct": 31.09
   }
  ],
  "top_down": [
@@ -225,13 +225,13 @@
    "shop": "Dia",
    "sku_id": "90120",
    "name": "Anco x Kg.",
-   "before": 4747.14,
-   "now": 2104.29,
-   "pct": -55.67,
-   "regular_pct": -55.67,
-   "regular_before": 4747.14,
-   "regular_now": 2104.29,
-   "paid_pct": -55.67
+   "before": 4675.71,
+   "now": 2075.71,
+   "pct": -55.61,
+   "regular_pct": -55.61,
+   "regular_before": 4675.71,
+   "regular_now": 2075.71,
+   "paid_pct": -55.61
   },
   {
    "type": "zapallito",
@@ -239,13 +239,13 @@
    "shop": "Dia",
    "sku_id": "90121",
    "name": "Zapallito Redondo x Kg.",
-   "before": 3190.0,
-   "now": 1547.14,
-   "pct": -51.5,
-   "regular_pct": -51.5,
-   "regular_before": 3190.0,
-   "regular_now": 1547.14,
-   "paid_pct": -51.5
+   "before": 2875.71,
+   "now": 1504.29,
+   "pct": -47.69,
+   "regular_pct": -47.69,
+   "regular_before": 2875.71,
+   "regular_now": 1504.29,
+   "paid_pct": -47.69
   },
   {
    "type": "pepino",
@@ -253,13 +253,13 @@
    "shop": "Dia",
    "sku_id": "90145",
    "name": "Pepino x Kg.",
-   "before": 3747.14,
+   "before": 3732.86,
    "now": 1990.0,
-   "pct": -46.89,
-   "regular_pct": -46.89,
-   "regular_before": 3747.14,
+   "pct": -46.69,
+   "regular_pct": -46.69,
+   "regular_before": 3732.86,
    "regular_now": 1990.0,
-   "paid_pct": -46.89
+   "paid_pct": -46.69
   },
   {
    "type": "pepino",
@@ -267,13 +267,13 @@
    "shop": "Carrefour",
    "sku_id": "8969",
    "name": "Pepino x kg.",
-   "before": 4084.71,
-   "now": 2170.43,
-   "pct": -46.86,
-   "regular_pct": -46.86,
-   "regular_before": 4084.71,
-   "regular_now": 2170.43,
-   "paid_pct": -46.86
+   "before": 3970.43,
+   "now": 2127.57,
+   "pct": -46.41,
+   "regular_pct": -46.41,
+   "regular_before": 3970.43,
+   "regular_now": 2127.57,
+   "paid_pct": -46.41
   }
  ],
  "top_kind": "regular",
@@ -410,6 +410,13 @@
    "regular": 99.136,
    "paid7": 99.125,
    "regular7": 99.217
+  },
+  {
+   "date": "2026-12-19",
+   "paid": 98.666,
+   "regular": 99.627,
+   "paid7": 99.109,
+   "regular7": 99.282
   }
  ]
 }

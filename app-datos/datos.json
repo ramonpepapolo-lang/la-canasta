@@ -1,12 +1,12 @@
 {
- "date": "2026-12-18",
- "previous": "2026-12-17",
+ "date": "2026-12-19",
+ "previous": "2026-12-18",
  "index": {
-  "date": "2026-12-18",
-  "paid": 98.536,
-  "regular": 99.136,
-  "day_change": -0.55,
-  "days_of_data": 56,
+  "date": "2026-12-19",
+  "paid": 98.666,
+  "regular": 99.627,
+  "day_change": 0.13,
+  "days_of_data": 57,
   "series": [
    [
     "2026-10-24",
@@ -287,18 +287,23 @@
     "2026-12-18",
     98.536,
     99.136
+   ],
+   [
+    "2026-12-19",
+    98.666,
+    99.627
    ]
   ],
   "mode": "week",
-  "week_paid": -0.02,
-  "week_regular": 0.11,
+  "week_paid": -0.21,
+  "week_regular": 0.08,
   "now": [
-   "2026-12-12",
-   "2026-12-18"
+   "2026-12-13",
+   "2026-12-19"
   ],
   "before": [
-   "2026-12-05",
-   "2026-12-11"
+   "2026-12-06",
+   "2026-12-12"
   ]
  },
  "ranking": {
@@ -306,252 +311,252 @@
   "label_en": "Week of 15 to 21 December 2026",
   "days": [
    "2026-12-15",
-   "2026-12-18"
+   "2026-12-19"
   ],
-  "n_products": 336,
+  "n_products": 323,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1497910.9,
+    "total": 1425256.84,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1509986.78,
-    "pct": 0.81
+    "total": 1449749.5,
+    "pct": 1.72
    },
    {
     "shop": "ChangoMas",
-    "total": 1537070.98,
-    "pct": 2.61
+    "total": 1460401.3,
+    "pct": 2.47
    },
    {
     "shop": "Jumbo",
-    "total": 1700930.33,
-    "pct": 13.55
+    "total": 1629767.6,
+    "pct": 14.35
    }
   ]
  },
  "down": [
   {
-   "shop": "Carrefour",
-   "name": "Queso provoleta Vaquero fraccionado",
-   "type": "provoleta",
-   "before": 50599.0,
-   "now": 25900.0,
-   "pct": -48.8,
-   "why": "list_down"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 360 G",
-   "type": "cacao",
-   "before": 6649.0,
-   "now": 3989.4,
+   "shop": "Dia",
+   "name": "Papas Fritas Lays Clásicas 230 Gr.",
+   "type": "papas_fritas",
+   "before": 9500.0,
+   "now": 5700.0,
    "pct": -40.0,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 800 G",
-   "type": "cacao",
-   "before": 14089.0,
-   "now": 8453.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik® Original 150g",
-   "type": "cacao",
-   "before": 2899.0,
-   "now": 1739.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Shampoo Elvive Colorvive 200ml",
-   "type": "shampoo",
-   "before": 7989.0,
-   "now": 4793.4,
-   "pct": -40.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Shampoo Elvive Colorvive 200ml",
-   "type": "shampoo",
-   "before": 8989.0,
-   "now": 5393.4,
-   "pct": -40.0,
-   "why": "promo_start"
+   "shop": "Jumbo",
+   "name": "Zapallo Delica",
+   "type": "zapallo",
+   "before": 4699.0,
+   "now": 2999.0,
+   "pct": -36.2,
+   "why": "price"
   },
   {
    "shop": "Carrefour",
-   "name": "Jabón en Polvo Ala Lavado a Mano Máxima Remoción 800 grs",
-   "type": "jabon_ropa",
-   "before": 4200.0,
-   "now": 2730.0,
+   "name": "Pasta Dental Colgate Luminous White Brilliant 140 grs",
+   "type": "pasta_dental",
+   "before": 11900.0,
+   "now": 7735.0,
    "pct": -35.0,
    "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Jabón en Polvo Ala Matic Máxima Remoción 3 kg",
-   "type": "jabon_ropa",
-   "before": 14500.0,
-   "now": 9425.0,
+   "name": "Pasta dental Colgate Luminous White Brilliant 90 grs",
+   "type": "pasta_dental",
+   "before": 8100.0,
+   "now": 5265.0,
    "pct": -35.0,
    "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Jabón en Polvo Ala Matic Máxima Remoción 800 grs",
-   "type": "jabon_ropa",
-   "before": 4200.0,
-   "now": 2730.0,
+   "name": "Pasta dental Colgate Luminous White charcoal 90 grs",
+   "type": "pasta_dental",
+   "before": 8100.0,
+   "now": 5265.0,
    "pct": -35.0,
    "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Jabón en polvo Ala Bicarbonato 800 grs",
-   "type": "jabon_ropa",
-   "before": 3600.0,
-   "now": 2340.0,
-   "pct": -35.0,
+   "name": "Caldo de Carne Maggi 12 uni",
+   "type": "caldo",
+   "before": 2100.0,
+   "now": 1470.0,
+   "pct": -30.0,
    "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Jabón en polvo Ala lavado a mano máxima blancura 400 grs",
-   "type": "jabon_ropa",
-   "before": 2200.0,
-   "now": 1430.0,
-   "pct": -35.0,
+   "name": "Caldo de Gallina Maggi 12 uni",
+   "type": "caldo",
+   "before": 2100.0,
+   "now": 1470.0,
+   "pct": -30.0,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Mousse Triple 55 G",
-   "type": "alfajor",
-   "before": 2399.0,
-   "now": 1559.35,
-   "pct": -35.0,
+   "shop": "Carrefour",
+   "name": "Caldo de Gallina Maggi 6 uni",
+   "type": "caldo",
+   "before": 1200.0,
+   "now": 840.0,
+   "pct": -30.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Caldo de Verdura Maggi 12 uni",
+   "type": "caldo",
+   "before": 2100.0,
+   "now": 1470.0,
+   "pct": -30.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Caldo de Verdura Maggi 6 uni",
+   "type": "caldo",
+   "before": 1200.0,
+   "now": 840.0,
+   "pct": -30.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Pepino Por Kg Pepino x Kg",
+   "type": "pepino",
+   "before": 1899.0,
+   "now": 1499.0,
+   "pct": -21.1,
+   "why": "price"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Zanahoria Huella Natural x kg.",
+   "type": "zanahoria",
+   "before": 2590.0,
+   "now": 2099.0,
+   "pct": -19.0,
    "why": "promo_start"
   }
  ],
  "up": [
   {
    "shop": "Carrefour",
-   "name": "Vino blanco Chardonnay Aimé 750 ml",
-   "type": "vino_blanco",
-   "before": 3200.0,
-   "now": 6700.0,
-   "pct": 109.4,
+   "name": "Espinaca x atado",
+   "type": "espinaca",
+   "before": 2319.0,
+   "now": 3290.0,
+   "pct": 41.9,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Palta x uni",
+   "type": "palta",
+   "before": 849.0,
+   "now": 1199.0,
+   "pct": 41.2,
    "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Banana selección x kg.",
+   "type": "banana",
+   "before": 1999.0,
+   "now": 2499.0,
+   "pct": 25.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Lechuga Capuchina x kg.",
+   "type": "lechuga",
+   "before": 2699.0,
+   "now": 3290.0,
+   "pct": 21.9,
+   "why": "list_up"
   },
   {
    "shop": "ChangoMas",
-   "name": "Vino Blanco Elementos Torrontés 750 Ml",
-   "type": "vino_blanco",
-   "before": 4391.4,
-   "now": 7319.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "name": "Limón 1 Kg",
+   "type": "limon",
+   "before": 1724.25,
+   "now": 2099.25,
+   "pct": 21.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Lechuga Capuchina Por Kg",
+   "type": "lechuga",
+   "before": 3299.0,
+   "now": 3899.0,
+   "pct": 18.2,
+   "why": "price"
+  },
+  {
+   "shop": "Dia",
+   "name": "Lechuga x Kg.",
+   "type": "lechuga",
+   "before": 3990.0,
+   "now": 4690.0,
+   "pct": 17.5,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Lechuga Mantecosa x Kg.",
+   "type": "lechuga",
+   "before": 4890.0,
+   "now": 5690.0,
+   "pct": 16.4,
+   "why": "list_up"
   },
   {
    "shop": "ChangoMas",
-   "name": "Vino Tinto Elementos Malbec 750 Ml",
-   "type": "vino",
-   "before": 4391.4,
-   "now": 7319.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Tinto Elementos Syrah 750ml",
-   "type": "vino",
-   "before": 4391.4,
-   "now": 7319.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Vino Tinto Suter Malbec 750ml",
-   "type": "vino",
-   "before": 2897.4,
-   "now": 4829.0,
-   "pct": 66.7,
-   "why": "promo_end"
+   "name": "Agua Mineral Sin Gas Sierra De Los Padres 2 Lt",
+   "type": "agua",
+   "before": 2099.0,
+   "now": 2399.0,
+   "pct": 14.3,
+   "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Manteca La Serenísima extra para untar 200 g.",
-   "type": "manteca",
-   "before": 3386.5,
-   "now": 5210.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "name": "Alfajor triple Terrabusi clásico 70 g.",
+   "type": "alfajor",
+   "before": 1679.25,
+   "now": 1903.15,
+   "pct": 13.3,
+   "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Manteca La serenisima clásica 100 g.",
-   "type": "manteca",
-   "before": 1916.85,
-   "now": 2949.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "name": "Cacao en polvo Exquisita 800 g.",
+   "type": "cacao",
+   "before": 9700.0,
+   "now": 10900.0,
+   "pct": 12.4,
+   "why": "list_up"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pasta Dental Colgate Luminous White Brilliant 140 grs",
-   "type": "pasta_dental",
-   "before": 7735.0,
-   "now": 11900.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Pasta dental Colgate Luminous White Brilliant 90 grs",
-   "type": "pasta_dental",
-   "before": 5265.0,
-   "now": 8100.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Pasta dental Colgate Luminous White charcoal 90 grs",
-   "type": "pasta_dental",
-   "before": 5265.0,
-   "now": 8100.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Pañales Babysec premium soft M 48 uni",
-   "type": "panales",
-   "before": 14592.5,
-   "now": 22450.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Pañales Babysec super premium G 60 uni",
-   "type": "panales",
-   "before": 26682.5,
-   "now": 41050.0,
-   "pct": 53.8,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Brócoli",
+   "type": "brocoli",
+   "before": 6299.0,
+   "now": 6999.0,
+   "pct": 11.1,
+   "why": "price"
   }
  ],
- "n_down": 171,
- "n_up": 113
+ "n_down": 19,
+ "n_up": 32
 }

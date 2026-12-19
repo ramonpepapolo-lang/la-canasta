@@ -1,0 +1,36 @@
+{
+ "voice": "af_heart",
+ "lang": "en",
+ "speed": 1.05,
+ "pre": 0.12,
+ "gap": 0.26,
+ "tail": 1.6,
+ "lines": [
+  {
+   "k": "h",
+   "sub": "On December 1st we said: Argentine supermarket prices fell 0.5% in November.",
+   "say": "On December first we said: Argentine supermarket prices fell zero point five percent in November."
+  },
+  {
+   "k": "i",
+   "sub": "On the 15th, the official stats office: basic food basket, −0.5%.",
+   "say": "On the fifteenth, the official stats office: basic food basket, minus zero point five."
+  },
+  {
+   "k": "s",
+   "sub": "Same number. Fifteen days earlier.",
+   "say": "Same number. Fifteen days earlier.",
+   "gap": 0.45
+  },
+  {
+   "k": "m",
+   "sub": "How? Every day we track 3,870 products, same barcode, in 7 supermarkets.",
+   "say": "How? Every day we track three thousand eight hundred seventy products, same barcode, in seven supermarkets."
+  },
+  {
+   "k": "e",
+   "sub": "December's number drops January 1st. Follow to see it first.",
+   "say": "December's number drops January first. Follow to see it first."
+  }
+ ]
+}

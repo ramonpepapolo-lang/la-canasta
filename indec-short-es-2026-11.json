@@ -1,0 +1,35 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pre": 0.12,
+ "gap": 0.26,
+ "tail": 1.6,
+ "lines": [
+  {
+   "k": "h",
+   "sub": "El 1 de diciembre dijimos: el súper bajó 0,5% en noviembre.",
+   "say": "El uno de diciembre dijimos: el súper bajó cero coma cinco por ciento en noviembre."
+  },
+  {
+   "k": "i",
+   "sub": "El 15, el INDEC: canasta básica alimentaria, −0,5%.",
+   "say": "El quince, el INDEC: canasta básica alimentaria, menos cero coma cinco."
+  },
+  {
+   "k": "s",
+   "sub": "Mismo número. Quince días antes.",
+   "say": "Mismo número. Quince días antes.",
+   "gap": 0.45
+  },
+  {
+   "k": "m",
+   "sub": "¿Cómo? Todos los días miramos 3.870 productos, mismo código de barras, en 7 supermercados.",
+   "say": "¿Cómo? Todos los días miramos tres mil ochocientos setenta productos, mismo código de barras, en siete supermercados."
+  },
+  {
+   "k": "e",
+   "sub": "Diciembre sale el 1 de enero. Seguinos y lo ves primero.",
+   "say": "Diciembre sale el uno de enero. Seguinos y lo ves primero."
+  }
+ ]
+}

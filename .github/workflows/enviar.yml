@@ -2,21 +2,21 @@ name: Enviar emails a medios
 on:
   push:
     branches: [envios]
-    paths: [emails18.json]
+    paths: [emails19.json]
 permissions:
   contents: write
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - name: Send
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-        run: python3 enviar.py emails18.json resultados18.json hola@lacanastaindex.com
+        run: python3 enviar.py emails19.json resultados19.json hola@lacanastaindex.com
       - name: Save the result
         if: always()
         run: |
           git config user.name "la-canasta-bot" && git config user.email "actions@users.noreply.github.com"
-          git add resultados18.json && git commit -q -m "Resultado del envío" && git push -q
+          git add resultados19.json && git commit -q -m "Resultado del envío" && git push -q

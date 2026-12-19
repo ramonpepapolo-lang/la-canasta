@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg >/dev/null
-      - run: pip install --quiet "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu && pip install --quiet "kokoro>=0.9.4" soundfile "misaki[en]>=0.9.4" && (pip uninstall -y -q spacy-curated-transformers curated-transformers || true) && python -c "import torch;print('torch',torch.__version__)"
+      - run: pip install --quiet "torch==2.7.1" --index-url https://download.pytorch.org/whl/cpu && pip install --quiet "kokoro>=0.9.4" soundfile "misaki[en]>=0.9.4" && (pip uninstall -y -q spacy-curated-transformers curated-transformers || true) && python -c "import torch;print('torch',torch.__version__)"
       - name: Make the voices still missing
         run: |
           R="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"

@@ -1,0 +1,52 @@
+{
+ "total": 25.895,
+ "voice": "af_heart",
+ "lines": [
+  {
+   "k": "h",
+   "sub": "On December 1st we said: Argentine supermarket prices fell 0.5% in November.",
+   "say": "On December first we said: Argentine supermarket prices fell zero point five percent in November.",
+   "start": 0.12,
+   "end": 6.1,
+   "dur": 5.98,
+   "ps": "ˌɔn disˈɛmbəɹ fˈɜɹst wi sˈɛd: ˈɑɹʤəntIn sˈupəɹmˌɑɹkət pɹˈIsᵻz fˈɛl zˈɪɹO pˈYnt fˈIv pəɹsˈɛnt ɪn nOvˈɛmbəɹ."
+  },
+  {
+   "k": "i",
+   "sub": "On the 15th, the official stats office: basic food basket, −0.5%.",
+   "say": "On the fifteenth, the official stats office: basic food basket, minus zero point five.",
+   "start": 6.36,
+   "end": 11.453,
+   "dur": 5.093,
+   "ps": "ˌɔn ðə fˌɪftˈinθ, ði əfˈɪʃᵊl stˈæts ˈɔfəs: bˈAsɪk fˈud bˈæskət, mˈInəs zˈɪɹO pˈYnt fˈIv."
+  },
+  {
+   "k": "s",
+   "sub": "Same number. Fifteen days earlier.",
+   "say": "Same number. Fifteen days earlier.",
+   "gap": 0.45,
+   "start": 11.713,
+   "end": 13.69,
+   "dur": 1.977,
+   "ps": "sˈAm nˈʌmbəɹ. fˌɪftˈin dˈAz ˈɜɹliəɹ."
+  },
+  {
+   "k": "m",
+   "sub": "How? Every day we track 3,870 products, same barcode, in 7 supermarkets.",
+   "say": "How? Every day we track three thousand eight hundred seventy products, same barcode, in seven supermarkets.",
+   "start": 14.14,
+   "end": 20.192,
+   "dur": 6.052,
+   "ps": "hˌW? ˈɛvəɹi dˈA wi tɹˈæk θɹˈi θˈWzᵊnd ˈAt hˈʌndɹəd sˈɛvənti pɹˈɑdˌʌkts, sˈAm bˈɑɹkˌOd, ɪn sˈɛvən sˈupəɹmˌɑɹkəts."
+  },
+  {
+   "k": "e",
+   "sub": "December's number drops January 1st. Follow to see it first.",
+   "say": "December's number drops January first. Follow to see it first.",
+   "start": 20.452,
+   "end": 24.035,
+   "dur": 3.582,
+   "ps": "disˈɛmbəɹz nˈʌmbəɹ dɹˈɑps ʤˈænjəwˌɛɹi fˈɜɹst. fˈɑlO tə sˈi ɪt fˈɜɹst."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "total": 23.351,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h",
+   "sub": "El 1 de diciembre dijimos: el súper bajó 0,5% en noviembre.",
+   "say": "El uno de diciembre dijimos: el súper bajó cero coma cinco por ciento en noviembre.",
+   "start": 0.12,
+   "end": 4.779,
+   "dur": 4.659,
+   "ps": "el ˈuno ðe ðisjˈembɾe ðixˈimos: el sˈupeɾ βaxˈo sˈeɾo kˈoma sˈinko poɾ sjˈɛnto en noβjˈembɾe."
+  },
+  {
+   "k": "i",
+   "sub": "El 15, el INDEC: canasta básica alimentaria, −0,5%.",
+   "say": "El quince, el INDEC: canasta básica alimentaria, menos cero coma cinco.",
+   "start": 5.039,
+   "end": 8.96,
+   "dur": 3.921,
+   "ps": "el kˈinse, el indˈek: kanˈasta βˈasika ˌalimentˈaɾja, mˈenos sˈeɾo kˈoma sˈinko."
+  },
+  {
+   "k": "s",
+   "sub": "Mismo número. Quince días antes.",
+   "say": "Mismo número. Quince días antes.",
+   "gap": 0.45,
+   "start": 9.22,
+   "end": 11.138,
+   "dur": 1.918,
+   "ps": "mˈismo nˈumeɾo. kˈinse ðˈias ˈantes."
+  },
+  {
+   "k": "m",
+   "sub": "¿Cómo? Todos los días miramos 3.870 productos, mismo código de barras, en 7 supermercados.",
+   "say": "¿Cómo? Todos los días miramos tres mil ochocientos setenta productos, mismo código de barras, en siete supermercados.",
+   "start": 11.588,
+   "end": 18.092,
+   "dur": 6.504,
+   "ps": "¿kˈomo? tˈoðos los ðˈias miɾˈamos tɾˈes mˈil ˌoʧosjˈɛntos setˈɛnta pɾoðˈuktos, mˈismo kˈoðiɣo ðe βˈaras, en sjˈete sˌupeɾmeɾkˈaðos."
+  },
+  {
+   "k": "e",
+   "sub": "Diciembre sale el 1 de enero. Seguinos y lo ves primero.",
+   "say": "Diciembre sale el uno de enero. Seguinos y lo ves primero.",
+   "start": 18.352,
+   "end": 21.491,
+   "dur": 3.139,
+   "ps": "disjˈembɾe sˈale el ˈuno ðe enˈeɾo. seɣˈinos i lo βˈes pɾimˈeɾo."
+  }
+ ]
+}

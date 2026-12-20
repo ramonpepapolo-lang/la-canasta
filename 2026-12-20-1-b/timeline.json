@@ -1,0 +1,71 @@
+{
+ "total": 26.532,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 12 fiambres y salchichas.",
+   "say": "Los mismos doce fiambres y salchichas.",
+   "start": 0.12,
+   "end": 2.353,
+   "dur": 2.233,
+   "ps": "los mˈismos ðˈose fjˈambɾes i salʧˈiʧas."
+  },
+  {
+   "k": "h2",
+   "sub": "$61.763 en Carrefour. $74.380 en Jumbo.",
+   "say": "Sesenta y un mil setecientos en Carrefour. Setenta y cuatro mil cuatrocientos en Jumbo.",
+   "gap": 0.25,
+   "start": 2.553,
+   "end": 7.603,
+   "dur": 5.05,
+   "ps": "sesˈɛnta i ˈun mˈil sˌetesjˈɛntos en kˌarefˈowɾ. setˈɛnta i kwˈatɾo mˈil kwˌatɾosjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día y ChangoMás, en el medio.",
+   "say": "Día y ChangoMás, en el medio.",
+   "start": 7.853,
+   "end": 9.553,
+   "dur": 1.7,
+   "ps": "dˈia i ʧˈaŋɡo mˈas, en el mˈeðjo."
+  },
+  {
+   "k": "w2",
+   "sub": "Jumbo cobra $12.617 más: un 20%.",
+   "say": "Jumbo cobra doce mil seiscientos más: un veinte por ciento.",
+   "start": 9.753,
+   "end": 13.066,
+   "dur": 3.313,
+   "ps": "xˈumbo kˈoβɾa ðˈose mˈil sAsjˈɛntos mˈas: ˈum bˈAnte poɾ sjˈɛnto."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 4 ofertas de Carrefour explican el 76%.",
+   "say": "Pero ojo. Cuatro ofertas de Carrefour explican tres cuartos de la diferencia.",
+   "gap": 0.25,
+   "start": 13.266,
+   "end": 17.304,
+   "dur": 4.038,
+   "ps": "pˌeɾo ˈoxo. kwˈatɾo ofˈeɾtas ðe kˌarefˈowɾ eksplˈikan tɾˈes kwˈaɾtos ðe la ðˌifeɾˈɛnsja."
+  },
+  {
+   "k": "b2",
+   "sub": "Arrancaron entre el 12 y el 19/12. Pueden terminar.",
+   "say": "Arrancaron entre el doce y el diecinueve. Pueden terminar.",
+   "start": 17.554,
+   "end": 20.532,
+   "dur": 2.978,
+   "ps": "ˌarankˈaɾon ˌentɾe el ðˈose i el ðjˌesinwˈeβe. pwˈeðen tˌeɾminˈaɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $12.617. Al año, $151.404.",
+   "say": "Por mes son doce mil seiscientos pesos. Al año, más de ciento cincuenta mil.",
+   "start": 20.732,
+   "end": 25.032,
+   "dur": 4.301,
+   "ps": "poɾ mˈes sˈon dˈose mˈil sAsjˈɛntos pˈesos. al ˈaɲo, mˈas ðe sjˈɛnto sinkwˈɛnta mˈil."
+  }
+ ]
+}

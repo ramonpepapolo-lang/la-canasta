@@ -1,0 +1,71 @@
+{
+ "total": 32.904,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 12 fiambres y salchichas.",
+   "say": "Los mismos doce fiambres y salchichas.",
+   "start": 0.12,
+   "end": 2.353,
+   "dur": 2.233,
+   "ps": "los mˈismos ðˈose fjˈambɾes i salʧˈiʧas."
+  },
+  {
+   "k": "h2",
+   "sub": "$61.763 en Carrefour. $74.380 en Jumbo.",
+   "say": "Sesenta y un mil setecientos en Carrefour. Setenta y cuatro mil cuatrocientos en Jumbo.",
+   "gap": 0.3,
+   "start": 2.573,
+   "end": 7.619,
+   "dur": 5.046,
+   "ps": "sesˈɛnta i ˈun mˈil sˌetesjˈɛntos en kˌarefˈowɾ. setˈɛnta i kwˈatɾo mˈil kwˌatɾosjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día, $67.627. ChangoMás, $68.879.",
+   "say": "En Día, sesenta y siete mil seiscientos. En ChangoMás, sesenta y ocho mil novecientos.",
+   "start": 7.919,
+   "end": 12.846,
+   "dur": 4.927,
+   "ps": "en dˈia, sesˈɛnta i sjˈete mˈil sAsjˈɛntos. en ʧˈaŋɡo mˈas, sesˈɛnta i ˈoʧo mˈil nˌoβesjˈɛntos."
+  },
+  {
+   "k": "w2",
+   "sub": "Jumbo cobra $12.617 más. Un 20% más.",
+   "say": "Jumbo cobra doce mil seiscientos pesos más. Un veinte por ciento más.",
+   "start": 13.066,
+   "end": 17.12,
+   "dur": 4.053,
+   "ps": "xˈumbo kˈoβɾa ðˈose mˈil sAsjˈɛntos pˈesos mˈas. ˈum bˈAnte poɾ sjˈɛnto mˈas."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 4 fiambres en oferta en Carrefour explican el 76%.",
+   "say": "Pero ojo. Cuatro fiambres en oferta en Carrefour explican tres cuartos de la diferencia.",
+   "gap": 0.3,
+   "start": 17.34,
+   "end": 22.078,
+   "dur": 4.738,
+   "ps": "pˌeɾo ˈoxo. kwˈatɾo fjˈambɾes en ofˈeɾta en kˌarefˈowɾ eksplˈikan tɾˈes kwˈaɾtos ðe la ðˌifeɾˈɛnsja."
+  },
+  {
+   "k": "b2",
+   "sub": "Arrancaron entre el 12 y el 19 de diciembre. Pueden terminar.",
+   "say": "Arrancaron entre el doce y el diecinueve de diciembre. Pueden terminar cualquier día.",
+   "start": 22.378,
+   "end": 26.888,
+   "dur": 4.511,
+   "ps": "ˌarankˈaɾon ˌentɾe el ðˈose i el ðjˌesinwˈeβe ðe ðisjˈembɾe. pwˈeðen tˌeɾminˈaɾ kwalkjˈeɾ ðˈia."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $12.617. En un año, $151.404.",
+   "say": "Por mes son doce mil seiscientos pesos. En un año, ciento cincuenta y un mil.",
+   "start": 27.108,
+   "end": 31.385,
+   "dur": 4.276,
+   "ps": "poɾ mˈes sˈon dˈose mˈil sAsjˈɛntos pˈesos. en ˈun ˈaɲo, sjˈɛnto sinkwˈɛnta i ˈun mˈil."
+  }
+ ]
+}

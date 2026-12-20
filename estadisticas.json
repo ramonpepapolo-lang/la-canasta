@@ -1,27 +1,39 @@
 {
- "when_utc": "2026-12-19 14:42",
+ "when_utc": "2026-12-20 13:44",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6292,
-  "/": 5968,
+  "TOTAL": 6303,
+  "/": 5978,
   "/precios/": 38,
   "/canastas/": 31,
   "/informes.html": 71,
   "/metodo.html": 44,
   "/articulos.html": 17,
   "/ramon-pepa.html": 34,
-  "/prensa.html": 13,
+  "/prensa.html": 14,
   "/precios/supermercado-mas-barato.html": 13
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "913",
-  "views_total_text": "267,151",
-  "views_sum_of_videos": 127680,
-  "videos": 82,
+  "views_total_text": "268,088",
+  "views_sum_of_videos": 128666,
+  "videos": 83,
   "list": [
+   {
+    "id": "2YXhWRYvUGo",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Misma higiene personal: $29.327 más cara en Jumbo que en Día",
+    "published": "2026-12-19",
+    "views": 60,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "7fFsuamQSY4",
     "debug": null,
@@ -29,7 +41,7 @@
     "player_status": null,
     "title": "We said −0.5%. Argentina's INDEC, 15 days later: −0.5%",
     "published": "2026-12-19",
-    "views": 4,
+    "views": 10,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,7 +53,7 @@
     "player_status": null,
     "title": "Dijimos −0,5%. El INDEC, 15 días después: −0,5%",
     "published": "2026-12-19",
-    "views": 3,
+    "views": 56,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -53,7 +65,7 @@
     "player_status": null,
     "title": "Misma alacena: $13.085 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-18",
-    "views": 4,
+    "views": 15,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -194,12 +206,12 @@
     "id": "TnPE2MWF80U",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: 374 rises, yet groceries flat | Week of Nov 29 to Dec 5",
-    "published": "2026-12-06",
+    "published": "",
     "views": 2,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -353,7 +365,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
     "published": "",
-    "views": 24,
+    "views": 25,
     "views_exact": true,
     "likes": null,
     "comments": null
@@ -449,7 +461,7 @@
     "player_status": null,
     "title": "Fernet Branca Menta 750: $13.650 en Carrefour, $21.000 en Jumbo",
     "published": "2026-11-22",
-    "views": 54,
+    "views": 55,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -929,7 +941,7 @@
     "player_status": null,
     "title": "Armé un programa y 6 agentes de IA que miden la inflación del súper.. #argentina #precios  #economía",
     "published": "2026-10-29",
-    "views": 11368,
+    "views": 11369,
     "views_exact": true,
     "likes": 744,
     "comments": 2
@@ -953,7 +965,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 18211,
+    "views": 18731,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -1001,9 +1013,9 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 27379,
+    "views": 27712,
     "views_exact": true,
-    "likes": 7,
+    "likes": 8,
     "comments": 2
    }
   ]
@@ -1016,10 +1028,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 106,
-  "tweet_count": 135,
+  "media_count": 108,
+  "tweet_count": 137,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-19",
+    "text": "Semana del 12 al 19/12 en el súper: el pollo bajó 6,5% (el pollo entero en Jumbo pasó de $",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-19",
+    "text": "Los mismos 19 productos de higiene, mismo código de barras: $119.073 en Día y $148.400 en ",
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-19",
     "text": "Dec 1: La Canasta said Argentine supermarket prices fell 0.5% in November.\n\nDec 15: INDEC'",
@@ -1033,26 +1065,6 @@
    {
     "date": "2026-12-19",
     "text": "El 1 de diciembre dijimos: el súper bajó 0,5% en noviembre.\n\nEl 15, el INDEC: canasta bási",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-18",
-    "text": "Hoy ChangoMás bajó 1 de cada 5 precios (596 de 3.023 productos que tenía ayer) y subió 245",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-18",
-    "text": "La misma alacena (18 productos, mismo código de barras): $40.722 en ChangoMás y $53.807 en",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,

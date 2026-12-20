@@ -1,0 +1,331 @@
+{
+ "total": 262.209,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Reporte semanal. Semana del 13 al 19 de diciembre.",
+   "say": "Reporte semanal. Semana del trece al diecinueve de diciembre.",
+   "gap": 0.6,
+   "start": 3.2,
+   "end": 6.645,
+   "dur": 3.445,
+   "ps": "repˈoɾte sˌemanˈal. semˈana ðel tɾˈese al ðjˌesinwˈeβe ðe ðisjˈembɾe."
+  },
+  {
+   "k": "i2",
+   "sub": "La misma pasta dental, sin oferta, cuesta casi lo mismo en los cuatro súper: unos $11.900.",
+   "say": "La misma pasta dental, sin oferta, cuesta casi lo mismo en los cuatro súper: unos once mil novecientos pesos.",
+   "start": 7.245,
+   "end": 13.476,
+   "dur": 6.23,
+   "ps": "la mˈisma pˈasta ðentˈal, sin ofˈeɾta, kwˈesta kˈasi lo mˈismo en los kwˈatɾo sˈupeɾ: ˈunos ˈonse mˈil nˌoβesjˈɛntos pˈesos."
+  },
+  {
+   "k": "i3",
+   "sub": "Pero el sábado, en uno de ellos, salía $7.735.",
+   "say": "Pero el sábado, en uno de ellos, salía siete mil setecientos treinta y cinco.",
+   "gap": 0.5,
+   "start": 13.776,
+   "end": 17.978,
+   "dur": 4.202,
+   "ps": "pˌeɾo el sˈaβaðo, en ˈuno ðe ˈeʃos, salˈia sjˈete mˈil sˌetesjˈɛntos tɾˈAnta i sˈinko."
+  },
+  {
+   "k": "i4",
+   "sub": "Y el súper en total volvió a bajar. ¿Qué pasó? Vamos por partes.",
+   "say": "Y el súper en total volvió a bajar. ¿Qué pasó? Vamos por partes.",
+   "gap": 0.7,
+   "start": 18.478,
+   "end": 22.061,
+   "dur": 3.584,
+   "ps": "i el sˈupeɾ en totˈal βolβjˈo a βaxˈaɾ. ¿kˈe pasˈo? bˈamos poɾ pˈaɾtes."
+  },
+  {
+   "k": "n1",
+   "sub": "Cada producto, en el mismo súper, contra la semana anterior (6 al 12 de diciembre).",
+   "say": "Comparamos cada producto, en el mismo súper, contra su precio de la semana anterior, del seis al doce de diciembre.",
+   "start": 22.761,
+   "end": 29.195,
+   "dur": 6.433,
+   "ps": "kˌompaɾˈamos kˈaða pɾoðˈukto, en el mˈismo sˈupeɾ, kˈontɾa su pɾˈesjo ðe la semˈana ˌanteɾjˈoɾ, del sˈAs al ðˈose ðe ðisjˈembɾe."
+  },
+  {
+   "k": "n2",
+   "sub": "3.163 productos comparados.",
+   "say": "Tres mil ciento sesenta y tres productos.",
+   "start": 29.495,
+   "end": 32.027,
+   "dur": 2.532,
+   "ps": "tɾˈes mˈil sjˈɛnto sesˈɛnta i tɾˈes pɾoðˈuktos."
+  },
+  {
+   "k": "n3",
+   "sub": "Resultado: −0,21%. Volvió a bajar.",
+   "say": "Resultado: menos cero coma veintiuno por ciento. Volvió a bajar.",
+   "start": 32.327,
+   "end": 35.86,
+   "dur": 3.534,
+   "ps": "rˌesultˈaðo: mˈenos sˈeɾo kˈoma βAntjˈuno poɾ sjˈɛnto. bolβjˈo a βaxˈaɾ."
+  },
+  {
+   "k": "n4",
+   "sub": "Con el precio de lista, sin promociones: +0,10%.",
+   "say": "Con el precio de lista, sin promociones, más cero coma diez.",
+   "start": 36.16,
+   "end": 39.438,
+   "dur": 3.278,
+   "ps": "kon el pɾˈesjo ðe lˈista, sim pɾˌomosjˈones, mˈas sˈeɾo kˈoma ðjˈes."
+  },
+  {
+   "k": "n5",
+   "sub": "816 subieron. 504 bajaron. 1.843 quedaron igual.",
+   "say": "Ochocientos dieciséis productos subieron. Quinientos cuatro bajaron. Y mil ochocientos cuarenta y tres quedaron igual.",
+   "start": 39.738,
+   "end": 46.421,
+   "dur": 6.683,
+   "ps": "ˌoʧosjˈɛntos ðjˌesisˈeis pɾoðˈuktos suβjˈeɾon. kinjˈɛntos kwˈatɾo βaxˈaɾon. i mˈil ˌoʧosjˈɛntos kwaɾˈɛnta i tɾˈes keðˈaɾon iɣwˈal."
+  },
+  {
+   "k": "n6",
+   "sub": "Día a día: el pico fue el martes 15 (99,94). El piso, el viernes 18 (98,54).",
+   "say": "Día a día, el pico fue el martes quince. Y el piso, el viernes dieciocho.",
+   "start": 46.721,
+   "end": 50.909,
+   "dur": 4.188,
+   "ps": "dˈia a ðˈia, el pˈiko fwˈe el mˈaɾtes kˈinse. i el pˈiso, el βjˈeɾnes ðjesjˈoʧo."
+  },
+  {
+   "k": "n7",
+   "sub": "¿Es mucho o poco? De las últimas siete semanas, seis bajaron. La única que subió fue la pasada: +0,10%.",
+   "say": "¿Es mucho o poco? De las últimas siete semanas, seis bajaron. La única que subió fue la pasada, apenas cero coma diez.",
+   "gap": 0.7,
+   "start": 51.209,
+   "end": 57.964,
+   "dur": 6.755,
+   "ps": "¿ˈes mˈuʧo o pˈoko? de las ˈultimas sjˈete semˈanas, sˈAs βaxˈaɾon. la ˈunika ke suβjˈo fwˈe la pasˈaða, apˈenas sˈeɾo kˈoma ðjˈes."
+  },
+  {
+   "k": "g1",
+   "sub": "¿Qué empujó para abajo? El pollo: −3,98%. Y las verduras: −3%.",
+   "say": "¿Qué empujó para abajo? Sobre todo el pollo: menos tres coma noventa y ocho por ciento. Y las verduras: menos tres.",
+   "start": 58.664,
+   "end": 65.119,
+   "dur": 6.455,
+   "ps": "¿kˈe ˌempuxˈo pˌaɾa aβˈaxo? sˌoβɾe tˈoðo el pˈoʃo: mˈenos tɾˈes kˈoma noβˈɛnta i ˈoʧo poɾ sjˈɛnto. i las βeɾðˈuɾas: mˈenos tɾˈes."
+  },
+  {
+   "k": "g2",
+   "sub": "Lo que más subió: limpieza, +1,58%. Después, azúcar y dulces: +1,23%.",
+   "say": "Lo que más subió fue limpieza: más uno coma cincuenta y ocho. Después, azúcar y dulces: más uno coma veintitrés.",
+   "start": 65.419,
+   "end": 71.998,
+   "dur": 6.578,
+   "ps": "lo ke mˈas suβjˈo fwˈe limpjˈesa: mˈas ˈuno kˈoma sinkwˈɛnta i ˈoʧo. despwˈes, asˈukaɾ i ðˈulses: mˈas ˈuno kˈoma βˌAntitɾˈes."
+  },
+  {
+   "k": "g3",
+   "sub": "La carne vacuna, lo que más pesa en la canasta: quieta (−0,04%).",
+   "say": "La carne vacuna, lo que más pesa en la canasta, quedó quieta.",
+   "gap": 0.7,
+   "start": 72.298,
+   "end": 75.611,
+   "dur": 3.313,
+   "ps": "la kˈaɾne βakˈuna, lo ke mˈas pˈesa en la kanˈasta, keðˈo kjˈeta."
+  },
+  {
+   "k": "u1",
+   "sub": "¿Y qué subió? Arroz Lucchetti largo fino de 1 kilo, en ChangoMás: de $1.567 a $2.439, de un día para el otro.",
+   "say": "¿Y qué subió? Arroz Lucchetti largo fino de un kilo, en ChangoMás: de mil quinientos sesenta y siete a dos mil cuatrocientos treinta y nueve pesos, de un día para el otro.",
+   "start": 76.311,
+   "end": 85.48,
+   "dur": 9.17,
+   "ps": "¿i kˈe suβjˈo? arˈos lukʧˈetti lˈaɾɣo fˈino ðe ˈuŋ kˈilo, en ʧˈaŋɡo mˈas: de mˈil kinjˈɛntos sesˈɛnta i sjˈete a ðˈos mˈil kwˌatɾosjˈɛntos tɾˈAnta i nwˈeβe pˈesos, de ˈun dˈia pˌaɾa el ˈotɾo."
+  },
+  {
+   "k": "u2",
+   "sub": "El lunes 14 terminó la oferta y, además, subió el precio de lista: de $2.239 a $2.439.",
+   "say": "El lunes catorce terminó la oferta. Y además subió el precio de lista: de dos mil doscientos treinta y nueve a dos mil cuatrocientos treinta y nueve.",
+   "start": 85.78,
+   "end": 94.207,
+   "dur": 8.427,
+   "ps": "el lˈunes katˈoɾse tˌeɾminˈo la ofˈeɾta. i ˌaðemˈas suβjˈo el pɾˈesjo ðe lˈista: de ðˈos mˈil ðosjˈɛntos tɾˈAnta i nwˈeβe a ðˈos mˈil kwˌatɾosjˈɛntos tɾˈAnta i nwˈeβe."
+  },
+  {
+   "k": "u3",
+   "sub": "Ese mismo lunes, en Día, el mismo arroz también subió de lista: de $2.240 a $2.442.",
+   "say": "Ese mismo lunes, en Día, el mismo arroz también subió de lista: de dos mil doscientos cuarenta a dos mil cuatrocientos cuarenta y dos.",
+   "start": 94.507,
+   "end": 102.112,
+   "dur": 7.605,
+   "ps": "ˈese mˈismo lˈunes, en dˈia, el mˈismo arˈos tambjˈen suβjˈo ðe lˈista: de ðˈos mˈil ðosjˈɛntos kwaɾˈɛnta a ðˈos mˈil kwˌatɾosjˈɛntos kwaɾˈɛnta i ðˈos."
+  },
+  {
+   "k": "u4",
+   "sub": "Pero el miércoles 16, Día lo puso en oferta: $1.587. El sábado: $1.587 en Día y $2.439 en ChangoMás.",
+   "say": "Pero el miércoles dieciséis, Día lo puso en oferta: mil quinientos ochenta y siete. El sábado, mil quinientos ochenta y siete en Día, y dos mil cuatrocientos treinta y nueve en ChangoMás.",
+   "gap": 0.7,
+   "start": 102.412,
+   "end": 112.865,
+   "dur": 10.454,
+   "ps": "pˌeɾo el mjˈeɾkoles ðjˌesisˈeis, dˈia lo pˈuso en ofˈeɾta: mˈil kinjˈɛntos oʧˈɛnta i sjˈete. el sˈaβaðo, mˈil kinjˈɛntos oʧˈɛnta i sjˈete en dˈia, i ðˈos mˈil kwˌatɾosjˈɛntos tɾˈAnta i nwˈeβe en ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "d1",
+   "sub": "¿Y qué bajó? El pollo entero en ChangoMás: de $3.789 a $2.989 el kilo, desde el viernes 18.",
+   "say": "¿Y qué bajó? El pollo entero en ChangoMás: de tres mil setecientos ochenta y nueve a dos mil novecientos ochenta y nueve el kilo, desde el viernes dieciocho.",
+   "start": 113.565,
+   "end": 122.155,
+   "dur": 8.59,
+   "ps": "¿i kˈe βaxˈo? el pˈoʃo entˈeɾo en ʧˈaŋɡo mˈas: de tɾˈes mˈil sˌetesjˈɛntos oʧˈɛnta i nwˈeβe a ðˈos mˈil nˌoβesjˈɛntos oʧˈɛnta i nwˈeβe el kˈilo, dˌesðe el βjˈeɾnes ðjesjˈoʧo."
+  },
+  {
+   "k": "d2",
+   "sub": "Ese mismo viernes, en Carrefour, el pollo entero congelado: de $3.979 a $2.989. El mismo precio.",
+   "say": "Ese mismo viernes, en Carrefour, el pollo entero congelado: de tres mil novecientos setenta y nueve a dos mil novecientos ochenta y nueve. El mismo precio.",
+   "start": 122.455,
+   "end": 131.294,
+   "dur": 8.84,
+   "ps": "ˈese mˈismo βjˈeɾnes, en kˌarefˈowɾ, el pˈoʃo entˈeɾo kˌoŋxelˈaðo: de tɾˈes mˈil nˌoβesjˈɛntos setˈɛnta i nwˈeβe a ðˈos mˈil nˌoβesjˈɛntos oʧˈɛnta i nwˈeβe. el mˈismo pɾˈesjo."
+  },
+  {
+   "k": "d3",
+   "sub": "Las dos son ofertas: la lista no cambió. En Día, el pollo entero siguió en $4.390 toda la semana.",
+   "say": "Las dos son ofertas: el precio de lista no cambió. En Día, el pollo entero siguió en cuatro mil trescientos noventa toda la semana.",
+   "start": 131.594,
+   "end": 138.721,
+   "dur": 7.127,
+   "ps": "las ðˈos sˈon ofˈeɾtas: el pɾˈesjo ðe lˈista nˈo kambjˈo. en dˈia, el pˈoʃo entˈeɾo siɣjˈo en kwˈatɾo mˈil tɾesjˈɛntos noβˈɛnta tˈoða la semˈana."
+  },
+  {
+   "k": "d4",
+   "sub": "Y el tomate redondo de 500 g en ChangoMás: de $4.299 el sábado 12 a $2.249 desde el jueves 17. Acá bajó también la lista.",
+   "say": "Y el tomate redondo de quinientos gramos, en ChangoMás: de cuatro mil doscientos noventa y nueve el sábado doce, a dos mil doscientos cuarenta y nueve desde el jueves diecisiete. Acá bajó también el precio de lista.",
+   "gap": 0.7,
+   "start": 139.022,
+   "end": 150.622,
+   "dur": 11.6,
+   "ps": "i el tomˈate reðˈondo ðe kinjˈɛntos ɣɾˈamos, en ʧˈaŋɡo mˈas: de kwˈatɾo mˈil ðosjˈɛntos noβˈɛnta i nwˈeβe el sˈaβaðo ðˈose, a ðˈos mˈil ðosjˈɛntos kwaɾˈɛnta i nwˈeβe ðˌesðe el xwˈeβes ðjˌesisjˈete. akˈa βaxˈo tambjˈen el pɾˈesjo ðe lˈista."
+  },
+  {
+   "k": "b1",
+   "sub": "Ahora, la pasta dental del principio. Colgate Luminous White, 140 g. Mismo código de barras.",
+   "say": "Ahora, la pasta dental del principio. Colgate Luminous White, de ciento cuarenta gramos. Mismo código de barras.",
+   "start": 151.322,
+   "end": 157.702,
+   "dur": 6.38,
+   "ps": "aˈoɾa, la pˈasta ðentˈal ðel pɾinsˈipjo. kolɣˈate lˌuminˈows wˈite, de sjˈɛnto kwaɾˈɛnta ɣɾˈamos. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "b2",
+   "sub": "En Día, precio promedio: de $8.685 a $10.898. +25,5%. Su oferta terminó el martes 15.",
+   "say": "En Día, precio promedio: de ocho mil seiscientos ochenta y cinco a diez mil ochocientos noventa y ocho. Más veinticinco coma cinco por ciento. Su oferta terminó el martes quince.",
+   "start": 158.002,
+   "end": 168.253,
+   "dur": 10.251,
+   "ps": "en dˈia, pɾˈesjo pɾomˈeðjo: de ˈoʧo mˈil sAsjˈɛntos oʧˈɛnta i sˈinko a ðjˈes mˈil ˌoʧosjˈɛntos noβˈɛnta i ˈoʧo. mˈas βˌAntisˈinko kˈoma sˈinko poɾ sjˈɛnto. su ofˈeɾta tˌeɾminˈo el mˈaɾtes kˈinse."
+  },
+  {
+   "k": "b3",
+   "sub": "En Carrefour: de $10.115 a $8.330. −17,6%. Tuvo 35% de descuento casi toda la semana.",
+   "say": "En Carrefour: de diez mil ciento quince a ocho mil trescientos treinta. Menos diecisiete coma seis. Tuvo treinta y cinco por ciento de descuento casi toda la semana.",
+   "start": 168.553,
+   "end": 177.93,
+   "dur": 9.376,
+   "ps": "en kˌarefˈowɾ: de ðjˈes mˈil sjˈɛnto kˈinse a ˈoʧo mˈil tɾesjˈɛntos tɾˈAnta. mˈenos ðjˌesisjˈete kˈoma sˈAs. tˈuβo tɾˈAnta i sˈinko poɾ sjˈɛnto ðe ðeskwˈɛnto kˈasi tˈoða la semˈana."
+  },
+  {
+   "k": "b4",
+   "sub": "Sin oferta: Carrefour $11.900, ChangoMás $11.919, Día $11.920, Jumbo $11.922. Casi idénticos.",
+   "say": "Sin oferta: Carrefour, once mil novecientos. ChangoMás, once mil novecientos diecinueve. Día, once mil novecientos veinte. Jumbo, once mil novecientos veintidós. Casi idénticos.",
+   "start": 178.23,
+   "end": 188.457,
+   "dur": 10.228,
+   "ps": "sin ofˈeɾta: kˌarefˈowɾ, ˈonse mˈil nˌoβesjˈɛntos. ʧˈaŋɡo mˈas, ˈonse mˈil nˌoβesjˈɛntos ðjˌesinwˈeβe. dˈia, ˈonse mˈil nˌoβesjˈɛntos βˈAnte. xˈumbo, ˈonse mˈil nˌoβesjˈɛntos βˌAntiðˈos. kˈasi iðˈentikos."
+  },
+  {
+   "k": "b5",
+   "sub": "La diferencia la hacen las ofertas: el sábado 19, $7.735 en Carrefour y unos $11.920 en los otros tres.",
+   "say": "La diferencia la hacen las ofertas. El sábado diecinueve: siete mil setecientos treinta y cinco en Carrefour, y unos once mil novecientos veinte en los otros tres.",
+   "gap": 0.7,
+   "start": 188.757,
+   "end": 197.986,
+   "dur": 9.228,
+   "ps": "la ðˌifeɾˈɛnsja la ˈasen las ofˈeɾtas. el sˈaβaðo ðjˌesinwˈeβe: sjˈete mˈil sˌetesjˈɛntos tɾˈAnta i sˈinko en kˌarefˈowɾ, i ˈunos ˈonse mˈil nˌoβesjˈɛntos βˈAnte en los ˈotɾos tɾˈes."
+  },
+  {
+   "k": "s1",
+   "sub": "¿Qué cadena se movió más? De las cuatro, Día fue la única que subió: +0,43%.",
+   "say": "¿Qué cadena se movió más? De las cuatro, Día fue la única que subió: más cero coma cuarenta y tres.",
+   "start": 198.686,
+   "end": 204.239,
+   "dur": 5.553,
+   "ps": "¿kˈe kaðˈena se moβjˈo mˈas? de las kwˈatɾo, dˈia fwˈe la ˈunika ke suβjˈo: mˈas sˈeɾo kˈoma kwaɾˈɛnta i tɾˈes."
+  },
+  {
+   "k": "s2",
+   "sub": "Carrefour, Jumbo y ChangoMás bajaron, entre −0,52% y −0,59%. Y Carrefour sumó ofertas: de 88 productos en promo por día a 98.",
+   "say": "Carrefour, Jumbo y ChangoMás bajaron, entre cero coma cincuenta y dos y cero coma cincuenta y nueve. Y Carrefour sumó ofertas: de ochenta y ocho productos en promo por día, a noventa y ocho.",
+   "gap": 0.6,
+   "start": 204.539,
+   "end": 215.608,
+   "dur": 11.069,
+   "ps": "kˌarefˈowɾ, xˈumbo i ʧˈaŋɡo mˈas βaxˈaɾon, ˌentɾe sˈeɾo kˈoma sinkwˈɛnta i ðˈos i sˈeɾo kˈoma sinkwˈɛnta i nwˈeβe. i kˌarefˈowɾ sumˈo ofˈeɾtas: de oʧˈɛnta i ˈoʧo pɾoðˈuktos em pɾˈomo poɾ ðˈia, a noβˈɛnta i ˈoʧo."
+  },
+  {
+   "k": "s3",
+   "sub": "¿Dónde salió más barato? Los mismos 319 productos en los cuatro súper. Día: $1.410.773.",
+   "say": "¿Dónde salió más barato? Los mismos trescientos diecinueve productos en los cuatro súper. Día: un millón cuatrocientos diez mil pesos.",
+   "start": 216.208,
+   "end": 223.787,
+   "dur": 7.579,
+   "ps": "¿dˈonde saljˈo mˈas βaɾˈato? los mˈismos tɾesjˈɛntos ðjˌesinwˈeβe pɾoðˈuktos en los kwˈatɾo sˈupeɾ. dˈia: ˈun miʃˈon kwˌatɾosjˈɛntos ðjˈes mˈil pˈesos."
+  },
+  {
+   "k": "s4",
+   "sub": "Carrefour se acercó: 1,8% más (la semana pasada, 3,2%). ChangoMás, +3%. Jumbo, +14,7% por lo mismo.",
+   "say": "Carrefour se acercó: uno coma ocho por ciento más. La semana pasada era tres coma dos. ChangoMás, tres por ciento más. Y Jumbo, catorce coma siete por ciento más, por lo mismo.",
+   "start": 224.087,
+   "end": 234.506,
+   "dur": 10.42,
+   "ps": "kˌarefˈowɾ se ˌaseɾkˈo: ˈuno kˈoma ˈoʧo poɾ sjˈɛnto mˈas. la semˈana pasˈaða ˈeɾa tɾˈes kˈoma ðˈos. ʧˈaŋɡo mˈas, tɾˈes poɾ sjˈɛnto mˈas. i xˈumbo, katˈoɾse kˈoma sjˈete poɾ sjˈɛnto mˈas, poɾ lo mˈismo."
+  },
+  {
+   "k": "s5",
+   "sub": "Pero producto por producto, ChangoMás fue el más barato en 130; Día, en 125 (con empates).",
+   "say": "Pero producto por producto, ChangoMás fue el más barato en ciento treinta. Y Día, en ciento veinticinco.",
+   "gap": 0.7,
+   "start": 234.806,
+   "end": 240.591,
+   "dur": 5.784,
+   "ps": "pˌeɾo pɾoðˈukto poɾ pɾoðˈukto, ʧˈaŋɡo mˈas fwˈe el mˈas βaɾˈato en sjˈɛnto tɾˈAnta. i ðˈia, en sjˈɛnto βˌAntisˈinko."
+  },
+  {
+   "k": "e1",
+   "sub": "En resumen: el súper bajó 0,21%, bajaron el pollo y las verduras, y las ofertas hicieron toda la diferencia.",
+   "say": "En resumen: el súper bajó cero coma veintiuno por ciento, bajaron el pollo y las verduras, y las ofertas hicieron toda la diferencia.",
+   "start": 241.291,
+   "end": 248.874,
+   "dur": 7.583,
+   "ps": "en resˈumen: el sˈupeɾ βaxˈo sˈeɾo kˈoma βAntjˈuno poɾ sjˈɛnto, baxˈaɾon el pˈoʃo i las βeɾðˈuɾas, i las ofˈeɾtas isjˈeɾon tˈoða la ðˌifeɾˈɛnsja."
+  },
+  {
+   "k": "e2",
+   "sub": "El 1 de enero: el informe de diciembre, la inflación del súper del mes.",
+   "say": "El primero de enero sale el informe de diciembre: la inflación del súper del mes.",
+   "start": 249.174,
+   "end": 253.678,
+   "dur": 4.504,
+   "ps": "el pɾimˈeɾo ðe enˈeɾo sˈale el infˈoɾme ðe ðisjˈembɾe: la ˌimflasjˈon del sˈupeɾ ðel mˈes."
+  },
+  {
+   "k": "e3",
+   "sub": "Un reporte nuevo cada domingo. Suscribite. Datos en lacanastaindex.com",
+   "say": "Un reporte nuevo cada domingo. Suscribite. Todos los datos, en la canasta index punto com.",
+   "start": 253.978,
+   "end": 259.309,
+   "dur": 5.331,
+   "ps": "ˈun repˈoɾte nwˈeβo kˈaða ðomˈiŋɡo. sˌuskɾiβˈite. tˈoðos los ðˈatos, en la kanˈasta indˈeks pˈunto kˈom."
+  }
+ ]
+}

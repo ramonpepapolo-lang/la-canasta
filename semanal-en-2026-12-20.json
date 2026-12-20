@@ -1,0 +1,195 @@
+{
+ "lang": "en",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Weekly report. Week of 13 to 19 December.",
+   "say": "Weekly report. The week of December thirteenth to nineteenth.",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "The same toothpaste has almost the same list price at all four supermarkets: about $11,900.",
+   "say": "The same toothpaste has almost the same list price at all four supermarkets: about eleven thousand nine hundred pesos."
+  },
+  {
+   "k": "i3",
+   "sub": "But on Saturday, at one of them, it cost $7,735.",
+   "say": "But on Saturday, at one of them, it cost seven thousand seven hundred and thirty five.",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "And groceries overall went down again. What happened? Let's go step by step.",
+   "say": "And groceries overall went down again. What happened? Let's take it step by step.",
+   "gap": 0.7
+  },
+  {
+   "k": "n1",
+   "sub": "Every product, at the same store, against the week before (6 to 12 December).",
+   "say": "We compare every product, at the same store, against its price the week before, December sixth to twelfth."
+  },
+  {
+   "k": "n2",
+   "sub": "3,163 products compared.",
+   "say": "Three thousand one hundred and sixty three products."
+  },
+  {
+   "k": "n3",
+   "sub": "Result: −0.21%. Down again.",
+   "say": "The result: down zero point two one percent. Down again."
+  },
+  {
+   "k": "n4",
+   "sub": "At the list price, without deals: +0.10%.",
+   "say": "At the list price, without deals, up zero point one zero."
+  },
+  {
+   "k": "n5",
+   "sub": "816 went up. 504 went down. 1,843 stayed the same.",
+   "say": "Eight hundred and sixteen products went up. Five hundred and four went down. And one thousand eight hundred and forty three stayed the same."
+  },
+  {
+   "k": "n6",
+   "sub": "Day to day: the peak was Tuesday the 15th (99.94). The low, Friday the 18th (98.54).",
+   "say": "Day to day, the peak was Tuesday the fifteenth. And the low, Friday the eighteenth."
+  },
+  {
+   "k": "n7",
+   "sub": "Is that a lot? Of the last seven weeks, six went down. The only one that went up was last week: +0.10%.",
+   "say": "Is that a lot? Of the last seven weeks, six went down. The only one that went up was last week, by just zero point one.",
+   "gap": 0.7
+  },
+  {
+   "k": "g1",
+   "sub": "What pulled it down? Chicken: −3.98%. And vegetables: −3%.",
+   "say": "What pulled it down? Mostly chicken: down three point nine eight percent. And vegetables, down three."
+  },
+  {
+   "k": "g2",
+   "sub": "What rose most: cleaning, +1.58%. Then sugar and sweets: +1.23%.",
+   "say": "What rose the most was cleaning: up one point five eight. Then sugar and sweets, up one point two three."
+  },
+  {
+   "k": "g3",
+   "sub": "Beef, the biggest weight in the basket: still (−0.04%).",
+   "say": "Beef, the biggest weight in the basket, stayed still.",
+   "gap": 0.7
+  },
+  {
+   "k": "u1",
+   "sub": "So what went up? Lucchetti long grain rice, 1 kilo, at ChangoMás: from $1,567 to $2,439, overnight.",
+   "say": "So what went up? Lucchetti long grain rice, one kilo, at Chango Mas: from one thousand five hundred and sixty seven to two thousand four hundred and thirty nine pesos, overnight."
+  },
+  {
+   "k": "u2",
+   "sub": "On Monday the 14th the deal ended, and the list price also went up: from $2,239 to $2,439.",
+   "say": "On Monday the fourteenth the deal ended. And the list price also went up, from two thousand two hundred and thirty nine to two thousand four hundred and thirty nine."
+  },
+  {
+   "k": "u3",
+   "sub": "That same Monday, at Día, the same rice also went up on the list: from $2,240 to $2,442.",
+   "say": "That same Monday, at Dee-ah, the same rice also went up on the list: from two thousand two hundred and forty to two thousand four hundred and forty two."
+  },
+  {
+   "k": "u4",
+   "sub": "But on Wednesday the 16th, Día put it on offer: $1,587. On Saturday: $1,587 at Día and $2,439 at ChangoMás.",
+   "say": "But on Wednesday the sixteenth, Dee-ah put it on offer: one thousand five hundred and eighty seven. On Saturday, one thousand five hundred and eighty seven at Dee-ah, and two thousand four hundred and thirty nine at Chango Mas.",
+   "gap": 0.7
+  },
+  {
+   "k": "d1",
+   "sub": "And what went down? Whole chicken at ChangoMás: from $3,789 to $2,989 a kilo, from Friday the 18th.",
+   "say": "And what went down? Whole chicken at Chango Mas: from three thousand seven hundred and eighty nine to two thousand nine hundred and eighty nine a kilo, from Friday the eighteenth."
+  },
+  {
+   "k": "d2",
+   "sub": "That same Friday, at Carrefour, frozen whole chicken: from $3,979 to $2,989. The same price.",
+   "say": "That same Friday, at Carrefour, frozen whole chicken: from three thousand nine hundred and seventy nine to two thousand nine hundred and eighty nine. The same price."
+  },
+  {
+   "k": "d3",
+   "sub": "Both are deals: the list price did not change. At Día, whole chicken stayed at $4,390 all week.",
+   "say": "Both are deals: the list price did not change. At Dee-ah, whole chicken stayed at four thousand three hundred and ninety all week."
+  },
+  {
+   "k": "d4",
+   "sub": "And round tomatoes, 500 g, at ChangoMás: from $4,299 on Saturday the 12th to $2,249 from Thursday the 17th. Here the list price fell too.",
+   "say": "And round tomatoes, five hundred grams, at Chango Mas: from four thousand two hundred and ninety nine on Saturday the twelfth, to two thousand two hundred and forty nine from Thursday the seventeenth. Here the list price fell too.",
+   "gap": 0.7
+  },
+  {
+   "k": "b1",
+   "sub": "Now, the toothpaste from the start. Colgate Luminous White, 140 g. Same barcode.",
+   "say": "Now, the toothpaste from the start. Colgate Luminous White, one hundred and forty grams. Same barcode."
+  },
+  {
+   "k": "b2",
+   "sub": "At Día, average price: from $8,685 to $10,898. +25.5%. Its deal ended on Tuesday the 15th.",
+   "say": "At Dee-ah, the average price: from eight thousand six hundred and eighty five to ten thousand eight hundred and ninety eight. Up twenty five point five percent. Its deal ended on Tuesday the fifteenth."
+  },
+  {
+   "k": "b3",
+   "sub": "At Carrefour: from $10,115 to $8,330. −17.6%. It had 35% off almost all week.",
+   "say": "At Carrefour: from ten thousand one hundred and fifteen to eight thousand three hundred and thirty. Down seventeen point six. It had thirty five percent off almost all week."
+  },
+  {
+   "k": "b4",
+   "sub": "List price: Carrefour $11,900, ChangoMás $11,919, Día $11,920, Jumbo $11,922. Almost identical.",
+   "say": "The list price: Carrefour, eleven thousand nine hundred. Chango Mas, eleven thousand nine hundred and nineteen. Dee-ah, eleven thousand nine hundred and twenty. Jumbo, eleven thousand nine hundred and twenty two. Almost identical."
+  },
+  {
+   "k": "b5",
+   "sub": "The deals make the difference: on Saturday the 19th, $7,735 at Carrefour and about $11,920 at the other three.",
+   "say": "The deals make the difference. On Saturday the nineteenth: seven thousand seven hundred and thirty five at Carrefour, and about eleven thousand nine hundred and twenty at the other three.",
+   "gap": 0.7
+  },
+  {
+   "k": "s1",
+   "sub": "Which chain moved most? Of the four, Día was the only one that went up: +0.43%.",
+   "say": "Which chain moved the most? Of the four, Dee-ah was the only one that went up: zero point four three percent."
+  },
+  {
+   "k": "s2",
+   "sub": "Carrefour, Jumbo and ChangoMás went down, between −0.52% and −0.59%. And Carrefour added deals: from 88 products on offer per day to 98.",
+   "say": "Carrefour, Jumbo and Chango Mas went down, between zero point five two and zero point five nine. And Carrefour added deals: from eighty eight products on offer per day, to ninety eight.",
+   "gap": 0.6
+  },
+  {
+   "k": "s3",
+   "sub": "Where was it cheapest? The same 319 products at all four. Día: $1,410,773.",
+   "say": "Where was it cheapest? The same three hundred and nineteen products at all four supermarkets. Dee-ah: one million four hundred and ten thousand pesos."
+  },
+  {
+   "k": "s4",
+   "sub": "Carrefour got closer: 1.8% more (last week, 3.2%). ChangoMás, +3%. Jumbo, +14.7% for the same things.",
+   "say": "Carrefour got closer: one point eight percent more. Last week it was three point two. Chango Mas, three percent more. And Jumbo, fourteen point seven percent more, for the same things."
+  },
+  {
+   "k": "s5",
+   "sub": "But product by product, ChangoMás was cheapest on 130; Día, on 125 (with ties).",
+   "say": "But product by product, Chango Mas was the cheapest on one hundred and thirty. And Dee-ah, on one hundred and twenty five.",
+   "gap": 0.7
+  },
+  {
+   "k": "e1",
+   "sub": "In short: groceries fell 0.21%, chicken and vegetables went down, and deals made all the difference.",
+   "say": "In short: groceries fell zero point two one percent, chicken and vegetables went down, and deals made all the difference."
+  },
+  {
+   "k": "e2",
+   "sub": "On 1 January: the December report, supermarket inflation for the month.",
+   "say": "On January first, the December report comes out: supermarket inflation for the month."
+  },
+  {
+   "k": "e3",
+   "sub": "A new report every Sunday. Subscribe. Data at lacanastaindex.com",
+   "say": "A new report every Sunday. Subscribe. All the data, at la canasta index dot com."
+  }
+ ]
+}

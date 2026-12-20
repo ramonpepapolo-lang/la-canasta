@@ -26,10 +26,10 @@
   "complete": false,
   "days_of_data": 19,
   "publishable": false,
-  "inflation": -0.35,
+  "inflation": -0.33,
   "method": "week",
   "main_kind": "regular",
   "inflation_other": -0.62,
-  "inflation_core": 0.98
+  "inflation_core": 1.0
  }
 ]

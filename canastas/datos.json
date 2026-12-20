@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 16707.43,
+     "total": 16743.43,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -172,8 +172,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 2990.0,
-       "cost": 358.8,
+       "unit_price": 3290.0,
+       "cost": 394.8,
        "name": "Tomate x kg.",
        "sku_id": "8051",
        "promo": true
@@ -253,7 +253,7 @@
      "fixed_total": 3065.0
     },
     "Jumbo": {
-     "total": 19715.66,
+     "total": 19490.66,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -272,10 +272,10 @@
        "ing": "vacio",
        "qty": 0.15,
        "fixed": false,
-       "unit_price": 19499.0,
-       "cost": 2924.85,
-       "name": "Vacio De Novillito Ca-cong.",
-       "sku_id": "311326",
+       "unit_price": 17999.0,
+       "cost": 2699.85,
+       "name": "Vacio",
+       "sku_id": "348402",
        "promo": false
       },
       {
@@ -862,7 +862,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 36588.14,
+     "total": 36703.64,
      "complete": false,
      "missing": [
       "pollo",
@@ -940,10 +940,10 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2489.0,
-       "cost": 1244.5,
-       "name": "Arroz parboil Lucchetti 1 kg.",
-       "sku_id": "157166",
+       "unit_price": 2300.0,
+       "cost": 1150.0,
+       "name": "Arroz parboil Dos Hermanos bolsa 1 kg.",
+       "sku_id": "53148",
        "promo": false
       },
       {
@@ -986,8 +986,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 2990.0,
-       "cost": 2093.0,
+       "unit_price": 3290.0,
+       "cost": 2303.0,
        "name": "Tomate x kg.",
        "sku_id": "8051",
        "promo": true
@@ -1060,7 +1060,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 44065.27,
+     "total": 43731.94,
      "complete": false,
      "missing": [
       "leche"
@@ -1087,10 +1087,10 @@
        "ing": "yogur",
        "qty": 1,
        "fixed": false,
-       "unit_price": 5500.0,
-       "cost": 5500.0,
-       "name": "Yogur Milkaut Zero Vainilla Sachet 900g",
-       "sku_id": "3094001",
+       "unit_price": 5166.67,
+       "cost": 5166.67,
+       "name": "Yogur Frutilla Sachet X 900 Gr Ilolay",
+       "sku_id": "3066301",
        "promo": false
       },
       {
@@ -1789,7 +1789,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 46598.65,
+     "total": 46504.15,
      "complete": false,
      "missing": [
       "pollo"
@@ -1810,10 +1810,10 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2489.0,
-       "cost": 1244.5,
-       "name": "Arroz parboil Lucchetti 1 kg.",
-       "sku_id": "157166",
+       "unit_price": 2300.0,
+       "cost": 1150.0,
+       "name": "Arroz parboil Dos Hermanos bolsa 1 kg.",
+       "sku_id": "53148",
        "promo": false
       },
       {
@@ -2169,7 +2169,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 49375.0,
+     "total": 48655.6,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2178,11 +2178,11 @@
        "ing": "fideos",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2398.0,
-       "cost": 2398.0,
+       "unit_price": 1678.6,
+       "cost": 1678.6,
        "name": "Fideos Favorita Dedalitos 500g",
        "sku_id": "220864",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "arroz",

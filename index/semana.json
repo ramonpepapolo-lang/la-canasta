@@ -1,15 +1,15 @@
 {
  "ready": true,
- "days_of_data": 57,
+ "days_of_data": 58,
  "now": [
-  "2026-12-13",
-  "2026-12-19"
+  "2026-12-14",
+  "2026-12-20"
  ],
  "before": [
-  "2026-12-06",
-  "2026-12-12"
+  "2026-12-07",
+  "2026-12-13"
  ],
- "paid": -0.21,
- "regular": 0.1,
- "products_compared": 3163
+ "paid": -0.31,
+ "regular": 0.22,
+ "products_compared": 3164
 }

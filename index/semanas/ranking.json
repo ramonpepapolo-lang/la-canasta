@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-15",
-   "2026-12-19"
+   "2026-12-20"
   ],
-  "days_of_data": 5,
-  "n_products": 323,
+  "days_of_data": 6,
+  "n_products": 341,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1425256.84,
+    "total": 1504382.46,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1449749.5,
-    "pct": 1.72
+    "total": 1531923.55,
+    "pct": 1.83
    },
    {
     "shop": "ChangoMas",
-    "total": 1460401.3,
-    "pct": 2.47
+    "total": 1532649.81,
+    "pct": 1.88
    },
    {
     "shop": "Jumbo",
-    "total": 1629767.6,
-    "pct": 14.35
+    "total": 1722967.17,
+    "pct": 14.53
    }
   ],
   "cheapest_count": {
-   "Carrefour": 116,
+   "Carrefour": 120,
    "Jumbo": 9,
-   "ChangoMas": 127,
-   "Dia": 118
+   "ChangoMas": 141,
+   "Dia": 121
   },
   "examples": [
    {
@@ -47,17 +47,17 @@
     "low_shop": "Dia",
     "low": 3593.0,
     "high_shop": "ChangoMas",
-    "high": 8500.38,
-    "pct": 136.6
+    "high": 9662.1,
+    "pct": 168.9
    },
    {
     "ean": "7790070431431",
     "name": "Arroz doble Gallo 500 g.",
     "low_shop": "Dia",
-    "low": 1202.4,
+    "low": 1182.92,
     "high_shop": "Jumbo",
     "high": 2450.0,
-    "pct": 103.8
+    "pct": 107.1
    },
    {
     "ean": "7792590001064",

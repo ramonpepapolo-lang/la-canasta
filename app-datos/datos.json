@@ -1,12 +1,12 @@
 {
- "date": "2026-12-19",
- "previous": "2026-12-18",
+ "date": "2026-12-20",
+ "previous": "2026-12-19",
  "index": {
-  "date": "2026-12-19",
-  "paid": 98.666,
-  "regular": 99.627,
-  "day_change": 0.13,
-  "days_of_data": 57,
+  "date": "2026-12-20",
+  "paid": 98.74,
+  "regular": 99.744,
+  "day_change": 0.08,
+  "days_of_data": 58,
   "series": [
    [
     "2026-10-24",
@@ -286,24 +286,29 @@
    [
     "2026-12-18",
     98.536,
-    99.136
+    99.331
    ],
    [
     "2026-12-19",
     98.666,
-    99.627
+    99.63
+   ],
+   [
+    "2026-12-20",
+    98.74,
+    99.744
    ]
   ],
   "mode": "week",
-  "week_paid": -0.21,
-  "week_regular": 0.08,
+  "week_paid": -0.31,
+  "week_regular": 0.22,
   "now": [
-   "2026-12-13",
-   "2026-12-19"
+   "2026-12-14",
+   "2026-12-20"
   ],
   "before": [
-   "2026-12-06",
-   "2026-12-12"
+   "2026-12-07",
+   "2026-12-13"
   ]
  },
  "ranking": {
@@ -311,252 +316,171 @@
   "label_en": "Week of 15 to 21 December 2026",
   "days": [
    "2026-12-15",
-   "2026-12-19"
+   "2026-12-20"
   ],
-  "n_products": 323,
+  "n_products": 341,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1425256.84,
+    "total": 1504382.46,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1449749.5,
-    "pct": 1.72
+    "total": 1531923.55,
+    "pct": 1.83
    },
    {
     "shop": "ChangoMas",
-    "total": 1460401.3,
-    "pct": 2.47
+    "total": 1532649.81,
+    "pct": 1.88
    },
    {
     "shop": "Jumbo",
-    "total": 1629767.6,
-    "pct": 14.35
+    "total": 1722967.17,
+    "pct": 14.53
    }
   ]
  },
  "down": [
   {
-   "shop": "Dia",
-   "name": "Papas Fritas Lays Clásicas 230 Gr.",
-   "type": "papas_fritas",
-   "before": 9500.0,
-   "now": 5700.0,
-   "pct": -40.0,
+   "shop": "ChangoMas",
+   "name": "Fideos Favorita Dedalitos 500g",
+   "type": "fideos",
+   "before": 1199.0,
+   "now": 839.3,
+   "pct": -30.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Fideos Favorita Tirabuzón 500 G",
+   "type": "fideos",
+   "before": 1199.0,
+   "now": 839.3,
+   "pct": -30.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Aceite De Girasol Natura 3 L",
+   "type": "aceite_girasol",
+   "before": 14929.0,
+   "now": 11943.2,
+   "pct": -20.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Aceite De Girasol Natural 900 Ml",
+   "type": "aceite_girasol",
+   "before": 4719.0,
+   "now": 3775.2,
+   "pct": -20.0,
    "why": "promo_start"
   },
   {
    "shop": "Jumbo",
    "name": "Zapallo Delica",
    "type": "zapallo",
-   "before": 4699.0,
-   "now": 2999.0,
-   "pct": -36.2,
+   "before": 2999.0,
+   "now": 2499.0,
+   "pct": -16.7,
    "why": "price"
   },
   {
    "shop": "Carrefour",
-   "name": "Pasta Dental Colgate Luminous White Brilliant 140 grs",
-   "type": "pasta_dental",
-   "before": 11900.0,
-   "now": 7735.0,
-   "pct": -35.0,
-   "why": "promo_start"
+   "name": "Tomate x kg.",
+   "type": "tomate",
+   "before": 2990.0,
+   "now": 3290.0,
+   "pct": 10.0,
+   "why": "promo_end"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pasta dental Colgate Luminous White Brilliant 90 grs",
-   "type": "pasta_dental",
-   "before": 8100.0,
-   "now": 5265.0,
-   "pct": -35.0,
-   "why": "promo_start"
+   "shop": "Dia",
+   "name": "Morrón Verde x Kg.",
+   "type": "morron",
+   "before": 4990.0,
+   "now": 5690.0,
+   "pct": 14.0,
+   "why": "list_up"
   },
   {
-   "shop": "Carrefour",
-   "name": "Pasta dental Colgate Luminous White charcoal 90 grs",
-   "type": "pasta_dental",
-   "before": 8100.0,
-   "now": 5265.0,
-   "pct": -35.0,
-   "why": "promo_start"
+   "shop": "Dia",
+   "name": "Milanesa Bola de Lomo Envasado al Vacío x Kg.",
+   "type": "milanesa_carne",
+   "before": 14990.0,
+   "now": 18990.0,
+   "pct": 26.7,
+   "why": "list_up"
   },
   {
-   "shop": "Carrefour",
-   "name": "Caldo de Carne Maggi 12 uni",
-   "type": "caldo",
-   "before": 2100.0,
-   "now": 1470.0,
-   "pct": -30.0,
-   "why": "promo_start"
+   "shop": "Dia",
+   "name": "Tomate Redondo x Kg.",
+   "type": "tomate",
+   "before": 3490.0,
+   "now": 4590.0,
+   "pct": 31.5,
+   "why": "list_up"
   },
   {
-   "shop": "Carrefour",
-   "name": "Caldo de Gallina Maggi 12 uni",
-   "type": "caldo",
-   "before": 2100.0,
-   "now": 1470.0,
-   "pct": -30.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Gallina Maggi 6 uni",
-   "type": "caldo",
-   "before": 1200.0,
-   "now": 840.0,
-   "pct": -30.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Verdura Maggi 12 uni",
-   "type": "caldo",
-   "before": 2100.0,
-   "now": 1470.0,
-   "pct": -30.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Caldo de Verdura Maggi 6 uni",
-   "type": "caldo",
-   "before": 1200.0,
-   "now": 840.0,
-   "pct": -30.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Pepino Por Kg Pepino x Kg",
-   "type": "pepino",
-   "before": 1899.0,
-   "now": 1499.0,
-   "pct": -21.1,
-   "why": "price"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Zanahoria Huella Natural x kg.",
-   "type": "zanahoria",
-   "before": 2590.0,
-   "now": 2099.0,
-   "pct": -19.0,
-   "why": "promo_start"
+   "shop": "Dia",
+   "name": "Milanesa bola de Lomo Envasado al Vacío x 1 Kg.",
+   "type": "milanesa_carne",
+   "before": 14990.0,
+   "now": 19900.0,
+   "pct": 32.8,
+   "why": "list_up"
   }
  ],
  "up": [
   {
-   "shop": "Carrefour",
-   "name": "Espinaca x atado",
-   "type": "espinaca",
-   "before": 2319.0,
-   "now": 3290.0,
-   "pct": 41.9,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Palta x uni",
-   "type": "palta",
-   "before": 849.0,
-   "now": 1199.0,
-   "pct": 41.2,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Banana selección x kg.",
-   "type": "banana",
-   "before": 1999.0,
-   "now": 2499.0,
-   "pct": 25.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Lechuga Capuchina x kg.",
-   "type": "lechuga",
-   "before": 2699.0,
-   "now": 3290.0,
-   "pct": 21.9,
-   "why": "list_up"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Limón 1 Kg",
-   "type": "limon",
-   "before": 1724.25,
-   "now": 2099.25,
-   "pct": 21.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Lechuga Capuchina Por Kg",
-   "type": "lechuga",
-   "before": 3299.0,
-   "now": 3899.0,
-   "pct": 18.2,
-   "why": "price"
-  },
-  {
    "shop": "Dia",
-   "name": "Lechuga x Kg.",
-   "type": "lechuga",
-   "before": 3990.0,
-   "now": 4690.0,
-   "pct": 17.5,
+   "name": "Milanesa bola de Lomo Envasado al Vacío x 1 Kg.",
+   "type": "milanesa_carne",
+   "before": 14990.0,
+   "now": 19900.0,
+   "pct": 32.8,
    "why": "list_up"
   },
   {
    "shop": "Dia",
-   "name": "Lechuga Mantecosa x Kg.",
-   "type": "lechuga",
-   "before": 4890.0,
+   "name": "Tomate Redondo x Kg.",
+   "type": "tomate",
+   "before": 3490.0,
+   "now": 4590.0,
+   "pct": 31.5,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Milanesa Bola de Lomo Envasado al Vacío x Kg.",
+   "type": "milanesa_carne",
+   "before": 14990.0,
+   "now": 18990.0,
+   "pct": 26.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Morrón Verde x Kg.",
+   "type": "morron",
+   "before": 4990.0,
    "now": 5690.0,
-   "pct": 16.4,
-   "why": "list_up"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Agua Mineral Sin Gas Sierra De Los Padres 2 Lt",
-   "type": "agua",
-   "before": 2099.0,
-   "now": 2399.0,
-   "pct": 14.3,
+   "pct": 14.0,
    "why": "list_up"
   },
   {
    "shop": "Carrefour",
-   "name": "Alfajor triple Terrabusi clásico 70 g.",
-   "type": "alfajor",
-   "before": 1679.25,
-   "now": 1903.15,
-   "pct": 13.3,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Cacao en polvo Exquisita 800 g.",
-   "type": "cacao",
-   "before": 9700.0,
-   "now": 10900.0,
-   "pct": 12.4,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Brócoli",
-   "type": "brocoli",
-   "before": 6299.0,
-   "now": 6999.0,
-   "pct": 11.1,
-   "why": "price"
+   "name": "Tomate x kg.",
+   "type": "tomate",
+   "before": 2990.0,
+   "now": 3290.0,
+   "pct": 10.0,
+   "why": "promo_end"
   }
  ],
- "n_down": 19,
- "n_up": 32
+ "n_down": 5,
+ "n_up": 5
 }

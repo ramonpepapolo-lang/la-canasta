@@ -1,0 +1,70 @@
+{
+ "total": 24.965,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma mesa de Nochebuena.",
+   "say": "La misma mesa de Nochebuena.",
+   "start": 0.12,
+   "end": 1.758,
+   "dur": 1.638,
+   "ps": "la mˈisma mˈesa ðe nˌoʧeβwˈena."
+  },
+  {
+   "k": "h2",
+   "sub": "$214.009 en Carrefour, $237.904 en Jumbo.",
+   "say": "Doscientos catorce mil en Carrefour, doscientos treinta y ocho mil en Jumbo.",
+   "start": 1.958,
+   "end": 5.979,
+   "dur": 4.02,
+   "ps": "dosjˈɛntos katˈoɾse mˈil en kˌarefˈowɾ, dosjˈɛntos tɾˈAnta i ˈoʧo mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "40 productos. ChangoMás, $214.996. Día, $221.798.",
+   "say": "Cuarenta productos. ChangoMás, doscientos quince mil. Día, doscientos veintidós mil.",
+   "start": 6.179,
+   "end": 10.793,
+   "dur": 4.614,
+   "ps": "kwaɾˈɛnta pɾoðˈuktos. ʧˈaŋɡo mˈas, dosjˈɛntos kˈinse mˈil. dˈia, dosjˈɛntos βˌAntiðˈos mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ayer, el más barato era Día.",
+   "say": "Pero ayer, el más barato era Día.",
+   "gap": 0.25,
+   "start": 10.993,
+   "end": 12.96,
+   "dur": 1.968,
+   "ps": "pˌeɾo aʃˈeɾ, el mˈas βaɾˈato ˈeɾa ðˈia."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy se le terminaron 15 ofertas: la mesa subió $25.512.",
+   "say": "Hoy se le terminaron quince ofertas: la mesa subió veinticinco mil quinientos.",
+   "start": 13.21,
+   "end": 17.54,
+   "dur": 4.329,
+   "ps": "ˈoɪ se le tˌeɾminˈaɾon kˈinse ofˈeɾtas: la mˈesa suβjˈo βˌAntisˈinko mˈil kinjˈɛntos."
+  },
+  {
+   "k": "p1",
+   "sub": "Elegir bien, son $23.895.",
+   "say": "Elegir bien, son veintitrés mil novecientos pesos.",
+   "start": 17.74,
+   "end": 20.499,
+   "dur": 2.759,
+   "ps": "ˌelexˈiɾ βjˈen, sˈom bˌAntitɾˈes mˈil nˌoβesjˈɛntos pˈesos."
+  },
+  {
+   "k": "p2",
+   "sub": "Por mes, con Año Nuevo, $47.791.",
+   "say": "Por mes, con Año Nuevo, casi cuarenta y ocho mil.",
+   "start": 20.699,
+   "end": 23.465,
+   "dur": 2.766,
+   "ps": "poɾ mˈes, kon ˈaɲo nwˈeβo, kˈasi kwaɾˈɛnta i ˈoʧo mˈil."
+  }
+ ]
+}

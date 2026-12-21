@@ -1,0 +1,70 @@
+{
+ "total": 22.415,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma mesa de Nochebuena.",
+   "say": "La misma mesa de Nochebuena.",
+   "start": 0.12,
+   "end": 1.695,
+   "dur": 1.575,
+   "ps": "la mˈisma mˈesa ðe nˌoʧeβwˈena."
+  },
+  {
+   "k": "h2",
+   "sub": "$214.009 en Carrefour, $237.904 en Jumbo.",
+   "say": "Doscientos catorce mil en Carrefour, doscientos treinta y ocho mil en Jumbo.",
+   "start": 1.895,
+   "end": 5.819,
+   "dur": 3.925,
+   "ps": "dosjˈɛntos katˈoɾse mˈil en kˌarefˈowɾ, dosjˈɛntos tɾˈAnta i ˈoʧo mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, $214.996. Día, $221.798.",
+   "say": "ChangoMás, doscientos quince mil. Día, doscientos veintidós mil.",
+   "start": 6.019,
+   "end": 9.5,
+   "dur": 3.481,
+   "ps": "ʧˈaŋɡo mˈas, dosjˈɛntos kˈinse mˈil. dˈia, dosjˈɛntos βˌAntiðˈos mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ayer, el más barato era Día.",
+   "say": "Pero ayer, el más barato era Día.",
+   "gap": 0.25,
+   "start": 9.7,
+   "end": 11.617,
+   "dur": 1.917,
+   "ps": "pˌeɾo aʃˈeɾ, el mˈas βaɾˈato ˈeɾa ðˈia."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy se le terminaron 15 ofertas: subió $25.512.",
+   "say": "Hoy se le terminaron quince ofertas: subió veinticinco mil.",
+   "start": 11.867,
+   "end": 15.095,
+   "dur": 3.228,
+   "ps": "ˈoɪ se le tˌeɾminˈaɾon kˈinse ofˈeɾtas: suβjˈo βˌAntisˈinko mˈil."
+  },
+  {
+   "k": "p1",
+   "sub": "Elegir bien, son $23.895.",
+   "say": "Elegir bien, son veintitrés mil novecientos pesos.",
+   "start": 15.295,
+   "end": 18.029,
+   "dur": 2.733,
+   "ps": "ˌelexˈiɾ βjˈen, sˈom bˌAntitɾˈes mˈil nˌoβesjˈɛntos pˈesos."
+  },
+  {
+   "k": "p2",
+   "sub": "Por mes, con Año Nuevo, $47.791.",
+   "say": "Por mes, con Año Nuevo, casi cuarenta y ocho mil.",
+   "start": 18.229,
+   "end": 20.915,
+   "dur": 2.686,
+   "ps": "poɾ mˈes, kon ˈaɲo nwˈeβo, kˈasi kwaɾˈɛnta i ˈoʧo mˈil."
+  }
+ ]
+}

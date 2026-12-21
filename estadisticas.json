@@ -1,15 +1,15 @@
 {
- "when_utc": "2026-12-20 14:42",
+ "when_utc": "2026-12-21 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6303,
-  "/": 5978,
-  "/precios/": 38,
-  "/canastas/": 31,
-  "/informes.html": 71,
-  "/metodo.html": 44,
+  "TOTAL": 6326,
+  "/": 5993,
+  "/precios/": 40,
+  "/canastas/": 32,
+  "/informes.html": 74,
+  "/metodo.html": 45,
   "/articulos.html": 17,
   "/ramon-pepa.html": 34,
   "/prensa.html": 14,
@@ -17,11 +17,47 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "913",
-  "views_total_text": "268,088",
-  "views_sum_of_videos": 128668,
-  "videos": 83,
+  "subscribers_text": "912",
+  "views_total_text": "268,797",
+  "views_sum_of_videos": 129338,
+  "videos": 86,
   "list": [
+   {
+    "id": "zI-x5sI70SY",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Weekly report: same toothpaste, $11,900 or $7,735 | Week of Dec 13 to 19",
+    "published": "2026-12-21",
+    "views": 0,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "AD42h0vXFY8",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Reporte semanal: misma pasta dental, $11.900 o $7.735 | Semana del 13 al 19 de diciembre",
+    "published": "2026-12-21",
+    "views": 1,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "ocRyD_kDxi4",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismos 12 fiambres: $12.617 más caros en Jumbo que en Carrefour",
+    "published": "2026-12-20",
+    "views": 45,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "2YXhWRYvUGo",
     "debug": null,
@@ -29,7 +65,7 @@
     "player_status": null,
     "title": "Misma higiene personal: $29.327 más cara en Jumbo que en Día",
     "published": "2026-12-19",
-    "views": 60,
+    "views": 58,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -41,9 +77,9 @@
     "player_status": null,
     "title": "We said −0.5%. Argentina's INDEC, 15 days later: −0.5%",
     "published": "2026-12-19",
-    "views": 10,
+    "views": 17,
     "views_exact": true,
-    "likes": 0,
+    "likes": 1,
     "comments": null
    },
    {
@@ -53,7 +89,7 @@
     "player_status": null,
     "title": "Dijimos −0,5%. El INDEC, 15 días después: −0,5%",
     "published": "2026-12-19",
-    "views": 56,
+    "views": 54,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -65,7 +101,7 @@
     "player_status": null,
     "title": "Misma alacena: $13.085 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-18",
-    "views": 15,
+    "views": 16,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -305,7 +341,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
     "published": "",
-    "views": 414,
+    "views": 415,
     "views_exact": true,
     "likes": 3,
     "comments": 7
@@ -317,7 +353,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
     "published": "",
-    "views": 11,
+    "views": 12,
     "views_exact": true,
     "likes": null,
     "comments": null
@@ -965,7 +1001,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 18732,
+    "views": 19053,
     "views_exact": true,
     "likes": 8,
     "comments": null
@@ -1013,7 +1049,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 27713,
+    "views": 28010,
     "views_exact": true,
     "likes": 8,
     "comments": 2
@@ -1028,23 +1064,23 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 108,
-  "tweet_count": 137,
+  "media_count": 112,
+  "tweet_count": 141,
   "tweets_status": 200,
   "last_posts": [
    {
-    "date": "2026-12-19",
-    "text": "Semana del 12 al 19/12 en el súper: el pollo bajó 6,5% (el pollo entero en Jumbo pasó de $",
+    "date": "2026-12-21",
+    "text": "Same toothpaste, without deals: about $11,900 at all 4 supermarkets.\nOn Saturday at Carref",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
     "retweet_count": 0
    },
    {
-    "date": "2026-12-19",
-    "text": "Los mismos 19 productos de higiene, mismo código de barras: $119.073 en Día y $148.400 en ",
+    "date": "2026-12-21",
+    "text": "Misma pasta dental, sin oferta: unos $11.900 en los 4 súper.\nEl sábado, en Carrefour: $7.7",
     "bookmark_count": 0,
     "impression_count": 2,
     "like_count": 0,
@@ -1053,8 +1089,8 @@
     "retweet_count": 0
    },
    {
-    "date": "2026-12-19",
-    "text": "Dec 1: La Canasta said Argentine supermarket prices fell 0.5% in November.\n\nDec 15: INDEC'",
+    "date": "2026-12-20",
+    "text": "En una semana (13 al 20/12), ChangoMás cambió el precio de 56% de sus productos al menos u",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,
@@ -1063,10 +1099,10 @@
     "retweet_count": 0
    },
    {
-    "date": "2026-12-19",
-    "text": "El 1 de diciembre dijimos: el súper bajó 0,5% en noviembre.\n\nEl 15, el INDEC: canasta bási",
+    "date": "2026-12-20",
+    "text": "Los mismos 12 fiambres y salchichas, mismo código de barras: $61.763 en Carrefour y $74.38",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -1077,7 +1113,7 @@
  "email": {
   "status": 200,
   "list_name": "Informe mensual",
-  "subscribers": 10,
+  "subscribers": 11,
   "blacklisted": 0
  }
 }

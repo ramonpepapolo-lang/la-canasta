@@ -1,0 +1,306 @@
+"""Prices in every province for the La Canasta app (lacanastaindex.com/app), from the government's Precios Claros
+(SEPA) file: every branch of the big chains reports its shelf prices every day (Resolución 12/2016).
+
+What it does, once a day:
+1. Downloads the newest SEPA file (datos.produccion.gob.ar, about 320 MB).
+2. For each province, chain and barcode: the typical shelf price (median of that chain's branches in the
+   province) and how many branches have it.
+3. Checks each chain we also collect online (Día, Carrefour, Jumbo, Vea, Disco, ChangoMás, Toledo) against our
+   own prices of the same day. A chain whose prices don't match is left out that day.
+4. Drops a price that is more than 3 times above or below the same product's price everywhere else
+   (a wrong unit or a typo).
+Pharmacies, petrol stations and chains whose data stopped updating are left out.
+
+Writes:
+  --out folder (the app's data, published on the branch "app-sepa", only the latest day):
+    meta.json            date, chains, provinces (branches, chains, towns)
+    p/<prov>/<nn>.json   {barcode: [[chain, price, branches], ...]} cheapest first, nn = last 2 digits
+    n/<nn>.json          {barcode: [name, brand]} for products that aren't in the app's online list
+    control.json         the chain check of step 3
+  data-sepa/<date>.csv.gz  (in the main repo, kept every day) the same prices for the index basket's barcodes,
+                           saved to study adding these chains to the index.
+Run: python sepa_app.py --out /tmp/app-sepa
+"""
+import csv, glob, gzip, io, json, math, os, re, shutil, statistics, sys, time, zipfile
+from collections import defaultdict
+import duckdb, requests
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+API = "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios"
+UA = {"User-Agent": "Mozilla/5.0 (La Canasta; lacanastaindex.com)"}
+WORK = "/tmp/sepa"
+
+PROV = {"AR-A": "Salta", "AR-B": "Buenos Aires", "AR-C": "CABA", "AR-D": "San Luis", "AR-E": "Entre Ríos",
+        "AR-F": "La Rioja", "AR-G": "Santiago del Estero", "AR-H": "Chaco", "AR-J": "San Juan", "AR-K": "Catamarca",
+        "AR-L": "La Pampa", "AR-M": "Mendoza", "AR-N": "Misiones", "AR-P": "Formosa", "AR-Q": "Neuquén",
+        "AR-R": "Río Negro", "AR-S": "Santa Fe", "AR-T": "Tucumán", "AR-U": "Chubut", "AR-V": "Tierra del Fuego",
+        "AR-W": "Corrientes", "AR-X": "Córdoba", "AR-Y": "Jujuy", "AR-Z": "Santa Cruz"}
+PROV_TEXT = {re.sub(r"[^a-z]", "", v.lower().replace("í", "i").replace("é", "e").replace("ó", "o").replace("ú", "u")): k
+             for k, v in PROV.items()}
+PROV_TEXT.update({"capitalfederal": "AR-C", "ciudadautonomadebuenosaires": "AR-C", "caba": "AR-C"})
+
+# SEPA chain name -> (name in the app, online shop it matches for card discounts and the check, or None)
+CHAINS = [
+    (r"^supermercados dia", "Día", "Dia"),
+    (r"^express$", "Carrefour Express", "Carrefour"),
+    (r"^market$", "Carrefour Market", "Carrefour"),
+    (r"^hipermercado carrefour", "Carrefour Hiper", "Carrefour"),
+    (r"^maxi$", "Carrefour Maxi", "Carrefour"),
+    (r"^la anonima", "La Anónima", None),
+    (r"^cooperativa obrera", "Cooperativa Obrera", None),
+    (r"^vea$", "Vea", "Vea"),
+    (r"^disco$", "Disco", "Disco"),
+    (r"^jumbo$", "Jumbo", "Jumbo"),
+    (r"changomas", "ChangoMás", "ChangoMas"),
+    (r"^toledo", "Toledo", "Toledo"),
+    (r"^supermercados comodin", "Comodín", None),
+    (r"^maxi comodin", "Maxi Comodín", None),
+    (r"^mariano max", "Mariano Max", None),
+    (r"^california", "California", None),
+    (r"^topsy", "Topsy", None),
+    (r"^bomba", "Bomba", None),
+]
+# not supermarkets, or data stopped updating (Unicoop: last update June 2025)
+SKIP = r"farmacity|simplicity|axion|deheza|estacion lima|unicoop"
+
+
+def plain(s):
+    s = (s or "").strip().lower()
+    for a, b in zip("áéíóúüñ", "aeiouun"):
+        s = s.replace(a, b)
+    return s
+
+
+def chain_of(name):
+    p = plain(name)
+    if re.search(SKIP, p):
+        return None
+    for rx, app, shop in CHAINS:
+        if re.search(rx, p):
+            return app, shop
+    return None
+
+
+def nice(s):
+    words = (s or "").strip().split()
+    out = []
+    for w in words:
+        lw = w.lower()
+        out.append(lw if out and len(lw) <= 2 and not any(c.isdigit() for c in lw) else lw[:1].upper() + lw[1:])
+    return " ".join(out)
+
+
+def read_small(path):
+    raw = open(path, encoding="utf-8-sig", errors="replace").read().splitlines()
+    return list(csv.DictReader([l for l in raw if l.count("|") >= 2], delimiter="|"))
+
+
+def download():
+    res = [(r.get("last_modified") or r.get("created") or "", r["url"]) for r in requests.get(API, headers=UA, timeout=60).json()["result"]["resources"]
+           if r["url"].endswith(".zip")]
+    res.sort(reverse=True)
+    url = res[0][1]
+    shutil.rmtree(WORK, ignore_errors=True)
+    os.makedirs(WORK)
+    path = os.path.join(WORK, "sepa.zip")
+    for attempt in range(3):
+        try:
+            with requests.get(url, headers=UA, timeout=900, stream=True) as r:
+                r.raise_for_status()
+                with open(path, "wb") as f:
+                    for chunk in r.iter_content(1 << 20):
+                        f.write(chunk)
+            break
+        except Exception as e:
+            print("download failed, trying again:", e)
+            time.sleep(30)
+    print("downloaded", url, round(os.path.getsize(path) / 1e6), "MB")
+    n = 0
+
+    def unpack(z):
+        nonlocal n
+        for name in z.namelist():
+            if name.lower().endswith(".zip"):
+                unpack(zipfile.ZipFile(io.BytesIO(z.read(name))))
+        files = {x.split("/")[-1].lower(): x for x in z.namelist()}
+        if {"comercio.csv", "sucursales.csv", "productos.csv"} <= set(files):
+            n += 1
+            d = os.path.join(WORK, str(n))
+            os.makedirs(d)
+            for k in ("comercio.csv", "sucursales.csv", "productos.csv"):
+                with z.open(files[k]) as src, open(os.path.join(d, k), "wb") as dst:
+                    shutil.copyfileobj(src, dst)
+
+    unpack(zipfile.ZipFile(path))
+    os.remove(path)
+    return n
+
+
+def main():
+    out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else "/tmp/app-sepa"
+    if "--local" in sys.argv:  # for testing: an already unpacked folder
+        global WORK
+        WORK = sys.argv[sys.argv.index("--local") + 1]
+    else:
+        print(download(), "chains' files")
+    # branches
+    branches = []  # (dir, id_comercio, id_bandera, id_sucursal, chain index, prov, town, lat, lon)
+    chains, chain_idx, dates = [], {}, []
+    for d in sorted(glob.glob(os.path.join(WORK, "*/"))):
+        com = read_small(os.path.join(d, "comercio.csv"))
+        names = {(c["id_comercio"], c["id_bandera"]): c.get("comercio_bandera_nombre", "") for c in com}
+        for c in com:
+            m = re.search(r"\d{4}-\d{2}-\d{2}", c.get("comercio_ultima_actualizacion") or "")
+            if m:
+                dates.append(m.group(0))
+        for s in read_small(os.path.join(d, "sucursales.csv")):
+            ch = chain_of(names.get((s.get("id_comercio"), s.get("id_bandera")), ""))
+            if not ch:
+                continue
+            if ch[0] not in chain_idx:
+                chain_idx[ch[0]] = len(chains)
+                chains.append({"name": ch[0], "shop": ch[1]})
+            p = (s.get("sucursales_provincia") or "").strip()
+            if p not in PROV:
+                p = PROV_TEXT.get(re.sub(r"[^a-z]", "", plain(p)), "")
+            try:
+                lat, lon = float(s.get("sucursales_latitud")), float(s.get("sucursales_longitud"))
+                if not (-56 < lat < -21 and -74 < lon < -53):
+                    lat = lon = None
+            except (TypeError, ValueError):
+                lat = lon = None
+            branches.append([d, s["id_comercio"], s["id_bandera"], s["id_sucursal"], chain_idx[ch[0]], p,
+                             nice(s.get("sucursales_localidad")), lat, lon])
+    # branches without a province: the province of the nearest branch that has one
+    known = [b for b in branches if b[5] and b[7] is not None]
+    for b in branches:
+        if not b[5] and b[7] is not None and known:
+            near = min(known, key=lambda k: (k[7] - b[7]) ** 2 + ((k[8] - b[8]) * math.cos(math.radians(b[7]))) ** 2)
+            b[5] = near[5]
+    branches = [b for b in branches if b[5]]
+    print(len(branches), "branches in", len({b[5] for b in branches}), "provinces,", len(chains), "chains")
+    # the day of the data: the most common update date of the chains that updated recently
+    day = max(set(dates), key=dates.count) if dates else time.strftime("%Y-%m-%d")
+
+    db = duckdb.connect()
+    db.execute("SET preserve_insertion_order=false")
+    db.execute("CREATE TABLE br (dir VARCHAR, c VARCHAR, b VARCHAR, s VARCHAR, ch INTEGER, prov VARCHAR)")
+    db.executemany("INSERT INTO br VALUES (?,?,?,?,?,?)", [b[:6] for b in branches])
+    cols = ["id_comercio", "id_bandera", "id_sucursal", "id_producto", "productos_ean", "productos_descripcion",
+            "productos_cantidad_presentacion", "productos_unidad_medida_presentacion", "productos_marca",
+            "productos_precio_lista", "productos_precio_referencia", "productos_cantidad_referencia",
+            "productos_unidad_medida_referencia", "productos_precio_unitario_promo1", "productos_leyenda_promo1",
+            "productos_precio_unitario_promo2", "productos_leyenda_promo2"]
+    files = sorted(glob.glob(os.path.join(WORK, "*", "productos.csv")))
+    db.execute(f"""CREATE TABLE raw AS
+      SELECT regexp_replace(filename, '[^/]*$', '') AS dir, id_comercio AS c, id_bandera AS b, id_sucursal AS s,
+             CAST(TRY_CAST(id_producto AS HUGEINT) AS VARCHAR) AS ean, productos_descripcion AS name, productos_marca AS brand,
+             TRY_CAST(productos_precio_lista AS DOUBLE) AS price
+      FROM read_csv({files!r}, delim='|', header=true, all_varchar=true, ignore_errors=true,
+                    null_padding=true, filename=true, auto_detect=false,
+                    columns={{{", ".join(f"'{c}': 'VARCHAR'" for c in cols)}}})""")
+    print("rows", db.execute("SELECT count(*) FROM raw").fetchone()[0])
+    db.execute("""CREATE TABLE pr AS
+      SELECT r.ean, br.prov, br.ch, median(r.price) AS price, count(*) AS n
+      FROM raw r JOIN br ON r.dir = br.dir AND r.c = br.c AND r.b = br.b AND r.s = br.s
+      WHERE r.price > 0 AND r.price < 50000000 AND length(r.ean) >= 8
+            AND NOT (length(r.ean) = 13 AND r.ean LIKE '2%')
+      GROUP BY 1, 2, 3""")
+    # a price far from the same product's price everywhere else is a wrong unit or a typo
+    db.execute("""CREATE TABLE nat AS SELECT ean, median(price) AS m FROM pr GROUP BY 1""")
+    db.execute("""DELETE FROM pr USING nat WHERE pr.ean = nat.ean AND (pr.price > 3 * nat.m OR pr.price < nat.m / 3)""")
+
+    # check against our own online prices of the same chains
+    online = defaultdict(dict)
+    ours = sorted(glob.glob(os.path.join(ROOT, "data", "*.csv.gz")))[-1:]
+    ours += [p for p in glob.glob(os.path.join(ROOT, "data-extra", "*.csv.gz")) if os.path.basename(p) == os.path.basename(ours[0])]
+    for p in ours:
+        for r in csv.DictReader(gzip.open(p, "rt", encoding="utf-8")):
+            try:
+                e = str(int(float(r["ean"])))
+                v = float(r["price"])
+            except (TypeError, ValueError):
+                continue
+            if r.get("available") == "True" and v > 0:
+                try:
+                    lp = float(r.get("list_price") or 0)
+                except ValueError:
+                    lp = 0
+                # shelf price: the list price when it is believable (Jumbo, Vea and Disco list prices are not)
+                shelf = lp if r["shop"] not in ("Jumbo", "Vea", "Disco") and v <= lp <= v * 3 else v
+                online[r["shop"]][e] = shelf
+    control, drop = {}, set()
+    for i, c in enumerate(chains):
+        if not c["shop"] or c["shop"] not in online:
+            continue
+        rows = db.execute("SELECT ean, median(price) FROM pr WHERE ch = ? GROUP BY 1", [i]).fetchall()
+        ratios = [p / online[c["shop"]][e] for e, p in rows if e in online[c["shop"]]]
+        if not ratios:
+            continue
+        med = statistics.median(ratios)
+        near = sum(1 for x in ratios if 0.85 <= x <= 1.18) / len(ratios)
+        ok = len(ratios) >= 30 and 0.85 <= med <= 1.2 and near >= 0.5
+        control[c["name"]] = {"shared_products": len(ratios), "median_ratio": round(med, 3), "within_15pct": round(near, 3), "used": ok}
+        if not ok and len(ratios) >= 30:
+            drop.add(i)
+    if drop:
+        db.execute(f"DELETE FROM pr WHERE ch IN ({','.join(map(str, drop))})")
+    print("check against our online prices:", json.dumps(control, ensure_ascii=False))
+
+    # app files
+    shutil.rmtree(out, ignore_errors=True)
+    os.makedirs(os.path.join(out, "n"))
+    shards = defaultdict(lambda: defaultdict(list))
+    for ean, prov, ch, price, n in db.execute("SELECT ean, prov, ch, price, n FROM pr ORDER BY price").fetchall():
+        shards[(prov, ean[-2:])][ean].append([ch, round(price), n])
+    for (prov, nn), d in shards.items():
+        os.makedirs(os.path.join(out, "p", prov), exist_ok=True)
+        json.dump(d, open(os.path.join(out, "p", prov, nn + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    in_app = set()
+    try:
+        in_app = {r[0] for r in json.load(open(os.path.join(ROOT, "app", "data", "index.json"), encoding="utf-8"))}
+    except (OSError, ValueError):
+        pass
+    nm = defaultdict(dict)
+    for ean, name, brand in db.execute("""SELECT r.ean, mode(r.name), mode(r.brand) FROM raw r
+                                          WHERE r.ean IN (SELECT DISTINCT ean FROM pr) GROUP BY 1""").fetchall():
+        if ean not in in_app:
+            b = nice(brand) if brand and plain(brand) not in ("sin marca", "") else ""
+            nm[ean[-2:]][ean] = [nice(name), b]
+    for nn, d in nm.items():
+        json.dump(d, open(os.path.join(out, "n", nn + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    used = {r[0] for r in db.execute("SELECT DISTINCT ch FROM pr").fetchall()}
+    provs = {}
+    for code, name in PROV.items():
+        bs = [b for b in branches if b[5] == code and b[4] in used]
+        if not bs:
+            continue
+        per = defaultdict(int)
+        for b in bs:
+            per[b[4]] += 1
+        towns = sorted({b[6] for b in bs if b[6]})
+        provs[code] = {"name": name, "branches": len(bs), "chains": {str(k): v for k, v in sorted(per.items(), key=lambda x: -x[1])}, "towns": towns}
+    products = db.execute("SELECT count(DISTINCT ean) FROM pr").fetchone()[0]
+    meta = {"date": day, "chains": chains, "prov": provs, "products": products,
+            "source": "Precios Claros (SEPA), Secretaría de Comercio, precio de lista típico de las sucursales de cada cadena en la provincia"}
+    json.dump(meta, open(os.path.join(out, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    json.dump({"date": day, "check": control, "dropped": [chains[i]["name"] for i in drop]},
+              open(os.path.join(out, "control.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    # saved every day for the index: the basket's barcodes
+    basket = {r["ean"] for r in csv.DictReader(open(os.path.join(ROOT, "basket.csv"), encoding="utf-8")) if r["ean"]}
+    os.makedirs(os.path.join(ROOT, "data-sepa"), exist_ok=True)
+    with gzip.open(os.path.join(ROOT, "data-sepa", f"{day}.csv.gz"), "wt", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["date", "chain", "province", "ean", "shelf_price_median", "branches"])
+        for ean, prov, ch, price, n in db.execute("SELECT ean, prov, ch, price, n FROM pr ORDER BY ch, prov, ean").fetchall():
+            if ean in basket:
+                w.writerow([day, chains[ch]["name"], prov, ean, round(price, 2), n])
+    print(f"{day}: {products} products, {sum(p['branches'] for p in provs.values())} branches in {len(provs)} provinces; "
+          f"La Pampa: {provs.get('AR-L', {}).get('branches', 0)} branches")
+    if "--local" not in sys.argv:
+        shutil.rmtree(WORK, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,56 @@
+# Prices in every province for the La Canasta app, from the government's Precios Claros (SEPA) file (sepa_app.py).
+# The file comes out around 13:20 Argentina time; this runs at 17:40 and 21:40 (the second run only if the first failed).
+# The app's files go to the branch "app-sepa" (only the latest day, so the repo doesn't grow);
+# the basket's prices are kept every day in data-sepa/ on main, for the index.
+name: App prices by province (SEPA)
+on:
+  schedule:
+    - cron: "40 20 * * *"
+    - cron: "40 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [sepa_app.py]
+concurrency:
+  group: sepa
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  sepa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests duckdb==1.1.3
+      - name: Already done today?
+        id: check
+        run: |
+          git fetch -q --depth 1 origin app-sepa || true
+          today=$(TZ=America/Argentina/Buenos_Aires date +%F)
+          have=$(git show origin/app-sepa:meta.json 2>/dev/null | python -c "import json,sys;print(json.load(sys.stdin)['date'])" 2>/dev/null || echo none)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$have" = "$today" ]; then echo "done=yes" >> $GITHUB_OUTPUT; else echo "done=no" >> $GITHUB_OUTPUT; fi
+      - name: Build prices by province
+        if: steps.check.outputs.done == 'no'
+        run: python sepa_app.py --out /tmp/app-sepa
+      - name: Publish the app's files (branch app-sepa, only the latest day)
+        if: steps.check.outputs.done == 'no'
+        run: |
+          cd /tmp/app-sepa && git init -q && git checkout -q -b app-sepa
+          git config user.name "la-canasta-bot" && git config user.email "la-canasta-bot@users.noreply.github.com"
+          git add . && git commit -q -m "Precios por provincia $(python -c "import json;print(json.load(open('meta.json'))['date'])")"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" app-sepa
+      - name: Save the basket's prices for the index (data-sepa/)
+        if: steps.check.outputs.done == 'no'
+        run: |
+          git config user.name "la-canasta-bot"
+          git config user.email "la-canasta-bot@users.noreply.github.com"
+          git add data-sepa
+          git commit -m "SEPA: precios de la canasta por cadena y provincia" || echo "Nothing new"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && break
+            echo "Push failed, trying again in 20 seconds"; sleep 20
+          done

@@ -9,7 +9,8 @@ What it does, once a day:
    own prices of the same day. A chain whose prices don't match is left out that day.
 4. Drops a price that is more than 3 times above or below the same product's price everywhere else
    (a wrong unit or a typo).
-Pharmacies, petrol stations and chains whose data stopped updating are left out.
+Wholesalers (the separate "mayoristas" file) and pharmacies are included, marked as such. Petrol station shops and chains
+whose data stopped updating are left out.
 
 Writes:
   --out folder (the app's data, published on the branch "app-sepa", only the latest day):
@@ -28,6 +29,7 @@ import duckdb, requests
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 API = "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios"
+API_MAY = "https://datos.produccion.gob.ar/api/3/action/package_show?id=precios-claros-sepa-mayoristas"
 UA = {"User-Agent": "Mozilla/5.0 (La Canasta; lacanastaindex.com)"}
 WORK = "/tmp/sepa"
 
@@ -60,9 +62,11 @@ CHAINS = [
     (r"^california", "California", None),
     (r"^topsy", "Topsy", None),
     (r"^bomba", "Bomba", None),
+    (r"^farmacity", "Farmacity (farmacia)", None),
+    (r"^simplicity", "Simplicity (perfumería)", None),
 ]
-# not supermarkets, or data stopped updating (Unicoop: last update June 2025)
-SKIP = r"farmacity|simplicity|axion|deheza|estacion lima|unicoop"
+# petrol station shops, or data stopped updating (Unicoop: last update June 2025)
+SKIP = r"axion|deheza|estacion lima|unicoop"
 
 
 def plain(s):
@@ -72,10 +76,12 @@ def plain(s):
     return s
 
 
-def chain_of(name):
+def chain_of(name, kind="r"):
     p = plain(name)
-    if re.search(SKIP, p):
+    if not p or re.search(SKIP, p):
         return None
+    if kind == "m":  # wholesalers (Precios Claros mayoristas): every one, marked as such
+        return nice(name) + " (mayorista)", None
     for rx, app, shop in CHAINS:
         if re.search(rx, p):
             return app, shop
@@ -107,11 +113,21 @@ WEEKDAY_URL = [BY_DAY + "0a9069a9-06e8-4f98-874d-da5578693290/download/sepa_lune
                BY_DAY + "f8e75128-515a-436e-bf8d-5c63a62f2005/download/sepa_domingo.zip"]
 
 
-def newest_url():
+BY_DAY_MAY = "https://datos.produccion.gob.ar/dataset/e9ffbef0-c8a3-4d7d-9c50-ae55a2a8f98e/resource/"
+WEEKDAY_URL_MAY = [BY_DAY_MAY + "14694559-88b5-4e4a-af83-a57527267828/download/sepa_lunes.zip",
+                   BY_DAY_MAY + "92af1942-0135-45b4-a2da-e2c378156b8a/download/sepa_martes.zip",
+                   BY_DAY_MAY + "b32aca87-3089-40b1-ac27-f1923edb2169/download/sepa_miercoles.zip",
+                   BY_DAY_MAY + "28087a16-f71f-4b67-bddc-a64a988a4753/download/sepa_jueves.zip",
+                   BY_DAY_MAY + "2cb1942b-418b-4450-b8aa-d110b52167d6/download/sepa_viernes.zip",
+                   BY_DAY_MAY + "3b61177e-79cf-4aac-b298-5ff468763445/download/sepa_sabado.zip",
+                   BY_DAY_MAY + "64feff09-3166-4cd6-a79d-86bf0629b1e5/download/sepa_domingo.zip"]
+
+
+def newest_url(api=API, by_day=WEEKDAY_URL):
     for attempt in range(5):
         try:
             res = [(r.get("last_modified") or r.get("created") or "", r["url"])
-                   for r in requests.get(API, headers=UA, timeout=60).json()["result"]["resources"] if r["url"].endswith(".zip")]
+                   for r in requests.get(api, headers=UA, timeout=60).json()["result"]["resources"] if r["url"].endswith(".zip")]
             res.sort(reverse=True)
             return res[0][1]
         except Exception as e:
@@ -120,14 +136,16 @@ def newest_url():
     # today's file if it is out (after about 13:20 Argentina time), otherwise yesterday's
     now = time.gmtime(time.time() - 3 * 3600)
     wd = now.tm_wday if now.tm_hour >= 14 else (now.tm_wday - 1) % 7
-    return WEEKDAY_URL[wd]
+    return by_day[wd]
 
 
-def download():
-    url = newest_url()
-    shutil.rmtree(WORK, ignore_errors=True)
-    os.makedirs(WORK)
-    path = os.path.join(WORK, "sepa.zip")
+def download(kind="r"):
+    """kind r: supermarkets and other shops; m: wholesalers. Unpacks into WORK/<kind>/<n>/."""
+    url = newest_url(API, WEEKDAY_URL) if kind == "r" else newest_url(API_MAY, WEEKDAY_URL_MAY)
+    base = os.path.join(WORK, kind)
+    shutil.rmtree(base, ignore_errors=True)
+    os.makedirs(base)
+    path = os.path.join(base, "sepa.zip")
     for attempt in range(5):
         try:
             with requests.get(url, headers=UA, timeout=(60, 900), stream=True) as r:
@@ -150,7 +168,7 @@ def download():
         files = {x.split("/")[-1].lower(): x for x in z.namelist()}
         if {"comercio.csv", "sucursales.csv", "productos.csv"} <= set(files):
             n += 1
-            d = os.path.join(WORK, str(n))
+            d = os.path.join(base, str(n))
             os.makedirs(d)
             for k in ("comercio.csv", "sucursales.csv", "productos.csv"):
                 with z.open(files[k]) as src, open(os.path.join(d, k), "wb") as dst:
@@ -167,19 +185,25 @@ def main():
         global WORK
         WORK = sys.argv[sys.argv.index("--local") + 1]
     else:
-        print(download(), "chains' files")
+        shutil.rmtree(WORK, ignore_errors=True)
+        print(download("r"), "files of shops")
+        try:
+            print(download("m"), "files of wholesalers")
+        except Exception as e:  # the wholesalers' file is extra: without it the day still goes out
+            print("wholesalers' file not available today:", str(e)[:150])
     # branches
     branches = []  # (dir, id_comercio, id_bandera, id_sucursal, chain index, prov, town, lat, lon)
     chains, chain_idx, dates = [], {}, []
-    for d in sorted(glob.glob(os.path.join(WORK, "*/"))):
+    for d in sorted(glob.glob(os.path.join(WORK, "*", "*/"))):
+        kind = os.path.basename(os.path.dirname(os.path.dirname(d)))
         com = read_small(os.path.join(d, "comercio.csv"))
         names = {(c["id_comercio"], c["id_bandera"]): c.get("comercio_bandera_nombre", "") for c in com}
         for c in com:
             m = re.search(r"\d{4}-\d{2}-\d{2}", c.get("comercio_ultima_actualizacion") or "")
-            if m:
+            if m and kind == "r":
                 dates.append(m.group(0))
         for s in read_small(os.path.join(d, "sucursales.csv")):
-            ch = chain_of(names.get((s.get("id_comercio"), s.get("id_bandera")), ""))
+            ch = chain_of(names.get((s.get("id_comercio"), s.get("id_bandera")), ""), kind)
             if not ch:
                 continue
             if ch[0] not in chain_idx:
@@ -228,7 +252,7 @@ def main():
             "productos_precio_lista", "productos_precio_referencia", "productos_cantidad_referencia",
             "productos_unidad_medida_referencia", "productos_precio_unitario_promo1", "productos_leyenda_promo1",
             "productos_precio_unitario_promo2", "productos_leyenda_promo2"]
-    files = sorted(glob.glob(os.path.join(WORK, "*", "productos.csv")))
+    files = sorted(glob.glob(os.path.join(WORK, "*", "*", "productos.csv")))
     db.execute(f"""CREATE TABLE raw AS
       SELECT regexp_replace(filename, '[^/]*$', '') AS dir, id_comercio AS c, id_bandera AS b, id_sucursal AS s,
              CAST(TRY_CAST(id_producto AS HUGEINT) AS VARCHAR) AS ean, productos_descripcion AS name, productos_marca AS brand,

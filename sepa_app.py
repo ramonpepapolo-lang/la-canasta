@@ -202,6 +202,18 @@ def main():
         if not b[5] and b[7] is not None and known:
             near = min(known, key=lambda k: (k[7] - b[7]) ** 2 + ((k[8] - b[8]) * math.cos(math.radians(b[7]))) ** 2)
             b[5] = near[5]
+    # still none (no coordinates): the province of other branches in a town of the same name
+    town_prov = defaultdict(lambda: defaultdict(int))
+    for b in branches:
+        if b[5] and b[6]:
+            town_prov[plain(b[6])][b[5]] += 1
+    for b in branches:
+        if not b[5] and b[6] and plain(b[6]) in town_prov:
+            t = town_prov[plain(b[6])]
+            b[5] = max(t, key=t.get)
+    lost = [b for b in branches if not b[5]]
+    if lost:
+        print(len(lost), "branches with no province, left out:", sorted({(chains[b[4]]["name"], b[6]) for b in lost})[:20])
     branches = [b for b in branches if b[5]]
     print(len(branches), "branches in", len({b[5] for b in branches}), "provinces,", len(chains), "chains")
     # the day of the data: the most common update date of the chains that updated recently

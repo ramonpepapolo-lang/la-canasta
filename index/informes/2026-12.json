@@ -18,7 +18,7 @@
   "avg_paid": 0.21,
   "avg_regular": -0.18,
   "avg_paid_core": 1.16,
-  "avg_regular_core": 0.86
+  "avg_regular_core": 0.87
  },
  "shops": [
   {
@@ -347,23 +347,23 @@
   {
    "date": "2026-12-18",
    "paid": 98.536,
-   "regular": 99.331,
+   "regular": 99.374,
    "paid7": 99.125,
-   "regular7": 99.244
+   "regular7": 99.251
   },
   {
    "date": "2026-12-19",
    "paid": 98.666,
-   "regular": 99.63,
+   "regular": 99.687,
    "paid7": 99.109,
-   "regular7": 99.31
+   "regular7": 99.325
   },
   {
    "date": "2026-12-20",
    "paid": 98.74,
    "regular": 99.744,
    "paid7": 99.109,
-   "regular7": 99.414
+   "regular7": 99.429
   }
  ]
 }

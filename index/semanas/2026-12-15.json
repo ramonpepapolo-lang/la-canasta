@@ -1,0 +1,441 @@
+{
+ "id": "2026-12-15",
+ "start": "2026-12-15",
+ "end": "2026-12-21",
+ "label_es": "Semana del 15 al 21 de diciembre de 2026",
+ "label_en": "Week of 15 to 21 December 2026",
+ "before_start": "2026-12-08",
+ "before_end": "2026-12-14",
+ "days_now": [
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21"
+ ],
+ "days_before": [
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13",
+  "2026-12-14"
+ ],
+ "min_in_stock": 4,
+ "paid": -0.38,
+ "regular": 0.3,
+ "shops": [
+  {
+   "shop": "Carrefour",
+   "pct": -0.55
+  },
+  {
+   "shop": "Jumbo",
+   "pct": -0.98
+  },
+  {
+   "shop": "ChangoMas",
+   "pct": -3.2
+  },
+  {
+   "shop": "Dia",
+   "pct": 0.91
+  },
+  {
+   "shop": "Cordiez",
+   "pct": 0.43
+  },
+  {
+   "shop": "Vea",
+   "pct": -0.4
+  }
+ ],
+ "groups": [
+  {
+   "group": "pan_cereales",
+   "name_es": "Pan y cereales",
+   "name_en": "Bread and cereals",
+   "in_headline": true,
+   "pct": 2.46
+  },
+  {
+   "group": "limpieza",
+   "name_es": "Limpieza",
+   "name_en": "Cleaning products",
+   "in_headline": true,
+   "pct": 1.32
+  },
+  {
+   "group": "azucar",
+   "name_es": "Azúcar y dulces",
+   "name_en": "Sugar and sweets",
+   "in_headline": true,
+   "pct": 0.88
+  },
+  {
+   "group": "cafe_te_yerba",
+   "name_es": "Café, té y yerba",
+   "name_en": "Coffee, tea and yerba",
+   "in_headline": true,
+   "pct": 0.54
+  },
+  {
+   "group": "cuidado_personal",
+   "name_es": "Cuidado personal",
+   "name_en": "Personal care",
+   "in_headline": false,
+   "pct": 0.1
+  },
+  {
+   "group": "lacteos",
+   "name_es": "Lácteos y huevos",
+   "name_en": "Dairy and eggs",
+   "in_headline": true,
+   "pct": -0.08
+  },
+  {
+   "group": "alcohol",
+   "name_es": "Bebidas alcohólicas",
+   "name_en": "Alcoholic drinks",
+   "in_headline": true,
+   "pct": -0.1
+  },
+  {
+   "group": "carne_vacuna",
+   "name_es": "Carne vacuna",
+   "name_en": "Beef",
+   "in_headline": true,
+   "pct": -0.34
+  },
+  {
+   "group": "aceites",
+   "name_es": "Aceites",
+   "name_en": "Oils",
+   "in_headline": true,
+   "pct": -0.5
+  },
+  {
+   "group": "aguas_gaseosas",
+   "name_es": "Aguas y gaseosas",
+   "name_en": "Water and soft drinks",
+   "in_headline": true,
+   "pct": -0.74
+  },
+  {
+   "group": "otros_alimentos",
+   "name_es": "Otros alimentos",
+   "name_en": "Other food",
+   "in_headline": true,
+   "pct": -0.75
+  },
+  {
+   "group": "frutas",
+   "name_es": "Frutas",
+   "name_en": "Fruit",
+   "in_headline": true,
+   "pct": -1.05
+  },
+  {
+   "group": "verduras",
+   "name_es": "Verduras",
+   "name_en": "Vegetables",
+   "in_headline": true,
+   "pct": -2.92
+  },
+  {
+   "group": "carne_ave",
+   "name_es": "Pollo",
+   "name_en": "Chicken",
+   "in_headline": true,
+   "pct": -5.01
+  }
+ ],
+ "products_compared": 3182,
+ "products_up": 772,
+ "products_down": 522,
+ "products_same": 1888,
+ "top_up": [
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "299670",
+   "name": "Fideos Tallarin N5 Luchetti 500 Gr.",
+   "before": 1172.86,
+   "now": 1950.0,
+   "pct": 66.26,
+   "regular_pct": 5.41,
+   "regular_before": 1850.0,
+   "regular_now": 1950.0
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "40877",
+   "name": "Fideos Spaghetti N7 Luchetti 500 Gr.",
+   "before": 1172.86,
+   "now": 1950.0,
+   "pct": 66.26,
+   "regular_pct": 5.41,
+   "regular_before": 1850.0,
+   "regular_now": 1950.0
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "287522",
+   "name": "Fideos Lucchetti Dedalitos 500 Gr.",
+   "before": 1215.71,
+   "now": 1950.0,
+   "pct": 60.4,
+   "regular_pct": 5.41,
+   "regular_before": 1850.0,
+   "regular_now": 1950.0
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "66085",
+   "name": "Fideos Letritas Lucchetti 500 Gr.",
+   "before": 1215.71,
+   "now": 1950.0,
+   "pct": 60.4,
+   "regular_pct": 5.41,
+   "regular_before": 1850.0,
+   "regular_now": 1950.0
+  },
+  {
+   "type": "yerba",
+   "type_en": "Yerba mate",
+   "shop": "Dia",
+   "sku_id": "304727",
+   "name": "Yerba Mate Seleccion Nobleza Gaucha 500 Gr.",
+   "before": 1767.18,
+   "now": 2685.0,
+   "pct": 51.94,
+   "regular_pct": 6.28,
+   "regular_before": 2526.43,
+   "regular_now": 2685.0
+  }
+ ],
+ "top_down": [
+  {
+   "type": "lechuga",
+   "type_en": "Lettuce",
+   "shop": "Carrefour",
+   "sku_id": "7878",
+   "name": "Lechuga Capuchina x kg.",
+   "before": 5497.71,
+   "now": 3065.29,
+   "pct": -44.24,
+   "regular_pct": -42.93,
+   "regular_before": 5999.0,
+   "regular_now": 3423.71
+  },
+  {
+   "type": "agua_saborizada",
+   "type_en": "Flavoured water",
+   "shop": "Cordiez",
+   "sku_id": "1379",
+   "name": "Agua Saborizada Pomelo Sin Gas Aquarius 1.5 Lt",
+   "before": 3549.0,
+   "now": 2220.43,
+   "pct": -37.44,
+   "regular_pct": 0.0,
+   "regular_before": 3549.0,
+   "regular_now": 3549.0
+  },
+  {
+   "type": "tomate",
+   "type_en": "Tomatoes",
+   "shop": "ChangoMas",
+   "sku_id": "206060",
+   "name": "Tomate Redondo 500 G",
+   "before": 3891.89,
+   "now": 2463.46,
+   "pct": -36.7,
+   "regular_pct": -26.32,
+   "regular_before": 4070.43,
+   "regular_now": 2999.0
+  },
+  {
+   "type": "cafe",
+   "type_en": "Coffee",
+   "shop": "ChangoMas",
+   "sku_id": "220044",
+   "name": "Café Instantáneo Arlistan 170 G",
+   "before": 10599.0,
+   "now": 7149.0,
+   "pct": -32.55,
+   "regular_pct": 7.69,
+   "regular_before": 11141.86,
+   "regular_now": 11999.0
+  },
+  {
+   "type": "papel_higienico",
+   "type_en": "Toilet paper",
+   "shop": "Dia",
+   "sku_id": "15425",
+   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
+   "before": 5300.0,
+   "now": 3596.43,
+   "pct": -32.14,
+   "regular_pct": 0.0,
+   "regular_before": 5300.0,
+   "regular_now": 5300.0
+  }
+ ],
+ "promos_now": {
+  "Carrefour": 96.7,
+  "ChangoMas": 133.4,
+  "Dia": 129.9
+ },
+ "promos_before": {
+  "Carrefour": 92.4,
+  "ChangoMas": 110.1,
+  "Dia": 129.3
+ },
+ "series": [
+  {
+   "date": "2026-12-08",
+   "paid": 99.699,
+   "regular": 99.378
+  },
+  {
+   "date": "2026-12-09",
+   "paid": 100.152,
+   "regular": 99.329
+  },
+  {
+   "date": "2026-12-10",
+   "paid": 99.95,
+   "regular": 98.993
+  },
+  {
+   "date": "2026-12-11",
+   "paid": 98.789,
+   "regular": 99.059
+  },
+  {
+   "date": "2026-12-12",
+   "paid": 98.776,
+   "regular": 99.168
+  },
+  {
+   "date": "2026-12-13",
+   "paid": 98.741,
+   "regular": 99.017
+  },
+  {
+   "date": "2026-12-14",
+   "paid": 99.517,
+   "regular": 99.15
+  },
+  {
+   "date": "2026-12-15",
+   "paid": 99.938,
+   "regular": 99.301
+  },
+  {
+   "date": "2026-12-16",
+   "paid": 99.28,
+   "regular": 99.379
+  },
+  {
+   "date": "2026-12-17",
+   "paid": 99.085,
+   "regular": 99.365
+  },
+  {
+   "date": "2026-12-18",
+   "paid": 98.536,
+   "regular": 99.374
+  },
+  {
+   "date": "2026-12-19",
+   "paid": 98.666,
+   "regular": 99.687
+  },
+  {
+   "date": "2026-12-20",
+   "paid": 98.74,
+   "regular": 99.744
+  },
+  {
+   "date": "2026-12-21",
+   "paid": 100.174,
+   "regular": 99.591
+  }
+ ],
+ "ranking": {
+  "days": [
+   "2026-12-15",
+   "2026-12-21"
+  ],
+  "days_of_data": 7,
+  "n_products": 329,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1433227.09,
+    "pct": 0.0
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1449000.23,
+    "pct": 1.1
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1454292.69,
+    "pct": 1.47
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1623089.81,
+    "pct": 13.25
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 113,
+   "Jumbo": 8,
+   "ChangoMas": 131,
+   "Dia": 121
+  },
+  "examples": [
+   {
+    "ean": "7791866000664",
+    "name": "Ketchup Natura 500 G",
+    "low_shop": "Dia",
+    "low": 3593.0,
+    "high_shop": "ChangoMas",
+    "high": 10436.58,
+    "pct": 190.5
+   },
+   {
+    "ean": "7790070431431",
+    "name": "Arroz doble Gallo 500 g.",
+    "low_shop": "Dia",
+    "low": 1252.5,
+    "high_shop": "Jumbo",
+    "high": 2450.0,
+    "pct": 95.6
+   },
+   {
+    "ean": "7790895640018",
+    "name": "Bebida Isotónica Powerade Manzana 500 Ml",
+    "low_shop": "ChangoMas",
+    "low": 1399.0,
+    "high_shop": "Carrefour",
+    "high": 2400.0,
+    "pct": 71.6
+   }
+  ]
+ }
+}

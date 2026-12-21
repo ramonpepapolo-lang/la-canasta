@@ -1,12 +1,12 @@
 {
- "date": "2026-12-20",
- "previous": "2026-12-19",
+ "date": "2026-12-21",
+ "previous": "2026-12-20",
  "index": {
-  "date": "2026-12-20",
-  "paid": 98.74,
-  "regular": 99.744,
-  "day_change": 0.08,
-  "days_of_data": 58,
+  "date": "2026-12-21",
+  "paid": 100.174,
+  "regular": 99.591,
+  "day_change": 1.45,
+  "days_of_data": 59,
   "series": [
    [
     "2026-10-24",
@@ -286,29 +286,34 @@
    [
     "2026-12-18",
     98.536,
-    99.331
+    99.374
    ],
    [
     "2026-12-19",
     98.666,
-    99.63
+    99.687
    ],
    [
     "2026-12-20",
     98.74,
     99.744
+   ],
+   [
+    "2026-12-21",
+    100.174,
+    99.591
    ]
   ],
   "mode": "week",
-  "week_paid": -0.31,
-  "week_regular": 0.22,
+  "week_paid": -0.38,
+  "week_regular": 0.3,
   "now": [
-   "2026-12-14",
-   "2026-12-20"
+   "2026-12-15",
+   "2026-12-21"
   ],
   "before": [
-   "2026-12-07",
-   "2026-12-13"
+   "2026-12-08",
+   "2026-12-14"
   ]
  },
  "ranking": {
@@ -316,171 +321,252 @@
   "label_en": "Week of 15 to 21 December 2026",
   "days": [
    "2026-12-15",
-   "2026-12-20"
+   "2026-12-21"
   ],
-  "n_products": 341,
+  "n_products": 329,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1504382.46,
+    "total": 1433227.09,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1531923.55,
-    "pct": 1.83
+    "shop": "ChangoMas",
+    "total": 1449000.23,
+    "pct": 1.1
    },
    {
-    "shop": "ChangoMas",
-    "total": 1532649.81,
-    "pct": 1.88
+    "shop": "Carrefour",
+    "total": 1454292.69,
+    "pct": 1.47
    },
    {
     "shop": "Jumbo",
-    "total": 1722967.17,
-    "pct": 14.53
+    "total": 1623089.81,
+    "pct": 13.25
    }
   ]
  },
  "down": [
   {
-   "shop": "ChangoMas",
-   "name": "Fideos Favorita Dedalitos 500g",
-   "type": "fideos",
-   "before": 1199.0,
-   "now": 839.3,
-   "pct": -30.0,
+   "shop": "Dia",
+   "name": "Manteca La Serenísima 100 Gr.",
+   "type": "manteca",
+   "before": 2945.0,
+   "now": 1767.0,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
+   "type": "shampoo",
+   "before": 11880.0,
+   "now": 7128.0,
+   "pct": -40.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Fideos Favorita Tirabuzón 500 G",
-   "type": "fideos",
-   "before": 1199.0,
-   "now": 839.3,
-   "pct": -30.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Aceite De Girasol Natura 3 L",
+   "name": "Aceite De Girasol Cocinero 1.5 L",
    "type": "aceite_girasol",
-   "before": 14929.0,
-   "now": 11943.2,
-   "pct": -20.0,
+   "before": 6929.0,
+   "now": 4199.0,
+   "pct": -39.4,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Aceite De Girasol Natural 900 Ml",
-   "type": "aceite_girasol",
-   "before": 4719.0,
-   "now": 3775.2,
-   "pct": -20.0,
+   "name": "Papas Fritas Lays Clásicas 134 G",
+   "type": "papas_fritas",
+   "before": 5849.0,
+   "now": 3799.0,
+   "pct": -35.0,
    "why": "promo_start"
   },
   {
-   "shop": "Jumbo",
-   "name": "Zapallo Delica",
-   "type": "zapallo",
-   "before": 2999.0,
-   "now": 2499.0,
-   "pct": -16.7,
-   "why": "price"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Tomate x kg.",
-   "type": "tomate",
-   "before": 2990.0,
-   "now": 3290.0,
-   "pct": 10.0,
-   "why": "promo_end"
+   "shop": "Dia",
+   "name": "Cerveza Imperial Lata 473 ml.",
+   "type": "cerveza",
+   "before": 3520.0,
+   "now": 2288.0,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Morrón Verde x Kg.",
-   "type": "morron",
-   "before": 4990.0,
-   "now": 5690.0,
-   "pct": 14.0,
-   "why": "list_up"
+   "name": "Crema para Batir La Serenísima 200 Ml.",
+   "type": "crema_leche",
+   "before": 3675.0,
+   "now": 2388.75,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Milanesa Bola de Lomo Envasado al Vacío x Kg.",
-   "type": "milanesa_carne",
-   "before": 14990.0,
-   "now": 18990.0,
-   "pct": 26.7,
-   "why": "list_up"
+   "name": "Crema para Batir La Serenísima 330 Ml.",
+   "type": "crema_leche",
+   "before": 5600.0,
+   "now": 3640.0,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Tomate Redondo x Kg.",
-   "type": "tomate",
-   "before": 3490.0,
-   "now": 4590.0,
-   "pct": 31.5,
-   "why": "list_up"
+   "name": "Crema para Batir La Serenísima 520 Ml.",
+   "type": "crema_leche",
+   "before": 7945.0,
+   "now": 5164.25,
+   "pct": -35.0,
+   "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Milanesa bola de Lomo Envasado al Vacío x 1 Kg.",
-   "type": "milanesa_carne",
-   "before": 14990.0,
-   "now": 19900.0,
-   "pct": 32.8,
-   "why": "list_up"
+   "name": "Mermelada Damasco Arcor 454 Gr.",
+   "type": "mermelada",
+   "before": 3580.0,
+   "now": 2327.0,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Mermelada Tradicional Arcor Frutilla 454 Gr.",
+   "type": "mermelada",
+   "before": 4740.0,
+   "now": 3081.0,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pasta Dental Colgate Total Carbon Activado Con Fluor 90 Gr.",
+   "type": "pasta_dental",
+   "before": 7495.0,
+   "now": 4871.75,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Tapas De Tarta La Salteña Criollas 2u 400g",
+   "type": "tapas_tarta",
+   "before": 3049.0,
+   "now": 2199.0,
+   "pct": -27.9,
+   "why": "promo_start"
   }
  ],
  "up": [
   {
    "shop": "Dia",
-   "name": "Milanesa bola de Lomo Envasado al Vacío x 1 Kg.",
-   "type": "milanesa_carne",
-   "before": 14990.0,
-   "now": 19900.0,
-   "pct": 32.8,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Tomate Redondo x Kg.",
-   "type": "tomate",
-   "before": 3490.0,
-   "now": 4590.0,
-   "pct": 31.5,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Milanesa Bola de Lomo Envasado al Vacío x Kg.",
-   "type": "milanesa_carne",
-   "before": 14990.0,
-   "now": 18990.0,
-   "pct": 26.7,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Morrón Verde x Kg.",
-   "type": "morron",
-   "before": 4990.0,
-   "now": 5690.0,
-   "pct": 14.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Tomate x kg.",
-   "type": "tomate",
-   "before": 2990.0,
-   "now": 3290.0,
-   "pct": 10.0,
+   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
+   "type": "papel_higienico",
+   "before": 2915.0,
+   "now": 5300.0,
+   "pct": 81.8,
    "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cerveza Amstel 710 Ml.",
+   "type": "cerveza",
+   "before": 2400.0,
+   "now": 4200.0,
+   "pct": 75.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 360 G",
+   "type": "cacao",
+   "before": 3989.4,
+   "now": 6649.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 800 G",
+   "type": "cacao",
+   "before": 8453.4,
+   "now": 14089.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik® Original 150g",
+   "type": "cacao",
+   "before": 1739.4,
+   "now": 2899.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Shampoo Elvive Colorvive 200ml",
+   "type": "shampoo",
+   "before": 4793.4,
+   "now": 7989.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Shampoo Elvive Colorvive 200ml",
+   "type": "shampoo",
+   "before": 5393.4,
+   "now": 8989.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Papas Fritas Lays Clásicas 230 Gr.",
+   "type": "papas_fritas",
+   "before": 5700.0,
+   "now": 9500.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pañales Deluxe Protection Talle P Pampers 36 Ud.",
+   "type": "panales",
+   "before": 16440.0,
+   "now": 27400.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pañales Pampers Deluxe Protection Talle XG 36 Ud.",
+   "type": "panales",
+   "before": 27822.0,
+   "now": 46370.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pañales Pampers Deluxe Protection Talle XXG 34 Ud.",
+   "type": "panales",
+   "before": 27822.0,
+   "now": 46370.0,
+   "pct": 66.7,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Fideos Spaghetti Favorita 500 Gr.",
+   "type": "fideos",
+   "before": 750.0,
+   "now": 1199.0,
+   "pct": 59.9,
+   "why": "list_down"
   }
  ],
- "n_down": 5,
- "n_up": 5
+ "n_down": 48,
+ "n_up": 237
 }

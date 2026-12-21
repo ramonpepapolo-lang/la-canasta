@@ -5,39 +5,39 @@
   "end": "2026-12-21",
   "label_es": "Semana del 15 al 21 de diciembre de 2026",
   "label_en": "Week of 15 to 21 December 2026",
-  "complete": false,
+  "complete": true,
   "days": [
    "2026-12-15",
-   "2026-12-20"
+   "2026-12-21"
   ],
-  "days_of_data": 6,
-  "n_products": 341,
+  "days_of_data": 7,
+  "n_products": 329,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1504382.46,
+    "total": 1433227.09,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1531923.55,
-    "pct": 1.83
+    "shop": "ChangoMas",
+    "total": 1449000.23,
+    "pct": 1.1
    },
    {
-    "shop": "ChangoMas",
-    "total": 1532649.81,
-    "pct": 1.88
+    "shop": "Carrefour",
+    "total": 1454292.69,
+    "pct": 1.47
    },
    {
     "shop": "Jumbo",
-    "total": 1722967.17,
-    "pct": 14.53
+    "total": 1623089.81,
+    "pct": 13.25
    }
   ],
   "cheapest_count": {
-   "Carrefour": 120,
-   "Jumbo": 9,
-   "ChangoMas": 141,
+   "Carrefour": 113,
+   "Jumbo": 8,
+   "ChangoMas": 131,
    "Dia": 121
   },
   "examples": [
@@ -47,26 +47,26 @@
     "low_shop": "Dia",
     "low": 3593.0,
     "high_shop": "ChangoMas",
-    "high": 9662.1,
-    "pct": 168.9
+    "high": 10436.58,
+    "pct": 190.5
    },
    {
     "ean": "7790070431431",
     "name": "Arroz doble Gallo 500 g.",
     "low_shop": "Dia",
-    "low": 1182.92,
+    "low": 1252.5,
     "high_shop": "Jumbo",
     "high": 2450.0,
-    "pct": 107.1
+    "pct": 95.6
    },
    {
-    "ean": "7792590001064",
-    "name": "Harina Caserita Leudante 1 Kg",
-    "low_shop": "Dia",
-    "low": 989.17,
-    "high_shop": "ChangoMas",
-    "high": 1869.0,
-    "pct": 88.9
+    "ean": "7790895640018",
+    "name": "Bebida Isotónica Powerade Manzana 500 Ml",
+    "low_shop": "ChangoMas",
+    "low": 1399.0,
+    "high_shop": "Carrefour",
+    "high": 2400.0,
+    "pct": 71.6
    }
   ]
  },

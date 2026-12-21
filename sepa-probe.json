@@ -1,0 +1,726 @@
+{
+ "resources": [
+  [
+   "2026-12-21T16:19:42.972120",
+   "Lunes",
+   "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/0a9069a9-06e8-4f98-874d-da5578693290/download/sepa_lunes.zip"
+  ],
+  [
+   "2026-12-20T16:18:55.834231",
+   "Domingo",
+   "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/f8e75128-515a-436e-bf8d-5c63a62f2005/download/sepa_domingo.zip"
+  ],
+  [
+   "2026-12-19T16:18:41.895640",
+   "Sábado",
+   "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/b3c3da5d-213d-41e7-8d74-f23fda0a3c30/download/sepa_sabado.zip"
+  ],
+  [
+   "2026-12-18T16:19:52.276819",
+   "Viernes",
+   "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/91bc072a-4726-44a1-85ec-4a8467aad27e/download/sepa_viernes.zip"
+  ],
+  [
+   "2026-12-17T16:19:18.286113",
+   "Jueves",
+   "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/d076720f-a7f0-4af8-b1d6-1b99d5a90c14/download/sepa_jueves.zip"
+  ],
+  [
+   "2026-12-16T16:20:04.289289",
+   "Miércoles",
+   "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/1e92cd42-4f94-4071-a165-62c4cb2ce23c/download/sepa_miercoles.zip"
+  ],
+  [
+   "2026-12-15T16:19:48.958593",
+   "Martes",
+   "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/9dc06241-cc83-44f4-8e25-c9b1636b8bc8/download/sepa_martes.zip"
+  ]
+ ],
+ "download": {
+  "url": "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/0a9069a9-06e8-4f98-874d-da5578693290/download/sepa_lunes.zip",
+  "mb": 322.1,
+  "s": 22
+ },
+ "outer": [
+  [
+   "2026-12-21/",
+   0.0
+  ],
+  [
+   "2026-12-21/sepa_2_comercio-sepa-11_2026-12-21_01-05-08.zip",
+   46.4
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-21_2026-12-21_09-05-11.zip",
+   0.8
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-23_2026-12-21_09-05-11.zip",
+   0.0
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-3_2026-12-21_09-05-11.zip",
+   0.1
+  ],
+  [
+   "2026-12-21/sepa_2_comercio-sepa-10_2026-12-21_01-05-08.zip",
+   127.8
+  ],
+  [
+   "2026-12-21/sepa_2_comercio-sepa-6_2026-12-21_01-05-08.zip",
+   0.5
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-4_2026-12-21_09-05-11.zip",
+   0.0
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-8_2026-12-21_09-05-11.zip",
+   0.9
+  ],
+  [
+   "2026-12-21/sepa_2_comercio-sepa-5_2026-12-21_01-05-08.zip",
+   0.1
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-9_2026-12-21_09-05-11.zip",
+   6.8
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-13_2026-12-21_09-05-11.zip",
+   17.2
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-15_2026-12-21_09-05-11.zip",
+   90.0
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-47_2026-12-21_09-05-11.zip",
+   0.5
+  ],
+  [
+   "2026-12-21/sepa_1_comercio-sepa-24_2026-12-21_09-05-11.zip",
+   7.2
+  ],
+  [
+   "2026-12-21/sepa_2_comercio-sepa-2_2026-12-21_01-05-08.zip",
+   23.8
+  ]
+ ],
+ "chains": {
+  "SuperChangomas": {
+   "razon": "DORINKA SRL",
+   "url": "www.masonline.com.ar",
+   "upd": "2017-10-19T12:15:53-03:00",
+   "branches": 8,
+   "rows_in_zip": 2754089
+  },
+  "Changomas": {
+   "razon": "DORINKA SRL",
+   "url": "www.masonline.com.ar",
+   "upd": "2017-10-19T12:15:37-03:00",
+   "branches": 52,
+   "rows_in_zip": 2754089
+  },
+  "HiperChangomas": {
+   "razon": "DORINKA SRL",
+   "url": "www.masonline.com.ar",
+   "upd": "2021-04-03T12:53:57-03:00",
+   "branches": 31,
+   "rows_in_zip": 2754089
+  },
+  "Toledo": {
+   "razon": "Supermercados Toledo S.A.",
+   "url": "http://www.supertoledo.com",
+   "upd": "2026-12-21T05:00:33-03:00",
+   "branches": 28,
+   "rows_in_zip": 33065
+  },
+  "Axion Energy": {
+   "razon": "PAN AMERICAN ENERGY SL SUCURSAL ARGENTINA",
+   "url": "http://www.axionenergy.com",
+   "upd": "2026-12-21T04:00:00-0300",
+   "branches": 54,
+   "rows_in_zip": 6451
+  },
+  "DEHEZA S.A.I.C.F. e I.": {
+   "razon": "DEHEZA S.A.I.C.F. e I.",
+   "url": "",
+   "upd": "2026-12-20T16:00:03-03:00",
+   "branches": 41,
+   "rows_in_zip": 8950
+  },
+  "Hipermercado Carrefour": {
+   "razon": "INC S.A.",
+   "url": "www.carrefour.com.ar",
+   "upd": "2026-12-21T08:30:02-03:00",
+   "branches": 82,
+   "rows_in_zip": 3500781
+  },
+  "Maxi": {
+   "razon": "INC S.A.",
+   "url": "www.carrefour.com.ar",
+   "upd": "2026-12-21T08:30:02-03:00",
+   "branches": 36,
+   "rows_in_zip": 3500781
+  },
+  "Market": {
+   "razon": "INC S.A.",
+   "url": "www.carrefour.com.ar",
+   "upd": "2026-12-21T08:30:02-03:00",
+   "branches": 83,
+   "rows_in_zip": 3500781
+  },
+  "Express": {
+   "razon": "INC S.A.",
+   "url": "www.carrefour.com.ar",
+   "upd": "2026-12-21T08:30:02-03:00",
+   "branches": 529,
+   "rows_in_zip": 3500781
+  },
+  "Supermercados Comodin": {
+   "razon": "Alberdi S.A.",
+   "url": "http://www.supermercadoscomodin.com",
+   "upd": "2026-12-21T09:30:00-03:00",
+   "branches": 23,
+   "rows_in_zip": 18356
+  },
+  "Maxi Comodin": {
+   "razon": "Alberdi S.A.",
+   "url": "http://www.supermercadoscomodin.com",
+   "upd": "2026-12-21T09:30:00-03:00",
+   "branches": 3,
+   "rows_in_zip": 18356
+  },
+  "ESTACION LIMA S.A.": {
+   "razon": "ESTACION LIMA S.A.",
+   "url": "",
+   "upd": "2026-12-20T16:00:04-03:00",
+   "branches": 1,
+   "rows_in_zip": 256
+  },
+  "Mariano Max": {
+   "razon": "Mariano S.A.",
+   "url": "http://www.mmax.com.ar",
+   "upd": "2026-12-20T16:30:31-03:00",
+   "branches": 11,
+   "rows_in_zip": 41530
+  },
+  "California Supermercados": {
+   "razon": "California S.A.",
+   "url": "http://www.californiasa.com.ar/Logo51.jpg",
+   "upd": "2026-12-21T09:00:01-03:00",
+   "branches": 7,
+   "rows_in_zip": 18557
+  },
+  "Vea": {
+   "razon": "Cencosud S.A.",
+   "url": "http://www.Veadigital.com.ar",
+   "upd": "2026-12-21T05:01:54-03:00",
+   "branches": 154,
+   "rows_in_zip": 1242975
+  },
+  "Disco": {
+   "razon": "Cencosud S.A.",
+   "url": "http://www.Discovirtual.com.ar",
+   "upd": "2026-12-21T05:01:54-03:00",
+   "branches": 71,
+   "rows_in_zip": 1242975
+  },
+  "Jumbo": {
+   "razon": "Cencosud S.A.",
+   "url": "http://www.Jumbo.com.ar",
+   "upd": "2026-12-21T05:01:54-03:00",
+   "branches": 31,
+   "rows_in_zip": 1242975
+  },
+  "Cooperativa Obrera Limitada de Consumo y Vivienda": {
+   "razon": "Cooperativa Obrera Limitada de Consumo y Vivienda",
+   "url": "http://www.cooperativaobrera.coop",
+   "upd": "2026-12-21T04:00:07-03:00",
+   "branches": 158,
+   "rows_in_zip": 723383
+  },
+  "Supermercados DIA": {
+   "razon": "DIA Argentina S.A.",
+   "url": "https://www.supermercadosdia.com.ar",
+   "upd": "2026-12-21T03:30:35-03:00",
+   "branches": 972,
+   "rows_in_zip": 3949539
+  },
+  "Sup. Unicoop        ": {
+   "razon": "Cooperativa Agricola, Ganadera e Industrial de Patagones y Viedma Ltda",
+   "url": "www.lacooperativa.com.ar                ",
+   "upd": "2025-06-11T21:00:01-03:00",
+   "branches": 3,
+   "rows_in_zip": 19272
+  },
+  "SIMPLICITY": {
+   "razon": "Farmcity S.A.",
+   "url": "http://www.farmacity.com.ar",
+   "upd": "2026-12-21T02:35:01-03:00",
+   "branches": 58,
+   "rows_in_zip": 373755
+  },
+  "FARMACITY": {
+   "razon": "Farmcity S.A.",
+   "url": "http://www.farmacity.com.ar",
+   "upd": "2026-12-21T02:35:01-03:00",
+   "branches": 280,
+   "rows_in_zip": 373755
+  },
+  "La Anonima": {
+   "razon": "S.A. IMP. Y EXP. DE LA PATAGONIA",
+   "url": "http://www.laanonima.com.ar/",
+   "upd": "2026-12-21T03:59:50-03:00",
+   "branches": 188,
+   "rows_in_zip": 1025481
+  },
+  "Topsy": {
+   "razon": "S.A. IMP. Y EXP. DE LA PATAGONIA",
+   "url": "http://www.laanonima.com.ar/",
+   "upd": "2026-12-21T03:59:50-03:00",
+   "branches": 0,
+   "rows_in_zip": 1025481
+  },
+  "Bomba": {
+   "razon": "S.A. IMP. Y EXP. DE LA PATAGONIA",
+   "url": "http://www.laanonima.com.ar/",
+   "upd": "2026-12-21T03:59:50-03:00",
+   "branches": 0,
+   "rows_in_zip": 1025481
+  }
+ },
+ "n_chains": 26,
+ "branches_by_province": {
+  "AR-C": 1097,
+  "AR-B": 918,
+  "AR-X": 176,
+  "AR-E": 88,
+  "AR-M": 72,
+  "AR-R": 67,
+  "AR-Q": 60,
+  "AR-A": 51,
+  "null": 50,
+  "AR-U": 46,
+  "AR-S": 44,
+  "": 36,
+  "AR-Z": 30,
+  "AR-L": 25,
+  "AR-W": 24,
+  "AR-T": 23,
+  "AR-J": 20,
+  "AR-N": 17,
+  "AR-D": 15,
+  "AR-V": 14,
+  "AR-H": 13,
+  "AR-G": 11,
+  "AR-Y": 11,
+  "AR-K": 8,
+  "AR-F": 6,
+  "AR-P": 6,
+  "Buenos Aires": 1
+ },
+ "chains_by_province": {
+  "AR-F": {
+   "Vea": 2,
+   "FARMACITY": 2,
+   "Changomas": 1,
+   "Market": 1
+  },
+  "AR-A": {
+   "Supermercados DIA": 24,
+   "Vea": 10,
+   "FARMACITY": 5,
+   "Changomas": 4,
+   "Maxi": 3,
+   "Hipermercado Carrefour": 3,
+   "Jumbo": 1,
+   "La Anonima": 1
+  },
+  "AR-G": {
+   "FARMACITY": 5,
+   "Vea": 3,
+   "Changomas": 2,
+   "La Anonima": 1
+  },
+  "AR-B": {
+   "Supermercados DIA": 420,
+   "Cooperativa Obrera Limitada de Consumo y Vivienda": 92,
+   "Express": 77,
+   "SIMPLICITY": 47,
+   "Hipermercado Carrefour": 36,
+   "Vea": 32,
+   "Toledo": 28,
+   "Market": 28,
+   "DEHEZA S.A.I.C.F. e I.": 25,
+   "Disco": 25,
+   "La Anonima": 23,
+   "Axion Energy": 21,
+   "Maxi": 15,
+   "HiperChangomas": 13,
+   "Jumbo": 13,
+   "Changomas": 12,
+   "SuperChangomas": 7,
+   "Sup. Unicoop        ": 3,
+   "FARMACITY": 1
+  },
+  "AR-M": {
+   "Vea": 36,
+   "Express": 16,
+   "Market": 7,
+   "HiperChangomas": 3,
+   "Changomas": 2,
+   "Hipermercado Carrefour": 2,
+   "Maxi": 2,
+   "Jumbo": 2,
+   "SIMPLICITY": 2
+  },
+  "AR-Q": {
+   "La Anonima": 32,
+   "Cooperativa Obrera Limitada de Consumo y Vivienda": 22,
+   "Hipermercado Carrefour": 2,
+   "Changomas": 1,
+   "HiperChangomas": 1,
+   "Vea": 1,
+   "Jumbo": 1
+  },
+  "AR-R": {
+   "La Anonima": 31,
+   "Cooperativa Obrera Limitada de Consumo y Vivienda": 26,
+   "Changomas": 4,
+   "Vea": 3,
+   "Hipermercado Carrefour": 2,
+   "SIMPLICITY": 1
+  },
+  "AR-L": {
+   "La Anonima": 9,
+   "Cooperativa Obrera Limitada de Consumo y Vivienda": 7,
+   "FARMACITY": 4,
+   "Changomas": 3,
+   "Hipermercado Carrefour": 1,
+   "Market": 1
+  },
+  "AR-P": {
+   "Changomas": 3,
+   "Hipermercado Carrefour": 1,
+   "Market": 1,
+   "FARMACITY": 1
+  },
+  "AR-K": {
+   "Vea": 4,
+   "Changomas": 1,
+   "Hipermercado Carrefour": 1,
+   "Market": 1,
+   "Maxi": 1
+  },
+  "AR-Y": {
+   "FARMACITY": 5,
+   "Vea": 3,
+   "Changomas": 2,
+   "Supermercados Comodin": 1
+  },
+  "AR-T": {
+   "Vea": 11,
+   "Changomas": 4,
+   "Market": 3,
+   "La Anonima": 2,
+   "HiperChangomas": 1,
+   "Hipermercado Carrefour": 1,
+   "Jumbo": 1
+  },
+  "AR-E": {
+   "Supermercados DIA": 65,
+   "Market": 8,
+   "Vea": 4,
+   "SIMPLICITY": 3,
+   "Hipermercado Carrefour": 2,
+   "Maxi": 2,
+   "FARMACITY": 2,
+   "Changomas": 1,
+   "HiperChangomas": 1
+  },
+  "AR-U": {
+   "La Anonima": 24,
+   "Cooperativa Obrera Limitada de Consumo y Vivienda": 8,
+   "Hipermercado Carrefour": 4,
+   "Changomas": 2,
+   "HiperChangomas": 2,
+   "Market": 2,
+   "Vea": 2,
+   "Jumbo": 1,
+   "SIMPLICITY": 1
+  },
+  "AR-N": {
+   "California Supermercados": 7,
+   "FARMACITY": 7,
+   "Changomas": 2,
+   "La Anonima": 1
+  },
+  "AR-D": {
+   "FARMACITY": 8,
+   "Vea": 3,
+   "Changomas": 1,
+   "HiperChangomas": 1,
+   "Market": 1,
+   "Hipermercado Carrefour": 1
+  },
+  "AR-X": {
+   "FARMACITY": 48,
+   "Express": 44,
+   "Disco": 22,
+   "Vea": 20,
+   "Mariano Max": 11,
+   "La Anonima": 10,
+   "HiperChangomas": 4,
+   "Hipermercado Carrefour": 4,
+   "Changomas": 3,
+   "Axion Energy": 3,
+   "Supermercados DIA": 3,
+   "Market": 2,
+   "Jumbo": 1,
+   "Cooperativa Obrera Limitada de Consumo y Vivienda": 1
+  },
+  "AR-W": {
+   "Supermercados DIA": 15,
+   "Changomas": 2,
+   "Vea": 2,
+   "La Anonima": 2,
+   "HiperChangomas": 1,
+   "Hipermercado Carrefour": 1,
+   "Market": 1
+  },
+  "AR-J": {
+   "Vea": 9,
+   "Supermercados DIA": 6,
+   "Changomas": 2,
+   "HiperChangomas": 1,
+   "Hipermercado Carrefour": 1,
+   "La Anonima": 1
+  },
+  "AR-C": {
+   "Supermercados DIA": 429,
+   "Express": 356,
+   "FARMACITY": 184,
+   "Market": 26,
+   "Axion Energy": 23,
+   "Disco": 23,
+   "DEHEZA S.A.I.C.F. e I.": 16,
+   "Maxi": 12,
+   "Jumbo": 10,
+   "Hipermercado Carrefour": 8,
+   "Vea": 7,
+   "SuperChangomas": 1,
+   "HiperChangomas": 1,
+   "ESTACION LIMA S.A.": 1
+  },
+  "AR-H": {
+   "FARMACITY": 8,
+   "HiperChangomas": 1,
+   "Hipermercado Carrefour": 1,
+   "Maxi": 1,
+   "Vea": 1,
+   "La Anonima": 1
+  },
+  "AR-S": {
+   "La Anonima": 12,
+   "Supermercados DIA": 9,
+   "Axion Energy": 7,
+   "Hipermercado Carrefour": 6,
+   "SIMPLICITY": 4,
+   "Cooperativa Obrera Limitada de Consumo y Vivienda": 2,
+   "HiperChangomas": 1,
+   "Disco": 1,
+   "Vea": 1,
+   "Jumbo": 1
+  },
+  "AR-Z": {
+   "La Anonima": 27,
+   "Hipermercado Carrefour": 2,
+   "Market": 1
+  },
+  "AR-V": {
+   "La Anonima": 11,
+   "Hipermercado Carrefour": 3
+  },
+  "": {
+   "Express": 36
+  },
+  "null": {
+   "?": 25,
+   "Supermercados Comodin": 22,
+   "Maxi Comodin": 3
+  },
+  "Buenos Aires": {
+   "Supermercados DIA": 1
+  }
+ },
+ "eans": 79583,
+ "rows": 13716440,
+ "cols": {
+  "comercio.csv": [
+   "id_comercio",
+   "id_bandera",
+   "comercio_cuit",
+   "comercio_razon_social",
+   "comercio_bandera_nombre",
+   "comercio_bandera_url",
+   "comercio_ultima_actualizacion",
+   "comercio_version_sepa"
+  ],
+  "sucursales.csv": [
+   "id_comercio",
+   "id_bandera",
+   "id_sucursal",
+   "sucursales_nombre",
+   "sucursales_tipo",
+   "sucursales_calle",
+   "sucursales_numero",
+   "sucursales_latitud",
+   "sucursales_longitud",
+   "sucursales_observaciones",
+   "sucursales_barrio",
+   "sucursales_codigo_postal",
+   "sucursales_localidad",
+   "sucursales_provincia",
+   "sucursales_lunes_horario_atencion",
+   "sucursales_martes_horario_atencion",
+   "sucursales_miercoles_horario_atencion",
+   "sucursales_jueves_horario_atencion",
+   "sucursales_viernes_horario_atencion",
+   "sucursales_sabado_horario_atencion",
+   "sucursales_domingo_horario_atencion"
+  ],
+  "productos.csv": [
+   "id_comercio",
+   "id_bandera",
+   "id_sucursal",
+   "id_producto",
+   "productos_ean",
+   "productos_descripcion",
+   "productos_cantidad_presentacion",
+   "productos_unidad_medida_presentacion",
+   "productos_marca",
+   "productos_precio_lista",
+   "productos_precio_referencia",
+   "productos_cantidad_referencia",
+   "productos_unidad_medida_referencia",
+   "productos_precio_unitario_promo1",
+   "productos_leyenda_promo1",
+   "productos_precio_unitario_promo2",
+   "productos_leyenda_promo2"
+  ]
+ },
+ "samples": {
+  "comercio.csv": [
+   {
+    "id_comercio": "11",
+    "id_bandera": "1",
+    "comercio_cuit": "30678138300",
+    "comercio_razon_social": "DORINKA SRL",
+    "comercio_bandera_nombre": "SuperChangomas",
+    "comercio_bandera_url": "www.masonline.com.ar",
+    "comercio_ultima_actualizacion": "2021-04-03T12:53:43-03:00",
+    "comercio_version_sepa": "1.0"
+   },
+   {
+    "id_comercio": "11",
+    "id_bandera": "2",
+    "comercio_cuit": "30678138300",
+    "comercio_razon_social": "DORINKA SRL",
+    "comercio_bandera_nombre": "Changomas",
+    "comercio_bandera_url": "www.masonline.com.ar",
+    "comercio_ultima_actualizacion": "2017-10-19T12:15:37-03:00",
+    "comercio_version_sepa": "1.0"
+   }
+  ],
+  "sucursales.csv": [
+   {
+    "id_comercio": "11",
+    "id_bandera": "2",
+    "id_sucursal": "1007",
+    "sucursales_nombre": "La Rioja",
+    "sucursales_tipo": "Hipermercado",
+    "sucursales_calle": "ORTIZ DE OCAMPO",
+    "sucursales_numero": "1127",
+    "sucursales_latitud": "-29.427530",
+    "sucursales_longitud": "-66.862390",
+    "sucursales_observaciones": "",
+    "sucursales_barrio": "",
+    "sucursales_codigo_postal": "5300",
+    "sucursales_localidad": "LA RIOJA",
+    "sucursales_provincia": "AR-F",
+    "sucursales_lunes_horario_atencion": "08:00 a 23:00",
+    "sucursales_martes_horario_atencion": "08:00 a 23:00",
+    "sucursales_miercoles_horario_atencion": "08:00 a 23:00",
+    "sucursales_jueves_horario_atencion": "08:00 a 23:00",
+    "sucursales_viernes_horario_atencion": "08:00 a 23:00",
+    "sucursales_sabado_horario_atencion": "08:00 a 23:00",
+    "sucursales_domingo_horario_atencion": "cerrado"
+   },
+   {
+    "id_comercio": "11",
+    "id_bandera": "2",
+    "id_sucursal": "1011",
+    "sucursales_nombre": "Salta",
+    "sucursales_tipo": "Hipermercado",
+    "sucursales_calle": "AV PARAGUAY",
+    "sucursales_numero": "1450",
+    "sucursales_latitud": "-24.804821",
+    "sucursales_longitud": "-65.420784",
+    "sucursales_observaciones": "",
+    "sucursales_barrio": "",
+    "sucursales_codigo_postal": "4400",
+    "sucursales_localidad": "SALTA",
+    "sucursales_provincia": "AR-A",
+    "sucursales_lunes_horario_atencion": "08:00 a 22:00",
+    "sucursales_martes_horario_atencion": "08:00 a 22:00",
+    "sucursales_miercoles_horario_atencion": "08:00 a 22:00",
+    "sucursales_jueves_horario_atencion": "08:00 a 22:00",
+    "sucursales_viernes_horario_atencion": "08:00 a 22:00",
+    "sucursales_sabado_horario_atencion": "08:00 a 22:00",
+    "sucursales_domingo_horario_atencion": "08:00 a 22:00"
+   }
+  ],
+  "productos.csv": [
+   {
+    "id_comercio": "11",
+    "id_bandera": "2",
+    "id_sucursal": "1007",
+    "id_producto": "0000000065252",
+    "productos_ean": "1",
+    "productos_descripcion": "HUEVOS C SEL X 6UN",
+    "productos_cantidad_presentacion": "6",
+    "productos_unidad_medida_presentacion": "EA",
+    "productos_marca": "SIN MARCA",
+    "productos_precio_lista": "1099.00",
+    "productos_precio_referencia": "1099.00",
+    "productos_cantidad_referencia": "6",
+    "productos_unidad_medida_referencia": "EA",
+    "productos_precio_unitario_promo1": "",
+    "productos_leyenda_promo1": "",
+    "productos_precio_unitario_promo2": "",
+    "productos_leyenda_promo2": ""
+   },
+   {
+    "id_comercio": "11",
+    "id_bandera": "2",
+    "id_sucursal": "1007",
+    "id_producto": "0000000065269",
+    "productos_ean": "1",
+    "productos_descripcion": "HUEVOS C SEL X 12UN",
+    "productos_cantidad_presentacion": "12",
+    "productos_unidad_medida_presentacion": "EA",
+    "productos_marca": "SIN MARCA",
+    "productos_precio_lista": "3469.00",
+    "productos_precio_referencia": "3469.00",
+    "productos_cantidad_referencia": "12",
+    "productos_unidad_medida_referencia": "EA",
+    "productos_precio_unitario_promo1": "",
+    "productos_leyenda_promo1": "",
+    "productos_precio_unitario_promo2": "",
+    "productos_leyenda_promo2": ""
+   }
+  ]
+ }
+}

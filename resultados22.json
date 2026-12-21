@@ -1,0 +1,38 @@
+[
+ {
+  "outlet": "Taragüí",
+  "to": "propuestasmkt@lasmarias.com.ar",
+  "sent": true,
+  "info": "<202612211349.48612111312@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Paladini",
+  "to": "info@paladini.com",
+  "sent": true,
+  "info": "<202612211349.39269280968@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Cagnoli",
+  "to": "info@cagnoli.com",
+  "sent": true,
+  "info": "<202612211349.53725616589@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Milkaut",
+  "to": "Roberto.BOLATTI@savenciafd.com.ar",
+  "sent": true,
+  "info": "<202612211350.79262542407@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Cordiez",
+  "to": "mail@cordiez.com.ar",
+  "sent": true,
+  "info": "<202612211350.24169951745@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Toledo",
+  "to": "toledodigital@supertoledo.com",
+  "sent": true,
+  "info": "<202612211350.66761588437@smtp-relay.mailin.fr>"
+ }
+]

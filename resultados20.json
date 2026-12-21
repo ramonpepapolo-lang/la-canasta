@@ -1,0 +1,44 @@
+[
+ {
+  "outlet": "Dos Anclas",
+  "to": "elconsumidor@dosanclas.com.ar",
+  "sent": true,
+  "info": "<202612211301.51777056667@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Virginia",
+  "to": "info@lavirginia.com.ar",
+  "sent": true,
+  "info": "<202612211301.98513481990@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Cabrales",
+  "to": "cafe@cabrales.com",
+  "sent": true,
+  "info": "<202612211302.77876187620@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Hileret",
+  "to": "atencionalcliente@hileret.com.ar",
+  "sent": true,
+  "info": "<202612211302.62798579663@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Morixe",
+  "to": "info@morixe.com.ar",
+  "sent": true,
+  "info": "<202612211302.28861483133@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Natura",
+  "to": "sac@agd.com.ar",
+  "sent": true,
+  "info": "<202612211303.93870267070@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Amanda",
+  "to": "consumidor@amanda.com.ar",
+  "sent": true,
+  "info": "<202612211303.84423526688@smtp-relay.mailin.fr>"
+ }
+]

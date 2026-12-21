@@ -1,0 +1,571 @@
+{
+ "vigencia": "Diciembre 2026. Fuentes: calcularsueldo.com.ar (Cuenta DNI, Día, Carrefour y Banco Nación) y cuidaelmango.com (Coto, Jumbo, Disco y Vea), leídas el 21/12/2026. Cuando las fuentes no coinciden, va el descuento más bajo. Ramon revisa esta lista cada semana.",
+ "wallets": [
+  [
+   "cuentadni",
+   "Cuenta DNI (Banco Provincia)"
+  ],
+  [
+   "mercadopago",
+   "Mercado Pago"
+  ],
+  [
+   "modo",
+   "MODO"
+  ],
+  [
+   "naranjax",
+   "Naranja X"
+  ],
+  [
+   "personalpay",
+   "Personal Pay"
+  ],
+  [
+   "credicoop",
+   "Credicoop"
+  ],
+  [
+   "ciudad",
+   "Banco Ciudad"
+  ],
+  [
+   "columbia",
+   "Banco Columbia"
+  ],
+  [
+   "delsol",
+   "Banco del Sol"
+  ],
+  [
+   "nacion",
+   "Banco Nación (MODO BNA+)"
+  ],
+  [
+   "carrefourbanco",
+   "Carrefour Banco"
+  ],
+  [
+   "patagonia",
+   "Banco Patagonia"
+  ],
+  [
+   "cencopay",
+   "CencoPay (Jumbo, Disco, Vea)"
+  ]
+ ],
+ "promos": [
+  {
+   "w": "cuentadni",
+   "shop": "Dia",
+   "days": [
+    1
+   ],
+   "pct": 20,
+   "how": "Visa crédito desde la app de Cuenta DNI (NFC)",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "cuentadni",
+   "shop": "Dia",
+   "days": [
+    6
+   ],
+   "pct": 20,
+   "how": "Visa desde la app de Cuenta DNI (NFC)",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "cuentadni",
+   "shop": "Dia",
+   "days": [
+    1
+   ],
+   "pct": 10,
+   "how": "dinero en cuenta",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "cuentadni",
+   "shop": "Carrefour",
+   "days": [
+    3
+   ],
+   "pct": 10,
+   "how": "dinero en cuenta (hiper, Market y Express)",
+   "tope": null,
+   "min": 20000
+  },
+  {
+   "w": "cuentadni",
+   "shop": "Josimar",
+   "days": [
+    3
+   ],
+   "pct": 10,
+   "how": "dinero en cuenta",
+   "tope": 6000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "cuentadni",
+   "shop": "ChangoMas",
+   "days": [
+    4
+   ],
+   "pct": 20,
+   "how": "dinero en cuenta o Visa crédito desde la app",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "cuentadni",
+   "shop": "Coto",
+   "days": [
+    4
+   ],
+   "pct": 20,
+   "how": "Visa débito desde la app de Cuenta DNI",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "columbia",
+   "shop": "Dia",
+   "days": [
+    1,
+    5
+   ],
+   "pct": 20,
+   "how": "tarjeta de crédito",
+   "tope": 10000,
+   "topePer": "compra",
+   "min": null
+  },
+  {
+   "w": "ciudad",
+   "shop": "Dia",
+   "days": [
+    1,
+    4
+   ],
+   "pct": 15,
+   "how": "solo tiendas de CABA",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "naranjax",
+   "shop": "Dia",
+   "days": [
+    2
+   ],
+   "pct": 20,
+   "how": "plan inicial (25% turbo, 30% épico)",
+   "tope": 3000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "delsol",
+   "shop": "Dia",
+   "days": [
+    2
+   ],
+   "pct": 25,
+   "how": "débito",
+   "tope": 10000,
+   "topePer": "mes",
+   "min": null
+  },
+  {
+   "w": "credicoop",
+   "shop": "Dia",
+   "days": [
+    3
+   ],
+   "pct": 25,
+   "how": "Cabal Credicoop desde la app o MODO",
+   "tope": 15000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "mercadopago",
+   "shop": "Dia",
+   "days": [
+    3
+   ],
+   "pct": 10,
+   "how": "dinero en cuenta, miércoles indicados en las bases",
+   "tope": null,
+   "min": 20000
+  },
+  {
+   "w": "personalpay",
+   "shop": "Dia",
+   "days": [
+    4
+   ],
+   "pct": 15,
+   "how": "Visa Personal Pay (NFC o QR)",
+   "tope": null,
+   "min": 20000
+  },
+  {
+   "w": "modo",
+   "shop": "Dia",
+   "days": [
+    5,
+    6
+   ],
+   "pct": 20,
+   "how": "débito o crédito de bancos adheridos",
+   "tope": 20000,
+   "topePer": "mes por banco",
+   "min": 35000
+  },
+  {
+   "w": "carrefourbanco",
+   "shop": "Carrefour",
+   "days": [
+    2
+   ],
+   "pct": 20,
+   "how": "tarjeta de crédito Carrefour Banco, sin carnicería, huevos ni electro",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "carrefourbanco",
+   "shop": "Carrefour",
+   "days": [
+    4
+   ],
+   "pct": 20,
+   "how": "solo en carrefour.com.ar, con exclusiones",
+   "tope": 10000,
+   "topePer": "compra",
+   "min": null
+  },
+  {
+   "w": "carrefourbanco",
+   "shop": "Carrefour",
+   "days": [
+    5
+   ],
+   "pct": 15,
+   "how": "Cuenta Digital Carrefour Banco",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "carrefourbanco",
+   "shop": "Carrefour",
+   "days": [
+    6,
+    0
+   ],
+   "pct": 10,
+   "how": "Cuenta Digital Carrefour Banco",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "patagonia",
+   "shop": "Carrefour",
+   "days": [
+    3
+   ],
+   "pct": 15,
+   "how": "débito o crédito Visa, Mastercard o Amex (20% o 30% con plan sueldo)",
+   "tope": 10000,
+   "topePer": "mes",
+   "min": null
+  },
+  {
+   "w": "mercadopago",
+   "shop": "Carrefour",
+   "days": [
+    4
+   ],
+   "pct": 15,
+   "how": "pagando con Mercado Pago",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "nacion",
+   "shop": "Josimar",
+   "days": [
+    5
+   ],
+   "pct": 20,
+   "how": "MODO BNA+ con QR, local y online",
+   "tope": 6000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "nacion",
+   "shop": "Dia",
+   "days": [
+    5,
+    6
+   ],
+   "pct": 20,
+   "how": "MODO BNA+ con QR, local y online",
+   "tope": 20000,
+   "topePer": "mes",
+   "min": 35000
+  },
+  {
+   "w": "cencopay",
+   "shop": "Jumbo",
+   "days": [
+    1
+   ],
+   "pct": 25,
+   "how": "QR o cuenta digital CencoPay, en el local",
+   "tope": 15000,
+   "topePer": "día",
+   "min": null
+  },
+  {
+   "w": "naranjax",
+   "shop": "Jumbo",
+   "days": [
+    2
+   ],
+   "pct": 20,
+   "how": "plan inicial (25% turbo, 30% épico), reintegro",
+   "tope": 3000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "nacion",
+   "shop": "Jumbo",
+   "days": [
+    2,
+    4
+   ],
+   "pct": 20,
+   "how": "BNA+ con QR de MODO, Visa o Mastercard",
+   "tope": 25000,
+   "topePer": "mes",
+   "min": null
+  },
+  {
+   "w": "modo",
+   "shop": "Jumbo",
+   "days": [
+    2,
+    4
+   ],
+   "pct": 20,
+   "how": "débito o crédito en 1 pago, bancos adheridos; algunos piden compra mínima",
+   "tope": null,
+   "min": null,
+   "topeNs": true
+  },
+  {
+   "w": "cencopay",
+   "shop": "Disco",
+   "days": [
+    1
+   ],
+   "pct": 25,
+   "how": "QR o cuenta digital CencoPay, en el local",
+   "tope": 15000,
+   "topePer": "día",
+   "min": null
+  },
+  {
+   "w": "naranjax",
+   "shop": "Disco",
+   "days": [
+    2
+   ],
+   "pct": 20,
+   "how": "plan inicial (25% turbo, 30% épico), reintegro",
+   "tope": 3000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "nacion",
+   "shop": "Disco",
+   "days": [
+    2,
+    4
+   ],
+   "pct": 20,
+   "how": "BNA+ con QR de MODO, Visa o Mastercard",
+   "tope": 25000,
+   "topePer": "mes",
+   "min": null
+  },
+  {
+   "w": "modo",
+   "shop": "Disco",
+   "days": [
+    2,
+    4
+   ],
+   "pct": 20,
+   "how": "débito o crédito en 1 pago, bancos adheridos; algunos piden compra mínima",
+   "tope": null,
+   "min": null,
+   "topeNs": true
+  },
+  {
+   "w": "cencopay",
+   "shop": "Vea",
+   "days": [
+    1
+   ],
+   "pct": 25,
+   "how": "QR o cuenta digital CencoPay, en el local",
+   "tope": 15000,
+   "topePer": "día",
+   "min": null
+  },
+  {
+   "w": "naranjax",
+   "shop": "Vea",
+   "days": [
+    2
+   ],
+   "pct": 20,
+   "how": "plan inicial (25% turbo, 30% épico), reintegro",
+   "tope": 3000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "nacion",
+   "shop": "Vea",
+   "days": [
+    2,
+    4
+   ],
+   "pct": 20,
+   "how": "BNA+ con QR de MODO, Visa o Mastercard",
+   "tope": 25000,
+   "topePer": "mes",
+   "min": null
+  },
+  {
+   "w": "modo",
+   "shop": "Vea",
+   "days": [
+    2,
+    4
+   ],
+   "pct": 20,
+   "how": "débito o crédito en 1 pago, bancos adheridos; algunos piden compra mínima",
+   "tope": null,
+   "min": null,
+   "topeNs": true
+  },
+  {
+   "w": "cencopay",
+   "shop": "Jumbo",
+   "days": [
+    5,
+    6
+   ],
+   "pct": 40,
+   "how": "QR o cuenta digital CencoPay, locales adheridos",
+   "tope": 15000,
+   "topePer": "día",
+   "min": null
+  },
+  {
+   "w": "mercadopago",
+   "shop": "Coto",
+   "days": [
+    5
+   ],
+   "pct": 25,
+   "how": "en el local, pagando con Mercado Pago",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "modo",
+   "shop": "Coto",
+   "days": [
+    2
+   ],
+   "pct": 25,
+   "how": "QR de MODO en el local",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "ciudad",
+   "shop": "Coto",
+   "days": [
+    1
+   ],
+   "pct": 25,
+   "how": "tarjetas de crédito o MODO en el local",
+   "tope": 30000,
+   "topePer": "mes",
+   "min": null
+  },
+  {
+   "w": "naranjax",
+   "shop": "Coto",
+   "days": [
+    2
+   ],
+   "pct": 20,
+   "how": "plan inicial (25% turbo, 30% épico)",
+   "tope": 3000,
+   "topePer": "semana",
+   "min": null
+  },
+  {
+   "w": "columbia",
+   "shop": "Coto",
+   "days": [
+    4
+   ],
+   "pct": 30,
+   "how": "crédito Visa o Mastercard en 1 pago",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "patagonia",
+   "shop": "Coto",
+   "days": [
+    4
+   ],
+   "pct": 20,
+   "how": "Visa Débito con NFC en el local (20% a 30% según el paquete)",
+   "tope": null,
+   "min": null
+  },
+  {
+   "w": "credicoop",
+   "shop": "Coto",
+   "days": [
+    6,
+    0
+   ],
+   "pct": 30,
+   "how": "reintegro, revisá el tope en las bases",
+   "tope": null,
+   "min": null,
+   "topeNs": true
+  }
+ ]
+}

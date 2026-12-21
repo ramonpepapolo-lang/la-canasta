@@ -67,11 +67,6 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
   </url>
-  <url>
-    <loc>https://lacanastaindex.com/canastas/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-  </url>
   <url><loc>https://lacanastaindex.com/informes/semanas/2026-11-01-en.pdf</loc><priority>0.6</priority></url>
   <url><loc>https://lacanastaindex.com/informes/semanas/2026-11-01-es.pdf</loc><priority>0.6</priority></url>
   <url>
@@ -95,4 +90,9 @@
   <url><loc>https://lacanastaindex.com/informes/semanas/2026-12-08-es.pdf</loc><priority>0.6</priority></url>
   <url><loc>https://lacanastaindex.com/informes/semanas/2026-12-15-en.pdf</loc><priority>0.6</priority></url>
   <url><loc>https://lacanastaindex.com/informes/semanas/2026-12-15-es.pdf</loc><priority>0.6</priority></url>
+  <url>
+    <loc>https://lacanastaindex.com/app/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+  </url>
 </urlset>

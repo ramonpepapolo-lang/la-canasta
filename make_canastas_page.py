@@ -1,5 +1,5 @@
-"""Writes the website's app page, lacanastaindex.com/canastas/: the La Canasta app is coming soon to the App Store
-and Google Play, free. The app itself is not on the website or in this repository.
+"""Writes lacanastaindex.com/canastas/, the old address of the app page: since 21/12/2026 it sends people to the app at
+lacanastaindex.com/app/. (The coming-soon page below is kept only for reference.)
 
 Run after make_canastas.py (it reads canastas/catalogo.json only for the date of the sitemap).
 """
@@ -63,18 +63,34 @@ PAGE_CSS = """<style>
 </style>"""
 
 
+REDIRECT = """<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La app de La Canasta</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://lacanastaindex.com/app/">
+<meta http-equiv="refresh" content="0; url=/app/">
+<script>location.replace("/app/" + location.hash);</script>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:24px">
+<p>La app de La Canasta ya está acá: <a href="/app/">lacanastaindex.com/app</a></p>
+</body>
+</html>
+"""
+
+
 def main():
+    # 21/12/2026: the app is live at /app/. This old address now sends people there, so old links keep working.
     date = json.load(open(os.path.join(ROOT, "canastas", "catalogo.json"), encoding="utf-8"))["date"]
-    page = make_chrome()(TITLE, DESC, "canastas/", PAGE, PAGE_CSS)
-    page = page.replace("</style>\n<header", 'html:not([lang=en]) .en{display:none!important} html[lang=en] .es{display:none!important}\n</style>\n<header', 1)
     with open(os.path.join(ROOT, "canastas", "index.html"), "w", encoding="utf-8") as f:
-        f.write(page)
-    # the app is no longer on the website
+        f.write(REDIRECT)
     old = os.path.join(ROOT, "canastas", "app.html")
     if os.path.exists(old):
         os.remove(old)
-    add_to_sitemap(["canastas/"], date)
-    print("canastas/index.html (app coming soon) written")
+    add_to_sitemap(["app/"], date)
+    print("canastas/index.html (sends to /app/) written")
 
 
 if __name__ == "__main__":

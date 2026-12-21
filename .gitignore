@@ -9,5 +9,4 @@ videos/presentacion/*/short.html
 videos/presentacion/*/timeline.json
 datos-abiertos/la-canasta-datos.zip
 
-# app code lives in a private place, never here
-app/
+# the app's source code lives in the private repo la-canasta-app; only the built, minified app is in app/

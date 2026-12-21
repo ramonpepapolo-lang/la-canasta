@@ -16,6 +16,7 @@ Writes:
     meta.json            date, chains, provinces (branches, chains, towns)
     p/<prov>/<nn>.json   {barcode: [[chain, price, branches], ...]} cheapest first, nn = last 2 digits
     n/<nn>.json          {barcode: [name, brand]} for products that aren't in the app's online list
+    s.json               [[barcode, name, brand], ...] the same products, for searching by name
     control.json         the chain check of step 3
   data-sepa/<date>.csv.gz  (in the main repo, kept every day) the same prices for the index basket's barcodes,
                            saved to study adding these chains to the index.
@@ -285,12 +286,16 @@ def main():
         in_app = {r[0] for r in json.load(open(os.path.join(ROOT, "app", "data", "index.json"), encoding="utf-8"))}
     except (OSError, ValueError):
         pass
-    nm = defaultdict(dict)
-    for ean, name, brand in db.execute("""SELECT r.ean, mode(r.name), mode(r.brand) FROM raw r
-                                          WHERE r.ean IN (SELECT DISTINCT ean FROM pr) GROUP BY 1""").fetchall():
+    nm, search = defaultdict(dict), []
+    for ean, name, brand, n in db.execute("""SELECT r.ean, mode(r.name), mode(r.brand), t.n FROM raw r
+                                             JOIN (SELECT ean, sum(n) AS n FROM pr GROUP BY 1) t ON r.ean = t.ean
+                                             GROUP BY r.ean, t.n ORDER BY t.n DESC""").fetchall():
         if ean not in in_app:
             b = nice(brand) if brand and plain(brand) not in ("sin marca", "") else ""
             nm[ean[-2:]][ean] = [nice(name), b]
+            search.append([ean, nice(name), b])
+    # for searching by name: every product that is only in this file, most branches first
+    json.dump(search, open(os.path.join(out, "s.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for nn, d in nm.items():
         json.dump(d, open(os.path.join(out, "n", nn + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     used = {r[0] for r in db.execute("SELECT DISTINCT ch FROM pr").fetchall()}

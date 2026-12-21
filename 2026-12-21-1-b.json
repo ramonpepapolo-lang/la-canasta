@@ -1,0 +1,45 @@
+{
+ "voice": "em_alex",
+ "speed": 1.12,
+ "pre": 0.12,
+ "gap": 0.2,
+ "tail": 1.3,
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma mesa de Nochebuena.",
+   "say": "La misma mesa de Nochebuena."
+  },
+  {
+   "k": "h2",
+   "sub": "$214.009 en Carrefour, $237.904 en Jumbo.",
+   "say": "Doscientos catorce mil en Carrefour, doscientos treinta y ocho mil en Jumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás, $214.996. Día, $221.798.",
+   "say": "ChangoMás, doscientos quince mil. Día, doscientos veintidós mil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ayer, el más barato era Día.",
+   "say": "Pero ayer, el más barato era Día.",
+   "gap": 0.25
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy se le terminaron 15 ofertas: subió $25.512.",
+   "say": "Hoy se le terminaron quince ofertas: subió veinticinco mil."
+  },
+  {
+   "k": "p1",
+   "sub": "Elegir bien, son $23.895.",
+   "say": "Elegir bien, son veintitrés mil novecientos pesos."
+  },
+  {
+   "k": "p2",
+   "sub": "Por mes, con Año Nuevo, $47.791.",
+   "say": "Por mes, con Año Nuevo, casi cuarenta y ocho mil."
+  }
+ ]
+}

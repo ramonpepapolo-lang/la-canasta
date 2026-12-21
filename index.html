@@ -124,7 +124,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--celeste); outli
 .lang button[aria-pressed="true"] { background: var(--navy); color: #FFFFFF; }
 .btn-sub { display: inline-flex; align-items: center; gap: 0.4rem; background: var(--navy); color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 0.9rem; padding: 0.55rem 1rem; border-radius: 999px; white-space: nowrap; }
 .btn-sub:hover { background: var(--deep); }
-.menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--rule); border-radius: 10px; background: var(--bg); cursor: pointer; align-items: center; justify-content: center; }
+.menu-btn { display: flex; width: 44px; height: 44px; border: 1px solid var(--rule); border-radius: 10px; background: var(--bg); cursor: pointer; align-items: center; justify-content: center; }
 .menu-btn span { display: block; width: 18px; height: 2px; background: var(--navy); position: relative; }
 .menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 0; width: 18px; height: 2px; background: var(--navy); }
 .menu-btn span::before { top: -6px; } .menu-btn span::after { top: 6px; }
@@ -427,7 +427,6 @@ footer p { font-size: 0.8rem; line-height: 1.55; }
   <div class="container">
     <a class="logo" href="#top"><img src="la-canasta-logo/la-canasta-logo-horizontal.svg" alt="La Canasta" width="155" height="44"></a>
     <nav class="mainnav" aria-label="Secciones">
-      <a href="#index" data-t="navIndex">El índice</a>
       <a href="canastas/"><span data-lang="es">La app</span><span data-lang="en">The app</span></a>
       <a href="precios/"><span data-lang="es">Precios</span><span data-lang="en">Prices</span></a>
       <a href="metodo.html"><span data-lang="es">Metodología</span><span data-lang="en">Methodology</span></a>

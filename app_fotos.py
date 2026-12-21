@@ -3,7 +3,7 @@
 Writes app-datos/fotos-app.json: {"fotos": {ean: photo address}, "sin": {ean: date last tried}}.
 The app loads each photo straight from the store's own address (nothing is copied onto the site), the same way
 the price pages do with precios/fotos.json. Products sold in more supermarkets go first. A barcode with no photo
-is tried again after 14 days. Stops after --minutes (default 9) so the daily run stays short.
+is tried again after 14 days. Stops after --minutes (default 9) so the daily run stays short. --workers sets how many lookups run at once (default 4).
 Run: python app_fotos.py
 """
 import csv, gzip, json, os, re, sys, time, glob
@@ -59,6 +59,7 @@ def find(skus):
 
 def main():
     minutes = float(sys.argv[sys.argv.index("--minutes") + 1]) if "--minutes" in sys.argv else 9
+    workers = int(sys.argv[sys.argv.index("--workers") + 1]) if "--workers" in sys.argv else 4
     stop = time.time() + minutes * 60
     try:
         db = json.load(open(OUT, encoding="utf-8"))
@@ -80,7 +81,7 @@ def main():
             return e, False
         return e, find(rows[e])
 
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(workers) as pool:
         for e, url in pool.map(one, todo):
             if url is False:
                 continue

@@ -132,6 +132,15 @@ def main():
         }
         if ean in fotos:
             shards[ean[-2:]][ean]["f"] = fotos[ean]
+    # photo in the list rows too: row[7] = "<host number><path>", hosts listed once in meta.json ("ph")
+    hosts = []
+    for r in index:
+        u = fotos.get(r[0])
+        m = re.match(r"https://([^/]+)(/.*)", u or "")
+        if m:
+            if m.group(1) not in hosts:
+                hosts.append(m.group(1))
+            r.append(f"{hosts.index(m.group(1))}{m.group(2)}")
     index.sort(key=lambda r: (-r[6], r[1]))
     idx = None  # La Canasta's regular-price index over the same window
     try:
@@ -142,7 +151,7 @@ def main():
     except (OSError, KeyError, ValueError):
         pass
     json.dump({"date": today, "days": [days[0], today], "shops": SHOPS,
-               "cats": [[c, n] for c, n, _ in CATS], "count": len(index), "idx_regular": idx},
+               "cats": [[c, n] for c, n, _ in CATS], "count": len(index), "idx_regular": idx, "ph": hosts},
               open(os.path.join(a.out, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(index, open(os.path.join(a.out, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for k, v in shards.items():

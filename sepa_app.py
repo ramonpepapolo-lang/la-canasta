@@ -95,25 +95,49 @@ def read_small(path):
     return list(csv.DictReader([l for l in raw if l.count("|") >= 2], delimiter="|"))
 
 
+# the file of each weekday always has the same address (if the catalogue page doesn't answer)
+BY_DAY = "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/"
+WEEKDAY_URL = [BY_DAY + "0a9069a9-06e8-4f98-874d-da5578693290/download/sepa_lunes.zip",
+               BY_DAY + "9dc06241-cc83-44f4-8e25-c9b1636b8bc8/download/sepa_martes.zip",
+               BY_DAY + "1e92cd42-4f94-4071-a165-62c4cb2ce23c/download/sepa_miercoles.zip",
+               BY_DAY + "d076720f-a7f0-4af8-b1d6-1b99d5a90c14/download/sepa_jueves.zip",
+               BY_DAY + "91bc072a-4726-44a1-85ec-4a8467aad27e/download/sepa_viernes.zip",
+               BY_DAY + "b3c3da5d-213d-41e7-8d74-f23fda0a3c30/download/sepa_sabado.zip",
+               BY_DAY + "f8e75128-515a-436e-bf8d-5c63a62f2005/download/sepa_domingo.zip"]
+
+
+def newest_url():
+    for attempt in range(5):
+        try:
+            res = [(r.get("last_modified") or r.get("created") or "", r["url"])
+                   for r in requests.get(API, headers=UA, timeout=60).json()["result"]["resources"] if r["url"].endswith(".zip")]
+            res.sort(reverse=True)
+            return res[0][1]
+        except Exception as e:
+            print("catalogue didn't answer, trying again:", str(e)[:120])
+            time.sleep(30 * (attempt + 1))
+    # today's file if it is out (after about 13:20 Argentina time), otherwise yesterday's
+    now = time.gmtime(time.time() - 3 * 3600)
+    wd = now.tm_wday if now.tm_hour >= 14 else (now.tm_wday - 1) % 7
+    return WEEKDAY_URL[wd]
+
+
 def download():
-    res = [(r.get("last_modified") or r.get("created") or "", r["url"]) for r in requests.get(API, headers=UA, timeout=60).json()["result"]["resources"]
-           if r["url"].endswith(".zip")]
-    res.sort(reverse=True)
-    url = res[0][1]
+    url = newest_url()
     shutil.rmtree(WORK, ignore_errors=True)
     os.makedirs(WORK)
     path = os.path.join(WORK, "sepa.zip")
-    for attempt in range(3):
+    for attempt in range(5):
         try:
-            with requests.get(url, headers=UA, timeout=900, stream=True) as r:
+            with requests.get(url, headers=UA, timeout=(60, 900), stream=True) as r:
                 r.raise_for_status()
                 with open(path, "wb") as f:
                     for chunk in r.iter_content(1 << 20):
                         f.write(chunk)
             break
         except Exception as e:
-            print("download failed, trying again:", e)
-            time.sleep(30)
+            print("download failed, trying again:", str(e)[:120])
+            time.sleep(60 * (attempt + 1))
     print("downloaded", url, round(os.path.getsize(path) / 1e6), "MB")
     n = 0
 

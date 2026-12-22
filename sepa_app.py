@@ -64,9 +64,13 @@ CHAINS = [
     (r"^bomba", "Bomba", None),
     (r"^farmacity", "Farmacity (farmacia)", None),
     (r"^simplicity", "Simplicity (perfumería)", None),
+    (r"^axion", "Axion (estación de servicio)", None),
+    (r"^deheza", "Deheza (estación de servicio)", None),
+    (r"^estacion lima", "Estación Lima (estación de servicio)", None),
 ]
-# petrol station shops, or data stopped updating (Unicoop: last update June 2025)
-SKIP = r"axion|deheza|estacion lima|unicoop"
+# data stopped updating (Unicoop: last update June 2025)
+SKIP = r"unicoop"
+APP_NAMES = {"Cordiez": "Cordiez", "Josimar": "Josimar", "ModoMarket": "Modo Market", "Comodin": "Comodín", "Toledo": "Toledo"}
 
 
 def plain(s):
@@ -245,6 +249,7 @@ def main():
 
     db = duckdb.connect()
     db.execute("SET preserve_insertion_order=false")
+    online_provs = {}  # chain index -> provinces, for chains known only from their website
     db.execute("CREATE TABLE br (dir VARCHAR, c VARCHAR, b VARCHAR, s VARCHAR, ch INTEGER, prov VARCHAR)")
     db.executemany("INSERT INTO br VALUES (?,?,?,?,?,?)", [b[:6] for b in branches])
     cols = ["id_comercio", "id_bandera", "id_sucursal", "id_producto", "productos_ean", "productos_descripcion",
@@ -267,6 +272,34 @@ def main():
       WHERE r.price > 0 AND r.price < 50000000 AND length(r.ean) >= 8
             AND NOT (length(r.ean) = 13 AND r.ean LIKE '2%')
       GROUP BY 1, 2, 3""")
+    # full online catalogues of chains the government file doesn't have (catalogo_app.py): their price in the
+    # provinces where they have branches, for products the chain didn't already report there
+    cat_path = sys.argv[sys.argv.index("--catalogo") + 1] if "--catalogo" in sys.argv else ""
+    try:
+        cat = json.load(gzip.open(cat_path, "rt", encoding="utf-8")) if cat_path and os.path.getsize(cat_path) > 0 else {}
+    except (OSError, ValueError) as e:
+        print("no full catalogue today:", str(e)[:100])
+        cat = {}
+    if cat:
+        added = 0
+        for shop, v in cat.get("shops", {}).items():
+            name = APP_NAMES.get(shop, shop)
+            if name not in chain_idx:
+                chain_idx[name] = len(chains)
+                chains.append({"name": name, "shop": shop})
+            ci = chain_idx[name]
+            rows = [(e, p[0]) for e, p in v["products"].items() if p[0] and p[0] > 0]
+            for prov in v["provinces"]:
+                have = {r[0] for r in db.execute("SELECT ean FROM pr WHERE ch = ? AND prov = ?", [ci, prov]).fetchall()}
+                new = [(e, prov, ci, price, 0) for e, price in rows if e not in have]
+                if new:
+                    db.executemany("INSERT INTO pr VALUES (?,?,?,?,?)", new)
+                    added += len(new)
+            # names of products that only the catalogue has
+            db.executemany("INSERT INTO raw (ean, name, brand, price) VALUES (?,?,?,?)",
+                           [(e, p[1], p[2], p[0]) for e, p in v["products"].items()])
+            online_provs[ci] = v["provinces"]
+        print("full online catalogues:", added, "prices added", f"({cat.get('date')})")
     # a price far from the same product's price everywhere else is a wrong unit or a typo
     db.execute("""CREATE TABLE nat AS SELECT ean, median(price) AS m FROM pr GROUP BY 1""")
     db.execute("""DELETE FROM pr USING nat WHERE pr.ean = nat.ean AND (pr.price > 3 * nat.m OR pr.price < nat.m / 3)""")
@@ -338,13 +371,16 @@ def main():
     provs = {}
     for code, name in PROV.items():
         bs = [b for b in branches if b[5] == code and b[4] in used]
-        if not bs:
-            continue
         per = defaultdict(int)
         for b in bs:
             per[b[4]] += 1
+        for ci, ps in online_provs.items():
+            if code in ps and ci in used and not per.get(ci):
+                per[ci] = 1
+        if not per:
+            continue
         towns = sorted({b[6] for b in bs if b[6]})
-        provs[code] = {"name": name, "branches": len(bs), "chains": {str(k): v for k, v in sorted(per.items(), key=lambda x: -x[1])}, "towns": towns}
+        provs[code] = {"name": name, "branches": sum(per.values()), "chains": {str(k): v for k, v in sorted(per.items(), key=lambda x: -x[1])}, "towns": towns}
     products = db.execute("SELECT count(DISTINCT ean) FROM pr").fetchone()[0]
     meta = {"date": day, "chains": chains, "prov": provs, "products": products,
             "source": "Precios Claros (SEPA), Secretaría de Comercio, precio de lista típico de las sucursales de cada cadena en la provincia"}

@@ -35,7 +35,9 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$have" = "$today" ]; then echo "done=yes" >> $GITHUB_OUTPUT; else echo "done=no" >> $GITHUB_OUTPUT; fi
       - name: Build prices by province
         if: steps.check.outputs.done == 'no'
-        run: python sepa_app.py --out /tmp/app-sepa
+        run: |
+          git fetch -q --depth 1 origin app-catalogo && git show origin/app-catalogo:catalogo.json.gz > /tmp/catalogo.json.gz || echo "no catalogue today"
+          python sepa_app.py --out /tmp/app-sepa --catalogo /tmp/catalogo.json.gz
       - name: Publish the app's files (branch app-sepa, only the latest day)
         if: steps.check.outputs.done == 'no'
         run: |

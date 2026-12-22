@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-22 14:42",
+ "when_utc": "2026-12-22 15:16",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -20,9 +20,21 @@
   "source": "public pages",
   "subscribers_text": "912",
   "views_total_text": "269,521",
-  "views_sum_of_videos": 130036,
-  "videos": 87,
+  "views_sum_of_videos": 269845,
+  "videos": 88,
   "list": [
+   {
+    "id": "gGuq74nVO74",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismos 21 dulces de la merienda: $18.838 más caros en Jumbo que en Día",
+    "published": "2026-12-22",
+    "views": 0,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "RzZ7vutMEpU",
     "debug": null,
@@ -255,24 +267,24 @@
     "id": "TnPE2MWF80U",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Weekly report: 374 rises, yet groceries flat | Week of Nov 29 to Dec 5",
-    "published": "",
+    "published": "2026-12-06",
     "views": 2,
     "views_exact": true,
-    "likes": null,
+    "likes": 0,
     "comments": null
    },
    {
     "id": "GuTBz9qPZ30",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Reporte semanal: 374 subas y el súper no subió | Semana del 29 de noviembre al 5 de diciembre",
-    "published": "",
+    "published": "2026-12-06",
     "views": 4,
     "views_exact": true,
-    "likes": null,
+    "likes": 0,
     "comments": null
    },
    {
@@ -351,24 +363,24 @@
     "id": "kU5ELMZyEKw",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
-    "published": "",
+    "published": "2026-12-01",
     "views": 415,
     "views_exact": true,
     "likes": 3,
-    "comments": 7
+    "comments": null
    },
    {
     "id": "Fb0hBLEmMkc",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
-    "published": "",
+    "published": "2026-12-01",
     "views": 12,
     "views_exact": true,
-    "likes": null,
+    "likes": 0,
     "comments": null
    },
    {
@@ -411,24 +423,24 @@
     "id": "5eCrrPv6Gbg",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
-    "published": "",
+    "published": "2026-11-29",
     "views": 25,
     "views_exact": true,
-    "likes": null,
+    "likes": 0,
     "comments": null
    },
    {
     "id": "hV9sRcc0Gq8",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
-    "published": "",
+    "published": "2026-11-29",
     "views": 14,
     "views_exact": true,
-    "likes": null,
+    "likes": 0,
     "comments": null
    },
    {
@@ -519,21 +531,21 @@
     "id": "2wkxKbiHD8Q",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
-    "published": "",
+    "published": "2026-11-22",
     "views": 25,
     "views_exact": true,
-    "likes": null,
+    "likes": 0,
     "comments": null
    },
    {
     "id": "J8cL6VaFq00",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
-    "published": "",
+    "published": "2026-11-22",
     "views": 20,
     "views_exact": true,
     "likes": 1,
@@ -591,9 +603,9 @@
     "id": "jIYG_hhlfwA",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
-    "published": "",
+    "published": "2026-11-17",
     "views": 23,
     "views_exact": true,
     "likes": 1,
@@ -603,9 +615,9 @@
     "id": "LQS8enkY2BA",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Reporte semanal: misma cerveza, +43% en un súper y −21% en otro | Semana del 8 al 14 de noviembre",
-    "published": "",
+    "published": "2026-11-17",
     "views": 20,
     "views_exact": true,
     "likes": 1,
@@ -615,9 +627,9 @@
     "id": "fAwE77ipmCM",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
-    "published": "",
+    "published": "2026-11-17",
     "views": 19,
     "views_exact": true,
     "likes": 1,
@@ -627,9 +639,9 @@
     "id": "cSz2RWeW-xM",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
-    "published": "",
+    "published": "2026-11-17",
     "views": 6,
     "views_exact": true,
     "likes": 1,
@@ -843,9 +855,9 @@
     "id": "Y9JkCvIlXLk",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "What is La Canasta? Argentina's supermarket price index, measured every day",
-    "published": "",
+    "published": "2026-11-04",
     "views": 58,
     "views_exact": true,
     "likes": 2,
@@ -853,13 +865,13 @@
    },
    {
     "id": "JjtoCbpvaQg",
-    "debug": " - YouTube",
+    "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
-    "published": "",
-    "views": null,
-    "views_exact": false,
+    "published": "2026-11-04",
+    "views": 6702,
+    "views_exact": true,
     "likes": 11,
     "comments": null
    },
@@ -909,7 +921,7 @@
     "views": 2577,
     "views_exact": true,
     "likes": 213,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "uYOS0ICnMvA",
@@ -944,8 +956,8 @@
     "published": "2026-10-31",
     "views": 22,
     "views_exact": true,
-    "likes": 534,
-    "comments": 1
+    "likes": 2,
+    "comments": null
    },
    {
     "id": "XoBQeQhf8Aw",
@@ -957,7 +969,7 @@
     "views": 24149,
     "views_exact": true,
     "likes": 322,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "L1E_gsxHEb8",
@@ -969,7 +981,7 @@
     "views": 30,
     "views_exact": true,
     "likes": 2,
-    "comments": 3
+    "comments": null
    },
    {
     "id": "sq4QiYlzBHI",
@@ -993,7 +1005,7 @@
     "views": 11369,
     "views_exact": true,
     "likes": 744,
-    "comments": 2
+    "comments": null
    },
    {
     "id": "EimZGNWwnkQ",
@@ -1014,7 +1026,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 19407,
+    "views": 19408,
     "views_exact": true,
     "likes": 10,
     "comments": null
@@ -1023,9 +1035,9 @@
     "id": "Sg7xwPm2cvA",
     "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
-    "published": "",
+    "published": "2026-10-28",
     "views": 46,
     "views_exact": true,
     "likes": 3,
@@ -1033,15 +1045,15 @@
    },
    {
     "id": "fKmu-LsOw64",
-    "debug": " - YouTube",
+    "debug": null,
     "views_text": null,
-    "player_status": "LOGIN_REQUIRED",
+    "player_status": null,
     "title": "La Canasta: medimos los precios del súper en Argentina todos los días - (Supermarket Inflation)",
-    "published": "",
-    "views": null,
-    "views_exact": false,
+    "published": "2026-10-28",
+    "views": 133105,
+    "views_exact": true,
     "likes": 8,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "tlgFxGkcb_Y",
@@ -1053,7 +1065,7 @@
     "views": 275,
     "views_exact": true,
     "likes": 4,
-    "comments": 1
+    "comments": null
    },
    {
     "id": "EyudS8G5EmA",
@@ -1062,10 +1074,10 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 28323,
+    "views": 28324,
     "views_exact": true,
     "likes": 8,
-    "comments": 2
+    "comments": null
    }
   ]
  },
@@ -1077,10 +1089,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 114,
-  "tweet_count": 143,
+  "media_count": 116,
+  "tweet_count": 145,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-22",
+    "text": "Arranca la semana de Navidad: en los mismos 327 productos, Día es el más barato y el 2º (C",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-22",
+    "text": "Los mismos 21 dulces de la merienda, mismo código de barras: $81.229 en Día, $100.067 en J",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-21",
     "text": "ChangoMás tenía 987 productos en oferta el domingo. Hoy, lunes 21/12, tiene 303.\n\nEl fin d",
@@ -1096,26 +1128,6 @@
     "text": "La misma mesa de Nochebuena, 40 productos, mismo código de barras (21/12):\n\nCarrefour $214",
     "bookmark_count": 0,
     "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Same toothpaste, without deals: about $11,900 at all 4 supermarkets.\nOn Saturday at Carref",
-    "bookmark_count": 0,
-    "impression_count": 1,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-21",
-    "text": "Misma pasta dental, sin oferta: unos $11.900 en los 4 súper.\nEl sábado, en Carrefour: $7.7",
-    "bookmark_count": 0,
-    "impression_count": 2,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

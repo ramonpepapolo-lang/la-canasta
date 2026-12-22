@@ -1,0 +1,32 @@
+# Full catalogue of the supermarkets the app only knows online (catalogo_app.py), for the app's scanner, not the index.
+# Runs every day at 16:10 Argentina time, before the prices by province (sepa.yml) are built.
+name: App full catalogue (online chains)
+on:
+  schedule:
+    - cron: "10 19 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [catalogo_app.py]
+concurrency:
+  group: catalogo
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - run: python catalogo_app.py --out /tmp/app-catalogo
+      - name: Publish (branch app-catalogo, only the latest day)
+        run: |
+          cd /tmp/app-catalogo && git init -q && git checkout -q -b app-catalogo
+          git config user.name "la-canasta-bot" && git config user.email "la-canasta-bot@users.noreply.github.com"
+          git add . && git commit -q -m "Catálogo completo $(date +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" app-catalogo

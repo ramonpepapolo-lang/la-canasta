@@ -32,7 +32,7 @@ SHOPS = {
     "Disco": ("https://www.disco.com.ar", None),
     "ChangoMas": ("https://www.masonline.com.ar", None),
 }
-MAX_MIN = 22  # minutes per store at most
+MAX_MIN = 50  # minutes per store at most (Jumbo, Vea and Disco are slow)
 PAGE, CAP = 50, 2500  # the store answers 50 products a time, and at most up to the 2,500th of one category
 
 

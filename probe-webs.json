@@ -1,0 +1,769 @@
+{
+ "Libertad": {
+  "base": "https://www.hiperlibertad.com.ar",
+  "home": 403,
+  "hints": [],
+  "final": "https://www.hiperlibertad.com.ar/",
+  "vtex": {
+   "status": 403
+  },
+  "vtex_io": {
+   "status": 403
+  },
+  "woo": {
+   "status": 403
+  },
+  "shopify": {
+   "status": 403
+  },
+  "tiendanube": {
+   "status": 403
+  }
+ },
+ "Atomo": {
+  "base": "https://atomoconviene.com",
+  "home": 200,
+  "hints": [],
+  "final": "https://atomoconviene.com/atomo-ecommerce/",
+  "vtex": {
+   "status": 200,
+   "html": 0,
+   "ean_like": 0
+  },
+  "vtex_io": {
+   "status": 200,
+   "html": 0,
+   "ean_like": 0
+  },
+  "woo": {
+   "status": 200,
+   "html": 0,
+   "ean_like": 0
+  },
+  "shopify": {
+   "status": 200,
+   "html": 0,
+   "ean_like": 0
+  },
+  "tiendanube": {
+   "status": 200,
+   "html": 0,
+   "ean_like": 0
+  }
+ },
+ "SuperMami": {
+  "base": "https://www.dinoonline.com.ar",
+  "home": 403,
+  "hints": [],
+  "final": "https://www.dinoonline.com.ar/",
+  "vtex": {
+   "status": 403
+  },
+  "vtex_io": {
+   "status": 403
+  },
+  "woo": {
+   "status": 403
+  },
+  "shopify": {
+   "status": 403
+  },
+  "tiendanube": {
+   "status": 403
+  }
+ },
+ "LaAnonima": {
+  "base": "https://supermercado.laanonimaonline.com",
+  "home": 403,
+  "hints": [],
+  "final": "https://supermercado.laanonimaonline.com/",
+  "vtex": {
+   "status": 403
+  },
+  "vtex_io": {
+   "status": 403
+  },
+  "woo": {
+   "status": 403
+  },
+  "shopify": {
+   "status": 403
+  },
+  "tiendanube": {
+   "status": 403
+  }
+ },
+ "CoopObrera": {
+  "base": "https://www.lacoopeencasa.coop",
+  "home": 200,
+  "hints": [],
+  "final": "https://www.lacoopeencasa.coop/",
+  "vtex": {
+   "status": 200,
+   "html": 53343,
+   "ean_like": 0
+  },
+  "vtex_io": {
+   "status": 200,
+   "html": 53343,
+   "ean_like": 0
+  },
+  "woo": {
+   "status": 200,
+   "html": 53343,
+   "ean_like": 0
+  },
+  "shopify": {
+   "status": 200,
+   "html": 53343,
+   "ean_like": 0
+  },
+  "tiendanube": {
+   "status": 200,
+   "html": 53343,
+   "ean_like": 0
+  }
+ },
+ "Vital": {
+  "base": "https://www.vital.com.ar",
+  "home": 200,
+  "hints": [],
+  "final": "https://www.vital.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Maxiconsumo": {
+  "base": "https://maxiconsumo.com",
+  "home": 200,
+  "hints": [
+   "magento"
+  ],
+  "final": "https://www.maxiconsumo.com/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Diarco": {
+  "base": "https://www.diarco.com.ar",
+  "home": 200,
+  "hints": [
+   "woocommerce"
+  ],
+  "final": "https://www.diarco.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 200,
+   "n": 4,
+   "sample": [
+    [
+     "Dulce de Leche",
+     "0",
+     "7798182437655"
+    ],
+    [
+     "Leche Entera",
+     "0",
+     "7798356959396"
+    ],
+    [
+     "Leche Entera",
+     "0",
+     "779835659389"
+    ]
+   ]
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Makro": {
+  "base": "https://www.makro.com.ar",
+  "home": 200,
+  "hints": [
+   "vtex",
+   "woocommerce"
+  ],
+  "final": "https://makro.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "LaGallega": {
+  "base": "https://www.lagallega.com.ar",
+  "home": 200,
+  "hints": [],
+  "final": "https://www.lagallega.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Yaguar": {
+  "base": "https://www.yaguar.com.ar",
+  "home": 403,
+  "hints": [
+   "cloudflare"
+  ],
+  "final": "https://www.yaguar.com.ar/",
+  "vtex": {
+   "status": 403
+  },
+  "vtex_io": {
+   "status": 403
+  },
+  "woo": {
+   "status": 403
+  },
+  "shopify": {
+   "status": 403
+  },
+  "tiendanube": {
+   "status": 403
+  }
+ },
+ "Nini": {
+  "base": "https://www.nini.com.ar",
+  "home": 200,
+  "hints": [],
+  "final": "https://www.nini.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Comodin": {
+  "base": "https://www.comodinencasa.com.ar",
+  "home": 200,
+  "hints": [
+   "vtex",
+   "__next"
+  ],
+  "final": "https://www.comodinencasa.com.ar/",
+  "vtex": {
+   "status": 206,
+   "n": 50,
+   "eans": 50,
+   "sample": [
+    [
+     "Flan Exquisita Dulce De Leche Sobre 40gr",
+     1264.69
+    ],
+    [
+     "Arroz Con Leche Tregar D.Leche x 180 Gr",
+     1752.39
+    ]
+   ]
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 200,
+   "html": 24652,
+   "ean_like": 0
+  },
+  "shopify": {
+   "status": 200,
+   "html": 161382,
+   "ean_like": 0
+  },
+  "tiendanube": {
+   "status": 200,
+   "html": 162644,
+   "ean_like": 0
+  }
+ },
+ "GomezPardo": {
+  "base": "https://www.gomezpardo.com.ar",
+  "home": 200,
+  "hints": [],
+  "final": "https://www.gomezpardo.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Pinguino": {
+  "base": "https://www.pinguino.com.ar",
+  "home": 200,
+  "hints": [],
+  "final": "https://www.pinguino.com.ar/",
+  "vtex": {
+   "status": 403
+  },
+  "vtex_io": {
+   "status": 403
+  },
+  "woo": {
+   "status": 403
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 403
+  }
+ },
+ "Becerra": {
+  "base": "https://www.supermercadosbecerra.com.ar",
+  "home": "HTTPSConnectionPool(host='www.supermercadosbecerra.com.ar', port=443):",
+  "vtex": "HTTPSConnectionPool(host='www.supermercadosbecerra.com.ar', ",
+  "vtex_io": "HTTPSConnectionPool(host='www.supermercadosbecerra.com.ar', ",
+  "woo": "HTTPSConnectionPool(host='www.supermercadosbecerra.com.ar', ",
+  "shopify": "HTTPSConnectionPool(host='www.supermercadosbecerra.com.ar', ",
+  "tiendanube": "HTTPSConnectionPool(host='www.supermercadosbecerra.com.ar', "
+ },
+ "ElAbastecedor": {
+  "base": "https://www.elabastecedor.com.ar",
+  "home": "HTTPSConnectionPool(host='www.elabastecedor.com.ar', port=443): Max re",
+  "vtex": "HTTPSConnectionPool(host='www.elabastecedor.com.ar', port=44",
+  "vtex_io": "HTTPSConnectionPool(host='www.elabastecedor.com.ar', port=44",
+  "woo": "HTTPSConnectionPool(host='www.elabastecedor.com.ar', port=44",
+  "shopify": "HTTPSConnectionPool(host='www.elabastecedor.com.ar', port=44",
+  "tiendanube": "HTTPSConnectionPool(host='www.elabastecedor.com.ar', port=44"
+ },
+ "Arcoiris": {
+  "base": "https://www.arcoirisonline.com.ar",
+  "home": "HTTPSConnectionPool(host='www.arcoirisonline.com.ar', port=443): Max r",
+  "vtex": "HTTPSConnectionPool(host='www.arcoirisonline.com.ar', port=4",
+  "vtex_io": "HTTPSConnectionPool(host='www.arcoirisonline.com.ar', port=4",
+  "woo": "HTTPSConnectionPool(host='www.arcoirisonline.com.ar', port=4",
+  "shopify": "HTTPSConnectionPool(host='www.arcoirisonline.com.ar', port=4",
+  "tiendanube": "HTTPSConnectionPool(host='www.arcoirisonline.com.ar', port=4"
+ },
+ "MasOnlineChango": {
+  "base": "https://www.masonline.com.ar",
+  "home": 200,
+  "hints": [
+   "vtex",
+   "react"
+  ],
+  "final": "https://www.masonline.com.ar/",
+  "vtex": {
+   "status": 206,
+   "n": 50,
+   "eans": 50,
+   "sample": [
+    [
+     "Arroz Con Leche Tregar Con Dulce De Leche 180g",
+     2699.0
+    ],
+    [
+     "Batidor De Leche A Batería",
+     11259.0
+    ]
+   ]
+  },
+  "vtex_io": {
+   "status": 200,
+   "n": 50,
+   "total": 630,
+   "eans": 50,
+   "sample": [
+    "Leche Descremada Check Larga Vida 1l",
+    "Leche Entera Check Larga Vida 1 L"
+   ]
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 200,
+   "html": 1177365,
+   "ean_like": 0
+  },
+  "tiendanube": {
+   "status": 200,
+   "html": 1472495,
+   "ean_like": 6
+  }
+ },
+ "Hiperchango": {
+  "base": "https://www.hiperchango.com.ar",
+  "home": "HTTPSConnectionPool(host='www.hiperchango.com.ar', port=443): Max retr",
+  "vtex": "HTTPSConnectionPool(host='www.hiperchango.com.ar', port=443)",
+  "vtex_io": "HTTPSConnectionPool(host='www.hiperchango.com.ar', port=443)",
+  "woo": "HTTPSConnectionPool(host='www.hiperchango.com.ar', port=443)",
+  "shopify": "HTTPSConnectionPool(host='www.hiperchango.com.ar', port=443)",
+  "tiendanube": "HTTPSConnectionPool(host='www.hiperchango.com.ar', port=443)"
+ },
+ "Aiello": {
+  "base": "https://www.superaiello.com.ar",
+  "home": 200,
+  "hints": [],
+  "final": "https://www.superaiello.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Damesco": {
+  "base": "https://www.damesco.com.ar",
+  "home": 200,
+  "hints": [
+   "cloudflare"
+  ],
+  "final": "https://www.damesco.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "Granjas": {
+  "base": "https://www.granjaonline.com.ar",
+  "home": "HTTPSConnectionPool(host='www.granjaonline.com.ar', port=443): Max ret",
+  "vtex": "HTTPSConnectionPool(host='www.granjaonline.com.ar', port=443",
+  "vtex_io": "HTTPSConnectionPool(host='www.granjaonline.com.ar', port=443",
+  "woo": "HTTPSConnectionPool(host='www.granjaonline.com.ar', port=443",
+  "shopify": "HTTPSConnectionPool(host='www.granjaonline.com.ar', port=443",
+  "tiendanube": "HTTPSConnectionPool(host='www.granjaonline.com.ar', port=443"
+ },
+ "Carrefour": {
+  "base": "https://www.carrefour.com.ar",
+  "home": 200,
+  "hints": [
+   "vtex",
+   "cloudflare",
+   "react"
+  ],
+  "final": "https://www.carrefour.com.ar/",
+  "vtex": {
+   "status": 206,
+   "n": 50,
+   "eans": 49,
+   "sample": [
+    [
+     "Okebon galleta Leche con Dulce de leche 273 grs",
+     2300.0
+    ],
+    [
+     "Arroz con leche Tegar con dulce de leche 180 g.",
+     2700.0
+    ]
+   ]
+  },
+  "vtex_io": {
+   "status": 200,
+   "n": 50,
+   "total": 1627,
+   "eans": 50,
+   "sample": [
+    "Leche Protein La Serenisima 1L",
+    "Leche La serenisima liviana 1% 1L"
+   ]
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 200,
+   "html": 2625966,
+   "ean_like": 0
+  },
+  "tiendanube": {
+   "status": 200,
+   "html": 3571504,
+   "ean_like": 16
+  }
+ },
+ "Mariano": {
+  "base": "https://www.marianomax.com.ar",
+  "home": 200,
+  "hints": [
+   "vtex"
+  ],
+  "final": "https://www.marianomax.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "CaliforniaSup": {
+  "base": "https://www.californiasupermercados.com.ar",
+  "home": "HTTPSConnectionPool(host='www.californiasupermercados.com.ar', port=44",
+  "vtex": "HTTPSConnectionPool(host='www.californiasupermercados.com.ar",
+  "vtex_io": "HTTPSConnectionPool(host='www.californiasupermercados.com.ar",
+  "woo": "HTTPSConnectionPool(host='www.californiasupermercados.com.ar",
+  "shopify": "HTTPSConnectionPool(host='www.californiasupermercados.com.ar",
+  "tiendanube": "HTTPSConnectionPool(host='www.californiasupermercados.com.ar"
+ },
+ "Unicoop": {
+  "base": "https://www.unicoop.com.ar",
+  "home": 503,
+  "hints": [],
+  "final": "https://www.unicoop.com.ar/",
+  "vtex": {
+   "status": 503
+  },
+  "vtex_io": {
+   "status": 503
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 503
+  }
+ },
+ "Topsy": {
+  "base": "https://www.topsy.com.ar",
+  "home": "HTTPSConnectionPool(host='www.topsy.com.ar', port=443): Max retries ex",
+  "vtex": "HTTPSConnectionPool(host='www.topsy.com.ar', port=443): Max ",
+  "vtex_io": "HTTPSConnectionPool(host='www.topsy.com.ar', port=443): Max ",
+  "woo": "HTTPSConnectionPool(host='www.topsy.com.ar', port=443): Max ",
+  "shopify": "HTTPSConnectionPool(host='www.topsy.com.ar', port=443): Max ",
+  "tiendanube": "HTTPSConnectionPool(host='www.topsy.com.ar', port=443): Max "
+ },
+ "Cordiez": {
+  "base": "https://www.cordiez.com.ar",
+  "home": 200,
+  "hints": [
+   "vtex",
+   "react"
+  ],
+  "final": "https://www.cordiez.com.ar/",
+  "vtex": {
+   "status": 206,
+   "n": 50,
+   "eans": 50,
+   "sample": [
+    [
+     "Tableta De Chocolate Con Leche y Dulce De Leche 29 Gr",
+     2739.0
+    ],
+    [
+     "DULCE DE LECHE SER POTE",
+     4929.0
+    ]
+   ]
+  },
+  "vtex_io": {
+   "status": 200,
+   "n": 50,
+   "total": 207,
+   "eans": 50,
+   "sample": [
+    "Leche Entera Apostoles Uat x 1 Lt",
+    "Leche Descremada Uat Apostoles 1 Lt"
+   ]
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 200,
+   "html": 843818,
+   "ean_like": 0
+  },
+  "tiendanube": {
+   "status": 200,
+   "html": 883111,
+   "ean_like": 0
+  }
+ },
+ "Josimar": {
+  "base": "https://www.josimar.com.ar",
+  "home": 200,
+  "hints": [
+   "vtex",
+   "react"
+  ],
+  "final": "https://www.josimar.com.ar/",
+  "vtex": {
+   "status": 206,
+   "n": 50,
+   "eans": 50,
+   "sample": [
+    [
+     "Arroz con Leche/ Dulce de Leche Tregar 180 gr",
+     2200.0
+    ],
+    [
+     "Chocolate con Leche relleno Dulce de Leche Mecano 45 gr",
+     2759.0
+    ]
+   ]
+  },
+  "vtex_io": {
+   "status": 200,
+   "n": 50,
+   "total": 259,
+   "eans": 50,
+   "sample": [
+    "Leche Descremada Extra Defensas UAT Las Tres Niñas 1 lt",
+    "Leche Entera Clasica 2% UAT Las Tres Niñas 1 lt"
+   ]
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 200,
+   "html": 792966,
+   "ean_like": 1
+  },
+  "tiendanube": {
+   "status": 200,
+   "html": 826444,
+   "ean_like": 2
+  }
+ },
+ "Rosental": {
+  "base": "https://www.rosental.com.ar",
+  "home": 200,
+  "hints": [
+   "react"
+  ],
+  "final": "https://www.rosental.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ },
+ "SuperA": {
+  "base": "https://www.supera.com.ar",
+  "home": 404,
+  "hints": [],
+  "final": "https://www.supera.com.ar/",
+  "vtex": {
+   "status": 404
+  },
+  "vtex_io": {
+   "status": 404
+  },
+  "woo": {
+   "status": 404
+  },
+  "shopify": {
+   "status": 404
+  },
+  "tiendanube": {
+   "status": 404
+  }
+ }
+}

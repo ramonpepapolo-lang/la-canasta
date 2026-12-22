@@ -1,25 +1,26 @@
 {
- "when_utc": "2026-12-21 17:10",
+ "when_utc": "2026-12-22 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6326,
-  "/": 5993,
-  "/precios/": 40,
-  "/canastas/": 32,
-  "/informes.html": 74,
-  "/metodo.html": 45,
+  "TOTAL": 6366,
+  "/": 6012,
+  "/precios/": 41,
+  "/canastas/": 33,
+  "/app/": 5,
+  "/informes.html": 76,
+  "/metodo.html": 46,
   "/articulos.html": 17,
-  "/ramon-pepa.html": 34,
-  "/prensa.html": 14,
+  "/ramon-pepa.html": 35,
+  "/prensa.html": 15,
   "/precios/supermercado-mas-barato.html": 13
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "268,797",
-  "views_sum_of_videos": 129416,
+  "views_total_text": "269,521",
+  "views_sum_of_videos": 130036,
   "videos": 87,
   "list": [
    {
@@ -29,7 +30,7 @@
     "player_status": null,
     "title": "Misma mesa de Nochebuena: $23.895 más cara en Jumbo que en Carrefour",
     "published": "2026-12-21",
-    "views": 2,
+    "views": 17,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -101,7 +102,7 @@
     "player_status": null,
     "title": "Dijimos −0,5%. El INDEC, 15 días después: −0,5%",
     "published": "2026-12-19",
-    "views": 54,
+    "views": 55,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -113,7 +114,7 @@
     "player_status": null,
     "title": "Misma alacena: $13.085 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-18",
-    "views": 16,
+    "views": 17,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -125,7 +126,7 @@
     "player_status": null,
     "title": "Misma limpieza de la casa: $11.527 más cara en Jumbo que en Día",
     "published": "2026-12-17",
-    "views": 24,
+    "views": 25,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -245,7 +246,7 @@
     "player_status": null,
     "title": "Panchos y hamburguesas: $21.002 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-06",
-    "views": 55,
+    "views": 56,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -281,7 +282,7 @@
     "player_status": null,
     "title": "Misma limpieza de la casa: $12.489 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-05",
-    "views": 36,
+    "views": 37,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -293,7 +294,7 @@
     "player_status": null,
     "title": "Mismo changuito del mate: $9.212 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-04",
-    "views": 56,
+    "views": 57,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -305,7 +306,7 @@
     "player_status": null,
     "title": "Mismas 59 bebidas: $15.904 más caras en Jumbo que en ChangoMás",
     "published": "2026-12-03",
-    "views": 46,
+    "views": 47,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -317,7 +318,7 @@
     "player_status": null,
     "title": "Mismos 8 congelados: $11.129 más caros en Jumbo que en Día",
     "published": "2026-12-02",
-    "views": 18,
+    "views": 19,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -641,7 +642,7 @@
     "player_status": null,
     "title": "Pañales talle G: el mismo paquete, $15.200 o $27.750",
     "published": "2026-11-17",
-    "views": 155,
+    "views": 158,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -943,7 +944,7 @@
     "published": "2026-10-31",
     "views": 22,
     "views_exact": true,
-    "likes": 2,
+    "likes": 534,
     "comments": 1
    },
    {
@@ -1013,9 +1014,9 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 19085,
+    "views": 19407,
     "views_exact": true,
-    "likes": 9,
+    "likes": 10,
     "comments": null
    },
    {
@@ -1061,7 +1062,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 28051,
+    "views": 28323,
     "views_exact": true,
     "likes": 8,
     "comments": 2
@@ -1125,7 +1126,7 @@
  "email": {
   "status": 200,
   "list_name": "Informe mensual",
-  "subscribers": 11,
+  "subscribers": 12,
   "blacklisted": 0
  }
 }

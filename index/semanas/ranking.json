@@ -1,5 +1,76 @@
 [
  {
+  "id": "2026-12-22",
+  "start": "2026-12-22",
+  "end": "2026-12-28",
+  "label_es": "Semana del 22 al 28 de diciembre de 2026",
+  "label_en": "Week of 22 to 28 December 2026",
+  "complete": false,
+  "days": [
+   "2026-12-22",
+   "2026-12-22"
+  ],
+  "days_of_data": 1,
+  "n_products": 327,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1432597.4,
+    "pct": 0.0
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1483693.8,
+    "pct": 3.57
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1518561.6,
+    "pct": 6.0
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1644705.0,
+    "pct": 14.81
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 145,
+   "Jumbo": 13,
+   "ChangoMas": 106,
+   "Dia": 135
+  },
+  "examples": [
+   {
+    "ean": "7790625005339",
+    "name": "Bondiola Lario Feteada 120 G",
+    "low_shop": "Dia",
+    "low": 4300.0,
+    "high_shop": "Jumbo",
+    "high": 9000.0,
+    "pct": 109.3
+   },
+   {
+    "ean": "7790625000303",
+    "name": "Salame Feteado Lario Milán 150 Gr.",
+    "low_shop": "Dia",
+    "low": 3405.0,
+    "high_shop": "Jumbo",
+    "high": 7100.0,
+    "pct": 108.5
+   },
+   {
+    "ean": "7793940052002",
+    "name": "Manteca La Serenisima 100 Gr",
+    "low_shop": "Dia",
+    "low": 1767.0,
+    "high_shop": "Jumbo",
+    "high": 3200.0,
+    "pct": 81.1
+   }
+  ]
+ },
+ {
   "id": "2026-12-15",
   "start": "2026-12-15",
   "end": "2026-12-21",

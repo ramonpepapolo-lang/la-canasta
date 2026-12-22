@@ -10,6 +10,7 @@
 # have a full month of prices, so the earliest is the January 2027 report (January against December).
 # Checked 4 Dec 2026 and NOT added: Hipermercado Libertad, La Anónima, Super Mami and Yaguar block automatic
 # requests (403); La Coope, Átomo, Makro, Diarco, Maxiconsumo, Vital and La Gallega have no public catalog like this.
+# From 22 Dec 2026 also Comodín (Jujuy and Salta, comodinencasa.com.ar), for the app's scanner only, not the index.
 import csv, datetime, gzip, os, time
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
@@ -19,7 +20,8 @@ import importlib.util
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 SHOPS = {"Disco": "https://www.disco.com.ar", "Vea": "https://www.vea.com.ar",
          "Toledo": "https://www.toledodigital.com.ar", "Cordiez": "https://www.cordiez.com.ar",
-         "Josimar": "https://www.josimar.com.ar", "ModoMarket": "https://www.modomarket.com"}
+         "Josimar": "https://www.josimar.com.ar", "ModoMarket": "https://www.modomarket.com",
+         "Comodin": "https://www.comodinencasa.com.ar"}
 # the same search list as the daily collection (read from scrape_supermarkets.py without running it)
 src = open("scrape_supermarkets.py", encoding="utf-8").read()
 ns = {}

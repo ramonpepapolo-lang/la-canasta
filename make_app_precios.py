@@ -19,7 +19,7 @@ Rules (same as the index and the brand reports):
 import argparse, csv, gzip, json, os, re, statistics, unicodedata
 from collections import defaultdict
 
-SHOPS = ["Carrefour", "Coto", "Dia", "ChangoMas", "Jumbo", "Vea", "Disco", "Cordiez", "Josimar", "ModoMarket", "Toledo"]
+SHOPS = ["Carrefour", "Coto", "Dia", "ChangoMas", "Jumbo", "Vea", "Disco", "Cordiez", "Josimar", "ModoMarket", "Toledo", "Comodin"]
 NO_LIST = {"Jumbo", "Vea", "Disco"}
 CATS = [  # (id, name, keywords in a shop's category path or product name), first match wins
     ("bebidas", "Bebidas", r"bebida|gaseosa|cerveza|vino|agua|jugo|aperitivo|fernet|whisky|licor"),

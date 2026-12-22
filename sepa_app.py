@@ -16,7 +16,7 @@ Writes:
   --out folder (the app's data, published on the branch "app-sepa", only the latest day):
     meta.json            date, chains, provinces (branches, chains, towns)
     p/<prov>/<nn>.json   {barcode: [[chain, price, branches], ...]} cheapest first, nn = last 2 digits
-    n/<nn>.json          {barcode: [name, brand]} for products that aren't in the app's online list
+    n/<nn>.json          {barcode: [name, brand, photo?]} for products that aren't in the app's online list
     s.json               [[barcode, name, brand], ...] the same products, for searching by name
     control.json         the chain check of step 3
   data-sepa/<date>.csv.gz  (in the main repo, kept every day) the same prices for the index basket's barcodes,
@@ -70,7 +70,8 @@ CHAINS = [
 ]
 # data stopped updating (Unicoop: last update June 2025)
 SKIP = r"unicoop"
-APP_NAMES = {"Cordiez": "Cordiez", "Josimar": "Josimar", "ModoMarket": "Modo Market", "Comodin": "Comodín", "Toledo": "Toledo"}
+APP_NAMES = {"Cordiez": "Cordiez", "Josimar": "Josimar", "ModoMarket": "Modo Market", "Comodin": "Comodín", "Toledo": "Toledo",
+             "Carrefour": "Carrefour", "Dia": "Día", "Jumbo": "Jumbo", "Vea": "Vea", "Disco": "Disco", "ChangoMas": "ChangoMás"}
 
 
 def plain(s):
@@ -250,6 +251,7 @@ def main():
     db = duckdb.connect()
     db.execute("SET preserve_insertion_order=false")
     online_provs = {}  # chain index -> provinces, for chains known only from their website
+    photos = {}  # barcode -> the store's own photo, from the full catalogues
     db.execute("CREATE TABLE br (dir VARCHAR, c VARCHAR, b VARCHAR, s VARCHAR, ch INTEGER, prov VARCHAR)")
     db.executemany("INSERT INTO br VALUES (?,?,?,?,?,?)", [b[:6] for b in branches])
     cols = ["id_comercio", "id_bandera", "id_sucursal", "id_producto", "productos_ean", "productos_descripcion",
@@ -282,15 +284,23 @@ def main():
         cat = {}
     if cat:
         added = 0
+        shop_provs = defaultdict(set)  # online shop -> provinces where Precios Claros has its branches
+        for b in branches:
+            if chains[b[4]]["shop"]:
+                shop_provs[chains[b[4]]["shop"]].add(b[5])
         for shop, v in cat.get("shops", {}).items():
+            provinces = v["provinces"] if v.get("provinces") else sorted(shop_provs.get(shop, ()))
+            same = [i for i, c in enumerate(chains) if c["shop"] == shop]
             name = APP_NAMES.get(shop, shop)
             if name not in chain_idx:
                 chain_idx[name] = len(chains)
                 chains.append({"name": name, "shop": shop})
             ci = chain_idx[name]
+            same = sorted(set(same) | {ci})
             rows = [(e, p[0]) for e, p in v["products"].items() if p[0] and p[0] > 0]
-            for prov in v["provinces"]:
-                have = {r[0] for r in db.execute("SELECT ean FROM pr WHERE ch = ? AND prov = ?", [ci, prov]).fetchall()}
+            for prov in provinces:
+                # only products none of this chain's branches (any format) reported in the province
+                have = {r[0] for r in db.execute(f"SELECT ean FROM pr WHERE prov = ? AND ch IN ({','.join(map(str, same))})", [prov]).fetchall()}
                 new = [(e, prov, ci, price, 0) for e, price in rows if e not in have]
                 if new:
                     db.executemany("INSERT INTO pr VALUES (?,?,?,?,?)", new)
@@ -298,7 +308,11 @@ def main():
             # names of products that only the catalogue has
             db.executemany("INSERT INTO raw (ean, name, brand, price) VALUES (?,?,?,?)",
                            [(e, p[1], p[2], p[0]) for e, p in v["products"].items()])
-            online_provs[ci] = v["provinces"]
+            for e, p in v["products"].items():
+                if len(p) > 3 and p[3] and e not in photos:
+                    photos[e] = p[3]
+            if v.get("provinces"):
+                online_provs[ci] = v["provinces"]
         print("full online catalogues:", added, "prices added", f"({cat.get('date')})")
     # a price far from the same product's price everywhere else is a wrong unit or a typo
     db.execute("""CREATE TABLE nat AS SELECT ean, median(price) AS m FROM pr GROUP BY 1""")
@@ -361,7 +375,7 @@ def main():
                                              GROUP BY r.ean, t.n ORDER BY t.n DESC""").fetchall():
         if ean not in in_app:
             b = nice(brand) if brand and plain(brand) not in ("sin marca", "") else ""
-            nm[ean[-2:]][ean] = [nice(name), b]
+            nm[ean[-2:]][ean] = [nice(name), b] + ([photos[ean]] if ean in photos else [])
             search.append([ean, nice(name), b])
     # for searching by name: every product that is only in this file, most branches first
     json.dump(search, open(os.path.join(out, "s.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

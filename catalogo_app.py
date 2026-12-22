@@ -1,15 +1,18 @@
-"""Full catalogue of the supermarkets the app only knows online (not in Precios Claros), for the app's scanner.
-Not used by the index.
+"""Full online catalogue of supermarkets, for the app's scanner and its product photos. Not used by the index.
+- Chains the app only knows online (not in Precios Claros): their prices in the provinces where they have branches.
+- Chains that are also in Precios Claros (Carrefour, Día, Jumbo, Vea, Disco, ChangoMás): only products their
+  branches didn't report, in the provinces where they have branches, marked "precio online"; and photos.
 
 The daily price collection only searches about 200 words per chain. This walks every category of each store
 instead, so every product with a barcode is found. Same public catalogue the stores' own websites use (VTEX).
 
 Writes /tmp/app-catalogo/catalogo.json.gz (published on the branch "app-catalogo", only the latest day):
-  {"date": ..., "shops": {shop: {"provinces": [...], "products": {barcode: [shelf price, name, brand]}}}}
+  {"date": ..., "shops": {shop: {"provinces": [...] or null, "products": {barcode: [shelf price, name, brand, photo]}}}}
+  provinces null: wherever the chain has branches in Precios Claros.
 sepa_app.py adds these prices to the app's prices by province, in the provinces where each chain has branches.
 Run: python catalogo_app.py --out /tmp/app-catalogo
 """
-import datetime, gzip, json, os, sys, time
+import datetime, gzip, json, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 import requests
@@ -22,7 +25,14 @@ SHOPS = {
     "ModoMarket": ("https://www.modomarket.com", ["AR-C", "AR-B"]),
     "Comodin": ("https://www.comodinencasa.com.ar", ["AR-Y", "AR-A"]),
     "Toledo": ("https://www.toledodigital.com.ar", ["AR-B"]),
+    "Carrefour": ("https://www.carrefour.com.ar", None),
+    "Dia": ("https://diaonline.supermercadosdia.com.ar", None),
+    "Jumbo": ("https://www.jumbo.com.ar", None),
+    "Vea": ("https://www.vea.com.ar", None),
+    "Disco": ("https://www.disco.com.ar", None),
+    "ChangoMas": ("https://www.masonline.com.ar", None),
 }
+MAX_MIN = 22  # minutes per store at most
 PAGE, CAP = 50, 2500  # the store answers 50 products a time, and at most up to the 2,500th of one category
 
 
@@ -57,7 +67,7 @@ def crawl(shop, base):
 
     def one_cat(path):
         out, frm = {}, 0
-        while frm < CAP:
+        while frm < CAP and time.time() - start < MAX_MIN * 60:
             d = get(f"{base}/api/catalog_system/pub/products/search?fq=C:/{'/'.join(map(str, path))}/&_from={frm}&_to={frm + PAGE - 1}")
             if not isinstance(d, list) or not d:
                 break
@@ -78,7 +88,10 @@ def crawl(shop, base):
                     if not off.get("IsAvailable", off.get("AvailableQuantity", 0) > 0) or price <= 0:
                         continue
                     shelf = lp if price <= lp <= price * 3 else price  # the shelf price, without the store's promotion
-                    out[e] = [round(shelf, 2), p.get("productName", ""), p.get("brand", "")]
+                    img = ""
+                    if it.get("images"):
+                        img = re.sub(r"/arquivos/ids/(\d+)(-\d+-\d+)?/", r"/arquivos/ids/\1-200-200/", it["images"][0].get("imageUrl", "")).replace("http://", "https://")
+                    out[e] = [round(shelf, 2), p.get("productName", ""), p.get("brand", ""), img]
             if len(d) < PAGE:
                 break
             frm += PAGE
@@ -97,14 +110,18 @@ def main():
     os.makedirs(out, exist_ok=True)
     day = datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat()
     res = {"date": day, "shops": {}}
-    for shop, (base, provs) in SHOPS.items():
+    def one(item):
+        shop, (base, provs) = item
         try:
-            prods = crawl(shop, base)
+            return shop, provs, crawl(shop, base)
         except Exception as e:
             print(shop, "failed:", str(e)[:150])
-            prods = {}
-        if prods:
-            res["shops"][shop] = {"provinces": provs, "products": prods}
+            return shop, provs, {}
+
+    with ThreadPoolExecutor(4) as pool:  # different stores at the same time, each one at its own pace
+        for shop, provs, prods in pool.map(one, SHOPS.items()):
+            if prods:
+                res["shops"][shop] = {"provinces": provs, "products": prods}
     with gzip.open(os.path.join(out, "catalogo.json.gz"), "wt", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, separators=(",", ":"))
     print("total", sum(len(v["products"]) for v in res["shops"].values()))

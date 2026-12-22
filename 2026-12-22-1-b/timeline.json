@@ -1,0 +1,71 @@
+{
+ "total": 24.81,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 21 dulces de la merienda.",
+   "say": "Los mismos veintiún dulces de la merienda.",
+   "start": 0.12,
+   "end": 2.411,
+   "dur": 2.291,
+   "ps": "los mˈismos βAntjˈun dˈulses ðe la meɾjˈɛnda."
+  },
+  {
+   "k": "h2",
+   "sub": "$81.229 en Día. $100.067 en Jumbo.",
+   "say": "Ochenta y un mil en Día. Cien mil en Jumbo.",
+   "gap": 0.3,
+   "start": 2.631,
+   "end": 5.019,
+   "dur": 2.389,
+   "ps": "oʧˈɛnta i ˈun mˈil en dˈia. sjˈen mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour y ChangoMás, cerca de $94.000.",
+   "say": "Carrefour y ChangoMás, cerca de noventa y cuatro mil.",
+   "start": 5.319,
+   "end": 8.087,
+   "dur": 2.767,
+   "ps": "kˌarefˈowɾ i ʧˈaŋɡo mˈas, sˈeɾka ðe noβˈɛnta i kwˈatɾo mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 8 mermeladas Arcor tienen 35% menos en Día.",
+   "say": "Pero ojo: ocho mermeladas Arcor tienen treinta y cinco por ciento menos en Día.",
+   "gap": 0.3,
+   "start": 8.307,
+   "end": 12.715,
+   "dur": 4.408,
+   "ps": "pˌeɾo ˈoxo: ˈoʧo mˌeɾmelˈaðas aɾkˈoɾ tjˈenen tɾˈAnta i sˈinko poɾ sjˈɛnto mˈenos en dˈia."
+  },
+  {
+   "k": "b2",
+   "sub": "Están así desde ayer, y pueden terminar cualquier día.",
+   "say": "Están así desde ayer, y pueden terminar cualquier día.",
+   "start": 13.015,
+   "end": 16.054,
+   "dur": 3.039,
+   "ps": "estˈan asˈi ðˌesðe aʃˈeɾ, i pwˈeðen tˌeɾminˈaɾ kwalkjˈeɾ ðˈia."
+  },
+  {
+   "k": "b3",
+   "sub": "Son 3 de cada 4 pesos de la diferencia.",
+   "say": "Son tres de cada cuatro pesos de la diferencia.",
+   "start": 16.274,
+   "end": 18.912,
+   "dur": 2.639,
+   "ps": "sˈon tɾˈes ðe kˈaða kwˈatɾo pˈesos ðe la ðˌifeɾˈɛnsja."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $18.838. En un año, $226.053.",
+   "say": "Por mes son dieciocho mil ochocientos. En un año, doscientos veintiséis mil.",
+   "start": 19.132,
+   "end": 23.29,
+   "dur": 4.158,
+   "ps": "poɾ mˈes sˈon djesjˈoʧo mˈil ˌoʧosjˈɛntos. en ˈun ˈaɲo, dosjˈɛntos βˌAntisˈeis mˈil."
+  }
+ ]
+}

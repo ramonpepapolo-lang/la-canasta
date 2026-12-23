@@ -1,0 +1,71 @@
+{
+ "total": 23.055,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo café y cacao, mismos 11 productos.",
+   "say": "Mismo café y cacao, mismos once productos.",
+   "start": 0.12,
+   "end": 2.657,
+   "dur": 2.537,
+   "ps": "mˈismo kafˈe i kakˈao, mˈismos ˈonse pɾoðˈuktos."
+  },
+  {
+   "k": "h2",
+   "sub": "$69.908 en ChangoMás. $104.227 en Jumbo.",
+   "say": "Setenta mil en ChangoMás. Ciento cuatro mil en Jumbo.",
+   "gap": 0.3,
+   "start": 2.877,
+   "end": 6.016,
+   "dur": 3.139,
+   "ps": "setˈɛnta mˈil en ʧˈaŋɡo mˈas. sjˈɛnto kwˈatɾo mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour, $87.309. Día, $91.494.",
+   "say": "Carrefour, ochenta y siete mil. Día, noventa y un mil.",
+   "start": 6.316,
+   "end": 9.38,
+   "dur": 3.064,
+   "ps": "kˌarefˈowɾ, oʧˈɛnta i sjˈete mˈil. dˈia, noβˈɛnta i ˈun mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ChangoMás puso 10 de los 11 en oferta hoy.",
+   "say": "Pero ojo: ChangoMás puso diez de los once en oferta hoy.",
+   "gap": 0.3,
+   "start": 9.6,
+   "end": 12.591,
+   "dur": 2.991,
+   "ps": "pˌeɾo ˈoxo: ʧˈaŋɡo mˈas pˈuso ðjˈes ðe los ˈonse en ofˈeɾta ˈoɪ."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin oferta, serían $98.319: el segundo más caro.",
+   "say": "Sin oferta, serían noventa y ocho mil: el segundo más caro.",
+   "start": 12.891,
+   "end": 16.186,
+   "dur": 3.295,
+   "ps": "sin ofˈeɾta, seɾˈian noβˈɛnta i ˈoʧo mˈil: el seɣˈundo mˈas kˈaɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes, son $34.319 de diferencia.",
+   "say": "Por mes, son treinta y cuatro mil pesos de diferencia.",
+   "start": 16.406,
+   "end": 19.321,
+   "dur": 2.914,
+   "ps": "poɾ mˈes, sˈon tɾˈAnta i kwˈatɾo mˈil pˈesos ðe ðˌifeɾˈɛnsja."
+  },
+  {
+   "k": "p2",
+   "sub": "En un año, más de $400.000.",
+   "say": "En un año, más de cuatrocientos mil.",
+   "start": 19.541,
+   "end": 21.535,
+   "dur": 1.995,
+   "ps": "en ˈun ˈaɲo, mˈas ðe kwˌatɾosjˈɛntos mˈil."
+  }
+ ]
+}

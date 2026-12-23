@@ -8,57 +8,39 @@
   "complete": false,
   "days": [
    "2026-12-22",
-   "2026-12-22"
+   "2026-12-23"
   ],
-  "days_of_data": 1,
-  "n_products": 327,
+  "days_of_data": 2,
+  "n_products": 345,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1432597.4,
+    "total": 1538123.15,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1483693.8,
-    "pct": 3.57
+    "shop": "ChangoMas",
+    "total": 1553757.23,
+    "pct": 1.02
    },
    {
-    "shop": "ChangoMas",
-    "total": 1518561.6,
-    "pct": 6.0
+    "shop": "Carrefour",
+    "total": 1595620.8,
+    "pct": 3.74
    },
    {
     "shop": "Jumbo",
-    "total": 1644705.0,
-    "pct": 14.81
+    "total": 1762127.0,
+    "pct": 14.56
    }
   ],
   "cheapest_count": {
-   "Carrefour": 145,
-   "Jumbo": 13,
-   "ChangoMas": 106,
-   "Dia": 135
+   "Carrefour": 130,
+   "Jumbo": 11,
+   "ChangoMas": 141,
+   "Dia": 122
   },
   "examples": [
-   {
-    "ean": "7790625005339",
-    "name": "Bondiola Lario Feteada 120 G",
-    "low_shop": "Dia",
-    "low": 4300.0,
-    "high_shop": "Jumbo",
-    "high": 9000.0,
-    "pct": 109.3
-   },
-   {
-    "ean": "7790625000303",
-    "name": "Salame Feteado Lario Milán 150 Gr.",
-    "low_shop": "Dia",
-    "low": 3405.0,
-    "high_shop": "Jumbo",
-    "high": 7100.0,
-    "pct": 108.5
-   },
    {
     "ean": "7793940052002",
     "name": "Manteca La Serenisima 100 Gr",
@@ -67,6 +49,24 @@
     "high_shop": "Jumbo",
     "high": 3200.0,
     "pct": 81.1
+   },
+   {
+    "ean": "7509552902112",
+    "name": "Shampoo Elvive Hidra Hialuronico 200ml",
+    "low_shop": "Dia",
+    "low": 4794.0,
+    "high_shop": "Jumbo",
+    "high": 8600.0,
+    "pct": 79.4
+   },
+   {
+    "ean": "7460123477616",
+    "name": "Sazonador Maggi Completo Pimienta 180 G",
+    "low_shop": "Carrefour",
+    "low": 4323.0,
+    "high_shop": "Jumbo",
+    "high": 7750.0,
+    "pct": 79.3
    }
   ]
  },

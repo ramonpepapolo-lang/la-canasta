@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
- "previous": "2026-12-21",
+ "date": "2026-12-23",
+ "previous": "2026-12-22",
  "index": {
-  "date": "2026-12-22",
-  "paid": 99.701,
-  "regular": 99.02,
-  "day_change": -0.47,
-  "days_of_data": 60,
+  "date": "2026-12-23",
+  "paid": 98.951,
+  "regular": 99.857,
+  "day_change": -0.75,
+  "days_of_data": 61,
   "series": [
    [
     "2026-10-24",
@@ -307,18 +307,23 @@
     "2026-12-22",
     99.701,
     99.02
+   ],
+   [
+    "2026-12-23",
+    98.951,
+    99.857
    ]
   ],
   "mode": "week",
-  "week_paid": -0.33,
-  "week_regular": 0.26,
+  "week_paid": -0.2,
+  "week_regular": 0.39,
   "now": [
-   "2026-12-16",
-   "2026-12-22"
+   "2026-12-17",
+   "2026-12-23"
   ],
   "before": [
-   "2026-12-09",
-   "2026-12-15"
+   "2026-12-10",
+   "2026-12-16"
   ]
  },
  "ranking": {
@@ -326,252 +331,252 @@
   "label_en": "Week of 22 to 28 December 2026",
   "days": [
    "2026-12-22",
-   "2026-12-22"
+   "2026-12-23"
   ],
-  "n_products": 327,
+  "n_products": 345,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1432597.4,
+    "total": 1538123.15,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1483693.8,
-    "pct": 3.57
+    "shop": "ChangoMas",
+    "total": 1553757.23,
+    "pct": 1.02
    },
    {
-    "shop": "ChangoMas",
-    "total": 1518561.6,
-    "pct": 6.0
+    "shop": "Carrefour",
+    "total": 1595620.8,
+    "pct": 3.74
    },
    {
     "shop": "Jumbo",
-    "total": 1644705.0,
-    "pct": 14.81
+    "total": 1762127.0,
+    "pct": 14.56
    }
   ]
  },
  "down": [
   {
-   "shop": "Dia",
-   "name": "Manteca DIA Calidad Extra 200 Gr.",
-   "type": "manteca",
-   "before": 3890.0,
-   "now": 2100.0,
-   "pct": -46.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Fideos Al Huevo Tirabuzón Don Vicente 500 Gr.",
-   "type": "fideos",
-   "before": 4150.0,
-   "now": 2370.0,
-   "pct": -42.9,
-   "why": "list_down"
+   "shop": "Jumbo",
+   "name": "Uva Blanca X Kg",
+   "type": "uva",
+   "before": 19999.0,
+   "now": 8999.0,
+   "pct": -55.0,
+   "why": "price"
   },
   {
    "shop": "ChangoMas",
-   "name": "Ñoquis La Salteña De Papa 900g",
-   "type": "noquis",
-   "before": 7009.0,
-   "now": 4099.0,
-   "pct": -41.5,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Yogur Bebible Natural Milkaut 950 Gr.",
-   "type": "yogur",
-   "before": 6125.0,
-   "now": 3600.0,
-   "pct": -41.2,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Rollo de Cocina 50 paños 3 Ud.",
-   "type": "rollo_cocina",
-   "before": 2449.0,
-   "now": 1450.0,
-   "pct": -40.8,
-   "why": "list_down"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Arroz Largo Fino Lucchetti 1 Kg",
-   "type": "arroz",
-   "before": 2439.0,
-   "now": 1459.0,
-   "pct": -40.2,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Hamburguesas de Carne Finitas Dia x 2 Ud.",
-   "type": "hamburguesas",
-   "before": 2290.0,
-   "now": 1370.0,
-   "pct": -40.2,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pañales Babysan Pampers Talle P Pampers 52 Ud.",
-   "type": "panales",
-   "before": 22800.0,
-   "now": 13680.0,
+   "name": "Cacao En Polvo Nesquik Original 360 G",
+   "type": "cacao",
+   "before": 6649.0,
+   "now": 3989.4,
    "pct": -40.0,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Dulce de Leche Dia 400 Gr.",
-   "type": "dulce_de_leche",
-   "before": 2900.0,
-   "now": 1800.0,
-   "pct": -37.9,
    "why": "promo_start"
   },
   {
-   "shop": "Dia",
-   "name": "Ñoquis DIA 500 Gr.",
-   "type": "noquis",
-   "before": 2400.0,
-   "now": 1500.0,
-   "pct": -37.5,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Ñoquis Dia Tricolor 500 Gr.",
-   "type": "noquis",
-   "before": 2400.0,
-   "now": 1500.0,
-   "pct": -37.5,
-   "why": "list_down"
+   "shop": "ChangoMas",
+   "name": "Cacao En Polvo Nesquik Original 800 G",
+   "type": "cacao",
+   "before": 14089.0,
+   "now": 8453.4,
+   "pct": -40.0,
+   "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Pañales Huggies Flexi Comfort Talle G 40u",
-   "type": "panales",
-   "before": 31639.0,
-   "now": 20499.0,
-   "pct": -35.2,
+   "name": "Cacao En Polvo Nesquik® Original 150g",
+   "type": "cacao",
+   "before": 2899.0,
+   "now": 1739.4,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Shampoo Dove Hidratación Hialuron Vit 400ml",
+   "type": "shampoo",
+   "before": 11079.0,
+   "now": 6647.4,
+   "pct": -40.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Crema De Leche Tonadita 200g",
+   "type": "crema_leche",
+   "before": 2719.0,
+   "now": 1767.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Clásico 1 Kg",
+   "type": "dulce_de_leche",
+   "before": 9809.0,
+   "now": 6375.85,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Clásico 400 G",
+   "type": "dulce_de_leche",
+   "before": 4179.0,
+   "now": 2716.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Colonial 400 G",
+   "type": "dulce_de_leche",
+   "before": 4999.0,
+   "now": 3249.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Esponja Multiuso Virulana 1 U",
+   "type": "esponja",
+   "before": 919.0,
+   "now": 597.35,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Esponja Virulana Bronce 1 U",
+   "type": "esponja",
+   "before": 2129.0,
+   "now": 1383.85,
+   "pct": -35.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Esponja Virulana Cuadraditos 1u",
+   "type": "esponja",
+   "before": 1009.0,
+   "now": 655.85,
+   "pct": -35.0,
    "why": "promo_start"
   }
  ],
  "up": [
   {
    "shop": "ChangoMas",
-   "name": "Café Instantáneo Arlistan 170 G",
-   "type": "cafe",
-   "before": 7149.0,
-   "now": 11999.0,
-   "pct": 67.8,
+   "name": "Tomate Redondo 500 G",
+   "type": "tomate",
+   "before": 2249.25,
+   "now": 5499.0,
+   "pct": 144.5,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Manteca DIA Calidad Extra 200 Gr.",
+   "type": "manteca",
+   "before": 2100.0,
+   "now": 3890.0,
+   "pct": 85.2,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Papel Higiénico Elegante Blanco Max 80mts",
-   "type": "papel_higienico",
-   "before": 4199.25,
-   "now": 6669.0,
-   "pct": 58.8,
+   "shop": "Dia",
+   "name": "Hamburguesas de Carne Finitas Dia x 2 Ud.",
+   "type": "hamburguesas",
+   "before": 1370.0,
+   "now": 2290.0,
+   "pct": 67.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Rollo de Cocina 50 paños 3 Ud.",
+   "type": "rollo_cocina",
+   "before": 1450.0,
+   "now": 2415.0,
+   "pct": 66.6,
    "why": "list_up"
   },
   {
    "shop": "ChangoMas",
-   "name": "Papas Fritas Lays Clásicas 134 G",
-   "type": "papas_fritas",
-   "before": 3799.0,
-   "now": 5849.0,
-   "pct": 54.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Leche En Polvo Santa Clara Instantánea 800 G",
-   "type": "leche_polvo",
-   "before": 6499.0,
-   "now": 9999.0,
-   "pct": 53.9,
+   "name": "Aceite De Girasol Cocinero 1.5 L",
+   "type": "aceite_girasol",
+   "before": 4199.0,
+   "now": 6929.0,
+   "pct": 65.0,
    "why": "promo_end"
   },
   {
    "shop": "Dia",
-   "name": "Crema para Batir La Serenísima 330 Ml.",
-   "type": "crema_leche",
-   "before": 3640.0,
-   "now": 5600.0,
-   "pct": 53.8,
+   "name": "Dulce de Leche Dia 400 Gr.",
+   "type": "dulce_de_leche",
+   "before": 1800.0,
+   "now": 2900.0,
+   "pct": 61.1,
    "why": "promo_end"
   },
   {
    "shop": "Dia",
-   "name": "Crema para Batir La Serenísima 520 Ml.",
-   "type": "crema_leche",
-   "before": 5164.25,
-   "now": 7945.0,
+   "name": "Dulce de Leche La Serenisima Clasico 400 Gr.",
+   "type": "dulce_de_leche",
+   "before": 2715.0,
+   "now": 4175.0,
    "pct": 53.8,
-   "why": "promo_end"
+   "why": "list_up"
   },
   {
-   "shop": "Jumbo",
-   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
-   "type": "tomate",
-   "before": 2999.0,
-   "now": 4599.0,
-   "pct": 53.4,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Jugo Cepita Del Valle Manzana 1l",
-   "type": "jugo",
-   "before": 2499.0,
-   "now": 3609.0,
-   "pct": 44.4,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Caldo De Verduras Knorr 114 G 12u",
-   "type": "caldo",
-   "before": 2239.0,
-   "now": 3199.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Pan De Hamburguesa Bimbo Artesano 240 G 4 U",
-   "type": "pan_hamburguesa",
-   "before": 3449.0,
-   "now": 4929.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Pan De Pancho Bimbo Artesano 240 G 6 U",
-   "type": "pan_pancho",
-   "before": 3449.0,
-   "now": 4929.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Papel Higienico Elegante Blanco Hoja Simple 4u",
+   "shop": "Dia",
+   "name": "Papel Higienico Doble Hoja 30M Boral 4 Ud.",
    "type": "papel_higienico",
-   "before": 1868.3,
-   "now": 2669.0,
-   "pct": 42.9,
+   "before": 2730.0,
+   "now": 4199.0,
+   "pct": 53.8,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pollo Entero x Kg.",
+   "type": "pollo_entero",
+   "before": 2990.0,
+   "now": 4390.0,
+   "pct": 46.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pollo Fresco x Kg.",
+   "type": "pollo_entero",
+   "before": 2990.0,
+   "now": 4390.0,
+   "pct": 46.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Morron Elegido 2 Ud.",
+   "type": "morron",
+   "before": 4290.0,
+   "now": 5990.0,
+   "pct": 39.6,
+   "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Leche Entera DIA Larga Vida 1 Lt.",
+   "type": "leche",
+   "before": 1790.0,
+   "now": 2390.0,
+   "pct": 33.5,
    "why": "promo_end"
   }
  ],
- "n_down": 77,
- "n_up": 50
+ "n_down": 138,
+ "n_up": 39
 }

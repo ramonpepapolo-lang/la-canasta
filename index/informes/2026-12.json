@@ -3,125 +3,125 @@
  "complete": false,
  "full_month": true,
  "method": "average",
- "inflation": 0.27,
+ "inflation": 0.26,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.18,
- "inflation_core": 1.17,
+ "inflation_other": -0.15,
+ "inflation_core": 1.16,
  "base_date": "2026-11-30",
- "end_date": "2026-12-22",
- "days_of_data": 22,
- "prices_collected": 1005243,
+ "end_date": "2026-12-23",
+ "days_of_data": 23,
+ "prices_collected": 1054031,
  "headline": {
-  "end_to_end_paid": 0.31,
-  "end_to_end_regular": -0.49,
-  "avg_paid": 0.27,
-  "avg_regular": -0.18,
-  "avg_paid_core": 1.17,
-  "avg_regular_core": 0.8
+  "end_to_end_paid": -0.44,
+  "end_to_end_regular": 0.35,
+  "avg_paid": 0.26,
+  "avg_regular": -0.15,
+  "avg_paid_core": 1.16,
+  "avg_regular_core": 0.82
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 2.58
+   "pct": 0.55
   },
   {
    "shop": "ChangoMas",
-   "pct": -0.21
+   "pct": -4.86
   },
   {
    "shop": "Dia",
-   "pct": -1.0
+   "pct": 0.53
   },
   {
    "shop": "Jumbo",
-   "pct": 0.12
+   "pct": 0.15
   },
   {
    "shop": "Cordiez",
-   "pct": 0.46
+   "pct": 1.61
   },
   {
    "shop": "Vea",
-   "pct": 0.81
+   "pct": -0.26
   }
  ],
  "groups": [
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 4.57
+   "pct": 3.27
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 3.82
-  },
-  {
-   "group": "aguas_gaseosas",
-   "in_headline": true,
-   "pct": 3.23
-  },
-  {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": 2.45
-  },
-  {
-   "group": "cafe_te_yerba",
-   "in_headline": true,
-   "pct": 2.38
+   "pct": 2.5
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.22
+   "pct": 2.47
   },
   {
-   "group": "pan_cereales",
+   "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 1.23
+   "pct": 2.45
   },
   {
-   "group": "lacteos",
+   "group": "azucar",
    "in_headline": true,
-   "pct": 1.17
+   "pct": 1.27
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.93
+   "pct": 0.57
+  },
+  {
+   "group": "lacteos",
+   "in_headline": true,
+   "pct": 0.49
+  },
+  {
+   "group": "pan_cereales",
+   "in_headline": true,
+   "pct": 0.35
   },
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.01
+   "pct": -0.87
   },
   {
-   "group": "otros_alimentos",
+   "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": -0.23
-  },
-  {
-   "group": "frutas",
-   "in_headline": true,
-   "pct": -0.38
+   "pct": -0.94
   },
   {
    "group": "carne_ave",
    "in_headline": true,
-   "pct": -3.32
+   "pct": -2.02
+  },
+  {
+   "group": "frutas",
+   "in_headline": true,
+   "pct": -2.64
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": -2.71
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -5.33
+   "pct": -4.14
   }
  ],
  "products_compared": 3482,
- "products_up": 1169,
- "products_down": 388,
- "products_same": 1925,
+ "products_up": 1170,
+ "products_down": 502,
+ "products_same": 1810,
  "top_up": [
   {
    "type": "morron",
@@ -171,6 +171,24 @@
  ],
  "top_down": [
   {
+   "type": "uva",
+   "type_en": "Grape",
+   "shop": "Vea",
+   "name": "Uva Blanca X Kg",
+   "before": 18999.0,
+   "now": 8499.0,
+   "pct": -55.27
+  },
+  {
+   "type": "uva",
+   "type_en": "Grape",
+   "shop": "Jumbo",
+   "name": "Uva Blanca X Kg",
+   "before": 19999.0,
+   "now": 8999.0,
+   "pct": -55.0
+  },
+  {
    "type": "pepino",
    "type_en": "Cucumber",
    "shop": "Carrefour",
@@ -196,24 +214,6 @@
    "before": 4990.0,
    "now": 2499.0,
    "pct": -49.92
-  },
-  {
-   "type": "tomate",
-   "type_en": "Tomatoes",
-   "shop": "ChangoMas",
-   "name": "Tomate Redondo 500 G",
-   "before": 4299.0,
-   "now": 2249.25,
-   "pct": -47.68
-  },
-  {
-   "type": "zapallo",
-   "type_en": "Squash (zapallo, calabaza)",
-   "shop": "Jumbo",
-   "name": "Zapallo Delica",
-   "before": 4699.0,
-   "now": 2499.0,
-   "pct": -46.82
   }
  ],
  "top_kind": "paid",
@@ -378,6 +378,13 @@
    "regular": 99.02,
    "paid7": 99.169,
    "regular7": 99.451
+  },
+  {
+   "date": "2026-12-23",
+   "paid": 98.951,
+   "regular": 99.857,
+   "paid7": 99.122,
+   "regular7": 99.52
   }
  ]
 }

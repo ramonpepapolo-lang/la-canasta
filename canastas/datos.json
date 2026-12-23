@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17718.67,
+     "total": 18201.01,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -154,8 +154,8 @@
        "fixed": false,
        "unit_price": 1725.0,
        "cost": 1035.0,
-       "name": "Carbon vegetal asados x 4 kg",
-       "sku_id": "123760",
+       "name": "Carbón de leña 4 kg.",
+       "sku_id": "17650",
        "promo": false
       },
       {
@@ -253,19 +253,17 @@
      "fixed_total": 3065.0
     },
     "Jumbo": {
-     "total": 20762.85,
-     "complete": false,
-     "missing": [
-      "morcilla"
-     ],
-     "kcal": 2817,
+     "total": 19778.24,
+     "complete": true,
+     "missing": [],
+     "kcal": 2961,
      "items": [
       {
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 19965.0,
-       "cost": 5989.5,
+       "unit_price": 16999.0,
+       "cost": 5099.7,
        "name": "Asado Del Centro Novillito",
        "sku_id": "322124",
        "promo": false
@@ -284,17 +282,21 @@
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 19549.0,
-       "cost": 2345.88,
-       "name": "Chorizo A Granel Cuisine Co X Kg",
-       "sku_id": "3080944",
+       "unit_price": 13749.0,
+       "cost": 1649.88,
+       "name": "Chorizo Puro Cerdo Al Vacio - 4u -x Kg- Campo Austral",
+       "sku_id": "11689",
        "promo": false
       },
       {
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "missing": true
+       "unit_price": 13590.0,
+       "cost": 815.4,
+       "name": "Morcilla Cabaña Sr",
+       "sku_id": "5882",
+       "promo": false
       },
       {
        "ing": "pan",
@@ -310,10 +312,10 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 2428.43,
-       "cost": 1457.06,
-       "name": "Carbón Premium 7 Kg 1 Un Las Brasas",
-       "sku_id": "1368987",
+       "unit_price": 2499.75,
+       "cost": 1499.85,
+       "name": "Carbón 4 Kg Apunto",
+       "sku_id": "3083084",
        "promo": false
       },
       {
@@ -330,8 +332,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 4599.0,
-       "cost": 551.88,
+       "unit_price": 5999.0,
+       "cost": 719.88,
        "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
        "sku_id": "167769",
        "promo": false
@@ -370,10 +372,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 5300.0,
-       "cost": 2650.0,
-       "name": "Cerveza Lager 1 Lts Amstel",
-       "sku_id": "318177",
+       "unit_price": 4450.0,
+       "cost": 2225.0,
+       "name": "Cerveza Pilsener 1 Lts Iguana",
+       "sku_id": "23146",
        "promo": false
       },
       {
@@ -407,13 +409,11 @@
        "promo": false
       }
      ],
-     "lacks": [
-      "morcilla"
-     ],
+     "lacks": [],
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 19037.69,
+     "total": 18721.96,
      "complete": false,
      "missing": [
       "pan",
@@ -425,41 +425,41 @@
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 12799.0,
-       "cost": 3839.7,
-       "name": "Asado Carnicero De Novillito 1kg",
-       "sku_id": "38221",
-       "promo": false
+       "unit_price": 15569.1,
+       "cost": 4670.73,
+       "name": "Asado De Tira De Novillito 1 Kg",
+       "sku_id": "112394",
+       "promo": true
       },
       {
        "ing": "vacio",
        "qty": 0.15,
        "fixed": false,
-       "unit_price": 21199.0,
-       "cost": 3179.85,
+       "unit_price": 16489.0,
+       "cost": 2473.35,
        "name": "Vacío De Novillito Envasado Al Vacío 1.5 Kg",
        "sku_id": "111741",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 12589.0,
-       "cost": 1510.68,
+       "unit_price": 9441.75,
+       "cost": 1133.01,
        "name": "Chorizo Tradicional Campo Austral Tradicional Al Vacio 400 Gr",
        "sku_id": "161138",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "unit_price": 11089.0,
-       "cost": 665.34,
+       "unit_price": 8316.75,
+       "cost": 499.0,
        "name": "Morcilla Tradicional Campo Austral Al Vacío 400 Gr",
        "sku_id": "161131",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "pan",
@@ -471,41 +471,41 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 1724.75,
-       "cost": 1034.85,
-       "name": "Carbón Vegetal Camet Patagonia Sunrise 4kg",
-       "sku_id": "169821",
-       "promo": false
+       "unit_price": 1466.04,
+       "cost": 879.62,
+       "name": "Carbón La Taba 4 Kg",
+       "sku_id": "185957",
+       "promo": true
       },
       {
        "ing": "provoleta",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 41415.79,
-       "cost": 3313.26,
+       "unit_price": 31061.84,
+       "cost": 2484.95,
        "name": "Queso Provoleta Doña Aurora 190 G",
        "sku_id": "216375",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 2249.25,
-       "cost": 269.91,
+       "unit_price": 5499.0,
+       "cost": 659.88,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "cebolla",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 1199.25,
-       "cost": 95.94,
+       "unit_price": 1599.0,
+       "cost": 127.92,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "lechuga",
@@ -547,31 +547,31 @@
        "ing": "chimichurri",
        "qty": 1,
        "fixed": true,
-       "unit_price": 1539.0,
-       "cost": 1539.0,
-       "name": "Condimento Chimichurri Alicante 25gr",
-       "sku_id": "165514",
+       "unit_price": 1569.0,
+       "cost": 1569.0,
+       "name": "Mix Para Chimichurri Alicante 25g",
+       "sku_id": "252327",
        "promo": false
       },
       {
        "ing": "sal_gruesa",
        "qty": 1,
        "fixed": true,
-       "unit_price": 1489.0,
-       "cost": 1489.0,
+       "unit_price": 1116.75,
+       "cost": 1116.75,
        "name": "Sal Gruesa Dos Anclas 500g",
        "sku_id": "250393",
-       "promo": false
+       "promo": true
       }
      ],
      "lacks": [
       "pan",
       "lechuga"
      ],
-     "fixed_total": 3028.0
+     "fixed_total": 2685.75
     },
     "Dia": {
-     "total": 17255.49,
+     "total": 18251.49,
      "complete": false,
      "missing": [
       "pan"
@@ -648,10 +648,10 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 1990.0,
-       "cost": 238.8,
-       "name": "Tomate Comercial en bolsa malla x 1 Kg.",
-       "sku_id": "90076",
+       "unit_price": 5790.0,
+       "cost": 694.8,
+       "name": "Tomate Redondo x Kg.",
+       "sku_id": "90127",
        "promo": false
       },
       {
@@ -662,14 +662,14 @@
        "cost": 111.2,
        "name": "Cebolla Comercial en bolsa malla x Kg.",
        "sku_id": "90063",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "lechuga",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 1990.0,
-       "cost": 497.5,
+       "unit_price": 2490.0,
+       "cost": 622.5,
        "name": "Lechuga Capuchina Vivi 1 Ud.",
        "sku_id": "311874",
        "promo": false
@@ -692,7 +692,7 @@
        "cost": 1427.06,
        "name": "Cerveza Isenbeck 473 Ml.",
        "sku_id": "304199",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "gaseosa",
@@ -732,16 +732,17 @@
     }
    },
    "ranking": [
-    "Dia",
     "Carrefour",
     "ChangoMas",
+    "Dia",
     "Jumbo"
    ],
-   "cheapest": "Dia",
+   "cheapest": "Carrefour",
    "common": [
     "asado_tira",
     "vacio",
     "chorizo",
+    "morcilla",
     "carbon",
     "provoleta",
     "tomate",
@@ -861,13 +862,14 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 36177.44,
+     "total": 34977.94,
      "complete": false,
      "missing": [
       "pollo",
-      "naranja"
+      "naranja",
+      "zanahoria"
      ],
-     "kcal": 16087,
+     "kcal": 15882,
      "items": [
       {
        "ing": "avena",
@@ -959,8 +961,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2499.0,
-       "cost": 2499.0,
+       "unit_price": 1999.0,
+       "cost": 1999.0,
        "name": "Banana selección x kg.",
        "sku_id": "185818",
        "promo": false
@@ -995,11 +997,7 @@
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1399.0,
-       "cost": 699.5,
-       "name": "Zanahoria x kg.",
-       "sku_id": "50067",
-       "promo": true
+       "missing": true
       },
       {
        "ing": "cebolla",
@@ -1054,12 +1052,13 @@
      ],
      "lacks": [
       "pollo",
-      "naranja"
+      "naranja",
+      "zanahoria"
      ],
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 41040.27,
+     "total": 40837.44,
      "complete": false,
      "missing": [
       "leche"
@@ -1086,10 +1085,10 @@
        "ing": "yogur",
        "qty": 1,
        "fixed": false,
-       "unit_price": 5500.0,
-       "cost": 5500.0,
-       "name": "Yogur Milkaut Zero Vainilla Sachet 900g",
-       "sku_id": "3094001",
+       "unit_price": 5166.67,
+       "cost": 5166.67,
+       "name": "Yogur Frutilla Sachet X 900 Gr Ilolay",
+       "sku_id": "3066301",
        "promo": false
       },
       {
@@ -1186,8 +1185,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 4599.0,
-       "cost": 3219.3,
+       "unit_price": 5999.0,
+       "cost": 4199.3,
        "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
        "sku_id": "167769",
        "promo": false
@@ -1259,22 +1258,23 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 43306.51,
+     "total": 43096.96,
      "complete": false,
      "missing": [
+      "naranja",
       "queso"
      ],
-     "kcal": 18517,
+     "kcal": 17812,
      "items": [
       {
        "ing": "avena",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 5997.5,
-       "cost": 2998.75,
+       "unit_price": 4498.12,
+       "cost": 2249.06,
        "name": "Avena Instantánea Morixe 400 G",
        "sku_id": "218631",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "leche",
@@ -1300,10 +1300,10 @@
        "ing": "huevos",
        "qty": 12,
        "fixed": false,
-       "unit_price": 433.17,
-       "cost": 5198.04,
-       "name": "Huevos Blancos Check Extra Grandes 6u",
-       "sku_id": "214814",
+       "unit_price": 416.58,
+       "cost": 4998.96,
+       "name": "Huevos Blancos Check 12 U",
+       "sku_id": "225565",
        "promo": false
       },
       {
@@ -1330,11 +1330,11 @@
        "ing": "lentejas",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4282.86,
-       "cost": 2141.43,
+       "unit_price": 3212.14,
+       "cost": 1606.07,
        "name": "Lentejas Inca 350 Gr",
        "sku_id": "14397",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "arroz",
@@ -1350,18 +1350,18 @@
        "ing": "pan_lactal",
        "qty": 1,
        "fixed": false,
-       "unit_price": 3612.0,
-       "cost": 3612.0,
+       "unit_price": 2347.8,
+       "cost": 2347.8,
        "name": "Pan Lactal De Mesa 315 G",
        "sku_id": "189853",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2249.25,
-       "cost": 2249.25,
+       "unit_price": 2549.15,
+       "cost": 2549.15,
        "name": "Banana 1 Kg",
        "sku_id": "204538",
        "promo": true
@@ -1370,61 +1370,57 @@
        "ing": "manzana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2924.25,
-       "cost": 2924.25,
-       "name": "Manzana Roja 1 Kg",
-       "sku_id": "209772",
-       "promo": true
+       "unit_price": 2999.0,
+       "cost": 2999.0,
+       "name": "Manzana En Bolsa 1,5 Kg",
+       "sku_id": "223081",
+       "promo": false
       },
       {
        "ing": "naranja",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 749.25,
-       "cost": 1123.88,
-       "name": "Naranja Valencia 1 Kg",
-       "sku_id": "209771",
-       "promo": true
+       "missing": true
       },
       {
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 2249.25,
-       "cost": 1574.47,
+       "unit_price": 5499.0,
+       "cost": 3849.3,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1199.25,
-       "cost": 599.62,
+       "unit_price": 1499.0,
+       "cost": 749.5,
        "name": "Zanahoria 250 G",
        "sku_id": "204533",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1199.25,
-       "cost": 599.62,
+       "unit_price": 1599.0,
+       "cost": 799.5,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "papa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1499.25,
-       "cost": 1499.25,
+       "unit_price": 1799.0,
+       "cost": 1799.0,
        "name": "Papa 500 G",
        "sku_id": "203532",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "queso",
@@ -1436,30 +1432,31 @@
        "ing": "aceite",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 2799.33,
-       "cost": 699.83,
-       "name": "Aceite De Girasol Cocinero 1.5 L",
-       "sku_id": "13289",
+       "unit_price": 3727.47,
+       "cost": 931.87,
+       "name": "Aceite De Girasol Cañuelas 1.5 L",
+       "sku_id": "14810",
        "promo": true
       },
       {
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4009.0,
-       "cost": 2004.5,
-       "name": "Yerba Mate Chamigo Sin Tacc 1kg",
-       "sku_id": "171418",
-       "promo": false
+       "unit_price": 3523.5,
+       "cost": 1761.75,
+       "name": "Yerba Mate La Tranquera Tradicional 500g",
+       "sku_id": "159072",
+       "promo": true
       }
      ],
      "lacks": [
+      "naranja",
       "queso"
      ],
      "fixed_total": 0
     },
     "Dia": {
-     "total": 32261.88,
+     "total": 34326.88,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1478,10 +1475,10 @@
        "ing": "leche",
        "qty": 3.5,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 5946.5,
-       "name": "Leche Fresca Entera 3% Fortificada Casanto Sachet 1 Lt.",
-       "sku_id": "288868",
+       "unit_price": 1965.0,
+       "cost": 6877.5,
+       "name": "Leche Entera DIA Sachet 1 Lt.",
+       "sku_id": "30111",
        "promo": false
       },
       {
@@ -1492,7 +1489,7 @@
        "cost": 4000.0,
        "name": "Yogur Entero Milkaut Sachet Sabor Frutilla 900 Gr.",
        "sku_id": "12747",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "huevos",
@@ -1508,11 +1505,11 @@
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 2990.0,
-       "cost": 4485.0,
+       "unit_price": 4390.0,
+       "cost": 6585.0,
        "name": "Pollo Fresco x Kg.",
        "sku_id": "90150",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "atun",
@@ -1552,7 +1549,7 @@
        "cost": 2350.0,
        "name": "Pan Blanco Lactal 315 Gr.",
        "sku_id": "245474",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "banana",
@@ -1568,8 +1565,8 @@
        "ing": "manzana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 3490.0,
-       "cost": 3490.0,
+       "unit_price": 3590.0,
+       "cost": 3590.0,
        "name": "Manzana Roja Comercial en bolsa malla x Kg.",
        "sku_id": "90111",
        "promo": false
@@ -1588,10 +1585,10 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 1990.0,
-       "cost": 1393.0,
-       "name": "Tomate Comercial en bolsa malla x 1 Kg.",
-       "sku_id": "90076",
+       "unit_price": 5790.0,
+       "cost": 4053.0,
+       "name": "Tomate Redondo x Kg.",
+       "sku_id": "90127",
        "promo": false
       },
       {
@@ -1602,7 +1599,7 @@
        "cost": 695.0,
        "name": "Zanahoria x Kg.",
        "sku_id": "90122",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
@@ -1612,7 +1609,7 @@
        "cost": 695.0,
        "name": "Cebolla Comercial en bolsa malla x Kg.",
        "sku_id": "90063",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "papa",
@@ -1622,7 +1619,7 @@
        "cost": 1690.0,
        "name": "Papa Negra x Kg.",
        "sku_id": "90094",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "queso",
@@ -1642,7 +1639,7 @@
        "cost": 866.67,
        "name": "Aceite de Girasol Cocinero 1,5 Lt.",
        "sku_id": "25338",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "yerba",
@@ -1677,7 +1674,6 @@
     "banana",
     "manzana",
     "tomate",
-    "zanahoria",
     "cebolla",
     "papa",
     "aceite",
@@ -1787,7 +1783,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 44771.65,
+     "total": 44271.65,
      "complete": false,
      "missing": [
       "pollo"
@@ -1914,8 +1910,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2499.0,
-       "cost": 2499.0,
+       "unit_price": 1999.0,
+       "cost": 1999.0,
        "name": "Banana selección x kg.",
        "sku_id": "185818",
        "promo": false
@@ -2167,7 +2163,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 45958.92,
+     "total": 45528.99,
      "complete": false,
      "missing": [
       "queso"
@@ -2208,21 +2204,21 @@
        "ing": "huevos",
        "qty": 12,
        "fixed": false,
-       "unit_price": 433.17,
-       "cost": 5198.04,
-       "name": "Huevos Blancos Check Extra Grandes 6u",
-       "sku_id": "214814",
+       "unit_price": 416.58,
+       "cost": 4998.96,
+       "name": "Huevos Blancos Check 12 U",
+       "sku_id": "225565",
        "promo": false
       },
       {
        "ing": "pan_lactal",
        "qty": 1,
        "fixed": false,
-       "unit_price": 3612.0,
-       "cost": 3612.0,
+       "unit_price": 2347.8,
+       "cost": 2347.8,
        "name": "Pan Lactal De Mesa 315 G",
        "sku_id": "189853",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "leche",
@@ -2238,11 +2234,11 @@
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4009.0,
-       "cost": 2004.5,
-       "name": "Yerba Mate Chamigo Sin Tacc 1kg",
-       "sku_id": "171418",
-       "promo": false
+       "unit_price": 3523.5,
+       "cost": 1761.75,
+       "name": "Yerba Mate La Tranquera Tradicional 500g",
+       "sku_id": "159072",
+       "promo": true
       },
       {
        "ing": "azucar",
@@ -2278,28 +2274,28 @@
        "ing": "papa",
        "qty": 2,
        "fixed": false,
-       "unit_price": 1499.25,
-       "cost": 2998.5,
+       "unit_price": 1799.0,
+       "cost": 3598.0,
        "name": "Papa 500 G",
        "sku_id": "203532",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1199.25,
-       "cost": 599.62,
+       "unit_price": 1599.0,
+       "cost": 799.5,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2249.25,
-       "cost": 2249.25,
+       "unit_price": 2549.15,
+       "cost": 2549.15,
        "name": "Banana 1 Kg",
        "sku_id": "204538",
        "promo": true
@@ -2318,10 +2314,10 @@
        "ing": "aceite",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 2799.33,
-       "cost": 1399.66,
-       "name": "Aceite De Girasol Cocinero 1.5 L",
-       "sku_id": "13289",
+       "unit_price": 3727.47,
+       "cost": 1863.73,
+       "name": "Aceite De Girasol Cañuelas 1.5 L",
+       "sku_id": "14810",
        "promo": true
       },
       {
@@ -2334,11 +2330,11 @@
        "ing": "mayonesa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1149.0,
-       "cost": 1149.0,
+       "unit_price": 861.75,
+       "cost": 861.75,
        "name": "Mayonesa Dánica Dp 250 Cc.",
        "sku_id": "225068",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "gaseosa",
@@ -2357,7 +2353,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 42813.3,
+     "total": 42372.3,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2410,16 +2406,16 @@
        "cost": 2350.0,
        "name": "Pan Blanco Lactal 315 Gr.",
        "sku_id": "245474",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "leche",
        "qty": 2,
        "fixed": false,
-       "unit_price": 1699.0,
-       "cost": 3398.0,
-       "name": "Leche Fresca Entera 3% Fortificada Casanto Sachet 1 Lt.",
-       "sku_id": "288868",
+       "unit_price": 1965.0,
+       "cost": 3930.0,
+       "name": "Leche Entera DIA Sachet 1 Lt.",
+       "sku_id": "30111",
        "promo": false
       },
       {
@@ -2456,11 +2452,11 @@
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 2990.0,
-       "cost": 4485.0,
+       "unit_price": 4390.0,
+       "cost": 6585.0,
        "name": "Pollo Fresco x Kg.",
        "sku_id": "90150",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "papa",
@@ -2470,7 +2466,7 @@
        "cost": 3380.0,
        "name": "Papa Negra x Kg.",
        "sku_id": "90094",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
@@ -2480,7 +2476,7 @@
        "cost": 695.0,
        "name": "Cebolla Comercial en bolsa malla x Kg.",
        "sku_id": "90063",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "banana",
@@ -2496,11 +2492,11 @@
        "ing": "galletitas",
        "qty": 3,
        "fixed": false,
-       "unit_price": 1117.0,
-       "cost": 3351.0,
-       "name": "Galletitas Vainilla Kukinas 180 Gr.",
-       "sku_id": "305318",
-       "promo": false
+       "unit_price": 970.0,
+       "cost": 2910.0,
+       "name": "Galletitas Crackers Clásicas Cuquets 330 Gr.",
+       "sku_id": "133971",
+       "promo": true
       },
       {
        "ing": "aceite",
@@ -2510,7 +2506,7 @@
        "cost": 1733.34,
        "name": "Aceite de Girasol Cocinero 1,5 Lt.",
        "sku_id": "25338",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "queso",
@@ -2530,7 +2526,7 @@
        "cost": 1300.0,
        "name": "Mayonesa Clásica Hellmanns Sin Tacc Doypack 237 Gr.",
        "sku_id": "283567",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "gaseosa",
@@ -2548,12 +2544,12 @@
     }
    },
    "ranking": [
-    "Jumbo",
     "Dia",
+    "Jumbo",
     "Carrefour",
     "ChangoMas"
    ],
-   "cheapest": "Jumbo",
+   "cheapest": "Dia",
    "common": [
     "fideos",
     "arroz",

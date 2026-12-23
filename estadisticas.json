@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-23 14:42",
+ "when_utc": "2026-12-23 15:10",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,10 +19,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "270,221",
-  "views_sum_of_videos": 130736,
-  "videos": 88,
+  "views_total_text": "270,536",
+  "views_sum_of_videos": 130738,
+  "videos": 89,
   "list": [
+   {
+    "id": "hJmbZlIvVgs",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismo café y cacao: $34.319 más caro en Jumbo que en ChangoMás",
+    "published": "2026-12-23",
+    "views": 0,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "gGuq74nVO74",
     "debug": null,
@@ -800,7 +812,7 @@
     "published": "2026-11-06",
     "views": 44,
     "views_exact": true,
-    "likes": 249,
+    "likes": 2,
     "comments": null
    },
    {
@@ -1026,7 +1038,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 19746,
+    "views": 19747,
     "views_exact": true,
     "likes": 12,
     "comments": null
@@ -1074,7 +1086,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 28641,
+    "views": 28642,
     "views_exact": true,
     "likes": 8,
     "comments": 2
@@ -1089,10 +1101,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 116,
-  "tweet_count": 145,
+  "media_count": 118,
+  "tweet_count": 147,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-23",
+    "text": "Día fue el súper más barato 7 días seguidos (16 al 22/12) en los mismos productos de los 4",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-23",
+    "text": "Mismos 11 cafés y cacaos, mismo código de barras: $69.908 en ChangoMás y $104.227 en Jumbo",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-22",
     "text": "Arranca la semana de Navidad: en los mismos 327 productos, Día es el más barato y el 2º (C",
@@ -1106,26 +1138,6 @@
    {
     "date": "2026-12-22",
     "text": "Los mismos 21 dulces de la merienda, mismo código de barras: $81.229 en Día, $100.067 en J",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-21",
-    "text": "ChangoMás tenía 987 productos en oferta el domingo. Hoy, lunes 21/12, tiene 303.\n\nEl fin d",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-21",
-    "text": "La misma mesa de Nochebuena, 40 productos, mismo código de barras (21/12):\n\nCarrefour $214",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,

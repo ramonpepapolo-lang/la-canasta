@@ -1,26 +1,26 @@
 {
- "when_utc": "2026-12-22 15:16",
+ "when_utc": "2026-12-23 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6366,
-  "/": 6012,
+  "TOTAL": 6376,
+  "/": 6020,
   "/precios/": 41,
   "/canastas/": 33,
-  "/app/": 5,
+  "/app/": 6,
   "/informes.html": 76,
   "/metodo.html": 46,
   "/articulos.html": 17,
   "/ramon-pepa.html": 35,
   "/prensa.html": 15,
-  "/precios/supermercado-mas-barato.html": 13
+  "/precios/supermercado-mas-barato.html": 14
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "269,521",
-  "views_sum_of_videos": 269845,
+  "views_total_text": "270,221",
+  "views_sum_of_videos": 130736,
   "videos": 88,
   "list": [
    {
@@ -30,7 +30,7 @@
     "player_status": null,
     "title": "Mismos 21 dulces de la merienda: $18.838 más caros en Jumbo que en Día",
     "published": "2026-12-22",
-    "views": 0,
+    "views": 34,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -42,7 +42,7 @@
     "player_status": null,
     "title": "Misma mesa de Nochebuena: $23.895 más cara en Jumbo que en Carrefour",
     "published": "2026-12-21",
-    "views": 17,
+    "views": 21,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -78,7 +78,7 @@
     "player_status": null,
     "title": "Mismos 12 fiambres: $12.617 más caros en Jumbo que en Carrefour",
     "published": "2026-12-20",
-    "views": 45,
+    "views": 46,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -90,7 +90,7 @@
     "player_status": null,
     "title": "Misma higiene personal: $29.327 más cara en Jumbo que en Día",
     "published": "2026-12-19",
-    "views": 58,
+    "views": 59,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -126,7 +126,7 @@
     "player_status": null,
     "title": "Misma alacena: $13.085 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-18",
-    "views": 17,
+    "views": 19,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -267,24 +267,24 @@
     "id": "TnPE2MWF80U",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: 374 rises, yet groceries flat | Week of Nov 29 to Dec 5",
-    "published": "2026-12-06",
+    "published": "",
     "views": 2,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
     "id": "GuTBz9qPZ30",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: 374 subas y el súper no subió | Semana del 29 de noviembre al 5 de diciembre",
-    "published": "2026-12-06",
+    "published": "",
     "views": 4,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -363,24 +363,24 @@
     "id": "kU5ELMZyEKw",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
-    "published": "2026-12-01",
+    "published": "",
     "views": 415,
     "views_exact": true,
     "likes": 3,
-    "comments": null
+    "comments": 7
    },
    {
     "id": "Fb0hBLEmMkc",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
-    "published": "2026-12-01",
+    "published": "",
     "views": 12,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -423,24 +423,24 @@
     "id": "5eCrrPv6Gbg",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
-    "published": "2026-11-29",
+    "published": "",
     "views": 25,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
     "id": "hV9sRcc0Gq8",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
-    "published": "2026-11-29",
+    "published": "",
     "views": 14,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -531,21 +531,21 @@
     "id": "2wkxKbiHD8Q",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
-    "published": "2026-11-22",
+    "published": "",
     "views": 25,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
     "id": "J8cL6VaFq00",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
-    "published": "2026-11-22",
+    "published": "",
     "views": 20,
     "views_exact": true,
     "likes": 1,
@@ -582,7 +582,7 @@
     "player_status": null,
     "title": "Cerveza Brahma 710 ml: $2.080 en Día, $4.200 en Jumbo",
     "published": "2026-11-19",
-    "views": 62,
+    "views": 63,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -603,9 +603,9 @@
     "id": "jIYG_hhlfwA",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
-    "published": "2026-11-17",
+    "published": "",
     "views": 23,
     "views_exact": true,
     "likes": 1,
@@ -615,9 +615,9 @@
     "id": "LQS8enkY2BA",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: misma cerveza, +43% en un súper y −21% en otro | Semana del 8 al 14 de noviembre",
-    "published": "2026-11-17",
+    "published": "",
     "views": 20,
     "views_exact": true,
     "likes": 1,
@@ -627,9 +627,9 @@
     "id": "fAwE77ipmCM",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
-    "published": "2026-11-17",
+    "published": "",
     "views": 19,
     "views_exact": true,
     "likes": 1,
@@ -639,9 +639,9 @@
     "id": "cSz2RWeW-xM",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
-    "published": "2026-11-17",
+    "published": "",
     "views": 6,
     "views_exact": true,
     "likes": 1,
@@ -800,7 +800,7 @@
     "published": "2026-11-06",
     "views": 44,
     "views_exact": true,
-    "likes": 2,
+    "likes": 249,
     "comments": null
    },
    {
@@ -855,9 +855,9 @@
     "id": "Y9JkCvIlXLk",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "What is La Canasta? Argentina's supermarket price index, measured every day",
-    "published": "2026-11-04",
+    "published": "",
     "views": 58,
     "views_exact": true,
     "likes": 2,
@@ -865,13 +865,13 @@
    },
    {
     "id": "JjtoCbpvaQg",
-    "debug": null,
+    "debug": " - YouTube",
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
-    "published": "2026-11-04",
-    "views": 6702,
-    "views_exact": true,
+    "published": "",
+    "views": null,
+    "views_exact": false,
     "likes": 11,
     "comments": null
    },
@@ -921,7 +921,7 @@
     "views": 2577,
     "views_exact": true,
     "likes": 213,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "uYOS0ICnMvA",
@@ -957,7 +957,7 @@
     "views": 22,
     "views_exact": true,
     "likes": 2,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "XoBQeQhf8Aw",
@@ -969,7 +969,7 @@
     "views": 24149,
     "views_exact": true,
     "likes": 322,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "L1E_gsxHEb8",
@@ -981,7 +981,7 @@
     "views": 30,
     "views_exact": true,
     "likes": 2,
-    "comments": null
+    "comments": 3
    },
    {
     "id": "sq4QiYlzBHI",
@@ -1005,7 +1005,7 @@
     "views": 11369,
     "views_exact": true,
     "likes": 744,
-    "comments": null
+    "comments": 2
    },
    {
     "id": "EimZGNWwnkQ",
@@ -1026,18 +1026,18 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 19408,
+    "views": 19746,
     "views_exact": true,
-    "likes": 10,
+    "likes": 12,
     "comments": null
    },
    {
     "id": "Sg7xwPm2cvA",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
-    "published": "2026-10-28",
+    "published": "",
     "views": 46,
     "views_exact": true,
     "likes": 3,
@@ -1045,15 +1045,15 @@
    },
    {
     "id": "fKmu-LsOw64",
-    "debug": null,
+    "debug": " - YouTube",
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: medimos los precios del súper en Argentina todos los días - (Supermarket Inflation)",
-    "published": "2026-10-28",
-    "views": 133105,
-    "views_exact": true,
+    "published": "",
+    "views": null,
+    "views_exact": false,
     "likes": 8,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "tlgFxGkcb_Y",
@@ -1065,7 +1065,7 @@
     "views": 275,
     "views_exact": true,
     "likes": 4,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "EyudS8G5EmA",
@@ -1074,10 +1074,10 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 28324,
+    "views": 28641,
     "views_exact": true,
     "likes": 8,
-    "comments": null
+    "comments": 2
    }
   ]
  },

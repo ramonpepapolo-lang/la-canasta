@@ -23,7 +23,7 @@ Writes:
                            saved to study adding these chains to the index.
 Run: python sepa_app.py --out /tmp/app-sepa
 """
-import csv, glob, gzip, io, json, math, os, re, shutil, statistics, sys, time, zipfile
+import csv, glob, gzip, io, json, math, os, re, shutil, statistics, sys, time, zipfile, zlib
 from collections import defaultdict
 import duckdb, requests
 
@@ -424,6 +424,12 @@ def main():
     for (prov, nn), d in shards.items():
         os.makedirs(os.path.join(out, "p", prov), exist_ok=True)
         json.dump(d, open(os.path.join(out, "p", prov, nn + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    sizes, kn = {}, {}
+    for ean, name, pq, pu in db.execute("SELECT ean, mode(name), mode(pq), mode(pu) FROM raw GROUP BY ean").fetchall():
+        sz = size_of(pq, pu, name)
+        if sz:
+            sizes[ean], kn[ean] = sz, name
+    kind_files(out, sizes, kn, db.execute("SELECT ean, prov, ch, price FROM pr").fetchall())
     in_app = set()
     try:
         in_app = {r[0] for r in json.load(open(os.path.join(ROOT, "app", "data", "index.json"), encoding="utf-8"))}
@@ -477,6 +483,57 @@ def main():
     if "--local" not in sys.argv:
         shutil.rmtree(WORK, ignore_errors=True)
 
+
+
+FLAVOURS = [("cola", r"\b(coca|pepsi|cola)\b"), ("lima", r"\b(lima|limon|7 ?up|sprite|seven)"), ("naranja", r"\b(naranja|mirinda|fanta|crush)"),
+            ("pomelo", r"\bpomelo"), ("tonica", r"\btonica"), ("manzana", r"\bmanzana"), ("pera", r"\bpera\b"),
+            ("frutilla", r"\bfrutilla"), ("durazno", r"\bdurazno"), ("anana", r"\banana\b"), ("multifruta", r"\b(multifruta|frutos rojos|tropical)"),
+            ("chocolate", r"\b(chocolate|choco|cacao)"), ("vainilla", r"\bvainilla"), ("dulce", r"\bdulce de leche"),
+            ("tinto", r"\b(tinto|malbec|cabernet|merlot|syrah|blend)"), ("blanco", r"\b(blanco|chardonnay|torrontes|sauvignon)"),
+            ("rubia", r"\b(rubia|lager|golden)"), ("negra", r"\b(negra|stout|porter)"), ("roja", r"\b(roja|red|ipa)\b")]
+
+def kind_files(out, sizes, names, prices):
+    """For products added by hand in "Armá tu compra", so they can also be barato / medio / caro: products of the same
+    kind (first word of the name: gaseosa, panales, jabon...) and about the same size (within a 25% step) form a group.
+    k/<prov>/<nn>.json {group: {chain: [[price, barcode, amount, name] x3 (cheapest, middle, 80%), by price per unit]}}
+    g/<nn>.json {barcode: [group, amount, nn of the k file]} (nn = last 2 digits of the barcode for g, a hash for k).
+    sizes {ean: (amount, unit)}, names {ean: name}, prices: (ean, prov, chain, price)."""
+    group = {}
+    for ean, (q, u) in sizes.items():
+        nm = plain(names.get(ean, ""))
+        w = re.findall(r"[a-z]{3,}", nm)
+        if q > 0 and w:
+            # flavour and diet/regular, so a cola is compared with colas and a zero with zeros
+            fl = next((f for f, rx in FLAVOURS if re.search(rx, nm)), "")
+            light = "0" if re.search(r"\b(zero|light|diet|sin azucar|0%|descremad)", nm) else ""
+            group[ean] = f"{w[0]}|{fl}{light}|{u}|{round(math.log(q) / math.log(1.25))}"
+    per = defaultdict(lambda: defaultdict(list))
+    for ean, prov, ch, price in prices:
+        if ean in group and price > 0:
+            per[(prov, group[ean])][ch].append((price / sizes[ean][0], round(price), ean, round(sizes[ean][0], 3)))
+    shard = lambda g: "%02d" % (zlib.crc32(g.encode()) % 100)
+    files, used = defaultdict(dict), set()
+    for (prov, g), chs in per.items():
+        if len({x[2] for lst in chs.values() for x in lst}) < 2:
+            continue  # only one product of this kind: nothing to choose between
+        d = {}
+        for ch, lst in chs.items():
+            lst.sort()
+            pick = lambda f: lst[min(len(lst) - 1, int(round(f * (len(lst) - 1))))]
+            d[str(ch)] = [[x[1], x[2], x[3], nice(names.get(x[2], ""))[:48]] for x in (lst[0], pick(0.5), pick(0.8))]
+        files[(prov, shard(g))][g] = d
+        used.add(g)
+    for (prov, nn), d in files.items():
+        os.makedirs(os.path.join(out, "k", prov), exist_ok=True)
+        json.dump(d, open(os.path.join(out, "k", prov, nn + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    gm = defaultdict(dict)
+    for ean, g in group.items():
+        if g in used:
+            gm[ean[-2:]][ean] = [g, round(sizes[ean][0], 3), shard(g)]
+    os.makedirs(os.path.join(out, "g"), exist_ok=True)
+    for nn, d in gm.items():
+        json.dump(d, open(os.path.join(out, "g", nn + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("kinds for added products:", len(used), "groups,", sum(len(d) for d in gm.values()), "products")
 
 def compra_files(db, out, chains):
     """c/<prov>.json for "Armá tu compra": for each everyday product, in each chain of the province, three picks among

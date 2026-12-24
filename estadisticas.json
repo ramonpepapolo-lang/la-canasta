@@ -1,28 +1,52 @@
 {
- "when_utc": "2026-12-23 15:10",
+ "when_utc": "2026-12-24 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6376,
-  "/": 6020,
-  "/precios/": 41,
+  "TOTAL": 6396,
+  "/": 6032,
+  "/precios/": 43,
   "/canastas/": 33,
-  "/app/": 6,
+  "/app/": 10,
   "/informes.html": 76,
   "/metodo.html": 46,
   "/articulos.html": 17,
-  "/ramon-pepa.html": 35,
+  "/ramon-pepa.html": 36,
   "/prensa.html": 15,
-  "/precios/supermercado-mas-barato.html": 14
+  "/precios/supermercado-mas-barato.html": 15
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "270,536",
-  "views_sum_of_videos": 130738,
-  "videos": 89,
+  "views_total_text": "270,935",
+  "views_sum_of_videos": 131428,
+  "videos": 91,
   "list": [
+   {
+    "id": "AKzqGBfsfs8",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Escaneás un producto y te dice en qué súper está más barato | App gratis",
+    "published": "2026-12-24",
+    "views": 4,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "2_l_p3J2aZg",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Scan a product, find the cheapest supermarket in Argentina | Free app",
+    "published": "2026-12-24",
+    "views": 0,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "hJmbZlIvVgs",
     "debug": null,
@@ -30,9 +54,9 @@
     "player_status": null,
     "title": "Mismo café y cacao: $34.319 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-23",
-    "views": 0,
+    "views": 41,
     "views_exact": true,
-    "likes": 0,
+    "likes": 1,
     "comments": null
    },
    {
@@ -42,7 +66,7 @@
     "player_status": null,
     "title": "Mismos 21 dulces de la merienda: $18.838 más caros en Jumbo que en Día",
     "published": "2026-12-22",
-    "views": 34,
+    "views": 36,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -102,7 +126,7 @@
     "player_status": null,
     "title": "Misma higiene personal: $29.327 más cara en Jumbo que en Día",
     "published": "2026-12-19",
-    "views": 59,
+    "views": 60,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -138,7 +162,7 @@
     "player_status": null,
     "title": "Misma alacena: $13.085 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-18",
-    "views": 19,
+    "views": 21,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -183,12 +207,12 @@
     "id": "rvB5vMnpmhA",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: el mismo detergente, +18% y −18% | Semana del 6 al 12 de diciembre",
-    "published": "2026-12-13",
+    "published": "",
     "views": 0,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -522,7 +546,7 @@
     "player_status": null,
     "title": "Leche condensada Nestlé: $2.838 en Carrefour, $6.200 en Jumbo",
     "published": "2026-11-23",
-    "views": 87,
+    "views": 88,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -666,7 +690,7 @@
     "player_status": null,
     "title": "Pañales talle G: el mismo paquete, $15.200 o $27.750",
     "published": "2026-11-17",
-    "views": 158,
+    "views": 160,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -812,7 +836,7 @@
     "published": "2026-11-06",
     "views": 44,
     "views_exact": true,
-    "likes": 2,
+    "likes": 270,
     "comments": null
    },
    {
@@ -1038,9 +1062,9 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 19747,
+    "views": 20111,
     "views_exact": true,
-    "likes": 12,
+    "likes": 13,
     "comments": null
    },
    {
@@ -1086,7 +1110,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 28642,
+    "views": 28915,
     "views_exact": true,
     "likes": 8,
     "comments": 2
@@ -1101,15 +1125,35 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 118,
-  "tweet_count": 147,
+  "media_count": 120,
+  "tweet_count": 149,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-24",
+    "text": "We made a free app for Argentina: scan a product and see which supermarket in your provinc",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-24",
+    "text": "Hicimos una app gratis: escaneás un producto y te dice en qué súper de tu provincia está m",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-23",
     "text": "Día fue el súper más barato 7 días seguidos (16 al 22/12) en los mismos productos de los 4",
     "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 2,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
@@ -1119,27 +1163,7 @@
     "date": "2026-12-23",
     "text": "Mismos 11 cafés y cacaos, mismo código de barras: $69.908 en ChangoMás y $104.227 en Jumbo",
     "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Arranca la semana de Navidad: en los mismos 327 productos, Día es el más barato y el 2º (C",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-22",
-    "text": "Los mismos 21 dulces de la merienda, mismo código de barras: $81.229 en Día, $100.067 en J",
-    "bookmark_count": 0,
-    "impression_count": 0,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

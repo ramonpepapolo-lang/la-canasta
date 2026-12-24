@@ -3,47 +3,47 @@
  "complete": false,
  "full_month": true,
  "method": "average",
- "inflation": 0.26,
+ "inflation": 0.24,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.15,
- "inflation_core": 1.16,
+ "inflation_other": -0.13,
+ "inflation_core": 1.2,
  "base_date": "2026-11-30",
- "end_date": "2026-12-23",
- "days_of_data": 23,
- "prices_collected": 1054031,
+ "end_date": "2026-12-24",
+ "days_of_data": 24,
+ "prices_collected": 1102706,
  "headline": {
-  "end_to_end_paid": -0.44,
-  "end_to_end_regular": 0.35,
-  "avg_paid": 0.26,
-  "avg_regular": -0.15,
-  "avg_paid_core": 1.16,
-  "avg_regular_core": 0.82
+  "end_to_end_paid": -0.64,
+  "end_to_end_regular": 0.4,
+  "avg_paid": 0.24,
+  "avg_regular": -0.13,
+  "avg_paid_core": 1.2,
+  "avg_regular_core": 0.84
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 0.55
+   "pct": 0.77
   },
   {
    "shop": "ChangoMas",
-   "pct": -4.86
+   "pct": -6.53
   },
   {
    "shop": "Dia",
-   "pct": 0.53
+   "pct": 0.54
   },
   {
    "shop": "Jumbo",
-   "pct": 0.15
+   "pct": 0.29
   },
   {
    "shop": "Cordiez",
-   "pct": 1.61
+   "pct": 1.47
   },
   {
    "shop": "Vea",
-   "pct": -0.26
+   "pct": -0.23
   }
  ],
  "groups": [
@@ -55,37 +55,37 @@
   {
    "group": "limpieza",
    "in_headline": true,
+   "pct": 2.52
+  },
+  {
+   "group": "aguas_gaseosas",
+   "in_headline": true,
    "pct": 2.5
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 2.47
-  },
-  {
-   "group": "aguas_gaseosas",
-   "in_headline": true,
-   "pct": 2.45
+   "pct": 1.65
   },
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 1.27
+   "pct": 1.29
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 0.57
+   "pct": 0.81
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 0.49
+   "pct": 0.47
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 0.35
+   "pct": 0.4
   },
   {
    "group": "carne_vacuna",
@@ -103,25 +103,25 @@
    "pct": -2.02
   },
   {
-   "group": "frutas",
-   "in_headline": true,
-   "pct": -2.64
-  },
-  {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": -2.71
+   "pct": -3.15
+  },
+  {
+   "group": "frutas",
+   "in_headline": true,
+   "pct": -4.39
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -4.14
+   "pct": -5.07
   }
  ],
- "products_compared": 3482,
- "products_up": 1170,
- "products_down": 502,
- "products_same": 1810,
+ "products_compared": 3484,
+ "products_up": 1169,
+ "products_down": 506,
+ "products_same": 1809,
  "top_up": [
   {
    "type": "morron",
@@ -385,6 +385,13 @@
    "regular": 99.857,
    "paid7": 99.122,
    "regular7": 99.52
+  },
+  {
+   "date": "2026-12-24",
+   "paid": 98.756,
+   "regular": 99.904,
+   "paid7": 99.075,
+   "regular7": 99.597
   }
  ]
 }

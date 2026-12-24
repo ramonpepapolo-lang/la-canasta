@@ -68,6 +68,64 @@ CHAINS = [
     (r"^deheza", "Deheza (estación de servicio)", None),
     (r"^estacion lima", "Estación Lima (estación de servicio)", None),
 ]
+# "Armá tu compra" in the app: everyday products, each with the size people usually buy.
+# (id, name in the app, size shown, unit, size in that unit, what the product name starts with, what it must not have)
+COMPRA = [
+    ("leche", "Leche entera", "1 litro", "l", 1, r"^leche .*entera|^leche entera", r"polvo|chocolat|condens|deslact|vegetal|almendra|coco|avena|soja|cafe|frutilla|vainilla|infantil|crecimiento|cero lactosa|sin lactosa"),
+    ("pan", "Pan lactal", "500 g", "kg", 0.5, r"^pan .*lactal|^pan de molde", r"rallado|hamburg|pancho|sin tacc|integral|salvado|semilla|multicereal|keto"),
+    ("arroz", "Arroz", "1 kg", "kg", 1, r"^arroz\b", r"integral|yamani|galleta|listo|con |risotto|preparad|basmati|jazmin|harina|inflado|azucar|leche|sushi"),
+    ("fideos", "Fideos secos", "500 g", "kg", 0.5, r"^fideos?\b", r"arroz|sin tacc|integral|huevo|instant|sopa|ramen|lasa|noqui|ravio|fresco|rellen|legumbre"),
+    ("aceite", "Aceite de girasol", "1,5 litros", "l", 1.5, r"^aceite .*girasol", r"oliva|mezcla|aerosol|spray|maiz|canola|soja|alto oleico"),
+    ("yerba", "Yerba mate", "1 kg", "kg", 1, r"^yerba\b", r"compuesta|con |saboriz|hierbas|cocido|saquito|organica"),
+    ("azucar", "Azúcar", "1 kg", "kg", 1, r"^azucar\b", r"impalpable|mascabo|organica|light|edulcor|negra|rubia|morena|integral|vainill"),
+    ("harina", "Harina de trigo", "1 kg", "kg", 1, r"^harina .*(000|0000|trigo)", r"leudante|integral|maiz|arroz|garbanzo|almendra|sin tacc|pizza|preparad|avena"),
+    ("huevos", "Huevos", "12 unidades", "un", 12, r"^huevos?\b", r"pascua|chocolate|codorniz|liquid|polvo|kinder"),
+    ("cafe", "Café instantáneo", "170 g", "kg", 0.17, r"^cafe .*instantaneo", r"capsula|cappucc|con leche|crema|descafe|saquito"),
+    ("gaseosa", "Gaseosa cola", "2,25 litros", "l", 2.25, r"^gaseosa .*cola|^coca[ -]?cola", r"zero|light|sin azucar|lata|cherry|vainilla|limon|lima"),
+    ("agua", "Agua mineral", "2 litros", "l", 2, r"^agua .*(mineral|sin gas|de mesa)", r"con gas|saboriz|sabor|tonica|lavandina|oxigenada|destilada|micelar|colonia|perfume|bidon|gasificada"),
+    ("dulce", "Dulce de leche", "400 g", "kg", 0.4, r"^dulce de leche", r"repostero|alfajor|galletita|helado|light|sin azucar|cabra|reducid"),
+    ("manteca", "Manteca", "200 g", "kg", 0.2, r"^manteca\b", r"cacao|mani|light|untable|karite"),
+    ("yogur", "Yogur bebible", "1 litro", "l", 1, r"^yogur.*bebible", r"griego|proteina|kefir|descremad"),
+    ("mayonesa", "Mayonesa", "500 g", "kg", 0.5, r"^mayonesa\b", r"light|vegana|oliva|ajo|sabor|lima"),
+    ("pure", "Puré de tomate", "520 g", "kg", 0.52, r"^pure de tomate|^pure tomate", r"saboriz|albahaca"),
+    ("atun", "Atún", "170 g", "kg", 0.17, r"^atun\b", r"saboriz|ensalada|pate|light"),
+    ("sal", "Sal fina", "500 g", "kg", 0.5, r"^sal fina|^sal de mesa|^sal\b.*fina", r"parrillera|gruesa|light|baja|marina|rosada|himalaya|apio|ajo|condiment"),
+    ("polenta", "Polenta", "500 g", "kg", 0.5, r"^polenta\b", r"frita|lista|con queso"),
+    ("galletitas", "Galletitas de agua", "300 g", "kg", 0.3, r"^galletitas? .*(agua|crackers?)", r"dulce|rellen|chocolate|sin sal|arroz"),
+    ("mermelada", "Mermelada", "454 g", "kg", 0.454, r"^mermelada\b", r"light|diet|sin azucar|reducid"),
+    ("vino", "Vino tinto", "750 ml", "l", 0.75, r"^vino .*tinto", r"espumante|caja|tetra|bag in box|blanco|rosado|cocinar"),
+    ("cerveza", "Cerveza", "1 litro", "l", 1, r"^cerveza\b", r"sin alcohol|lata|0,0|0.0"),
+    ("detergente", "Detergente", "750 ml", "l", 0.75, r"^detergente\b", r"maquina|repuesto|polvo|ropa|pisos|pastilla"),
+    ("lavandina", "Lavandina", "1 litro", "l", 1, r"^lavandina\b", r"gel|ropa color|aerosol|pastilla"),
+    ("jabonropa", "Jabón en polvo", "800 g", "kg", 0.8, r"^jabon en polvo", r"mano|bebe|tocador"),
+    ("shampoo", "Shampoo", "400 ml", "l", 0.4, r"^shampoo\b", r"perro|gato|mascota|seco|bebe|repuesto|sachet"),
+    ("pasta", "Pasta dental", "90 g", "kg", 0.09, r"^(pasta|crema) dental", r"cepillo|enjuague|kit|nino|infantil|kids"),
+]
+UNITS = {"g": ("kg", 0.001), "gr": ("kg", 0.001), "grs": ("kg", 0.001), "grm": ("kg", 0.001), "kg": ("kg", 1), "kgr": ("kg", 1),
+         "l": ("l", 1), "lt": ("l", 1), "lts": ("l", 1), "ltr": ("l", 1), "litro": ("l", 1), "ml": ("l", 0.001), "cc": ("l", 0.001),
+         "cm3": ("l", 0.001), "mililitro": ("l", 0.001), "un": ("un", 1), "u": ("un", 1), "uni": ("un", 1), "unidad": ("un", 1), "unidades": ("un", 1)}
+
+
+def size_of(qty, unit, name):
+    """(amount, unit) of one package: from the file's own fields, else from the product's name."""
+    u = UNITS.get(plain(unit).replace(".", ""))
+    try:
+        q = float(str(qty).replace(",", "."))
+    except (TypeError, ValueError):
+        q = 0
+    if u and q > 0:
+        return q * u[1], u[0]
+    m = re.findall(r"(\d+(?:[.,]\d+)?)\s*(kg|kgr|grs|gr|g|lts|lt|l|ml|cc|un|u)\b", plain(name))
+    if m:
+        n, un = m[-1]
+        u = UNITS.get(un)
+        if u:
+            return float(n.replace(",", ".")) * u[1], u[0]
+    if re.search(r"\bdocena\b", plain(name)):
+        return 12, "un"
+    return None
+
+
 # data stopped updating (Unicoop: last update June 2025)
 SKIP = r"unicoop"
 APP_NAMES = {"Cordiez": "Cordiez", "Josimar": "Josimar", "ModoMarket": "Modo Market", "Comodin": "Comodín", "Toledo": "Toledo",
@@ -263,7 +321,8 @@ def main():
     db.execute(f"""CREATE TABLE raw AS
       SELECT regexp_replace(filename, '[^/]*$', '') AS dir, id_comercio AS c, id_bandera AS b, id_sucursal AS s,
              CAST(TRY_CAST(id_producto AS HUGEINT) AS VARCHAR) AS ean, productos_descripcion AS name, productos_marca AS brand,
-             TRY_CAST(productos_precio_lista AS DOUBLE) AS price
+             TRY_CAST(productos_precio_lista AS DOUBLE) AS price,
+             productos_cantidad_presentacion AS pq, productos_unidad_medida_presentacion AS pu
       FROM read_csv({files!r}, delim='|', header=true, all_varchar=true, ignore_errors=true,
                     null_padding=true, filename=true, auto_detect=false,
                     columns={{{", ".join(f"'{c}': 'VARCHAR'" for c in cols)}}})""")
@@ -358,6 +417,7 @@ def main():
     # app files
     shutil.rmtree(out, ignore_errors=True)
     os.makedirs(os.path.join(out, "n"))
+    compra_files(db, out, chains)
     shards = defaultdict(lambda: defaultdict(list))
     for ean, prov, ch, price, n in db.execute("SELECT ean, prov, ch, price, n FROM pr ORDER BY price").fetchall():
         shards[(prov, ean[-2:])][ean].append([ch, round(price), n])
@@ -397,6 +457,7 @@ def main():
         provs[code] = {"name": name, "branches": sum(per.values()), "chains": {str(k): v for k, v in sorted(per.items(), key=lambda x: -x[1])}, "towns": towns}
     products = db.execute("SELECT count(DISTINCT ean) FROM pr").fetchone()[0]
     meta = {"date": day, "chains": chains, "prov": provs, "products": products,
+            "compra": [[i[0], i[1], i[2]] for i in COMPRA],
             "source": "Precios Claros (SEPA), Secretaría de Comercio, precio de lista típico de las sucursales de cada cadena en la provincia"}
     json.dump(meta, open(os.path.join(out, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump({"date": day, "check": control, "dropped": [chains[i]["name"] for i in drop]},
@@ -415,6 +476,40 @@ def main():
           f"La Pampa: {provs.get('AR-L', {}).get('branches', 0)} branches")
     if "--local" not in sys.argv:
         shutil.rmtree(WORK, ignore_errors=True)
+
+
+def compra_files(db, out, chains):
+    """c/<prov>.json for "Armá tu compra": for each everyday product, in each chain of the province, three picks among
+    that chain's own products of that kind, by price for the usual size: barato (the cheapest), medio (the middle
+    one) and caro (one of the dearest, 80% of the way up). {item: {chain: [[price for the usual size, barcode, name], x3]}}"""
+    os.makedirs(os.path.join(out, "c"), exist_ok=True)
+    per_prov = defaultdict(lambda: defaultdict(dict))
+    for iid, label, size_txt, unit, std, rx, ex in COMPRA:
+        rows = db.execute("""SELECT br.prov, br.ch, r.ean, mode(r.name), median(r.price), mode(r.pq), mode(r.pu)
+              FROM raw r JOIN br ON r.dir = br.dir AND r.c = br.c AND r.b = br.b AND r.s = br.s
+              WHERE r.price > 0 AND regexp_matches(strip_accents(lower(r.name)), ?)
+                    AND NOT regexp_matches(strip_accents(lower(r.name)), ?)
+              GROUP BY 1, 2, 3""", [rx, ex]).fetchall()
+        items = []
+        for prov, ch, ean, name, price, pq, pu in rows:
+            sz = size_of(pq, pu, name)
+            if not sz or sz[1] != unit or sz[0] <= 0:
+                continue
+            items.append((prov, ch, ean, nice(name), price / sz[0] * std))
+        if not items:
+            continue
+        mid = statistics.median(x[4] for x in items)
+        items = [x for x in items if mid / 4 <= x[4] <= mid * 4]  # a wrong size in the file, not a real price
+        groups = defaultdict(list)
+        for prov, ch, ean, name, p in items:
+            groups[(prov, ch)].append((p, ean, name))
+        for (prov, ch), g in groups.items():
+            g.sort()
+            pick = lambda f: g[min(len(g) - 1, int(round(f * (len(g) - 1))))]
+            per_prov[prov][iid][str(ch)] = [[round(x[0]), x[1], x[2]] for x in (g[0], pick(0.5), pick(0.8))]
+    for prov, d in per_prov.items():
+        json.dump(d, open(os.path.join(out, "c", prov + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("compra:", {p: len(d) for p, d in sorted(per_prov.items())})
 
 
 if __name__ == "__main__":

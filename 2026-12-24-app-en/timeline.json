@@ -1,0 +1,62 @@
+{
+ "total": 29.442,
+ "voice": "af_heart",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Scan a product.",
+   "say": "Scan a product.",
+   "start": 0.12,
+   "end": 1.045,
+   "dur": 0.925,
+   "ps": "skˈan a pɾoðˈukt."
+  },
+  {
+   "k": "h2",
+   "sub": "The app shows which supermarket in your province has it cheapest.",
+   "say": "The app shows which supermarket in your province has it cheapest.",
+   "start": 1.265,
+   "end": 4.882,
+   "dur": 3.617,
+   "ps": "tˈe ˈapp ʃˈows wˈiʧ sˌupeɾmaɾkˈet ˈin ʤˈowɾ pɾoβˈinse ˈas ˈit ʧˌeapˈest."
+  },
+  {
+   "k": "w1",
+   "sub": "In La Pampa, this shampoo: $11,849 at Carrefour, $13,200 at La Anónima.",
+   "say": "In La Pampa, this shampoo is eleven thousand, eight hundred and forty nine pesos at Carrefour, and thirteen thousand, two hundred at La Anonima.",
+   "gap": 0.3,
+   "start": 5.102,
+   "end": 14.788,
+   "dur": 9.686,
+   "ps": "ˈin la pˈampa, tˈis ʃampˈoo ˈis elˈeβen towsˈand, ˈAɣt undɾˈeð ˈand fˈoɾti nˈine pˈesos ˈat kˌarefˈowɾ, ˈand tiɾtˈeen towsˈand, tˌeðˌoβleβˌeˈo undɾˈeð ˈat la ˌanonˈima."
+  },
+  {
+   "k": "w2",
+   "sub": "110,000+ products. 3,000 shops. All 24 provinces.",
+   "say": "Over a hundred and ten thousand products, three thousand shops, in all twenty four provinces.",
+   "start": 15.088,
+   "end": 20.776,
+   "dur": 5.688,
+   "ps": "oβˈeɾ a undɾˈeð ˈand tˈen towsˈand pɾoðˈukts, tɾˈee towsˈand ʃˈops, ˈin ˈaʃ tˈewˈɛnti fˈowɾ pɾoβˈinses."
+  },
+  {
+   "k": "b1",
+   "sub": "Or build your shopping list: cheap, mid or premium.",
+   "say": "Or build your shopping list: cheap, mid, or premium.",
+   "gap": 0.3,
+   "start": 20.996,
+   "end": 24.281,
+   "dur": 3.285,
+   "ps": "ˈoɾ βwˈild ʃˈowɾ ʃˈoppiŋ lˈist: ʧeˈap, mˈid, ˈoɾ pɾˈemjum."
+  },
+  {
+   "k": "p1",
+   "sub": "It tells you where to go. Free, no account.",
+   "say": "And it tells you where to go. Free, no account needed.",
+   "start": 24.581,
+   "end": 27.922,
+   "dur": 3.341,
+   "ps": "ˈanð ˈit tˈeʃs ʃˈow wˈeɾe tˈo ɣˈo. fɾˈi, nˈo akkˈownt nˌeeðˈed."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Serif";src:url(../../assets/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:"Sans";font-weight:400;src:url(../../assets/dm-sans-latin-400-normal.woff2)}
+@font-face{font-family:"Sans";font-weight:700;src:url(../../assets/dm-sans-latin-700-normal.woff2)}
+:root{--bg:#EAF3F8;--navy:#2B3B5C;--deep:#1E2B45;--cel:#7FB1C6;--green:#2D7A57;--coral:#D9583B;--sun:#F3B33D;--dim:#5D6A84}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:"Sans";color:var(--navy)}
+#bgdots{position:absolute;inset:0;background-image:radial-gradient(rgba(127,177,198,.35) 3px,transparent 3.5px);background-size:54px 54px}
+#sky{position:absolute;inset:0;background:radial-gradient(900px 700px at 50% 35%,rgba(255,255,255,.95),rgba(255,255,255,0) 70%)}
+#head{position:absolute;left:60px;right:60px;top:110px;display:flex;justify-content:space-between;align-items:center;z-index:9}
+#head .badge{background:#fff;border-radius:999px;padding:12px 24px;display:flex;box-shadow:0 6px 20px rgba(43,59,92,.12)}
+#head img{height:50px}
+#date{font-weight:700;font-size:28px;letter-spacing:2px;color:#fff;background:var(--navy);padding:12px 22px;border-radius:999px}
+#title{position:absolute;left:60px;right:60px;top:215px;text-align:center;font-family:"Serif";font-size:84px;line-height:1.02;z-index:4}
+#phone{position:absolute;left:50%;top:330px;width:780px;height:1690px;margin-left:-390px;border-radius:90px;background:#111;padding:20px;box-shadow:0 40px 90px rgba(30,43,69,.35);z-index:3}
+#screen{position:relative;width:100%;height:100%;border-radius:72px;overflow:hidden;background:#fff}
+#screen img{position:absolute;left:0;top:0;width:100%;opacity:0}
+#laser{position:absolute;left:6%;right:6%;height:8px;border-radius:4px;background:#ff3b3b;box-shadow:0 0 30px 8px rgba(255,59,59,.55);opacity:0}
+#code{position:absolute;left:50%;top:640px;width:420px;margin-left:-210px;background:#fff;border-radius:28px;padding:26px 30px 18px;box-shadow:0 20px 50px rgba(30,43,69,.3);z-index:5;opacity:0}
+#code .bars{height:150px;display:flex;gap:5px;align-items:stretch}
+#code .bars i{background:#111;display:block}
+#code .num{font-weight:700;font-size:30px;letter-spacing:6px;text-align:center;margin-top:10px}
+.pill{position:absolute;z-index:6;border-radius:30px;padding:22px 34px;color:#fff;box-shadow:0 18px 40px rgba(30,43,69,.3);opacity:0;text-align:left}
+.pill .k{font-family:"Serif";font-size:96px;line-height:1}
+.pill .s{font-weight:700;font-size:36px;margin-top:4px}
+#pA{left:30px;top:470px;background:var(--green)}
+#pB{right:30px;top:1020px;background:var(--coral)}
+#diff{position:absolute;left:50%;top:1300px;margin-left:-230px;width:460px;text-align:center;font-weight:700;font-size:46px;background:var(--sun);color:var(--deep);border-radius:999px;padding:14px 0;z-index:7;opacity:0}
+#counts{position:absolute;left:70px;right:70px;top:380px;display:flex;flex-direction:column;gap:46px;z-index:6;opacity:0}
+.cnt{background:#fff;border-radius:40px;padding:34px 46px;box-shadow:0 18px 40px rgba(30,43,69,.14);display:flex;align-items:baseline;gap:26px}
+.cnt .n{font-family:"Serif";font-size:150px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums;min-width:0}
+.cnt .l{font-weight:700;font-size:50px;color:var(--dim)}
+.cnt:nth-child(2) .n{color:var(--green)}.cnt:nth-child(3) .n{color:#3c87a6}
+#tiers{position:absolute;left:0;right:0;top:1300px;display:flex;justify-content:center;gap:20px;z-index:7}
+#tiers b{font-size:46px;padding:16px 34px;border-radius:999px;background:#fff;color:var(--navy);border:4px solid var(--navy);opacity:0}
+#tiers b.on{background:var(--navy);color:#fff}
+#free{position:absolute;left:50%;top:1300px;margin-left:-300px;width:600px;text-align:center;font-weight:700;font-size:48px;background:var(--green);color:#fff;border-radius:999px;padding:16px 0;z-index:7;opacity:0}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;opacity:0;background:var(--bg);z-index:20}
+#end .box{background:#fff;border-radius:44px;padding:50px 70px;box-shadow:0 20px 50px rgba(30,43,69,.15)}
+#end img{height:330px;display:block}
+#end .u{font-weight:700;font-size:62px}
+#end .f{font-weight:700;font-size:40px;color:#fff;background:var(--navy);padding:14px 34px;border-radius:999px}
+#sub{position:absolute;left:60px;right:60px;top:1470px;text-align:center;font-weight:700;font-size:56px;line-height:1.2;z-index:10}
+#sub span{background:var(--deep);color:#fff;padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#sub em{font-style:normal;color:var(--sun)}
+#src{position:absolute;left:0;right:0;top:1820px;text-align:center;font-size:26px;z-index:10}#src span{background:rgba(255,255,255,.92);color:var(--dim);padding:8px 18px;border-radius:999px}
+#prog{position:absolute;left:0;top:0;height:8px;background:var(--navy);z-index:21}
+</style></head><body>
+<div id="bgdots"></div><div id="sky"></div>
+<div id="head"><div class="badge"><img src="../../assets/la-canasta-logo-horizontal.svg"></div><div id="date">24/12/2026</div></div>
+<div id="title"></div>
+<div id="phone"><div id="screen"><img id="iProd" src="../v-prod.png"><img id="iCompra" src="../v-compra.png"><img id="iDonde" src="../v-donde.png"><div id="laser"></div></div></div>
+<div id="code"><div class="bars"></div><div class="num">7 791293 051017</div></div>
+<div class="pill" id="pA"><div class="k">$11.849</div><div class="s">Carrefour</div></div>
+<div class="pill" id="pB"><div class="k">$13.200</div><div class="s">La Anónima</div></div>
+<div id="diff"></div>
+<div id="counts"><div class="cnt"><div class="n" id="c0">0</div><div class="l" id="l0"></div></div><div class="cnt"><div class="n" id="c1">0</div><div class="l" id="l1"></div></div><div class="cnt"><div class="n" id="c2">0</div><div class="l" id="l2"></div></div></div>
+<div id="tiers"><b></b><b class="on"></b><b></b></div>
+<div id="free"></div>
+<div id="end"><div class="box"><img src="../../assets/la-canasta-logo-stacked.svg"></div><div class="u">lacanastaindex.com/app</div><div class="f" id="endf"></div></div>
+<div id="sub"></div><div id="src"></div><div id="prog"></div>
+<script>
+const LANG="en";
+const T={es:{title:["¿Dónde está más barato?","Armá tu compra","Te dice adónde ir"],diff:"+$1.351 en el mismo shampoo",l:["productos","supermercados","provincias"],tiers:["Barato","Medio","Caro"],free:"Gratis · sin cuenta",endf:"Gratis · escaneá y ahorrá",src:"Precios de góndola, La Pampa, 23/12/2026 (Precios Claros)",sep:"."},
+ en:{title:["Where is it cheapest?","Build your list","Tells you where to go"],diff:"+$1,351 for the same shampoo",l:["products","supermarkets","provinces"],tiers:["Cheap","Mid","Premium"],free:"Free · no account",endf:"Free · scan and save",src:"Shelf prices, La Pampa, 23/12/2026 (Precios Claros)",sep:","}}[LANG];
+let TL,L;const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cl=x=>x<0?0:x>1?1:x,E=x=>{x=cl(x);return 1-Math.pow(1-x,3)},P=(t,a,b)=>cl((t-a)/(b-a));
+const S=(k,f=0)=>L[k].start+f*L[k].dur,EN=k=>L[k].end;
+const fmt=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,T.sep);
+function fade(el,a,b,t){const v=Math.min(E(P(t,a,a+.25)),1-P(t,b-.2,b));el.style.opacity=v;return v}
+function render(t){
+ const end0=EN('p1')+.35, w1=S('w1')-.1, w2=S('w2')-.1, b1=S('b1')-.1, p1=S('p1')-.1;
+ const lead=t<.5?0:E(P(t,.5,.75));$('#head').style.opacity=lead;
+ // title
+ const ti=t<b1?0:t<p1?1:2;$('#title').textContent=T.title[ti];
+ $('#title').style.opacity=t<w2?1:t<b1?0:1;
+ // phone: visible except during counters
+ const ph=t<w2?1:t<b1?1-E(P(t,w2,w2+.3)):E(P(t,b1,b1+.3));$('#phone').style.opacity=ph;
+ $('#phone').style.transform=`translateY(${t<w2?0:(1-ph)*80}px) scale(${1+.03*E(P(t,0,3))})`;
+ $('#iProd').style.opacity=t<b1?1:0;$('#iCompra').style.opacity=t>=b1&&t<p1?1:0;$('#iDonde').style.opacity=t>=p1?1:0;
+ // the screenshot scrolls a little so the list moves
+ $('#iProd').style.transform=`translateY(${-30*E(P(t,w1,w1+1.2))}px)`;
+ $('#iDonde').style.transform=`translateY(${-40*E(P(t,p1,p1+1.5))}px)`;
+ // barcode + laser at the start (scan)
+ const cv=t<S('h2',.5)?1:1-E(P(t,S('h2',.5),S('h2',.8)));$('#code').style.opacity=cv;$('#code').style.transform=`rotate(-4deg) scale(${1-.05*Math.sin(t*3)})`;
+ const lz=$('#laser');lz.style.opacity=t<S('h2',.6)?1:0;lz.style.top=(700+260*Math.sin(t*4))+'px';
+ // price pills
+ fade($('#pA'),S('w1',.25),w2+.1,t);fade($('#pB'),S('w1',.6),w2+.1,t);
+ $('#pA').style.transform=`translateX(${(1-E(P(t,S('w1',.25),S('w1',.45))))*-200}px) rotate(-3deg)`;
+ $('#pB').style.transform=`translateX(${(1-E(P(t,S('w1',.6),S('w1',.8))))*200}px) rotate(3deg)`;
+ fade($('#diff'),S('w1',.85),w2+.1,t);
+ // counters
+ fade($('#counts'),w2,b1+.1,t);
+ [[110000,0],[3000,.25],[24,.5]].forEach(([n,d],i)=>{const e=E(P(t,S('w2',d),S('w2',d+.35)));$('#c'+i).textContent=(i==0?'+':'')+fmt(n*e);$$('.cnt')[i].style.transform=`translateX(${(1-E(P(t,S('w2',d)-.1,S('w2',d+.1))))*-120}px)`});
+ // tiers
+ $$('#tiers b').forEach((b,i)=>{const a=S('b1',.35+i*.12);b.style.opacity=t<p1?E(P(t,a,a+.15)):1-P(t,p1,p1+.2);b.style.transform=`scale(${.7+.3*E(P(t,a,a+.2))})`});
+ fade($('#free'),S('p1',.45),end0,t);$('#free').style.transform=`scale(${.8+.2*E(P(t,S('p1',.45),S('p1',.6)))})`;
+ // end
+ $('#end').style.opacity=E(P(t,end0,end0+.25));
+ let cur=null;for(const l of TL.lines)if(t>=l.start-.05&&t<l.end+.25)cur=l;
+ $('#sub').innerHTML=cur&&t<end0&&t>.5?`<span>${cur.sub}</span>`:'';$('#src').style.opacity=t<end0&&t>.5&&t<b1?1:0;
+ $('#prog').style.width=(t/TL.total*100)+'%';
+}
+async function init(){TL=await (await fetch('timeline.json')).json();L={};TL.lines.forEach(l=>L[l.k]=l);
+ $('#diff').textContent=T.diff;T.l.forEach((x,i)=>$('#l'+i).textContent=x);$$('#tiers b').forEach((b,i)=>b.textContent=T.tiers[i]);
+ $('#free').textContent=T.free;$('#endf').textContent=T.endf;$('#src').innerHTML='<span>'+T.src+'</span>';
+ let w='';const r=[3,1,2,1,1,3,1,2,2,1,3,1,1,2,1,3,2,1,1,2,3,1,2,1,1,3,1,2,1,2,3,1,1,2];r.forEach((x,i)=>w+=`<i style="width:${x*4}px;${i%2?'background:transparent':''}"></i>`);$('#code .bars').innerHTML=w;
+ await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)));
+ await document.fonts.ready;window.TOTAL=TL.total;window.READY=true;render(0);}
+init();
+</script></body></html>

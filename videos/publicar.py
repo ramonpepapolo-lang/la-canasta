@@ -9,13 +9,14 @@ import json, os, re, sys
 
 title = os.environ.get("ISSUE_TITLE", "")
 # Long videos (mini-docs, the Sunday "Reporte semanal"): "publicar largos AAAA-MM-DD" reads the branch videos-largos.
-m = re.match(r"\s*publicar\s+(largos\s+)?(\d{4}-\d{2}-\d{2})(?:\s+(\d))?\s*$", title, re.I)
+# Special one-off videos (the app launch, 24 Dec 2026): "publicar app AAAA-MM-DD" reads the branch videos-app.
+m = re.match(r"\s*publicar\s+(largos\s+|app\s+)?(\d{4}-\d{2}-\d{2})(?:\s+(\d))?\s*$", title, re.I)
 report = []
 if not m:
     open("subject.txt", "w").write("⚠️ No se publicó nada | La Canasta")
     print("Ramon, ojo: no se publicó nada, ni en X ni en YouTube. Título no reconocido. Usá: publicar AAAA-MM-DD o publicar AAAA-MM-DD 1"); sys.exit(0)
-largos, day, only = bool(m.group(1)), m.group(2), m.group(3)
-tag = ("largos " if largos else "") + day
+kind, day, only = (m.group(1) or "").strip().lower(), m.group(2), m.group(3)
+tag = (kind + " " if kind else "") + day
 posts = json.load(open("vd/posts.json", encoding="utf-8"))
 if posts.get("date") != day:
     open("subject.txt", "w").write(f"⚠️ No se publicó nada | La Canasta {day}")

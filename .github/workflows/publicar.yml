@@ -22,7 +22,7 @@ jobs:
           TITLE: ${{ github.event.issue.title }}
         run: |
           B=videos-dia
-          case "$TITLE" in *largo*|*LARGO*|*Largo*) B=videos-largos;; esac
+          case "$TITLE" in *largo*|*LARGO*|*Largo*) B=videos-largos;; *" app "*|*" APP "*|*" App "*) B=videos-app;; esac
           git clone --depth 1 --branch "$B" "https://github.com/${{ github.repository }}" vd
       - name: Install
         run: pip install --quiet tweepy google-api-python-client google-auth

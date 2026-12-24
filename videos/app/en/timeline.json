@@ -1,5 +1,5 @@
 {
- "total": 28.056,
+ "total": 26.478,
  "voice": "af_heart",
  "lines": [
   {
@@ -7,56 +7,56 @@
    "sub": "Scan a product.",
    "say": "Scan a product.",
    "start": 0.12,
-   "end": 1.009,
-   "dur": 0.889,
-   "ps": "skˈan a pɾoðˈukt."
+   "end": 1.055,
+   "dur": 0.935,
+   "ps": "skˈæn ɐ pɹˈɑdˌʌkt."
   },
   {
    "k": "h2",
    "sub": "The app shows which supermarket in your province has it cheapest.",
    "say": "The app shows which supermarket in your province has it cheapest.",
-   "start": 1.229,
-   "end": 4.711,
-   "dur": 3.482,
-   "ps": "tˈe ˈapp ʃˈows wˈiʧ sˌupeɾmaɾkˈet ˈin ʤˈowɾ pɾoβˈinse ˈas ˈit ʧˌeapˈest."
+   "start": 1.275,
+   "end": 4.339,
+   "dur": 3.064,
+   "ps": "ði ˈæp ʃˈOz wˌɪʧ sˈupəɹmˌɑɹkət ɪn jʊɹ pɹˈɑvᵊns hæz ɪt ʧˈipɪst."
   },
   {
    "k": "w1",
    "sub": "In La Pampa, this shampoo: $11,849 at Carrefour, $13,200 at La Anónima.",
-   "say": "In La Pampa, this shampoo is eleven thousand, eight hundred and forty nine pesos at Carrefour, and thirteen thousand, two hundred at La Anonima.",
+   "say": "In La Pampa, this shampoo costs eleven thousand, eight hundred and forty-nine pesos at Carrefour, and thirteen thousand, two hundred at La Anónima.",
    "gap": 0.3,
-   "start": 4.931,
-   "end": 14.151,
-   "dur": 9.219,
-   "ps": "ˈin la pˈampa, tˈis ʃampˈoo ˈis elˈeβen towsˈand, ˈAɣt undɾˈeð ˈand fˈoɾti nˈine pˈesos ˈat kˌarefˈowɾ, ˈand tiɾtˈeen towsˈand, tˌeðˌoβleβˌeˈo undɾˈeð ˈat la ˌanonˈima."
+   "start": 4.559,
+   "end": 13.292,
+   "dur": 8.733,
+   "ps": "ɪn lˌɑ pˈæmpə, ðɪs ʃæmpˈu kˈɔsts əlˈɛvᵊn θˈWzᵊnd, ˈAt hˈʌndɹəd ænd fˈɔɹTinˌIn pˈAsOz æt kˌɛɹəfˈʊɹ, ænd θˌɜɹtˈin θˈWzᵊnd, tˈu hˈʌndɹəd æt lˌɑ ænˈɑnɪmə."
   },
   {
    "k": "w2",
    "sub": "110,000+ products. 3,000 shops. All 24 provinces.",
-   "say": "Over a hundred and ten thousand products, three thousand shops, all twenty four provinces.",
-   "start": 14.451,
-   "end": 19.747,
-   "dur": 5.297,
-   "ps": "oβˈeɾ a undɾˈeð ˈand tˈen towsˈand pɾoðˈukts, tɾˈee towsˈand ʃˈops, ˈaʃ tˈewˈɛnti fˈowɾ pɾoβˈinses."
+   "say": "Over a hundred and ten thousand products. Three thousand shops. All twenty-four provinces.",
+   "start": 13.592,
+   "end": 18.823,
+   "dur": 5.231,
+   "ps": "ˈOvəɹ ɐ hˈʌndɹəd ænd tˈɛn θˈWzᵊnd pɹˈɑdˌʌkts. θɹˈi θˈWzᵊnd ʃˈɑps. ˈɔl twˈɛntifˌɔɹ pɹˈɑvᵊnsᵻz."
   },
   {
    "k": "b1",
    "sub": "Or build your shopping list: cheap, mid or premium.",
    "say": "Or build your shopping list: cheap, mid, or premium.",
    "gap": 0.3,
-   "start": 19.967,
-   "end": 23.011,
-   "dur": 3.044,
-   "ps": "ˈoɾ βwˈild ʃˈowɾ ʃˈoppiŋ lˈist: ʧeˈap, mˈid, ˈoɾ pɾˈemjum."
+   "start": 19.043,
+   "end": 21.868,
+   "dur": 2.825,
+   "ps": "ˌɔɹ bˈɪld jʊɹ ʃˈɑpɪŋ lˈɪst: ʧˈip, mˈɪd, ɔɹ pɹˈimiəm."
   },
   {
    "k": "p1",
    "sub": "It tells you where to go. Free, no account.",
    "say": "And it tells you where to go. Free, no account needed.",
-   "start": 23.311,
-   "end": 26.536,
-   "dur": 3.225,
-   "ps": "ˈanð ˈit tˈeʃs ʃˈow wˈeɾe tˈo ɣˈo. fɾˈi, nˈo akkˈownt nˌeeðˈed."
+   "start": 22.168,
+   "end": 24.958,
+   "dur": 2.789,
+   "ps": "ˌænd ɪt tˈɛlz ju wˌɛɹ tə ɡˌO. fɹˈi, nˈO əkˈWnt nˈidᵻd."
   }
  ]
 }

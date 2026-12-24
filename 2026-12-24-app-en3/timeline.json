@@ -1,0 +1,62 @@
+{
+ "total": 25.501,
+ "voice": "af_heart",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Scan a product.",
+   "say": "Scan a product.",
+   "start": 0.12,
+   "end": 1.055,
+   "dur": 0.935,
+   "ps": "skˈæn ɐ pɹˈɑdˌʌkt."
+  },
+  {
+   "k": "h2",
+   "sub": "The app shows which supermarket in your province has it cheapest.",
+   "say": "The app shows which supermarket in your province has it cheapest.",
+   "start": 1.275,
+   "end": 4.339,
+   "dur": 3.063,
+   "ps": "ði ˈæp ʃˈOz wˌɪʧ sˈupəɹmˌɑɹkət ɪn jʊɹ pɹˈɑvᵊns hæz ɪt ʧˈipɪst."
+  },
+  {
+   "k": "w1",
+   "sub": "In La Pampa, this shampoo: $11,849 at Carrefour, $13,200 at La Anónima.",
+   "say": "In La Pampa, this shampoo costs eleven thousand, eight hundred pesos at Carrefour, and thirteen thousand, two hundred at La Anónima.",
+   "gap": 0.3,
+   "start": 4.559,
+   "end": 12.317,
+   "dur": 7.759,
+   "ps": "ɪn lˌɑ pˈæmpə, ðɪs ʃæmpˈu kˈɔsts əlˈɛvᵊn θˈWzᵊnd, ˈAt hˈʌndɹəd pˈAsOz æt kˌɛɹəfˈʊɹ, ænd θˌɜɹtˈin θˈWzᵊnd, tˈu hˈʌndɹəd æt lˌɑ ænˈɑnɪmə."
+  },
+  {
+   "k": "w2",
+   "sub": "110,000+ products. 3,000 shops. All 24 provinces.",
+   "say": "Over a hundred and ten thousand products. Three thousand shops. All twenty-four provinces.",
+   "start": 12.617,
+   "end": 17.849,
+   "dur": 5.231,
+   "ps": "ˈOvəɹ ɐ hˈʌndɹəd ænd tˈɛn θˈWzᵊnd pɹˈɑdˌʌkts. θɹˈi θˈWzᵊnd ʃˈɑps. ˈɔl twˈɛntifˌɔɹ pɹˈɑvᵊnsᵻz."
+  },
+  {
+   "k": "b1",
+   "sub": "Or build your shopping list: cheap, mid or premium.",
+   "say": "Or build your shopping list: cheap, mid, or premium.",
+   "gap": 0.3,
+   "start": 18.069,
+   "end": 20.894,
+   "dur": 2.825,
+   "ps": "ˌɔɹ bˈɪld jʊɹ ʃˈɑpɪŋ lˈɪst: ʧˈip, mˈɪd, ɔɹ pɹˈimiəm."
+  },
+  {
+   "k": "p1",
+   "sub": "It tells you where to go. Free, no account.",
+   "say": "And it tells you where to go. Free, no account needed.",
+   "start": 21.194,
+   "end": 23.981,
+   "dur": 2.787,
+   "ps": "ˌænd ɪt tˈɛlz ju wˌɛɹ tə ɡˌO. fɹˈi, nˈO əkˈWnt nˈidᵻd."
+  }
+ ]
+}

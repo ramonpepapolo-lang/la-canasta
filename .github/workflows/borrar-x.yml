@@ -1,0 +1,34 @@
+name: Borrar un post de X
+
+# Deletes ONE post of @LaCanastaIndex on X, only when Ramon asks (run by hand with the post's number).
+on:
+  workflow_dispatch:
+    inputs:
+      tweet_id:
+        description: "Número del post (lo que va después de /status/)"
+        required: true
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install --quiet tweepy
+      - env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          TID: ${{ github.event.inputs.tweet_id }}
+        run: |
+          python - <<'PY'
+          import os, re, sys, tweepy
+          tid = os.environ["TID"].strip()
+          if not re.fullmatch(r"\d{5,25}", tid):
+              sys.exit("Número de post no válido")
+          c = tweepy.Client(consumer_key=os.environ["X_API_KEY"], consumer_secret=os.environ["X_API_SECRET"],
+                            access_token=os.environ["X_ACCESS_TOKEN"], access_token_secret=os.environ["X_ACCESS_SECRET"])
+          r = c.delete_tweet(tid)
+          print("Borrado:" if r.data.get("deleted") else "No se borró:", tid)
+          PY

@@ -268,6 +268,14 @@ svg text { font-family: var(--body); font-size: 12px; fill: var(--muted); }
 .steps li::before { counter-increment: step; content: counter(step); font-weight: 700; font-size: 1.05rem; width: 2.4rem; height: 2.4rem; display: grid; place-items: center; border-radius: 50%; background: var(--navy); color: #FFFFFF; }
 .steps p { color: var(--muted); font-size: 0.97rem; }
 .how-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: end; margin-bottom: 2rem; }
+.appband { display: block; background: var(--navy); color: #FFFFFF; text-decoration: none; }
+.appband-in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; flex-wrap: wrap; }
+.appband-txt { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; flex: 1 1 22rem; }
+.appband-new { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; color: #bfd8e3; }
+.appband strong { font-size: 1.15rem; line-height: 1.3; text-wrap: balance; }
+.appband-sub { font-size: 0.9rem; color: #dce4ea; }
+.appband-btn { background: #FFFFFF; color: var(--navy); font-weight: 700; padding: 0.75rem 1.3rem; border-radius: 999px; white-space: nowrap; }
+.appband:hover .appband-btn { background: var(--band); }
 .hero-point { font-size: 1rem; font-weight: 600; color: var(--navy); padding-left: 1rem; border-left: 3px solid var(--celeste); }
 .hero-point a { font-weight: 700; }
 
@@ -455,6 +463,14 @@ footer p { font-size: 0.8rem; line-height: 1.55; }
 </header>
 
 <main id="top">
+  <a class="appband" href="app/">
+    <span class="container appband-in">
+      <span class="appband-txt"><span class="appband-new"><span data-lang="es">NUEVO · GRATIS</span><span data-lang="en">NEW · FREE</span></span>
+        <strong><span data-lang="es">Escaneá un producto y mirá en qué súper de tu provincia está más barato</span><span data-lang="en">Scan a product and see which supermarket in your province has it cheapest</span></strong>
+        <span class="appband-sub"><span data-lang="es">Más de 110.000 productos y 3.000 súper de todo el país. Con tus tarjetas. Sin cuenta.</span><span data-lang="en">Over 110,000 products and 3,000 shops across Argentina. With your cards. No account.</span></span></span>
+      <span class="appband-btn"><span data-lang="es">Abrir la app →</span><span data-lang="en">Open the app →</span></span>
+    </span>
+  </a>
   <div class="hero-wrap">
     <div class="container hero">
       <div class="hero-text">

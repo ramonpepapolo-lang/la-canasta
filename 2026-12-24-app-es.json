@@ -1,0 +1,41 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.3,
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Escaneás un producto.",
+   "say": "Escaneás un producto."
+  },
+  {
+   "k": "h2",
+   "sub": "Y la app te dice en qué súper de tu provincia está más barato.",
+   "say": "Y la app te dice en qué súper de tu provincia está más barato."
+  },
+  {
+   "k": "w1",
+   "sub": "En La Pampa, este shampoo: $11.849 en Carrefour, $13.200 en La Anónima.",
+   "say": "En La Pampa, este shampoo sale once mil ochocientos cuarenta y nueve en Carrefour, y trece mil doscientos en La Anónima.",
+   "gap": 0.3
+  },
+  {
+   "k": "w2",
+   "sub": "Más de 110.000 productos. 3.000 súper. Las 24 provincias.",
+   "say": "Más de ciento diez mil productos, tres mil súper, en las veinticuatro provincias."
+  },
+  {
+   "k": "b1",
+   "sub": "Y si querés, armás tu compra: barato, medio o caro.",
+   "say": "Y si querés, armás tu compra: barato, medio o caro.",
+   "gap": 0.3
+  },
+  {
+   "k": "p1",
+   "sub": "Te dice adónde ir. Gratis y sin cuenta.",
+   "say": "Y te dice adónde ir. Gratis, y sin cuenta."
+  }
+ ]
+}

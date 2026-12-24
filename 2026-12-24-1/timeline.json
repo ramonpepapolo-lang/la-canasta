@@ -1,0 +1,71 @@
+{
+ "total": 30.819,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismos 18 aderezos, mismo código de barras.",
+   "say": "Mismos dieciocho aderezos, mismo código de barras.",
+   "start": 0.12,
+   "end": 2.824,
+   "dur": 2.704,
+   "ps": "mˈismos ðjesjˈoʧo ˌaðeɾˈesos, mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$33.002 en ChangoMás. $47.379 en Jumbo.",
+   "say": "Treinta y tres mil en ChangoMás. Cuarenta y siete mil cuatrocientos en Jumbo.",
+   "gap": 0.3,
+   "start": 3.044,
+   "end": 7.569,
+   "dur": 4.525,
+   "ps": "tɾˈAnta i tɾˈes mˈil en ʧˈaŋɡo mˈas. kwaɾˈɛnta i sjˈete mˈil kwˌatɾosjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Mayonesa, ketchup, mostaza, vinagre y limón.",
+   "say": "Mayonesa, kétchup, mostaza, vinagre y limón.",
+   "start": 7.869,
+   "end": 10.502,
+   "dur": 2.633,
+   "ps": "mˌaʃonˈesa, kˈetʧup, mostˈasa, binˈaɣɾe i limˈon."
+  },
+  {
+   "k": "w2",
+   "sub": "Carrefour, $42.172. Día, $42.595.",
+   "say": "Carrefour, cuarenta y dos mil ciento setenta. Día, cuarenta y dos mil seiscientos.",
+   "start": 10.722,
+   "end": 15.553,
+   "dur": 4.83,
+   "ps": "kˌarefˈowɾ, kwaɾˈɛnta i ðˈos mˈil sjˈɛnto setˈɛnta. dˈia, kwaɾˈɛnta i ðˈos mˈil sAsjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en ChangoMás los 18 tienen 25% de descuento.",
+   "say": "Pero ojo: en ChangoMás los dieciocho tienen veinticinco por ciento de descuento.",
+   "gap": 0.3,
+   "start": 15.773,
+   "end": 20.012,
+   "dur": 4.24,
+   "ps": "pˌeɾo ˈoxo: en ʧˈaŋɡo mˈas los ðjesjˈoʧo tjˈenem bˌAntisˈinko poɾ sjˈɛnto ðe ðeskwˈɛnto."
+  },
+  {
+   "k": "b2",
+   "sub": "Arrancó ayer. Sin oferta, sería el tercero.",
+   "say": "Arrancó ayer. Sin oferta, sería el tercero.",
+   "start": 20.312,
+   "end": 22.651,
+   "dur": 2.339,
+   "ps": "ˌarankˈo aʃˈeɾ. sin ofˈeɾta, seɾˈia el teɾsˈeɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $14.377. En un año, $172.530.",
+   "say": "Por mes son catorce mil trescientos setenta y siete pesos. En un año, ciento setenta y dos mil quinientos treinta.",
+   "start": 22.871,
+   "end": 29.299,
+   "dur": 6.428,
+   "ps": "poɾ mˈes sˈon katˈoɾse mˈil tɾesjˈɛntos setˈɛnta i sjˈete pˈesos. en ˈun ˈaɲo, sjˈɛnto setˈɛnta i ðˈos mˈil kinjˈɛntos tɾˈAnta."
+  }
+ ]
+}

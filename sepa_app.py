@@ -76,12 +76,12 @@ COMPRA = [
     ("arroz", "Arroz", "1 kg", "kg", 1, r"^arroz\b", r"integral|yamani|galleta|listo|con |risotto|preparad|basmati|jazmin|harina|inflado|azucar|leche|sushi"),
     ("fideos", "Fideos secos", "500 g", "kg", 0.5, r"^fideos?\b", r"arroz|sin tacc|integral|huevo|instant|sopa|ramen|lasa|noqui|ravio|fresco|rellen|legumbre"),
     ("aceite", "Aceite de girasol", "1,5 litros", "l", 1.5, r"^aceite .*girasol", r"oliva|mezcla|aerosol|spray|maiz|canola|soja|alto oleico"),
-    ("yerba", "Yerba mate", "1 kg", "kg", 1, r"^yerba\b", r"compuesta|con |saboriz|hierbas|cocido|saquito|organica"),
+    ("yerba", "Yerba mate", "1 kg", "kg", 1, r"^yerba\b", r"compuesta|con |saboriz|sabor|hierbas|cocido|saquito|organica|frutos|naranja|limon|menta|cedron|boldo|citrus|pomelo"),
     ("azucar", "Azúcar", "1 kg", "kg", 1, r"^azucar\b", r"impalpable|mascabo|organica|light|edulcor|negra|rubia|morena|integral|vainill"),
     ("harina", "Harina de trigo", "1 kg", "kg", 1, r"^harina .*(000|0000|trigo)", r"leudante|integral|maiz|arroz|garbanzo|almendra|sin tacc|pizza|preparad|avena"),
     ("huevos", "Huevos", "12 unidades", "un", 12, r"^huevos?\b", r"pascua|chocolate|codorniz|liquid|polvo|kinder"),
     ("cafe", "Café instantáneo", "170 g", "kg", 0.17, r"^cafe .*instantaneo", r"capsula|cappucc|con leche|crema|descafe|saquito"),
-    ("gaseosa", "Gaseosa cola", "2,25 litros", "l", 2.25, r"^gaseosa .*cola|^coca[ -]?cola", r"zero|light|sin azucar|lata|cherry|vainilla|limon|lima"),
+    ("gaseosa", "Gaseosa cola", "2,25 litros", "l", 2.25, r"^gaseosa .*cola|^coca[ -]?cola", r"zero|light|diet|sin azucar|menos azucar|lata|cherry|vainilla|limon|lima|naranja|pomelo|manzana|tonica|guarana|uva"),
     ("agua", "Agua mineral", "2 litros", "l", 2, r"^agua .*(mineral|sin gas|de mesa)", r"con gas|saboriz|sabor|tonica|lavandina|oxigenada|destilada|micelar|colonia|perfume|bidon|gasificada"),
     ("dulce", "Dulce de leche", "400 g", "kg", 0.4, r"^dulce de leche", r"repostero|alfajor|galletita|helado|light|sin azucar|cabra|reducid"),
     ("manteca", "Manteca", "200 g", "kg", 0.2, r"^manteca\b", r"cacao|mani|light|untable|karite"),
@@ -98,7 +98,7 @@ COMPRA = [
     ("detergente", "Detergente", "750 ml", "l", 0.75, r"^detergente\b", r"maquina|repuesto|polvo|ropa|pisos|pastilla"),
     ("lavandina", "Lavandina", "1 litro", "l", 1, r"^lavandina\b", r"gel|ropa color|aerosol|pastilla"),
     ("jabonropa", "Jabón en polvo", "800 g", "kg", 0.8, r"^jabon en polvo", r"mano|bebe|tocador"),
-    ("shampoo", "Shampoo", "400 ml", "l", 0.4, r"^shampoo\b", r"perro|gato|mascota|seco|bebe|repuesto|sachet"),
+    ("shampoo", "Shampoo", "400 ml", "l", 0.4, r"^shampoo\b", r"perro|gato|mascota|seco|bebe|repuesto|sachet|kids|nino|2 en 1"),
     ("pasta", "Pasta dental", "90 g", "kg", 0.09, r"^(pasta|crema) dental", r"cepillo|enjuague|kit|nino|infantil|kids"),
 ]
 UNITS = {"g": ("kg", 0.001), "gr": ("kg", 0.001), "grs": ("kg", 0.001), "grm": ("kg", 0.001), "kg": ("kg", 1), "kgr": ("kg", 1),
@@ -493,7 +493,8 @@ def compra_files(db, out, chains):
         items = []
         for prov, ch, ean, name, price, pq, pu in rows:
             sz = size_of(pq, pu, name)
-            if not sz or sz[1] != unit or sz[0] <= 0:
+            # only packages close to the usual size, so a small bottle isn't compared with a big one
+            if not sz or sz[1] != unit or not (std * 0.4 <= sz[0] <= std * 2.5):
                 continue
             items.append((prov, ch, ean, nice(name), price / sz[0] * std))
         if not items:

@@ -1,0 +1,41 @@
+{
+ "voice": "af_heart",
+ "speed": 1.13,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.3,
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Scan a product.",
+   "say": "Scan a product."
+  },
+  {
+   "k": "h2",
+   "sub": "The app shows which supermarket in your province has it cheapest.",
+   "say": "The app shows which supermarket in your province has it cheapest."
+  },
+  {
+   "k": "w1",
+   "sub": "In La Pampa, this shampoo: $11,849 at Carrefour, $13,200 at La Anónima.",
+   "say": "In La Pampa, this shampoo is eleven thousand, eight hundred and forty nine pesos at Carrefour, and thirteen thousand, two hundred at La Anonima.",
+   "gap": 0.3
+  },
+  {
+   "k": "w2",
+   "sub": "110,000+ products. 3,000 shops. All 24 provinces.",
+   "say": "Over a hundred and ten thousand products, three thousand shops, all twenty four provinces."
+  },
+  {
+   "k": "b1",
+   "sub": "Or build your shopping list: cheap, mid or premium.",
+   "say": "Or build your shopping list: cheap, mid, or premium.",
+   "gap": 0.3
+  },
+  {
+   "k": "p1",
+   "sub": "It tells you where to go. Free, no account.",
+   "say": "And it tells you where to go. Free, no account needed."
+  }
+ ]
+}

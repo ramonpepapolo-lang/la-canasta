@@ -1,0 +1,71 @@
+{
+ "total": 26.491,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismos 18 aderezos, mismo código de barras.",
+   "say": "Mismos dieciocho aderezos, mismo código de barras.",
+   "start": 0.12,
+   "end": 2.829,
+   "dur": 2.709,
+   "ps": "mˈismos ðjesjˈoʧo ˌaðeɾˈesos, mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$33.002 en ChangoMás. $47.379 en Jumbo.",
+   "say": "Treinta y tres mil en ChangoMás. Cuarenta y siete mil cuatrocientos en Jumbo.",
+   "gap": 0.3,
+   "start": 3.049,
+   "end": 7.573,
+   "dur": 4.525,
+   "ps": "tɾˈAnta i tɾˈes mˈil en ʧˈaŋɡo mˈas. kwaɾˈɛnta i sjˈete mˈil kwˌatɾosjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Mayonesa, ketchup, mostaza, vinagre y limón.",
+   "say": "Mayonesa, kétchup, mostaza, vinagre y limón.",
+   "start": 7.873,
+   "end": 10.514,
+   "dur": 2.64,
+   "ps": "mˌaʃonˈesa, kˈetʧup, mostˈasa, binˈaɣɾe i limˈon."
+  },
+  {
+   "k": "w2",
+   "sub": "Carrefour, $42.172. Día, $42.595.",
+   "say": "Carrefour y Día, unos cuarenta y dos mil.",
+   "start": 10.734,
+   "end": 13.001,
+   "dur": 2.267,
+   "ps": "kˌarefˈowɾ i ðˈia, ˈunos kwaɾˈɛnta i ðˈos mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en ChangoMás los 18 tienen 25% de descuento.",
+   "say": "Pero ojo: en ChangoMás los dieciocho tienen veinticinco por ciento de descuento.",
+   "gap": 0.3,
+   "start": 13.221,
+   "end": 17.461,
+   "dur": 4.24,
+   "ps": "pˌeɾo ˈoxo: en ʧˈaŋɡo mˈas los ðjesjˈoʧo tjˈenem bˌAntisˈinko poɾ sjˈɛnto ðe ðeskwˈɛnto."
+  },
+  {
+   "k": "b2",
+   "sub": "Arrancó ayer. Sin oferta, sería el tercero.",
+   "say": "Arrancó ayer. Sin oferta, sería el tercero.",
+   "start": 17.761,
+   "end": 20.1,
+   "dur": 2.339,
+   "ps": "ˌarankˈo aʃˈeɾ. sin ofˈeɾta, seɾˈia el teɾsˈeɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $14.377. En un año, $172.530.",
+   "say": "Por mes son catorce mil cuatrocientos pesos. En un año, ciento setenta y dos mil.",
+   "start": 20.32,
+   "end": 24.971,
+   "dur": 4.651,
+   "ps": "poɾ mˈes sˈon katˈoɾse mˈil kwˌatɾosjˈɛntos pˈesos. en ˈun ˈaɲo, sjˈɛnto setˈɛnta i ðˈos mˈil."
+  }
+ ]
+}

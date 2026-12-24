@@ -496,18 +496,19 @@ def compra_files(db, out, chains):
             # only packages close to the usual size, so a small bottle isn't compared with a big one
             if not sz or sz[1] != unit or not (std * 0.4 <= sz[0] <= std * 2.5):
                 continue
-            items.append((prov, ch, ean, nice(name), price / sz[0] * std))
+            items.append((prov, ch, ean, nice(name), price / sz[0] * std, std / sz[0]))
         if not items:
             continue
         mid = statistics.median(x[4] for x in items)
         items = [x for x in items if mid / 4 <= x[4] <= mid * 4]  # a wrong size in the file, not a real price
         groups = defaultdict(list)
-        for prov, ch, ean, name, p in items:
-            groups[(prov, ch)].append((p, ean, name))
+        for prov, ch, ean, name, p, r in items:
+            groups[(prov, ch)].append((p, ean, name, r))
         for (prov, ch), g in groups.items():
             g.sort()
             pick = lambda f: g[min(len(g) - 1, int(round(f * (len(g) - 1))))]
-            per_prov[prov][iid][str(ch)] = [[round(x[0]), x[1], x[2]] for x in (g[0], pick(0.5), pick(0.8))]
+            # 4th value: packs of this product that make the usual size (2 = two 500 g packs make 1 kg), so the app can say "2 ×"
+            per_prov[prov][iid][str(ch)] = [[round(x[0]), x[1], x[2], round(x[3], 3)] for x in (g[0], pick(0.5), pick(0.8))]
     for prov, d in per_prov.items():
         json.dump(d, open(os.path.join(out, "c", prov + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("compra:", {p: len(d) for p, d in sorted(per_prov.items())})

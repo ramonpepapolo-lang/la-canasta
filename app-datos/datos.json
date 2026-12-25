@@ -1,12 +1,12 @@
 {
- "date": "2026-12-24",
- "previous": "2026-12-23",
+ "date": "2026-12-25",
+ "previous": "2026-12-24",
  "index": {
-  "date": "2026-12-24",
-  "paid": 98.756,
-  "regular": 99.904,
-  "day_change": -0.2,
-  "days_of_data": 62,
+  "date": "2026-12-25",
+  "paid": 97.299,
+  "regular": 99.896,
+  "day_change": -1.48,
+  "days_of_data": 63,
   "series": [
    [
     "2026-10-24",
@@ -301,34 +301,39 @@
    [
     "2026-12-21",
     100.174,
-    99.591
+    99.749
    ],
    [
     "2026-12-22",
     99.701,
-    99.02
+    99.815
    ],
    [
     "2026-12-23",
     98.951,
-    99.857
+    99.817
    ],
    [
     "2026-12-24",
     98.756,
-    99.904
+    99.865
+   ],
+   [
+    "2026-12-25",
+    97.299,
+    99.896
    ]
   ],
   "mode": "week",
-  "week_paid": -0.12,
-  "week_regular": 0.42,
+  "week_paid": -0.22,
+  "week_regular": 0.61,
   "now": [
-   "2026-12-18",
-   "2026-12-24"
+   "2026-12-19",
+   "2026-12-25"
   ],
   "before": [
-   "2026-12-11",
-   "2026-12-17"
+   "2026-12-12",
+   "2026-12-18"
   ]
  },
  "ranking": {
@@ -336,234 +341,207 @@
   "label_en": "Week of 22 to 28 December 2026",
   "days": [
    "2026-12-22",
-   "2026-12-24"
+   "2026-12-25"
   ],
-  "n_products": 322,
+  "n_products": 352,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1430295.4,
+    "total": 1531056.57,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1442116.65,
-    "pct": 0.83
+    "total": 1594407.15,
+    "pct": 4.14
    },
    {
     "shop": "Carrefour",
-    "total": 1489416.07,
-    "pct": 4.13
+    "total": 1645172.9,
+    "pct": 7.45
    },
    {
     "shop": "Jumbo",
-    "total": 1646535.0,
-    "pct": 15.12
+    "total": 1812558.0,
+    "pct": 18.39
    }
   ]
  },
  "down": [
   {
+   "shop": "Dia",
+   "name": "Edulcorante Stevia Hileret 40 Gr.",
+   "type": "edulcorante",
+   "before": 3830.0,
+   "now": 2360.0,
+   "pct": -38.4,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Esponja Lisa Mortimer 1 Ud.",
+   "type": "esponja",
+   "before": 1105.0,
+   "now": 740.0,
+   "pct": -33.0,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Limpiador Líquido Pisos Procenex Lavanda 900 Ml.",
+   "type": "limpiador_piso",
+   "before": 2790.0,
+   "now": 1950.0,
+   "pct": -30.1,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Limpiador Líquido para Pisos Procenex Marina 900 Ml.",
+   "type": "limpiador_piso",
+   "before": 2790.0,
+   "now": 1950.0,
+   "pct": -30.1,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Galletitas Paseo Salvado 300 Gr.",
+   "type": "galletitas",
+   "before": 2599.0,
+   "now": 1820.0,
+   "pct": -30.0,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Papas Fritas Lays Clásicas 85 Gr.",
+   "type": "papas_fritas",
+   "before": 4200.0,
+   "now": 2940.0,
+   "pct": -30.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Vino Tinto Alamos Malbec 750 Ml.",
+   "type": "vino",
+   "before": 11265.0,
+   "now": 7990.0,
+   "pct": -29.1,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Puré de Tomate La Campagnola 520 Gr.",
+   "type": "pure_tomate",
+   "before": 1475.0,
+   "now": 1055.0,
+   "pct": -28.5,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Ñoquis DIA 1 Kg.",
+   "type": "noquis",
+   "before": 3900.0,
+   "now": 2800.0,
+   "pct": -28.2,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Sal Fina en Paquete Celusal 500 Gr.",
+   "type": "sal",
+   "before": 1800.0,
+   "now": 1340.0,
+   "pct": -25.6,
+   "why": "list_down"
+  },
+  {
    "shop": "ChangoMas",
-   "name": "Cebolla 350 G Cebolla 350g",
-   "type": "cebolla",
-   "before": 1599.0,
-   "now": 1199.25,
+   "name": "Alfajor Bon O Bon Blanco 40 G",
+   "type": "alfajor",
+   "before": 1519.0,
+   "now": 1139.25,
    "pct": -25.0,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Manzana En Bolsa 1,5 Kg",
-   "type": "manzana",
-   "before": 2999.0,
-   "now": 2249.25,
+   "name": "Alfajor Bon O Bon Negro 40 G",
+   "type": "alfajor",
+   "before": 1519.0,
+   "now": 1139.25,
    "pct": -25.0,
    "why": "promo_start"
+  }
+ ],
+ "up": [
+  {
+   "shop": "Carrefour",
+   "name": "Queso cremoso Bulnez 300 grs",
+   "type": "queso_cremoso",
+   "before": 2779.0,
+   "now": 3590.0,
+   "pct": 29.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Esponja Multiondas Mapa Virulana 1 Ud.",
+   "type": "esponja",
+   "before": 880.0,
+   "now": 1020.0,
+   "pct": 15.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Esponja Virulana 1 Ud.",
+   "type": "esponja",
+   "before": 820.0,
+   "now": 945.0,
+   "pct": 15.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Esponja Virulana Fibra Extra Duración 1 Ud.",
+   "type": "esponja",
+   "before": 600.0,
+   "now": 690.0,
+   "pct": 15.0,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Cacao en Polvo Menos Azucar Nesquik 150 Gr.",
+   "type": "cacao",
+   "before": 3200.0,
+   "now": 3590.0,
+   "pct": 12.2,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Spaghetti Rina Matarazzo 500 Gr.",
+   "type": "fideos",
+   "before": 2850.0,
+   "now": 3040.0,
+   "pct": 6.7,
+   "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
    "name": "Papa 500 G",
    "type": "papa",
-   "before": 1799.0,
-   "now": 1349.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Tomate Redondo 500 G",
-   "type": "tomate",
-   "before": 5499.0,
-   "now": 4124.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Zanahoria 250 G",
-   "type": "zanahoria",
-   "before": 1499.0,
-   "now": 1124.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Banana 1 Kg",
-   "type": "banana",
-   "before": 2549.15,
-   "now": 2249.25,
-   "pct": -11.8,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Limón 1 Kg",
-   "type": "limon",
-   "before": 2379.15,
-   "now": 2099.25,
-   "pct": -11.8,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Manzana Roja 1 Kg",
-   "type": "manzana",
-   "before": 3314.15,
-   "now": 2924.25,
-   "pct": -11.8,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Naranja Valencia 1 Kg",
-   "type": "naranja",
-   "before": 934.15,
-   "now": 824.25,
-   "pct": -11.8,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Zapallito Redondo Por Kg",
-   "type": "zapallito",
-   "before": 1499.0,
-   "now": 1599.0,
-   "pct": 6.7,
-   "why": "price"
-  },
-  {
-   "shop": "Dia",
-   "name": "Galletitas Paseo Salvado 300 Gr.",
-   "type": "galletitas",
-   "before": 2429.0,
-   "now": 2599.0,
-   "pct": 7.0,
+   "before": 1349.25,
+   "now": 1424.25,
+   "pct": 5.6,
    "why": "list_up"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Fideos Favorita Dedalitos 500g",
-   "type": "fideos",
-   "before": 839.3,
-   "now": 899.25,
-   "pct": 7.1,
-   "why": "promo_end"
   }
  ],
- "up": [
-  {
-   "shop": "ChangoMas",
-   "name": "Fideos Bucattini Matarazzo 500g",
-   "type": "fideos",
-   "before": 1731.75,
-   "now": 2309.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Fideos Matarazzo Spaghetti N°3 500g",
-   "type": "fideos",
-   "before": 1731.75,
-   "now": 2309.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Fideos Matarazzo Tirabuzón 500 G",
-   "type": "fideos",
-   "before": 1731.75,
-   "now": 2309.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Aceite De Girasol Natural 900 Ml",
-   "type": "aceite_girasol",
-   "before": 3775.2,
-   "now": 4719.0,
-   "pct": 25.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Palta x uni",
-   "type": "palta",
-   "before": 999.0,
-   "now": 1199.0,
-   "pct": 20.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
-   "type": "tomate",
-   "before": 5999.0,
-   "now": 6699.0,
-   "pct": 11.7,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Fideos Favorita Dedalitos 500g",
-   "type": "fideos",
-   "before": 839.3,
-   "now": 899.25,
-   "pct": 7.1,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Fideos Favorita Tirabuzón 500 G",
-   "type": "fideos",
-   "before": 839.3,
-   "now": 899.25,
-   "pct": 7.1,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Galletitas Paseo Salvado 300 Gr.",
-   "type": "galletitas",
-   "before": 2429.0,
-   "now": 2599.0,
-   "pct": 7.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Zapallito Redondo Por Kg",
-   "type": "zapallito",
-   "before": 1499.0,
-   "now": 1599.0,
-   "pct": 6.7,
-   "why": "price"
-  }
- ],
- "n_down": 9,
- "n_up": 10
+ "n_down": 283,
+ "n_up": 7
 }

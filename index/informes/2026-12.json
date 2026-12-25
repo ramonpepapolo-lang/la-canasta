@@ -3,43 +3,43 @@
  "complete": false,
  "full_month": true,
  "method": "average",
- "inflation": 0.24,
+ "inflation": 0.16,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.09,
- "inflation_core": 1.2,
+ "inflation_other": -0.07,
+ "inflation_core": 1.11,
  "base_date": "2026-11-30",
- "end_date": "2026-12-24",
- "days_of_data": 24,
- "prices_collected": 1102706,
+ "end_date": "2026-12-25",
+ "days_of_data": 25,
+ "prices_collected": 1151491,
  "headline": {
-  "end_to_end_paid": -0.64,
-  "end_to_end_regular": 0.36,
-  "avg_paid": 0.24,
-  "avg_regular": -0.09,
-  "avg_paid_core": 1.2,
-  "avg_regular_core": 0.87
+  "end_to_end_paid": -2.11,
+  "end_to_end_regular": 0.39,
+  "avg_paid": 0.16,
+  "avg_regular": -0.07,
+  "avg_paid_core": 1.11,
+  "avg_regular_core": 0.97
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 0.77
+   "pct": 0.96
   },
   {
    "shop": "ChangoMas",
-   "pct": -6.53
+   "pct": -14.62
   },
   {
    "shop": "Dia",
-   "pct": 0.54
+   "pct": -0.06
   },
   {
    "shop": "Jumbo",
-   "pct": 0.29
+   "pct": 0.31
   },
   {
    "shop": "Cordiez",
-   "pct": 1.47
+   "pct": 1.49
   },
   {
    "shop": "Vea",
@@ -48,29 +48,9 @@
  ],
  "groups": [
   {
-   "group": "cuidado_personal",
-   "in_headline": false,
-   "pct": 3.27
-  },
-  {
-   "group": "limpieza",
-   "in_headline": true,
-   "pct": 2.52
-  },
-  {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 2.5
-  },
-  {
-   "group": "alcohol",
-   "in_headline": true,
-   "pct": 1.65
-  },
-  {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": 1.29
+   "pct": 0.87
   },
   {
    "group": "aceites",
@@ -78,24 +58,29 @@
    "pct": 0.81
   },
   {
-   "group": "lacteos",
-   "in_headline": true,
-   "pct": 0.47
+   "group": "cuidado_personal",
+   "in_headline": false,
+   "pct": -0.32
   },
   {
-   "group": "pan_cereales",
-   "in_headline": true,
-   "pct": 0.4
-  },
-  {
-   "group": "carne_vacuna",
+   "group": "limpieza",
    "in_headline": true,
    "pct": -0.87
   },
   {
-   "group": "cafe_te_yerba",
+   "group": "lacteos",
    "in_headline": true,
-   "pct": -0.94
+   "pct": -1.01
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": -1.06
+  },
+  {
+   "group": "carne_vacuna",
+   "in_headline": true,
+   "pct": -1.12
   },
   {
    "group": "carne_ave",
@@ -103,9 +88,19 @@
    "pct": -2.02
   },
   {
-   "group": "otros_alimentos",
+   "group": "azucar",
    "in_headline": true,
-   "pct": -3.15
+   "pct": -2.08
+  },
+  {
+   "group": "cafe_te_yerba",
+   "in_headline": true,
+   "pct": -2.43
+  },
+  {
+   "group": "pan_cereales",
+   "in_headline": true,
+   "pct": -2.68
   },
   {
    "group": "frutas",
@@ -115,13 +110,18 @@
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -5.07
+   "pct": -4.78
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": -5.13
   }
  ],
- "products_compared": 3484,
- "products_up": 1169,
- "products_down": 506,
- "products_same": 1809,
+ "products_compared": 3485,
+ "products_up": 1041,
+ "products_down": 746,
+ "products_same": 1698,
  "top_up": [
   {
    "type": "morron",
@@ -131,24 +131,6 @@
    "before": 4690.0,
    "now": 8990.0,
    "pct": 91.68
-  },
-  {
-   "type": "limpiador_piso",
-   "type_en": "Floor cleaner",
-   "shop": "Dia",
-   "name": "Limpiador Líquido Pisos Procenex Lavanda 900 Ml.",
-   "before": 1462.5,
-   "now": 2790.0,
-   "pct": 90.77
-  },
-  {
-   "type": "limpiador_piso",
-   "type_en": "Floor cleaner",
-   "shop": "Dia",
-   "name": "Limpiador Líquido para Pisos Procenex Marina 900 Ml.",
-   "before": 1462.5,
-   "now": 2790.0,
-   "pct": 90.77
   },
   {
    "type": "detergente",
@@ -167,6 +149,24 @@
    "before": 1599.2,
    "now": 2990.0,
    "pct": 86.97
+  },
+  {
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "Cordiez",
+   "name": "Shampoo Hidratacion Intensa Dove 400 Cc",
+   "before": 4394.5,
+   "now": 8139.0,
+   "pct": 85.21
+  },
+  {
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "Cordiez",
+   "name": "Shampoo Reconstruccion Completa Dove 400 Cc",
+   "before": 4394.5,
+   "now": 8139.0,
+   "pct": 85.21
   }
  ],
  "top_down": [
@@ -392,6 +392,13 @@
    "regular": 99.865,
    "paid7": 99.075,
    "regular7": 99.722
+  },
+  {
+   "date": "2026-12-25",
+   "paid": 97.299,
+   "regular": 99.896,
+   "paid7": 98.898,
+   "regular7": 99.796
   }
  ]
 }

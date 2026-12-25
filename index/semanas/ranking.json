@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-22",
-   "2026-12-24"
+   "2026-12-25"
   ],
-  "days_of_data": 3,
-  "n_products": 322,
+  "days_of_data": 4,
+  "n_products": 352,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1430295.4,
+    "total": 1531056.57,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1442116.65,
-    "pct": 0.83
+    "total": 1594407.15,
+    "pct": 4.14
    },
    {
     "shop": "Carrefour",
-    "total": 1489416.07,
-    "pct": 4.13
+    "total": 1645172.9,
+    "pct": 7.45
    },
    {
     "shop": "Jumbo",
-    "total": 1646535.0,
-    "pct": 15.12
+    "total": 1812558.0,
+    "pct": 18.39
    }
   ],
   "cheapest_count": {
-   "Carrefour": 123,
-   "Jumbo": 11,
-   "ChangoMas": 138,
-   "Dia": 109
+   "Carrefour": 72,
+   "Jumbo": 8,
+   "ChangoMas": 210,
+   "Dia": 90
   },
   "examples": [
    {
@@ -51,6 +51,15 @@
     "pct": 81.1
    },
    {
+    "ean": "7509552902112",
+    "name": "Shampoo Elvive Hidra Hialuronico 200ml",
+    "low_shop": "Dia",
+    "low": 4794.0,
+    "high_shop": "Jumbo",
+    "high": 8600.0,
+    "pct": 79.4
+   },
+   {
     "ean": "7460123477616",
     "name": "Sazonador Maggi Completo Pimienta 180 G",
     "low_shop": "Carrefour",
@@ -58,15 +67,6 @@
     "high_shop": "Jumbo",
     "high": 7750.0,
     "pct": 79.3
-   },
-   {
-    "ean": "7891515629458",
-    "name": "Nuggets De Pollo Sadia Nuggetsaurio 400 G",
-    "low_shop": "Dia",
-    "low": 4548.0,
-    "high_shop": "Jumbo",
-    "high": 8050.0,
-    "pct": 77.0
    }
   ]
  },

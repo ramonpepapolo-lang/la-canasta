@@ -816,8 +816,8 @@ date,group,group_name,in_headline_index,index_paid,index_regular
 2026-12-21,carne_ave,Chicken,yes,94.912,98.722
 2026-12-21,lacteos,Dairy and eggs,yes,103.884,101.712
 2026-12-21,aceites,Oils,yes,98.7,101.444
-2026-12-21,frutas,Fruit,yes,101.282,107.71
-2026-12-21,verduras,Vegetables,yes,71.068,74.784
+2026-12-21,frutas,Fruit,yes,101.282,108.215
+2026-12-21,verduras,Vegetables,yes,71.068,76.084
 2026-12-21,azucar,Sugar and sweets,yes,103.15,103.756
 2026-12-21,otros_alimentos,Other food,yes,103.816,102.873
 2026-12-21,cafe_te_yerba,"Coffee, tea and yerba",yes,102.582,102.49
@@ -825,45 +825,45 @@ date,group,group_name,in_headline_index,index_paid,index_regular
 2026-12-21,alcohol,Alcoholic drinks,yes,104.478,103.162
 2026-12-21,limpieza,Cleaning products,yes,103.445,103.606
 2026-12-21,cuidado_personal,Personal care,no (weight pending),108.33,101.589
-2026-12-22,pan_cereales,Bread and cereals,yes,105.773,99.203
+2026-12-22,pan_cereales,Bread and cereals,yes,105.773,101.804
 2026-12-22,carne_vacuna,Beef,yes,102.786,100.819
 2026-12-22,carne_ave,Chicken,yes,91.923,98.722
-2026-12-22,lacteos,Dairy and eggs,yes,103.014,100.758
-2026-12-22,aceites,Oils,yes,98.423,100.052
-2026-12-22,frutas,Fruit,yes,100.77,107.71
-2026-12-22,verduras,Vegetables,yes,72.672,75.269
+2026-12-22,lacteos,Dairy and eggs,yes,103.014,101.783
+2026-12-22,aceites,Oils,yes,98.423,101.444
+2026-12-22,frutas,Fruit,yes,100.77,108.215
+2026-12-22,verduras,Vegetables,yes,72.672,76.549
 2026-12-22,azucar,Sugar and sweets,yes,103.15,103.873
-2026-12-22,otros_alimentos,Other food,yes,103.967,102.696
-2026-12-22,cafe_te_yerba,"Coffee, tea and yerba",yes,102.847,102.181
-2026-12-22,aguas_gaseosas,Water and soft drinks,yes,104.005,104.125
-2026-12-22,alcohol,Alcoholic drinks,yes,104.473,102.94
-2026-12-22,limpieza,Cleaning products,yes,102.808,103.266
-2026-12-22,cuidado_personal,Personal care,no (weight pending),107.938,100.731
-2026-12-23,pan_cereales,Bread and cereals,yes,104.849,102.078
+2026-12-22,otros_alimentos,Other food,yes,103.967,102.913
+2026-12-22,cafe_te_yerba,"Coffee, tea and yerba",yes,102.847,102.49
+2026-12-22,aguas_gaseosas,Water and soft drinks,yes,104.005,104.46
+2026-12-22,alcohol,Alcoholic drinks,yes,104.473,103.376
+2026-12-22,limpieza,Cleaning products,yes,102.808,103.606
+2026-12-22,cuidado_personal,Personal care,no (weight pending),107.938,101.513
+2026-12-23,pan_cereales,Bread and cereals,yes,104.849,102.062
 2026-12-23,carne_vacuna,Beef,yes,101.885,100.881
 2026-12-23,carne_ave,Chicken,yes,93.163,98.722
-2026-12-23,lacteos,Dairy and eggs,yes,102.315,101.834
+2026-12-23,lacteos,Dairy and eggs,yes,102.315,101.843
 2026-12-23,aceites,Oils,yes,98.072,101.375
 2026-12-23,frutas,Fruit,yes,98.477,107.095
-2026-12-23,verduras,Vegetables,yes,73.587,76.586
+2026-12-23,verduras,Vegetables,yes,73.587,76.236
 2026-12-23,azucar,Sugar and sweets,yes,101.957,103.883
 2026-12-23,otros_alimentos,Other food,yes,101.383,102.945
 2026-12-23,cafe_te_yerba,"Coffee, tea and yerba",yes,99.508,102.526
-2026-12-23,aguas_gaseosas,Water and soft drinks,yes,103.216,104.551
+2026-12-23,aguas_gaseosas,Water and soft drinks,yes,103.216,104.548
 2026-12-23,alcohol,Alcoholic drinks,yes,104.728,103.529
 2026-12-23,limpieza,Cleaning products,yes,101.505,103.604
 2026-12-23,cuidado_personal,Personal care,no (weight pending),106.594,101.501
-2026-12-24,pan_cereales,Bread and cereals,yes,104.905,102.122
+2026-12-24,pan_cereales,Bread and cereals,yes,104.905,102.106
 2026-12-24,carne_vacuna,Beef,yes,101.885,100.881
 2026-12-24,carne_ave,Chicken,yes,93.163,98.722
-2026-12-24,lacteos,Dairy and eggs,yes,102.297,101.831
+2026-12-24,lacteos,Dairy and eggs,yes,102.297,101.839
 2026-12-24,aceites,Oils,yes,98.301,101.375
 2026-12-24,frutas,Fruit,yes,96.714,108.187
-2026-12-24,verduras,Vegetables,yes,72.87,76.586
+2026-12-24,verduras,Vegetables,yes,72.87,76.236
 2026-12-24,azucar,Sugar and sweets,yes,101.98,103.883
 2026-12-24,otros_alimentos,Other food,yes,100.932,102.945
 2026-12-24,cafe_te_yerba,"Coffee, tea and yerba",yes,99.508,102.526
-2026-12-24,aguas_gaseosas,Water and soft drinks,yes,103.274,104.551
+2026-12-24,aguas_gaseosas,Water and soft drinks,yes,103.274,104.548
 2026-12-24,alcohol,Alcoholic drinks,yes,103.895,103.529
 2026-12-24,limpieza,Cleaning products,yes,101.524,103.705
 2026-12-24,cuidado_personal,Personal care,no (weight pending),106.594,101.501

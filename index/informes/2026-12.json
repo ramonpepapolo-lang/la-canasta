@@ -6,7 +6,7 @@
  "inflation": 0.24,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.13,
+ "inflation_other": -0.09,
  "inflation_core": 1.2,
  "base_date": "2026-11-30",
  "end_date": "2026-12-24",
@@ -14,11 +14,11 @@
  "prices_collected": 1102706,
  "headline": {
   "end_to_end_paid": -0.64,
-  "end_to_end_regular": 0.4,
+  "end_to_end_regular": 0.36,
   "avg_paid": 0.24,
-  "avg_regular": -0.13,
+  "avg_regular": -0.09,
   "avg_paid_core": 1.2,
-  "avg_regular_core": 0.84
+  "avg_regular_core": 0.87
  },
  "shops": [
   {
@@ -368,30 +368,30 @@
   {
    "date": "2026-12-21",
    "paid": 100.174,
-   "regular": 99.591,
+   "regular": 99.749,
    "paid7": 99.203,
-   "regular7": 99.492
+   "regular7": 99.514
   },
   {
    "date": "2026-12-22",
    "paid": 99.701,
-   "regular": 99.02,
+   "regular": 99.815,
    "paid7": 99.169,
-   "regular7": 99.451
+   "regular7": 99.588
   },
   {
    "date": "2026-12-23",
    "paid": 98.951,
-   "regular": 99.857,
+   "regular": 99.817,
    "paid7": 99.122,
-   "regular7": 99.52
+   "regular7": 99.65
   },
   {
    "date": "2026-12-24",
    "paid": 98.756,
-   "regular": 99.904,
+   "regular": 99.865,
    "paid7": 99.075,
-   "regular7": 99.597
+   "regular7": 99.722
   }
  ]
 }

@@ -407,7 +407,10 @@ async function loadVisits() {
           card("Página principal", n(pages["/"]), "Desde el inicio"),
           card("Informes", n((pages["/informes.html"] || 0) + (pages["/informe.html"] || 0)), "Archivo + informes"),
           card("Metodología", n(pages["/metodo.html"]), "Desde el inicio"),
-          card("App", n((pages["/app/"] || 0) + (pages["/app/index.html"] || 0)), "Veces que abrieron lacanastaindex.com/app"));
+          card("App", n((pages["/app/"] || 0) + (pages["/app/index.html"] || 0)), "Veces que abrieron lacanastaindex.com/app"),
+          card("Escaneos", n(pages["app-escaneo"]), "Productos escaneados en la app · desde el 25/12"),
+          card("Productos vistos", n(pages["app-producto"]), "Páginas de producto abiertas en la app · desde el 25/12"),
+          card("Compras armadas", n(pages["app-compra"]), "Veces que tocaron “Ver dónde conviene” · desde el 25/12"));
         const l = el("div", "links"); const a = el("a", "btn-a", "Abrir GoatCounter (detalle por día, país, origen)");
         a.href = dash; a.target = "_blank"; a.rel = "noopener"; l.append(a);
         box.textContent = ""; box.append(cards, l);
@@ -426,7 +429,10 @@ async function loadVisits() {
     one("Visitas totales", "TOTAL", "Todas las páginas · GoatCounter actualiza este número cada ~4 horas"),
     one("Página principal", "/", "Visitas a lacanastaindex.com"),
     one("Metodología", "/metodo.html", "Visitas al método"),
-    one("App", "/app/", "Veces que abrieron lacanastaindex.com/app · desde el 21/12/2026")
+    one("App", "/app/", "Veces que abrieron lacanastaindex.com/app · desde el 21/12/2026"),
+    one("Escaneos", "app-escaneo", "Productos escaneados en la app · desde el 25/12"),
+    one("Productos vistos", "app-producto", "Páginas de producto abiertas en la app · desde el 25/12"),
+    one("Compras armadas", "app-compra", "Veces que tocaron “Ver dónde conviene” · desde el 25/12")
   ]);
   const cards = el("div", "cards"); got.forEach(c => cards.append(c));
   const l = el("div", "links"); const a = el("a", "btn-a", "Abrir GoatCounter (detalle por día, país, origen)");

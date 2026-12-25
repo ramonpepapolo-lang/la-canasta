@@ -1,0 +1,62 @@
+{
+ "total": 27.365,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Mismo lavado de ropa: 15 productos, mismo código de barras.",
+   "say": "Mismo lavado de ropa: quince productos, mismo código de barras.",
+   "start": 0.12,
+   "end": 3.579,
+   "dur": 3.458,
+   "ps": "mˈismo laβˈaðo ðe rˈopa: kˈinse pɾoðˈuktos, mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$81.702 en ChangoMás… o $127.296 en Jumbo.",
+   "say": "Ochenta y un mil setecientos en ChangoMás, o ciento veintisiete mil trescientos en Jumbo.",
+   "gap": 0.25,
+   "start": 3.799,
+   "end": 8.798,
+   "dur": 5.0,
+   "ps": "oʧˈɛnta i ˈun mˈil sˌetesjˈɛntos en ʧˈaŋɡo mˈas, o sjˈɛnto βˌAntisjˈete mˈil tɾesjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Día, $108.933. Carrefour, $110.291.",
+   "say": "Día, ciento ocho mil novecientos. Carrefour, ciento diez mil trescientos.",
+   "start": 9.048,
+   "end": 12.927,
+   "dur": 3.879,
+   "ps": "dˈia, sjˈɛnto ˈoʧo mˈil nˌoβesjˈɛntos. kˌarefˈowɾ, sjˈɛnto ðjˈes mˈil tɾesjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en ChangoMás, los 15 están en oferta.",
+   "say": "Pero ojo: en ChangoMás, los quince están en oferta.",
+   "gap": 0.25,
+   "start": 13.147,
+   "end": 15.935,
+   "dur": 2.788,
+   "ps": "pˌeɾo ˈoxo: en ʧˈaŋɡo mˈas, los kˈinse estˈan en ofˈeɾta."
+  },
+  {
+   "k": "b2",
+   "sub": "Diez desde el miércoles, cinco desde hoy. El martes: $116.332.",
+   "say": "Diez desde el miércoles, cinco desde hoy. El martes: ciento dieciséis mil trescientos.",
+   "start": 16.185,
+   "end": 20.844,
+   "dur": 4.658,
+   "ps": "djˈes ðˌesðe el mjˈeɾkoles, sˈinko ðˌesðe ˈoɪ. el mˈaɾtes: sjˈɛnto ðjˌesisˈeis mˈil tɾesjˈɛntos."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $45.594. En un año, $547.130.",
+   "say": "Por mes son cuarenta y cinco mil seiscientos. En un año, quinientos cuarenta y siete mil.",
+   "start": 21.064,
+   "end": 25.845,
+   "dur": 4.782,
+   "ps": "poɾ mˈes sˈon kwaɾˈɛnta i sˈinko mˈil sAsjˈɛntos. en ˈun ˈaɲo, kinjˈɛntos kwaɾˈɛnta i sjˈete mˈil."
+  }
+ ]
+}

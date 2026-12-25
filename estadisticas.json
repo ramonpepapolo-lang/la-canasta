@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-25 14:42",
+ "when_utc": "2026-12-25 15:08",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -20,7 +20,7 @@
   "source": "public pages",
   "subscribers_text": "913",
   "views_total_text": "271,709",
-  "views_sum_of_videos": 132278,
+  "views_sum_of_videos": 132282,
   "videos": 91,
   "list": [
    {
@@ -1062,7 +1062,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 20523,
+    "views": 20527,
     "views_exact": true,
     "likes": 13,
     "comments": null

@@ -1,0 +1,71 @@
+{
+ "total": 30.484,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Misma cocina: fideos, harina, pan rallado y aceite.",
+   "say": "Misma cocina: fideos, harina, pan rallado y aceite.",
+   "start": 0.12,
+   "end": 3.089,
+   "dur": 2.969,
+   "ps": "mˈisma kosˈina: fiðˈeos, aɾˈina, pˈan raʃˈaðo i asˈAte."
+  },
+  {
+   "k": "h2",
+   "sub": "$76.120 en Día. $88.569 en Jumbo.",
+   "say": "Setenta y seis mil ciento veinte en Día. Ochenta y ocho mil quinientos sesenta y nueve en Jumbo.",
+   "gap": 0.3,
+   "start": 3.289,
+   "end": 8.534,
+   "dur": 5.245,
+   "ps": "setˈɛnta i sˈAs mˈil sjˈɛnto βˈAnte en dˈia. oʧˈɛnta i ˈoʧo mˈil kinjˈɛntos sesˈɛnta i nwˈeβe en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "25 productos, mismo código de barras.",
+   "say": "Veinticinco productos, mismo código de barras.",
+   "start": 8.834,
+   "end": 11.417,
+   "dur": 2.583,
+   "ps": "bˌAntisˈinko pɾoðˈuktos, mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "w2",
+   "sub": "ChangoMás $83.165. Carrefour $84.707.",
+   "say": "ChangoMás, ochenta y tres mil. Carrefour, ochenta y cuatro mil setecientos.",
+   "start": 11.617,
+   "end": 15.848,
+   "dur": 4.23,
+   "ps": "ʧˈaŋɡo mˈas, oʧˈɛnta i tɾˈes mˈil. kˌarefˈowɾ, oʧˈɛnta i kwˈatɾo mˈil sˌetesjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer el más barato era ChangoMás.",
+   "say": "Pero ojo: ayer el más barato era ChangoMás.",
+   "gap": 0.25,
+   "start": 16.048,
+   "end": 18.511,
+   "dur": 2.463,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ el mˈas βaɾˈato ˈeɾa ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy cortó 12 ofertas y subió $8.692 en un día.",
+   "say": "Hoy cortó doce ofertas, y subió ocho mil seiscientos noventa y dos pesos en un día.",
+   "start": 18.761,
+   "end": 23.469,
+   "dur": 4.709,
+   "ps": "ˈoɪ koɾtˈo ðˈose ofˈeɾtas, i suβjˈo ˈoʧo mˈil sAsjˈɛntos noβˈɛnta i ðˈos pˈesos en ˈun dˈia."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $12.449. Por año, casi $150.000.",
+   "say": "Por mes son doce mil cuatrocientos cuarenta y nueve pesos. Por año, casi ciento cincuenta mil.",
+   "start": 23.669,
+   "end": 28.984,
+   "dur": 5.315,
+   "ps": "poɾ mˈes sˈon dˈose mˈil kwˌatɾosjˈɛntos kwaɾˈɛnta i nwˈeβe pˈesos. poɾ ˈaɲo, kˈasi sjˈɛnto sinkwˈɛnta mˈil."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-26 14:26",
+ "when_utc": "2026-12-26 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,7 +19,7 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "272,792",
+  "views_total_text": "272,401",
   "views_sum_of_videos": 132982,
   "videos": 91,
   "list": [
@@ -524,7 +524,7 @@
     "published": "2026-11-25",
     "views": 33,
     "views_exact": true,
-    "likes": 263,
+    "likes": 2,
     "comments": null
    },
    {
@@ -740,7 +740,7 @@
     "published": "2026-11-15",
     "views": 34,
     "views_exact": true,
-    "likes": 587,
+    "likes": 2,
     "comments": null
    },
    {

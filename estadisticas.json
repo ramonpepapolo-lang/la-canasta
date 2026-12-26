@@ -1,15 +1,15 @@
 {
- "when_utc": "2026-12-25 15:08",
+ "when_utc": "2026-12-26 14:26",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6414,
-  "/": 6046,
-  "/precios/": 43,
+  "TOTAL": 6436,
+  "/": 6062,
+  "/precios/": 45,
   "/canastas/": 33,
   "/app/": 13,
-  "/informes.html": 76,
+  "/informes.html": 77,
   "/metodo.html": 46,
   "/articulos.html": 17,
   "/ramon-pepa.html": 36,
@@ -18,9 +18,9 @@
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "913",
-  "views_total_text": "271,709",
-  "views_sum_of_videos": 132282,
+  "subscribers_text": "912",
+  "views_total_text": "272,792",
+  "views_sum_of_videos": 132982,
   "videos": 91,
   "list": [
    {
@@ -30,7 +30,7 @@
     "player_status": null,
     "title": "Scan a product, find the cheapest supermarket in Argentina | Free app",
     "published": "2026-12-24",
-    "views": 5,
+    "views": 4,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -54,7 +54,7 @@
     "player_status": null,
     "title": "Mismo café y cacao: $34.319 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-23",
-    "views": 44,
+    "views": 46,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -66,7 +66,7 @@
     "player_status": null,
     "title": "Mismos 21 dulces de la merienda: $18.838 más caros en Jumbo que en Día",
     "published": "2026-12-22",
-    "views": 36,
+    "views": 38,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -78,7 +78,7 @@
     "player_status": null,
     "title": "Misma mesa de Nochebuena: $23.895 más cara en Jumbo que en Carrefour",
     "published": "2026-12-21",
-    "views": 22,
+    "views": 23,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -126,7 +126,7 @@
     "player_status": null,
     "title": "Misma higiene personal: $29.327 más cara en Jumbo que en Día",
     "published": "2026-12-19",
-    "views": 60,
+    "views": 62,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -162,7 +162,7 @@
     "player_status": null,
     "title": "Misma alacena: $13.085 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-18",
-    "views": 21,
+    "views": 22,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -524,7 +524,7 @@
     "published": "2026-11-25",
     "views": 33,
     "views_exact": true,
-    "likes": 2,
+    "likes": 263,
     "comments": null
    },
    {
@@ -740,7 +740,7 @@
     "published": "2026-11-15",
     "views": 34,
     "views_exact": true,
-    "likes": 2,
+    "likes": 587,
     "comments": null
    },
    {
@@ -1040,7 +1040,7 @@
     "published": "2026-10-29",
     "views": 11369,
     "views_exact": true,
-    "likes": 743,
+    "likes": 742,
     "comments": 2
    },
    {
@@ -1062,9 +1062,9 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 20527,
+    "views": 20903,
     "views_exact": true,
-    "likes": 13,
+    "likes": 14,
     "comments": null
    },
    {
@@ -1110,7 +1110,7 @@
     "player_status": null,
     "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
     "published": "2026-10-28",
-    "views": 29302,
+    "views": 29619,
     "views_exact": true,
     "likes": 8,
     "comments": 2

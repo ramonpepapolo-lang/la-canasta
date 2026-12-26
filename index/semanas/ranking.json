@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-22",
-   "2026-12-25"
+   "2026-12-26"
   ],
-  "days_of_data": 4,
-  "n_products": 352,
+  "days_of_data": 5,
+  "n_products": 328,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1531056.57,
+    "total": 1421625.98,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1594407.15,
-    "pct": 4.14
+    "total": 1467341.05,
+    "pct": 3.22
    },
    {
     "shop": "Carrefour",
-    "total": 1645172.9,
-    "pct": 7.45
+    "total": 1523694.14,
+    "pct": 7.18
    },
    {
     "shop": "Jumbo",
-    "total": 1812558.0,
-    "pct": 18.39
+    "total": 1676635.0,
+    "pct": 17.94
    }
   ],
   "cheapest_count": {
-   "Carrefour": 72,
+   "Carrefour": 65,
    "Jumbo": 8,
-   "ChangoMas": 210,
-   "Dia": 90
+   "ChangoMas": 191,
+   "Dia": 92
   },
   "examples": [
    {
@@ -51,22 +51,22 @@
     "pct": 81.1
    },
    {
-    "ean": "7509552902112",
-    "name": "Shampoo Elvive Hidra Hialuronico 200ml",
-    "low_shop": "Dia",
-    "low": 4794.0,
-    "high_shop": "Jumbo",
-    "high": 8600.0,
-    "pct": 79.4
+    "ean": "7790704167637",
+    "name": "Vino Tinto Suter Malbec 750ml",
+    "low_shop": "ChangoMas",
+    "low": 2945.69,
+    "high_shop": "Dia",
+    "high": 5259.0,
+    "pct": 78.5
    },
    {
-    "ean": "7460123477616",
-    "name": "Sazonador Maggi Completo Pimienta 180 G",
-    "low_shop": "Carrefour",
-    "low": 4323.0,
+    "ean": "7891515629458",
+    "name": "Nuggets De Pollo Sadia Nuggetsaurio 400 G",
+    "low_shop": "Dia",
+    "low": 4548.0,
     "high_shop": "Jumbo",
-    "high": 7750.0,
-    "pct": 79.3
+    "high": 8050.0,
+    "pct": 77.0
    }
   ]
  },

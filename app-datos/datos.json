@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25",
- "previous": "2026-12-24",
+ "date": "2026-12-26",
+ "previous": "2026-12-25",
  "index": {
-  "date": "2026-12-25",
-  "paid": 97.299,
-  "regular": 99.896,
-  "day_change": -1.48,
-  "days_of_data": 63,
+  "date": "2026-12-26",
+  "paid": 98.968,
+  "regular": 99.899,
+  "day_change": 1.72,
+  "days_of_data": 64,
   "series": [
    [
     "2026-10-24",
@@ -322,18 +322,23 @@
     "2026-12-25",
     97.299,
     99.896
+   ],
+   [
+    "2026-12-26",
+    98.968,
+    99.899
    ]
   ],
   "mode": "week",
-  "week_paid": -0.22,
-  "week_regular": 0.61,
+  "week_paid": -0.21,
+  "week_regular": 0.5,
   "now": [
-   "2026-12-19",
-   "2026-12-25"
+   "2026-12-20",
+   "2026-12-26"
   ],
   "before": [
-   "2026-12-12",
-   "2026-12-18"
+   "2026-12-13",
+   "2026-12-19"
   ]
  },
  "ranking": {
@@ -341,207 +346,252 @@
   "label_en": "Week of 22 to 28 December 2026",
   "days": [
    "2026-12-22",
-   "2026-12-25"
+   "2026-12-26"
   ],
-  "n_products": 352,
+  "n_products": 328,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1531056.57,
+    "total": 1421625.98,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1594407.15,
-    "pct": 4.14
+    "total": 1467341.05,
+    "pct": 3.22
    },
    {
     "shop": "Carrefour",
-    "total": 1645172.9,
-    "pct": 7.45
+    "total": 1523694.14,
+    "pct": 7.18
    },
    {
     "shop": "Jumbo",
-    "total": 1812558.0,
-    "pct": 18.39
+    "total": 1676635.0,
+    "pct": 17.94
    }
   ]
  },
  "down": [
   {
-   "shop": "Dia",
-   "name": "Edulcorante Stevia Hileret 40 Gr.",
-   "type": "edulcorante",
-   "before": 3830.0,
-   "now": 2360.0,
-   "pct": -38.4,
-   "why": "list_down"
+   "shop": "Carrefour",
+   "name": "Alfajor triple Milka Oreo 61 g.",
+   "type": "alfajor",
+   "before": 1903.15,
+   "now": 2239.0,
+   "pct": 17.6,
+   "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Esponja Lisa Mortimer 1 Ud.",
-   "type": "esponja",
-   "before": 1105.0,
-   "now": 740.0,
-   "pct": -33.0,
-   "why": "list_down"
+   "shop": "Jumbo",
+   "name": "Lechuga Capuchina Por Kg",
+   "type": "lechuga",
+   "before": 3299.0,
+   "now": 3999.0,
+   "pct": 21.2,
+   "why": "price"
   },
   {
-   "shop": "Dia",
-   "name": "Limpiador Líquido Pisos Procenex Lavanda 900 Ml.",
-   "type": "limpiador_piso",
-   "before": 2790.0,
-   "now": 1950.0,
-   "pct": -30.1,
-   "why": "list_down"
+   "shop": "Jumbo",
+   "name": "Lechuga Francesa Por Kg",
+   "type": "lechuga",
+   "before": 4299.0,
+   "now": 5299.0,
+   "pct": 23.3,
+   "why": "price"
   },
   {
-   "shop": "Dia",
-   "name": "Limpiador Líquido para Pisos Procenex Marina 900 Ml.",
-   "type": "limpiador_piso",
-   "before": 2790.0,
-   "now": 1950.0,
-   "pct": -30.1,
-   "why": "list_down"
+   "shop": "Carrefour",
+   "name": "Suprema de pollo al vacio Que Rico x kg",
+   "type": "suprema",
+   "before": 17999.0,
+   "now": 22500.0,
+   "pct": 25.0,
+   "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Galletitas Paseo Salvado 300 Gr.",
-   "type": "galletitas",
-   "before": 2599.0,
-   "now": 1820.0,
-   "pct": -30.0,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Papas Fritas Lays Clásicas 85 Gr.",
-   "type": "papas_fritas",
-   "before": 4200.0,
-   "now": 2940.0,
-   "pct": -30.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Vino Tinto Alamos Malbec 750 Ml.",
-   "type": "vino",
-   "before": 11265.0,
-   "now": 7990.0,
-   "pct": -29.1,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Puré de Tomate La Campagnola 520 Gr.",
-   "type": "pure_tomate",
-   "before": 1475.0,
-   "now": 1055.0,
-   "pct": -28.5,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Ñoquis DIA 1 Kg.",
-   "type": "noquis",
-   "before": 3900.0,
-   "now": 2800.0,
-   "pct": -28.2,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Sal Fina en Paquete Celusal 500 Gr.",
-   "type": "sal",
-   "before": 1800.0,
-   "now": 1340.0,
-   "pct": -25.6,
-   "why": "list_down"
+   "shop": "Carrefour",
+   "name": "Alfajor triple Terrabusi clásico 70 g.",
+   "type": "alfajor",
+   "before": 1903.15,
+   "now": 2400.0,
+   "pct": 26.1,
+   "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
    "name": "Alfajor Bon O Bon Blanco 40 G",
    "type": "alfajor",
-   "before": 1519.0,
-   "now": 1139.25,
-   "pct": -25.0,
-   "why": "promo_start"
+   "before": 1139.25,
+   "now": 1519.0,
+   "pct": 33.3,
+   "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
    "name": "Alfajor Bon O Bon Negro 40 G",
    "type": "alfajor",
-   "before": 1519.0,
-   "now": 1139.25,
-   "pct": -25.0,
-   "why": "promo_start"
+   "before": 1139.25,
+   "now": 1519.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse 42 G",
+   "type": "alfajor",
+   "before": 1296.75,
+   "now": 1729.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse Triple 55 G",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Oreo Triple 61 G",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Oreo Triple 56g",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Blanco Triple 60 G",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
   }
  ],
  "up": [
   {
    "shop": "Carrefour",
-   "name": "Queso cremoso Bulnez 300 grs",
-   "type": "queso_cremoso",
-   "before": 2779.0,
-   "now": 3590.0,
-   "pct": 29.2,
+   "name": "Ketchup La Campagnola 250 g.",
+   "type": "ketchup",
+   "before": 1200.0,
+   "now": 2000.0,
+   "pct": 66.7,
    "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Esponja Multiondas Mapa Virulana 1 Ud.",
-   "type": "esponja",
-   "before": 880.0,
-   "now": 1020.0,
-   "pct": 15.9,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Papa Colorada x 1 Kg",
+   "type": "papa",
+   "before": 3999.0,
+   "now": 5499.0,
+   "pct": 37.5,
+   "why": "price"
   },
   {
-   "shop": "Dia",
-   "name": "Esponja Virulana 1 Ud.",
-   "type": "esponja",
-   "before": 820.0,
-   "now": 945.0,
-   "pct": 15.2,
-   "why": "promo_end"
+   "shop": "Jumbo",
+   "name": "Papa Malla Fraccionada 1 Kg Papín Blanco Fraccionado 1 Kg",
+   "type": "papa",
+   "before": 3999.0,
+   "now": 5499.0,
+   "pct": 37.5,
+   "why": "price"
   },
   {
-   "shop": "Dia",
-   "name": "Esponja Virulana Fibra Extra Duración 1 Ud.",
-   "type": "esponja",
-   "before": 600.0,
-   "now": 690.0,
-   "pct": 15.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Cacao en Polvo Menos Azucar Nesquik 150 Gr.",
-   "type": "cacao",
-   "before": 3200.0,
-   "now": 3590.0,
-   "pct": 12.2,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Spaghetti Rina Matarazzo 500 Gr.",
-   "type": "fideos",
-   "before": 2850.0,
-   "now": 3040.0,
-   "pct": 6.7,
+   "shop": "ChangoMas",
+   "name": "Alfajor Bon O Bon Blanco 40 G",
+   "type": "alfajor",
+   "before": 1139.25,
+   "now": 1519.0,
+   "pct": 33.3,
    "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
-   "name": "Papa 500 G",
-   "type": "papa",
-   "before": 1349.25,
-   "now": 1424.25,
-   "pct": 5.6,
-   "why": "list_up"
+   "name": "Alfajor Bon O Bon Negro 40 G",
+   "type": "alfajor",
+   "before": 1139.25,
+   "now": 1519.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse 42 G",
+   "type": "alfajor",
+   "before": 1296.75,
+   "now": 1729.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Mousse Triple 55 G",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Milka Oreo Triple 61 G",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Oreo Triple 56g",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Blanco Triple 60 G",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Con Maní Triple 60 G",
+   "type": "alfajor",
+   "before": 1799.25,
+   "now": 2399.0,
+   "pct": 33.3,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Alfajor Shot Pasta De Maní 44 G",
+   "type": "alfajor",
+   "before": 1274.25,
+   "now": 1699.0,
+   "pct": 33.3,
+   "why": "promo_end"
   }
  ],
- "n_down": 283,
- "n_up": 7
+ "n_down": 0,
+ "n_up": 265
 }

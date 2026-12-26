@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -354,8 +354,8 @@
        "fixed": false,
        "unit_price": 3299.0,
        "cost": 824.75,
-       "name": "Lechuga Mantecosa Organica X Unid",
-       "sku_id": "347962",
+       "name": "Lechuga Criolla Orgánica X Unidad",
+       "sku_id": "347978",
        "promo": false
       },
       {
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 16760.35,
+     "total": 17157.82,
      "complete": false,
      "missing": [
       "pan",
@@ -517,21 +517,21 @@
        "ing": "vino",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 4629.0,
-       "cost": 1157.25,
+       "unit_price": 6172.0,
+       "cost": 1543.0,
        "name": "Vino Tinto Nampe Malbec 750 Ml",
        "sku_id": "23050",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3674.25,
-       "cost": 1837.12,
-       "name": "Cerveza Rubia Andes Oro 1l",
-       "sku_id": "244066",
-       "promo": true
+       "unit_price": 3697.67,
+       "cost": 1848.84,
+       "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
+       "sku_id": "244065",
+       "promo": false
       },
       {
        "ing": "gaseosa",
@@ -547,20 +547,20 @@
        "ing": "chimichurri",
        "qty": 1,
        "fixed": true,
-       "unit_price": 3539.25,
-       "cost": 3539.25,
-       "name": "Salsa Dos Anclas Chimichurri 375g",
-       "sku_id": "174643",
-       "promo": true
+       "unit_price": 1569.0,
+       "cost": 1569.0,
+       "name": "Mix Para Chimichurri Alicante 25g",
+       "sku_id": "252327",
+       "promo": false
       },
       {
        "ing": "sal_gruesa",
        "qty": 1,
        "fixed": true,
-       "unit_price": 1116.75,
-       "cost": 1116.75,
-       "name": "Sal Gruesa Dos Anclas 500g",
-       "sku_id": "250393",
+       "unit_price": 1146.75,
+       "cost": 1146.75,
+       "name": "Sal Gruesa Dos Anclas 500 Gr",
+       "sku_id": "15028",
        "promo": true
       }
      ],
@@ -568,10 +568,10 @@
       "pan",
       "lechuga"
      ],
-     "fixed_total": 4656.0
+     "fixed_total": 2715.75
     },
     "Dia": {
-     "total": 16980.15,
+     "total": 17004.15,
      "complete": false,
      "missing": [
       "pan"
@@ -648,8 +648,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 5790.0,
-       "cost": 694.8,
+       "unit_price": 5990.0,
+       "cost": 718.8,
        "name": "Tomate Redondo x Kg.",
        "sku_id": "90127",
        "promo": false
@@ -732,12 +732,12 @@
     }
    },
    "ranking": [
+    "ChangoMas",
     "Carrefour",
     "Dia",
-    "Jumbo",
-    "ChangoMas"
+    "Jumbo"
    ],
-   "cheapest": "Carrefour",
+   "cheapest": "ChangoMas",
    "common": [
     "asado_tira",
     "vacio",
@@ -1259,7 +1259,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 36583.98,
+     "total": 41034.97,
      "complete": false,
      "missing": [
       "naranja",
@@ -1291,11 +1291,11 @@
        "ing": "yogur",
        "qty": 1,
        "fixed": false,
-       "unit_price": 9958.5,
-       "cost": 9958.5,
+       "unit_price": 13278.0,
+       "cost": 13278.0,
        "name": "Yogur Cremoso Milkaut Natural 500g",
        "sku_id": "253763",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "huevos",
@@ -1321,11 +1321,11 @@
        "ing": "atun",
        "qty": 2,
        "fixed": false,
-       "unit_price": 1199.25,
-       "cost": 2398.5,
+       "unit_price": 1599.0,
+       "cost": 3198.0,
        "name": "Atún Aliada Desmenuzado Al Natural 170g",
        "sku_id": "171968",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "lentejas",
@@ -1341,10 +1341,10 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1311.75,
-       "cost": 655.88,
-       "name": "Arroz Check Largo Fino 1 Kg",
-       "sku_id": "16210",
+       "unit_price": 1459.0,
+       "cost": 729.5,
+       "name": "Arroz Largo Fino Lucchetti 1 Kg",
+       "sku_id": "213741",
        "promo": true
       },
       {
@@ -1443,10 +1443,10 @@
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3006.75,
-       "cost": 1503.38,
-       "name": "Yerba Mate Chamigo Sin Tacc 1kg",
-       "sku_id": "171418",
+       "unit_price": 3523.5,
+       "cost": 1761.75,
+       "name": "Yerba Mate La Tranquera Tradicional 500g",
+       "sku_id": "159072",
        "promo": true
       }
      ],
@@ -1457,7 +1457,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 35007.88,
+     "total": 35147.88,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1586,8 +1586,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 5790.0,
-       "cost": 4053.0,
+       "unit_price": 5990.0,
+       "cost": 4193.0,
        "name": "Tomate Redondo x Kg.",
        "sku_id": "90127",
        "promo": false
@@ -1785,7 +1785,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 44031.65,
+     "total": 44211.65,
      "complete": false,
      "missing": [
       "pollo"
@@ -1922,10 +1922,10 @@
        "ing": "galletitas",
        "qty": 3,
        "fixed": false,
-       "unit_price": 890.0,
-       "cost": 2670.0,
-       "name": "Galletitas de salvado La Providencia 120 g.",
-       "sku_id": "24249",
+       "unit_price": 950.0,
+       "cost": 2850.0,
+       "name": "Galletitas Polvorita vainilla rellenas frutilla 81 g.",
+       "sku_id": "118025",
        "promo": false
       },
       {
@@ -2165,7 +2165,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 43591.37,
+     "total": 44362.11,
      "complete": false,
      "missing": [
       "queso"
@@ -2186,21 +2186,21 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1311.75,
-       "cost": 655.88,
-       "name": "Arroz Check Largo Fino 1 Kg",
-       "sku_id": "16210",
+       "unit_price": 1459.0,
+       "cost": 729.5,
+       "name": "Arroz Largo Fino Lucchetti 1 Kg",
+       "sku_id": "213741",
        "promo": true
       },
       {
        "ing": "pure_tomate",
        "qty": 2,
        "fixed": false,
-       "unit_price": 749.25,
-       "cost": 1498.5,
+       "unit_price": 999.0,
+       "cost": 1998.0,
        "name": "Puré De Tomate Check 520g",
        "sku_id": "35701",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "huevos",
@@ -2236,10 +2236,10 @@
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3006.75,
-       "cost": 1503.38,
-       "name": "Yerba Mate Chamigo Sin Tacc 1kg",
-       "sku_id": "171418",
+       "unit_price": 3523.5,
+       "cost": 1761.75,
+       "name": "Yerba Mate La Tranquera Tradicional 500g",
+       "sku_id": "159072",
        "promo": true
       },
       {
@@ -2306,11 +2306,11 @@
        "ing": "galletitas",
        "qty": 3,
        "fixed": false,
-       "unit_price": 989.25,
-       "cost": 2967.75,
-       "name": "Galletitas Kukinas Vainilla 180g",
-       "sku_id": "170277",
-       "promo": true
+       "unit_price": 969.0,
+       "cost": 2907.0,
+       "name": "Galletitas Traviata Clásicas 108g",
+       "sku_id": "222427",
+       "promo": false
       },
       {
        "ing": "aceite",
@@ -2355,7 +2355,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 42118.3,
+     "total": 42799.3,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2494,10 +2494,10 @@
        "ing": "galletitas",
        "qty": 3,
        "fixed": false,
-       "unit_price": 890.0,
-       "cost": 2670.0,
-       "name": "Galletitas Rellenas DIA Vainilla 97 Gr.",
-       "sku_id": "168119",
+       "unit_price": 1117.0,
+       "cost": 3351.0,
+       "name": "Galletitas Vainilla Kukinas 180 Gr.",
+       "sku_id": "305318",
        "promo": false
       },
       {
@@ -2546,12 +2546,12 @@
     }
    },
    "ranking": [
-    "Dia",
     "Jumbo",
-    "ChangoMas",
-    "Carrefour"
+    "Dia",
+    "Carrefour",
+    "ChangoMas"
    ],
-   "cheapest": "Dia",
+   "cheapest": "Jumbo",
    "common": [
     "fideos",
     "arroz",

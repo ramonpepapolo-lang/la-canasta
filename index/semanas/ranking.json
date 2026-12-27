@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2026-12-22",
-   "2026-12-26"
+   "2026-12-27"
   ],
-  "days_of_data": 5,
-  "n_products": 328,
+  "days_of_data": 6,
+  "n_products": 335,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1421625.98,
+    "total": 1449797.45,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1467341.05,
-    "pct": 3.22
+    "total": 1495705.82,
+    "pct": 3.17
    },
    {
     "shop": "Carrefour",
-    "total": 1523694.14,
-    "pct": 7.18
+    "total": 1550986.57,
+    "pct": 6.98
    },
    {
     "shop": "Jumbo",
-    "total": 1676635.0,
-    "pct": 17.94
+    "total": 1708326.0,
+    "pct": 17.83
    }
   ],
   "cheapest_count": {
-   "Carrefour": 65,
+   "Carrefour": 67,
    "Jumbo": 8,
-   "ChangoMas": 191,
-   "Dia": 92
+   "ChangoMas": 193,
+   "Dia": 95
   },
   "examples": [
    {
@@ -51,22 +51,22 @@
     "pct": 81.1
    },
    {
+    "ean": "7460123477616",
+    "name": "Sazonador Maggi Completo Pimienta 180 G",
+    "low_shop": "Carrefour",
+    "low": 4323.0,
+    "high_shop": "Jumbo",
+    "high": 7750.0,
+    "pct": 79.3
+   },
+   {
     "ean": "7790704167637",
     "name": "Vino Tinto Suter Malbec 750ml",
     "low_shop": "ChangoMas",
-    "low": 2945.69,
+    "low": 2937.64,
     "high_shop": "Dia",
     "high": 5259.0,
-    "pct": 78.5
-   },
-   {
-    "ean": "7891515629458",
-    "name": "Nuggets De Pollo Sadia Nuggetsaurio 400 G",
-    "low_shop": "Dia",
-    "low": 4548.0,
-    "high_shop": "Jumbo",
-    "high": 8050.0,
-    "pct": 77.0
+    "pct": 79.0
    }
   ]
  },

@@ -3,35 +3,35 @@
  "complete": false,
  "full_month": true,
  "method": "average",
- "inflation": 0.15,
+ "inflation": 0.14,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.05,
+ "inflation_other": -0.03,
  "inflation_core": 1.1,
  "base_date": "2026-11-30",
- "end_date": "2026-12-26",
- "days_of_data": 26,
- "prices_collected": 1200267,
+ "end_date": "2026-12-27",
+ "days_of_data": 27,
+ "prices_collected": 1249098,
  "headline": {
   "end_to_end_paid": -0.43,
   "end_to_end_regular": 0.4,
-  "avg_paid": 0.15,
-  "avg_regular": -0.05,
+  "avg_paid": 0.14,
+  "avg_regular": -0.03,
   "avg_paid_core": 1.1,
-  "avg_regular_core": 0.99
+  "avg_regular_core": 1.01
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 2.77
+   "pct": 2.7
   },
   {
    "shop": "ChangoMas",
-   "pct": -6.58
+   "pct": -6.54
   },
   {
    "shop": "Dia",
-   "pct": -0.05
+   "pct": -0.04
   },
   {
    "shop": "Jumbo",
@@ -39,11 +39,11 @@
   },
   {
    "shop": "Cordiez",
-   "pct": 1.67
+   "pct": 1.76
   },
   {
    "shop": "Vea",
-   "pct": 0.08
+   "pct": 0.16
   }
  ],
  "groups": [
@@ -55,7 +55,7 @@
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 2.83
+   "pct": 2.79
   },
   {
    "group": "limpieza",
@@ -63,14 +63,14 @@
    "pct": 2.18
   },
   {
-   "group": "alcohol",
-   "in_headline": true,
-   "pct": 1.32
-  },
-  {
    "group": "azucar",
    "in_headline": true,
-   "pct": 1.21
+   "pct": 1.27
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": 1.11
   },
   {
    "group": "aceites",
@@ -100,17 +100,17 @@
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": -0.87
+   "pct": -0.86
   },
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": -3.36
+   "pct": -3.42
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -3.84
+   "pct": -3.68
   },
   {
    "group": "frutas",
@@ -118,10 +118,10 @@
    "pct": -4.39
   }
  ],
- "products_compared": 3485,
- "products_up": 1149,
- "products_down": 492,
- "products_same": 1844,
+ "products_compared": 3486,
+ "products_up": 1153,
+ "products_down": 493,
+ "products_same": 1840,
  "top_up": [
   {
    "type": "morron",
@@ -142,15 +142,6 @@
    "pct": 87.34
   },
   {
-   "type": "noquis",
-   "type_en": "Gnocchi",
-   "shop": "Carrefour",
-   "name": "Ñoquis Carrefour con papa 500 g.",
-   "before": 1599.2,
-   "now": 2990.0,
-   "pct": 86.97
-  },
-  {
    "type": "shampoo",
    "type_en": "Shampoo",
    "shop": "Cordiez",
@@ -167,6 +158,15 @@
    "before": 4394.5,
    "now": 8139.0,
    "pct": 85.21
+  },
+  {
+   "type": "tostadas",
+   "type_en": "Toasts",
+   "shop": "Carrefour",
+   "name": "Tostadas Criollitas clásicas 195 g.",
+   "before": 1422.85,
+   "now": 2600.0,
+   "pct": 82.73
   }
  ],
  "top_down": [
@@ -406,6 +406,13 @@
    "regular": 99.899,
    "paid7": 98.941,
    "regular7": 99.826
+  },
+  {
+   "date": "2026-12-27",
+   "paid": 98.969,
+   "regular": 99.904,
+   "paid7": 98.974,
+   "regular7": 99.849
   }
  ]
 }

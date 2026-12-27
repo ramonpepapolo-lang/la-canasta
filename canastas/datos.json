@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,12 +93,12 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 16904.81,
+     "total": 17939.81,
      "complete": false,
      "missing": [
-      "carbon"
+      "pan"
      ],
-     "kcal": 2961,
+     "kcal": 2696,
      "items": [
       {
        "ing": "asado_tira",
@@ -144,17 +144,17 @@
        "ing": "pan",
        "qty": 0.1,
        "fixed": false,
-       "unit_price": 72000.0,
-       "cost": 7200.0,
-       "name": "Pan frances Schar sin tacc 100 grs",
-       "sku_id": "157132",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "missing": true
+       "unit_price": 1725.0,
+       "cost": 1035.0,
+       "name": "Carbon vegetal asados x 4 kg",
+       "sku_id": "123760",
+       "promo": false
       },
       {
        "ing": "provoleta",
@@ -248,12 +248,12 @@
       }
      ],
      "lacks": [
-      "carbon"
+      "pan"
      ],
      "fixed_total": 3065.0
     },
     "Jumbo": {
-     "total": 18074.93,
+     "total": 19044.83,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 17157.82,
+     "total": 18226.3,
      "complete": false,
      "missing": [
       "pan",
@@ -425,11 +425,11 @@
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 15569.1,
-       "cost": 4670.73,
-       "name": "Asado De Tira De Novillito 1 Kg",
-       "sku_id": "112394",
-       "promo": true
+       "unit_price": 12799.0,
+       "cost": 3839.7,
+       "name": "Asado Carnicero De Novillito 1kg",
+       "sku_id": "38221",
+       "promo": false
       },
       {
        "ing": "vacio",
@@ -445,20 +445,20 @@
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 9892.5,
-       "cost": 1187.1,
-       "name": "Chorizo En Gancho Alma Criolla 1kg",
-       "sku_id": "216353",
+       "unit_price": 12450.0,
+       "cost": 1494.0,
+       "name": "Chorizo Al Vacio Santa Rita 400g",
+       "sku_id": "141115",
        "promo": true
       },
       {
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "unit_price": 8316.75,
-       "cost": 499.0,
-       "name": "Morcilla Tradicional Campo Austral Al Vacío 400 Gr",
-       "sku_id": "161131",
+       "unit_price": 8692.5,
+       "cost": 521.55,
+       "name": "Morcilla Atada Al Vacio Santa Rita 400 Gr",
+       "sku_id": "111624",
        "promo": true
       },
       {
@@ -481,10 +481,10 @@
        "ing": "provoleta",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 31061.84,
-       "cost": 2484.95,
-       "name": "Queso Provoleta Doña Aurora 190 G",
-       "sku_id": "216375",
+       "unit_price": 32996.59,
+       "cost": 2639.73,
+       "name": "Queso Provoleta Formagge Mediterránea 220 G",
+       "sku_id": "221643",
        "promo": true
       },
       {
@@ -527,10 +527,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3697.67,
-       "cost": 1848.84,
-       "name": "Cerveza Rubia Quilmes Bajocero 473 Ml",
-       "sku_id": "244065",
+       "unit_price": 4769.0,
+       "cost": 2384.5,
+       "name": "Cerveza Clasica Quilmes Retornable 1 L",
+       "sku_id": "545",
        "promo": false
       },
       {
@@ -547,20 +547,20 @@
        "ing": "chimichurri",
        "qty": 1,
        "fixed": true,
-       "unit_price": 1569.0,
-       "cost": 1569.0,
-       "name": "Mix Para Chimichurri Alicante 25g",
-       "sku_id": "252327",
+       "unit_price": 1539.0,
+       "cost": 1539.0,
+       "name": "Condimento Chimichurri Alicante 25gr",
+       "sku_id": "165514",
        "promo": false
       },
       {
        "ing": "sal_gruesa",
        "qty": 1,
        "fixed": true,
-       "unit_price": 1146.75,
-       "cost": 1146.75,
-       "name": "Sal Gruesa Dos Anclas 500 Gr",
-       "sku_id": "15028",
+       "unit_price": 1116.75,
+       "cost": 1116.75,
+       "name": "Sal Gruesa Dos Anclas 500g",
+       "sku_id": "250393",
        "promo": true
       }
      ],
@@ -568,10 +568,10 @@
       "pan",
       "lechuga"
      ],
-     "fixed_total": 2715.75
+     "fixed_total": 2655.75
     },
     "Dia": {
-     "total": 17004.15,
+     "total": 18202.15,
      "complete": false,
      "missing": [
       "pan"
@@ -743,6 +743,7 @@
     "vacio",
     "chorizo",
     "morcilla",
+    "carbon",
     "provoleta",
     "tomate",
     "cebolla",
@@ -2355,7 +2356,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 42799.3,
+     "total": 42358.3,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2494,11 +2495,11 @@
        "ing": "galletitas",
        "qty": 3,
        "fixed": false,
-       "unit_price": 1117.0,
-       "cost": 3351.0,
-       "name": "Galletitas Vainilla Kukinas 180 Gr.",
-       "sku_id": "305318",
-       "promo": false
+       "unit_price": 970.0,
+       "cost": 2910.0,
+       "name": "Galletitas Crackers Clásicas Cuquets 330 Gr.",
+       "sku_id": "133971",
+       "promo": true
       },
       {
        "ing": "aceite",
@@ -2546,12 +2547,12 @@
     }
    },
    "ranking": [
-    "Jumbo",
     "Dia",
+    "Jumbo",
     "Carrefour",
     "ChangoMas"
    ],
-   "cheapest": "Jumbo",
+   "cheapest": "Dia",
    "common": [
     "fideos",
     "arroz",

@@ -1,12 +1,12 @@
 {
- "date": "2026-12-26",
- "previous": "2026-12-25",
+ "date": "2026-12-27",
+ "previous": "2026-12-26",
  "index": {
-  "date": "2026-12-26",
-  "paid": 98.968,
-  "regular": 99.899,
-  "day_change": 1.72,
-  "days_of_data": 64,
+  "date": "2026-12-27",
+  "paid": 98.969,
+  "regular": 99.904,
+  "day_change": 0.0,
+  "days_of_data": 65,
   "series": [
    [
     "2026-10-24",
@@ -327,18 +327,23 @@
     "2026-12-26",
     98.968,
     99.899
+   ],
+   [
+    "2026-12-27",
+    98.969,
+    99.904
    ]
   ],
   "mode": "week",
-  "week_paid": -0.21,
-  "week_regular": 0.5,
+  "week_paid": -0.25,
+  "week_regular": 0.35,
   "now": [
-   "2026-12-20",
-   "2026-12-26"
+   "2026-12-21",
+   "2026-12-27"
   ],
   "before": [
-   "2026-12-13",
-   "2026-12-19"
+   "2026-12-14",
+   "2026-12-20"
   ]
  },
  "ranking": {
@@ -346,252 +351,81 @@
   "label_en": "Week of 22 to 28 December 2026",
   "days": [
    "2026-12-22",
-   "2026-12-26"
+   "2026-12-27"
   ],
-  "n_products": 328,
+  "n_products": 335,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1421625.98,
+    "total": 1449797.45,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1467341.05,
-    "pct": 3.22
+    "total": 1495705.82,
+    "pct": 3.17
    },
    {
     "shop": "Carrefour",
-    "total": 1523694.14,
-    "pct": 7.18
+    "total": 1550986.57,
+    "pct": 6.98
    },
    {
     "shop": "Jumbo",
-    "total": 1676635.0,
-    "pct": 17.94
+    "total": 1708326.0,
+    "pct": 17.83
    }
   ]
  },
  "down": [
   {
    "shop": "Carrefour",
-   "name": "Alfajor triple Milka Oreo 61 g.",
-   "type": "alfajor",
-   "before": 1903.15,
-   "now": 2239.0,
-   "pct": 17.6,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Lechuga Capuchina Por Kg",
-   "type": "lechuga",
-   "before": 3299.0,
-   "now": 3999.0,
-   "pct": 21.2,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Lechuga Francesa Por Kg",
-   "type": "lechuga",
-   "before": 4299.0,
-   "now": 5299.0,
-   "pct": 23.3,
-   "why": "price"
+   "name": "Ñoquis Carrefour con papa 500 g.",
+   "type": "noquis",
+   "before": 2990.0,
+   "now": 2392.0,
+   "pct": -20.0,
+   "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Suprema de pollo al vacio Que Rico x kg",
-   "type": "suprema",
-   "before": 17999.0,
-   "now": 22500.0,
-   "pct": 25.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Alfajor triple Terrabusi clásico 70 g.",
-   "type": "alfajor",
-   "before": 1903.15,
-   "now": 2400.0,
-   "pct": 26.1,
-   "why": "promo_end"
+   "name": "Ñoquis tricolor El Mercado 500 grs",
+   "type": "noquis",
+   "before": 3450.0,
+   "now": 2760.0,
+   "pct": -20.0,
+   "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Alfajor Bon O Bon Blanco 40 G",
-   "type": "alfajor",
-   "before": 1139.25,
-   "now": 1519.0,
-   "pct": 33.3,
-   "why": "promo_end"
+   "name": "Jugo Del Valle Multifruta 200ml",
+   "type": "jugo",
+   "before": 859.0,
+   "now": 729.0,
+   "pct": -15.1,
+   "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Alfajor Bon O Bon Negro 40 G",
-   "type": "alfajor",
-   "before": 1139.25,
-   "now": 1519.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Mousse 42 G",
-   "type": "alfajor",
-   "before": 1296.75,
-   "now": 1729.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Mousse Triple 55 G",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Oreo Triple 61 G",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Oreo Triple 56g",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Shot Blanco Triple 60 G",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
+   "shop": "Dia",
+   "name": "Hamburguesas de Carne Finitas Dia x 2 Ud.",
+   "type": "hamburguesas",
+   "before": 2290.0,
+   "now": 2405.0,
+   "pct": 5.0,
+   "why": "list_up"
   }
  ],
  "up": [
   {
-   "shop": "Carrefour",
-   "name": "Ketchup La Campagnola 250 g.",
-   "type": "ketchup",
-   "before": 1200.0,
-   "now": 2000.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Papa Colorada x 1 Kg",
-   "type": "papa",
-   "before": 3999.0,
-   "now": 5499.0,
-   "pct": 37.5,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Papa Malla Fraccionada 1 Kg Papín Blanco Fraccionado 1 Kg",
-   "type": "papa",
-   "before": 3999.0,
-   "now": 5499.0,
-   "pct": 37.5,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Bon O Bon Blanco 40 G",
-   "type": "alfajor",
-   "before": 1139.25,
-   "now": 1519.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Bon O Bon Negro 40 G",
-   "type": "alfajor",
-   "before": 1139.25,
-   "now": 1519.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Mousse 42 G",
-   "type": "alfajor",
-   "before": 1296.75,
-   "now": 1729.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Mousse Triple 55 G",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Milka Oreo Triple 61 G",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Oreo Triple 56g",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Shot Blanco Triple 60 G",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Shot Con Maní Triple 60 G",
-   "type": "alfajor",
-   "before": 1799.25,
-   "now": 2399.0,
-   "pct": 33.3,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Alfajor Shot Pasta De Maní 44 G",
-   "type": "alfajor",
-   "before": 1274.25,
-   "now": 1699.0,
-   "pct": 33.3,
-   "why": "promo_end"
+   "shop": "Dia",
+   "name": "Hamburguesas de Carne Finitas Dia x 2 Ud.",
+   "type": "hamburguesas",
+   "before": 2290.0,
+   "now": 2405.0,
+   "pct": 5.0,
+   "why": "list_up"
   }
  ],
- "n_down": 0,
- "n_up": 265
+ "n_down": 3,
+ "n_up": 1
 }

@@ -1,0 +1,71 @@
+{
+ "total": 28.271,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Las mismas 58 bebidas sin alcohol.",
+   "say": "Las mismas cincuenta y ocho bebidas sin alcohol.",
+   "start": 0.12,
+   "end": 2.845,
+   "dur": 2.724,
+   "ps": "las mˈismas sinkwˈɛnta i ˈoʧo βeβˈiðas sin ˌalkoˈol."
+  },
+  {
+   "k": "h2",
+   "sub": "$177.269 en Día. $195.530 en Jumbo.",
+   "say": "Ciento setenta y siete mil en Día. Ciento noventa y cinco mil en Jumbo.",
+   "gap": 0.3,
+   "start": 3.045,
+   "end": 7.083,
+   "dur": 4.039,
+   "ps": "sjˈɛnto setˈɛnta i sjˈete mˈil en dˈia. sjˈɛnto noβˈɛnta i sˈinko mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour y ChangoMás, casi igual que Día.",
+   "say": "Carrefour y ChangoMás, casi igual que Día.",
+   "start": 7.383,
+   "end": 9.698,
+   "dur": 2.315,
+   "ps": "kˌarefˈowɾ i ʧˈaŋɡo mˈas, kˈasi iɣwˈal ke ðˈia."
+  },
+  {
+   "k": "w2",
+   "sub": "Jumbo se escapa: $18.261 más.",
+   "say": "Jumbo se escapa: dieciocho mil doscientos sesenta y uno más.",
+   "start": 9.898,
+   "end": 13.326,
+   "dur": 3.428,
+   "ps": "xˈumbo se eskˈapa: djesjˈoʧo mˈil ðosjˈɛntos sesˈɛnta i ˈuno mˈas."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: Coca, Sprite y Fanta cuestan casi lo mismo en los cuatro.",
+   "say": "Pero ojo: Coca, Sprite y Fanta cuestan casi lo mismo en los cuatro.",
+   "gap": 0.3,
+   "start": 13.526,
+   "end": 17.064,
+   "dur": 3.538,
+   "ps": "pˌeɾo ˈoxo: kˈoka, spɾˈite i fˈanta kwˈestan kˈasi lo mˈismo en los kwˈatɾo."
+  },
+  {
+   "k": "b2",
+   "sub": "Casi la mitad de la diferencia está en el agua: $9.017.",
+   "say": "Casi la mitad de la diferencia está en el agua: nueve mil diecisiete pesos.",
+   "start": 17.364,
+   "end": 21.569,
+   "dur": 4.204,
+   "ps": "kˈasi la mitˈad ðe la ðˌifeɾˈɛnsja estˈa en el ˈaɣwa: nwˈeβe mˈil ðjˌesisjˈete pˈesos."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $18.261. Más de $219.000 al año.",
+   "say": "Por mes son dieciocho mil doscientos sesenta y uno. Más de doscientos diecinueve mil al año.",
+   "start": 21.769,
+   "end": 26.771,
+   "dur": 5.002,
+   "ps": "poɾ mˈes sˈon djesjˈoʧo mˈil ðosjˈɛntos sesˈɛnta i ˈuno. mˈas ðe ðosjˈɛntos ðjˌesinwˈeβe mˈil al ˈaɲo."
+  }
+ ]
+}

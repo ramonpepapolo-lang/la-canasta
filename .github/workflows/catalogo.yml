@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet requests
+      - run: pip install --quiet requests duckdb==1.1.3
       - run: python catalogo_app.py --out /tmp/app-catalogo
       - name: Publish (branch app-catalogo, only the latest day)
         run: |
@@ -30,3 +30,18 @@ jobs:
           git config user.name "la-canasta-bot" && git config user.email "la-canasta-bot@users.noreply.github.com"
           git add . && git commit -q -m "Catálogo completo $(date +%F)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" app-catalogo
+      # If the government file (sepa.yml) couldn't be downloaded today, the app still gets today's online prices
+      # for the chains that sell online (app_refresco.py). Never touches the index.
+      - name: Fresh online prices for the app when the government file is late
+        run: |
+          git clone -q --depth 1 --single-branch -b app-sepa "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/app-sepa
+          cd /tmp/app-sepa && BASE=$(git rev-parse HEAD) && cd -
+          python app_refresco.py --sepa /tmp/app-sepa --catalogo /tmp/app-catalogo/catalogo.json.gz
+          cd /tmp/app-sepa
+          git config user.name "la-canasta-bot" && git config user.email "la-canasta-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to update"; exit 0; fi
+          git commit -q -m "Precios online del día para la app ($(date +%F)), el archivo del gobierno no llegó"
+          # only if the government run didn't publish in the meantime
+          git push -q --force-with-lease=app-sepa:$BASE origin HEAD:app-sepa || echo "the government file arrived meanwhile: kept it"
+

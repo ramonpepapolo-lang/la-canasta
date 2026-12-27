@@ -1,0 +1,208 @@
+{
+ "voice": "em_alex",
+ "speed": 1.02,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Reporte semanal. Semana del 20 al 26 de diciembre.",
+   "say": "Reporte semanal. Semana del veinte al veintiséis de diciembre.",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "El lunes 21, en un súper, menos de 10 de cada 100 productos estaban en oferta.",
+   "say": "El lunes veintiuno, en un súper, menos de diez de cada cien productos estaban en oferta."
+  },
+  {
+   "k": "i3",
+   "sub": "El viernes 25, Navidad: 87 de cada 100.",
+   "say": "El viernes veinticinco, Navidad: ochenta y siete de cada cien.",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "Y mientras tanto, el precio de lista subió todos los días.",
+   "say": "Y mientras tanto, el precio de lista subió todos los días."
+  },
+  {
+   "k": "i5",
+   "sub": "Entonces, ¿el súper salió más caro o más barato? Vamos por partes.",
+   "say": "Entonces, ¿el súper salió más caro o más barato? Vamos por partes.",
+   "gap": 0.7
+  },
+  {
+   "k": "n1",
+   "sub": "Cada producto, contra su precio de la semana anterior (13 al 19 de diciembre).",
+   "say": "Comparamos cada producto contra su precio de la semana anterior, del trece al diecinueve de diciembre."
+  },
+  {
+   "k": "n2",
+   "sub": "3.157 productos comparados.",
+   "say": "Tres mil ciento cincuenta y siete productos."
+  },
+  {
+   "k": "n3",
+   "sub": "Precio que se paga: −0,21%.",
+   "say": "Resultado, con el precio que se paga: menos cero coma veintiuno por ciento."
+  },
+  {
+   "k": "n4",
+   "sub": "Sin promociones, con el precio de lista: +0,50%. La diferencia la hicieron las ofertas.",
+   "say": "Sin promociones, con el precio de lista: más cero coma cincuenta. La diferencia la hicieron las ofertas."
+  },
+  {
+   "k": "n5",
+   "sub": "650 subieron. 548 bajaron. 1.959 quedaron igual.",
+   "say": "Seiscientos cincuenta productos subieron. Quinientos cuarenta y ocho bajaron. Y mil novecientos cincuenta y nueve quedaron igual."
+  },
+  {
+   "k": "n6",
+   "sub": "Día a día, una montaña rusa: el lunes 21 el índice subió a 100,17. En Navidad bajó a 97,30, lo más bajo desde el 28 de noviembre.",
+   "say": "Día a día, una montaña rusa. El lunes veintiuno, el índice subió a cien coma diecisiete. Y en Navidad bajó a noventa y siete coma tres, lo más bajo desde el veintiocho de noviembre."
+  },
+  {
+   "k": "n7",
+   "sub": "Y es el mismo número que la semana pasada: −0,21%. Siete de las últimas ocho semanas, en baja.",
+   "say": "Y es el mismo número que la semana pasada: menos cero coma veintiuno. Siete de las últimas ocho semanas, en baja.",
+   "gap": 0.7
+  },
+  {
+   "k": "g1",
+   "sub": "Por grupos, lo que más subió: las verduras, +2%. Y los aceites, +0,9%.",
+   "say": "Por grupos del índice, lo que más subió fueron las verduras: dos por ciento. Y los aceites, cero coma nueve."
+  },
+  {
+   "k": "g2",
+   "sub": "Lo que más bajó: el pollo, −1,4%. Y la limpieza y los lácteos, −1%.",
+   "say": "Lo que más bajó: el pollo, menos uno coma cuatro. Y la limpieza y los lácteos, menos uno."
+  },
+  {
+   "k": "g3",
+   "sub": "Y la carne vacuna, lo que más pesa en la canasta, quedó igual.",
+   "say": "Y la carne vacuna, que es lo que más pesa en la canasta, quedó igual.",
+   "gap": 0.7
+  },
+  {
+   "k": "u1",
+   "sub": "¿Por qué subieron las verduras? El tomate. En Jumbo, el kilo pasó de $2.599 el sábado 19 a $6.699 el jueves 24.",
+   "say": "¿Por qué subieron las verduras? Por el tomate. En Jumbo, el tomate redondo por kilo costaba dos mil quinientos noventa y nueve el sábado diecinueve. El jueves veinticuatro, seis mil seiscientos noventa y nueve."
+  },
+  {
+   "k": "u2",
+   "sub": "Más de dos veces y media en cinco días.",
+   "say": "Más de dos veces y media, en cinco días."
+  },
+  {
+   "k": "u3",
+   "sub": "En Día, de $3.490 a $5.990. Y ahí no hay promo: subió el precio de lista.",
+   "say": "En Día, de tres mil cuatrocientos noventa a cinco mil novecientos noventa. Y ahí no hay promo: subió el precio de lista."
+  },
+  {
+   "k": "u4",
+   "sub": "En Carrefour, la oferta terminó: de $2.990 volvió a $5.299, su precio de lista.",
+   "say": "En Carrefour, la oferta terminó. De dos mil novecientos noventa volvió a cinco mil doscientos noventa y nueve, su precio de lista."
+  },
+  {
+   "k": "d1",
+   "sub": "Del otro lado, la uva blanca en Jumbo: de $19.999 a $8.999 el kilo desde el miércoles 23.",
+   "say": "Del otro lado, la uva blanca en Jumbo. De diecinueve mil novecientos noventa y nueve, a ocho mil novecientos noventa y nueve el kilo, desde el miércoles veintitrés."
+  },
+  {
+   "k": "d2",
+   "sub": "Y el zapallo Delica, también en Jumbo: de $4.699 a $2.499. Casi la mitad.",
+   "say": "Y el zapallo Delica, también en Jumbo. De cuatro mil seiscientos noventa y nueve a dos mil cuatrocientos noventa y nueve. Casi la mitad.",
+   "gap": 0.7
+  },
+  {
+   "k": "b1",
+   "sub": "Ahora, la manteca. La Serenísima, 200 gramos. Mismo código de barras.",
+   "say": "Ahora, la manteca. La Serenísima, doscientos gramos. Mismo código de barras."
+  },
+  {
+   "k": "b2",
+   "sub": "En Carrefour, el promedio de la semana pasó de $3.908 a $5.210: +33%. Su oferta terminó el jueves 17.",
+   "say": "En Carrefour, el promedio de la semana pasó de tres mil novecientos ocho a cinco mil doscientos diez. Más treinta y tres por ciento. Su oferta terminó el jueves diecisiete."
+  },
+  {
+   "k": "b3",
+   "sub": "En Día, la misma manteca bajó de $4.461 a $3.237: −27%.",
+   "say": "En Día, la misma manteca bajó de cuatro mil cuatrocientos sesenta y uno, a tres mil doscientos treinta y siete. Menos veintisiete por ciento."
+  },
+  {
+   "k": "b4",
+   "sub": "La semana anterior convenía Carrefour. Esta semana, Día.",
+   "say": "La semana anterior convenía Carrefour. Esta semana, Día."
+  },
+  {
+   "k": "b5",
+   "sub": "El sábado 26: $3.126 en Día, y más de $5.200 en los otros tres. Más de $2.000 de diferencia.",
+   "say": "El sábado veintiséis: tres mil ciento veintiséis en Día. Y más de cinco mil doscientos en los otros tres. Más de dos mil pesos de diferencia, por la misma manteca.",
+   "gap": 0.7
+  },
+  {
+   "k": "p1",
+   "sub": "En Navidad, las promos van y vienen. El vino Chardonnay Aimé, en Carrefour: $3.200 hasta el jueves 17.",
+   "say": "En Navidad, las promos van y vienen. El vino Chardonnay Aimé, en Carrefour, estuvo a tres mil doscientos hasta el jueves diecisiete."
+  },
+  {
+   "k": "p2",
+   "sub": "Desde el viernes 18, $6.700, su precio de lista. Terminó la oferta.",
+   "say": "Desde el viernes dieciocho, seis mil setecientos, su precio de lista. Terminó la oferta."
+  },
+  {
+   "k": "p3",
+   "sub": "Y al revés: el queso provoleta Vaquero, también en Carrefour, de $50.599 a $25.900.",
+   "say": "Y al revés: el queso provoleta Vaquero, también en Carrefour, pasó de cincuenta mil quinientos noventa y nueve, a veinticinco mil novecientos."
+  },
+  {
+   "k": "p4",
+   "sub": "Casi a mitad de precio, desde el viernes 18 y toda la semana de Navidad.",
+   "say": "Casi a mitad de precio, desde el viernes dieciocho y durante toda la semana de Navidad.",
+   "gap": 0.7
+  },
+  {
+   "k": "s1",
+   "sub": "¿Qué cadena bajó más? ChangoMás: −2,1%. Las otras, casi quietas.",
+   "say": "¿Qué cadena bajó más? ChangoMás. Menos dos coma uno por ciento. Las otras, casi quietas."
+  },
+  {
+   "k": "s2",
+   "sub": "La razón: las ofertas. ChangoMás tuvo 178 productos de la canasta en oferta por día. La semana anterior, 128.",
+   "say": "La razón: las ofertas. ChangoMás tuvo ciento setenta y ocho productos de la canasta en oferta por día. La semana anterior, ciento veintiocho."
+  },
+  {
+   "k": "s3",
+   "sub": "Y en Navidad, 87 de cada 100 productos que seguimos en ChangoMás estaban en oferta. Al día siguiente, 30.",
+   "say": "Y en Navidad, ochenta y siete de cada cien productos que seguimos en ChangoMás estaban en oferta. Al día siguiente, treinta."
+  },
+  {
+   "k": "s4",
+   "sub": "El ranking: los mismos 325 productos, toda la semana. ChangoMás fue el más barato. La semana pasada había sido Día.",
+   "say": "Y el ranking. Para los mismos trescientos veinticinco productos, toda la semana, ChangoMás fue el más barato. La semana pasada había sido Día."
+  },
+  {
+   "k": "s5",
+   "sub": "Día, +1,6%. Carrefour, +4,8%. Y Jumbo, casi 16% más, por exactamente lo mismo.",
+   "say": "Día, uno coma seis por ciento más caro. Carrefour, cuatro coma ocho. Y Jumbo, casi dieciséis por ciento más, por exactamente lo mismo.",
+   "gap": 0.7
+  },
+  {
+   "k": "e1",
+   "sub": "En resumen: precio que se paga −0,21%, tomate en subida y una Navidad llena de ofertas.",
+   "say": "En resumen. Precio que se paga, menos cero coma veintiuno. Tomate en subida. Y una Navidad llena de ofertas."
+  },
+  {
+   "k": "e2",
+   "sub": "El 1 de enero sale el informe de diciembre: la inflación del súper del mes.",
+   "say": "El primero de enero sale el informe de diciembre. La inflación del súper del mes."
+  },
+  {
+   "k": "e3",
+   "sub": "Y cada domingo, un reporte nuevo. Suscribite. Todos los datos en lacanastaindex.com",
+   "say": "Y cada domingo, un reporte nuevo. Suscribite. Todos los datos están en la canasta index punto com."
+  }
+ ]
+}

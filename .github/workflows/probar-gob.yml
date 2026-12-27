@@ -1,0 +1,13 @@
+name: Probar servidores del gobierno
+
+# Quick check by hand: is datos.produccion.gob.ar down, or only refusing GitHub's servers?
+on: workflow_dispatch
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://datos.produccion.gob.ar/dataset/sepa-precios https://datos.gob.ar/ https://www.argentina.gob.ar/ https://www.indec.gob.ar/ https://www.preciosclaros.gob.ar/; do
+            echo "$u -> $(curl -s -o /dev/null -m 25 -w '%{http_code} en %{time_total}s' "$u" || echo 'sin respuesta')"
+          done

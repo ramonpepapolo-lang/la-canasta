@@ -1,0 +1,62 @@
+{
+ "total": 26.943,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 28 lácteos: $129.587 en Día.",
+   "say": "Los mismos veintiocho lácteos: ciento veintinueve mil quinientos en Día.",
+   "start": 0.12,
+   "end": 3.981,
+   "dur": 3.861,
+   "ps": "los mˈismos βAntjˈoʧo lˈakteos: sjˈɛnto βˌAntinwˈeβe mˈil kinjˈɛntos en dˈia."
+  },
+  {
+   "k": "h2",
+   "sub": "Y $145.011 en Jumbo. Mismo código de barras.",
+   "say": "Y ciento cuarenta y cinco mil en Jumbo. Mismo código de barras.",
+   "gap": 0.3,
+   "start": 4.201,
+   "end": 7.808,
+   "dur": 3.607,
+   "ps": "i sjˈɛnto kwaɾˈɛnta i sˈinko mˈil en xˈumbo. mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour, $133.427. ChangoMás, $140.628.",
+   "say": "Carrefour, ciento treinta y tres mil. ChangoMás, ciento cuarenta mil.",
+   "start": 8.108,
+   "end": 12.045,
+   "dur": 3.937,
+   "ps": "kˌarefˈowɾ, sjˈɛnto tɾˈAnta i tɾˈes mˈil. ʧˈaŋɡo mˈas, sjˈɛnto kwaɾˈɛnta mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: Día bajó 7 lácteos un 25%, hoy.",
+   "say": "Pero ojo: Día bajó siete lácteos un veinticinco por ciento, hoy.",
+   "gap": 0.3,
+   "start": 12.265,
+   "end": 15.702,
+   "dur": 3.437,
+   "ps": "pˌeɾo ˈoxo: dˈia βaxˈo sjˈete lˈakteos ˈum bˌAntisˈinko poɾ sjˈɛnto, ˈoɪ."
+  },
+  {
+   "k": "b2",
+   "sub": "Ayer era tercero. Esas ofertas son el 73% de la diferencia.",
+   "say": "Ayer era tercero. Esas ofertas son el setenta y tres por ciento de la diferencia.",
+   "start": 16.002,
+   "end": 20.627,
+   "dur": 4.626,
+   "ps": "aʃˈeɾ ˈeɾa teɾsˈeɾo. ˈesas ofˈeɾtas sˈon el setˈɛnta i tɾˈes poɾ sjˈɛnto ðe la ðˌifeɾˈɛnsja."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $15.424. En un año, $185.088.",
+   "say": "Por mes son quince mil cuatrocientos pesos. En un año, ciento ochenta y cinco mil.",
+   "start": 20.847,
+   "end": 25.423,
+   "dur": 4.576,
+   "ps": "poɾ mˈes sˈon kˈinse mˈil kwˌatɾosjˈɛntos pˈesos. en ˈun ˈaɲo, sjˈɛnto oʧˈɛnta i sˈinko mˈil."
+  }
+ ]
+}

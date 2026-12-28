@@ -5,51 +5,42 @@
   "end": "2026-12-28",
   "label_es": "Semana del 22 al 28 de diciembre de 2026",
   "label_en": "Week of 22 to 28 December 2026",
-  "complete": false,
+  "complete": true,
   "days": [
    "2026-12-22",
-   "2026-12-27"
+   "2026-12-28"
   ],
-  "days_of_data": 6,
-  "n_products": 335,
+  "days_of_data": 7,
+  "n_products": 322,
   "shops": [
    {
     "shop": "ChangoMas",
-    "total": 1449797.45,
+    "total": 1406627.59,
     "pct": 0.0
    },
    {
     "shop": "Dia",
-    "total": 1495705.82,
-    "pct": 3.17
+    "total": 1430811.75,
+    "pct": 1.72
    },
    {
     "shop": "Carrefour",
-    "total": 1550986.57,
-    "pct": 6.98
+    "total": 1479000.62,
+    "pct": 5.15
    },
    {
     "shop": "Jumbo",
-    "total": 1708326.0,
-    "pct": 17.83
+    "total": 1636599.29,
+    "pct": 16.35
    }
   ],
   "cheapest_count": {
-   "Carrefour": 67,
+   "Carrefour": 73,
    "Jumbo": 8,
-   "ChangoMas": 193,
-   "Dia": 95
+   "ChangoMas": 167,
+   "Dia": 96
   },
   "examples": [
-   {
-    "ean": "7793940052002",
-    "name": "Manteca La Serenisima 100 Gr",
-    "low_shop": "Dia",
-    "low": 1767.0,
-    "high_shop": "Jumbo",
-    "high": 3200.0,
-    "pct": 81.1
-   },
    {
     "ean": "7460123477616",
     "name": "Sazonador Maggi Completo Pimienta 180 G",
@@ -63,10 +54,19 @@
     "ean": "7790704167637",
     "name": "Vino Tinto Suter Malbec 750ml",
     "low_shop": "ChangoMas",
-    "low": 2937.64,
+    "low": 2966.39,
     "high_shop": "Dia",
     "high": 5259.0,
-    "pct": 79.0
+    "pct": 77.3
+   },
+   {
+    "ean": "8445291121904",
+    "name": "Cacao en Polvo 800 Grs Nesquik",
+    "low_shop": "Carrefour",
+    "low": 8460.0,
+    "high_shop": "Jumbo",
+    "high": 14900.0,
+    "pct": 76.1
    }
   ]
  },

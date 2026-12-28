@@ -1,0 +1,437 @@
+{
+ "id": "2026-12-22",
+ "start": "2026-12-22",
+ "end": "2026-12-28",
+ "label_es": "Semana del 22 al 28 de diciembre de 2026",
+ "label_en": "Week of 22 to 28 December 2026",
+ "before_start": "2026-12-15",
+ "before_end": "2026-12-21",
+ "days_now": [
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28"
+ ],
+ "days_before": [
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21"
+ ],
+ "min_in_stock": 4,
+ "paid": -0.23,
+ "regular": 0.31,
+ "shops": [
+  {
+   "shop": "Carrefour",
+   "pct": 0.05
+  },
+  {
+   "shop": "Jumbo",
+   "pct": 0.38
+  },
+  {
+   "shop": "ChangoMas",
+   "pct": -0.93
+  },
+  {
+   "shop": "Dia",
+   "pct": -0.72
+  },
+  {
+   "shop": "Cordiez",
+   "pct": 1.08
+  },
+  {
+   "shop": "Vea",
+   "pct": -0.16
+  }
+ ],
+ "groups": [
+  {
+   "group": "verduras",
+   "name_es": "Verduras",
+   "name_en": "Vegetables",
+   "in_headline": true,
+   "pct": 2.79
+  },
+  {
+   "group": "aceites",
+   "name_es": "Aceites",
+   "name_en": "Oils",
+   "in_headline": true,
+   "pct": 1.35
+  },
+  {
+   "group": "cuidado_personal",
+   "name_es": "Cuidado personal",
+   "name_en": "Personal care",
+   "in_headline": false,
+   "pct": 0.42
+  },
+  {
+   "group": "carne_vacuna",
+   "name_es": "Carne vacuna",
+   "name_en": "Beef",
+   "in_headline": true,
+   "pct": 0.23
+  },
+  {
+   "group": "azucar",
+   "name_es": "Azúcar y dulces",
+   "name_en": "Sugar and sweets",
+   "in_headline": true,
+   "pct": 0.2
+  },
+  {
+   "group": "alcohol",
+   "name_es": "Bebidas alcohólicas",
+   "name_en": "Alcoholic drinks",
+   "in_headline": true,
+   "pct": 0.03
+  },
+  {
+   "group": "cafe_te_yerba",
+   "name_es": "Café, té y yerba",
+   "name_en": "Coffee, tea and yerba",
+   "in_headline": true,
+   "pct": 0.01
+  },
+  {
+   "group": "aguas_gaseosas",
+   "name_es": "Aguas y gaseosas",
+   "name_en": "Water and soft drinks",
+   "in_headline": true,
+   "pct": -0.07
+  },
+  {
+   "group": "carne_ave",
+   "name_es": "Pollo",
+   "name_en": "Chicken",
+   "in_headline": true,
+   "pct": -0.13
+  },
+  {
+   "group": "frutas",
+   "name_es": "Frutas",
+   "name_en": "Fruit",
+   "in_headline": true,
+   "pct": -0.72
+  },
+  {
+   "group": "lacteos",
+   "name_es": "Lácteos y huevos",
+   "name_en": "Dairy and eggs",
+   "in_headline": true,
+   "pct": -0.97
+  },
+  {
+   "group": "pan_cereales",
+   "name_es": "Pan y cereales",
+   "name_en": "Bread and cereals",
+   "in_headline": true,
+   "pct": -1.06
+  },
+  {
+   "group": "otros_alimentos",
+   "name_es": "Otros alimentos",
+   "name_en": "Other food",
+   "in_headline": true,
+   "pct": -1.16
+  },
+  {
+   "group": "limpieza",
+   "name_es": "Limpieza",
+   "name_en": "Cleaning products",
+   "in_headline": true,
+   "pct": -1.41
+  }
+ ],
+ "products_compared": 3173,
+ "products_up": 561,
+ "products_down": 634,
+ "products_same": 1978,
+ "top_up": [
+  {
+   "type": "tomate",
+   "type_en": "Tomatoes",
+   "shop": "Jumbo",
+   "sku_id": "167769",
+   "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
+   "before": 2741.86,
+   "now": 6299.0,
+   "pct": 129.73,
+   "regular_pct": null
+  },
+  {
+   "type": "tomate",
+   "type_en": "Tomatoes",
+   "shop": "Carrefour",
+   "sku_id": "8051",
+   "name": "Tomate x kg.",
+   "before": 3010.0,
+   "now": 5299.0,
+   "pct": 76.05,
+   "regular_pct": 3.92,
+   "regular_before": 5099.0,
+   "regular_now": 5299.0
+  },
+  {
+   "type": "tomate",
+   "type_en": "Tomatoes",
+   "shop": "ChangoMas",
+   "sku_id": "206060",
+   "name": "Tomate Redondo 500 G",
+   "before": 2463.46,
+   "now": 4052.79,
+   "pct": 64.52,
+   "regular_pct": 71.45,
+   "regular_before": 2999.0,
+   "regular_now": 5141.86
+  },
+  {
+   "type": "tomate",
+   "type_en": "Tomatoes",
+   "shop": "Dia",
+   "sku_id": "90127",
+   "name": "Tomate Redondo x Kg.",
+   "before": 3818.57,
+   "now": 5875.71,
+   "pct": 53.87,
+   "regular_pct": 53.87,
+   "regular_before": 3818.57,
+   "regular_now": 5875.71
+  },
+  {
+   "type": "papel_higienico",
+   "type_en": "Toilet paper",
+   "shop": "ChangoMas",
+   "sku_id": "166667",
+   "name": "Papel Higiénico Elegante Blanco Max 80mts",
+   "before": 4199.25,
+   "now": 6430.82,
+   "pct": 53.14,
+   "regular_pct": 19.11,
+   "regular_before": 5599.0,
+   "regular_now": 6669.0
+  }
+ ],
+ "top_down": [
+  {
+   "type": "uva",
+   "type_en": "Grape",
+   "shop": "Jumbo",
+   "sku_id": "240199",
+   "name": "Uva Blanca X Kg",
+   "before": 19999.0,
+   "now": 10427.57,
+   "pct": -47.86,
+   "regular_pct": null
+  },
+  {
+   "type": "noquis",
+   "type_en": "Gnocchi",
+   "shop": "ChangoMas",
+   "sku_id": "193110",
+   "name": "Ñoquis La Salteña De Papa 900g",
+   "before": 7009.0,
+   "now": 4099.0,
+   "pct": -41.52,
+   "regular_pct": 0.0,
+   "regular_before": 7009.0,
+   "regular_now": 7009.0
+  },
+  {
+   "type": "fideos",
+   "type_en": "Dry pasta",
+   "shop": "Dia",
+   "sku_id": "180338",
+   "name": "Fideos Al Huevo Tirabuzón Don Vicente 500 Gr.",
+   "before": 4150.0,
+   "now": 2476.07,
+   "pct": -40.34,
+   "regular_pct": -4.02,
+   "regular_before": 4150.0,
+   "regular_now": 3983.33
+  },
+  {
+   "type": "arroz",
+   "type_en": "Rice",
+   "shop": "ChangoMas",
+   "sku_id": "213741",
+   "name": "Arroz Largo Fino Lucchetti 1 Kg",
+   "before": 2439.0,
+   "now": 1459.0,
+   "pct": -40.18,
+   "regular_pct": 0.0,
+   "regular_before": 2439.0,
+   "regular_now": 2439.0
+  },
+  {
+   "type": "shampoo",
+   "type_en": "Shampoo",
+   "shop": "Dia",
+   "sku_id": "300040",
+   "name": "Shampoo TRESEMME Brillo Lamelar 500 Ml.",
+   "before": 11201.14,
+   "now": 7128.0,
+   "pct": -36.36,
+   "regular_pct": 0.0,
+   "regular_before": 11880.0,
+   "regular_now": 11880.0
+  }
+ ],
+ "promos_now": {
+  "Carrefour": 94.4,
+  "ChangoMas": 172.3,
+  "Dia": 142.0
+ },
+ "promos_before": {
+  "Carrefour": 96.7,
+  "ChangoMas": 133.4,
+  "Dia": 129.9
+ },
+ "series": [
+  {
+   "date": "2026-12-15",
+   "paid": 99.938,
+   "regular": 99.301
+  },
+  {
+   "date": "2026-12-16",
+   "paid": 99.28,
+   "regular": 99.379
+  },
+  {
+   "date": "2026-12-17",
+   "paid": 99.085,
+   "regular": 99.365
+  },
+  {
+   "date": "2026-12-18",
+   "paid": 98.536,
+   "regular": 99.374
+  },
+  {
+   "date": "2026-12-19",
+   "paid": 98.666,
+   "regular": 99.687
+  },
+  {
+   "date": "2026-12-20",
+   "paid": 98.74,
+   "regular": 99.744
+  },
+  {
+   "date": "2026-12-21",
+   "paid": 100.174,
+   "regular": 99.749
+  },
+  {
+   "date": "2026-12-22",
+   "paid": 99.701,
+   "regular": 99.815
+  },
+  {
+   "date": "2026-12-23",
+   "paid": 98.951,
+   "regular": 99.817
+  },
+  {
+   "date": "2026-12-24",
+   "paid": 98.756,
+   "regular": 99.865
+  },
+  {
+   "date": "2026-12-25",
+   "paid": 97.299,
+   "regular": 99.896
+  },
+  {
+   "date": "2026-12-26",
+   "paid": 98.968,
+   "regular": 99.899
+  },
+  {
+   "date": "2026-12-27",
+   "paid": 98.969,
+   "regular": 99.904
+  },
+  {
+   "date": "2026-12-28",
+   "paid": 100.402,
+   "regular": 99.864
+  }
+ ],
+ "ranking": {
+  "days": [
+   "2026-12-22",
+   "2026-12-28"
+  ],
+  "days_of_data": 7,
+  "n_products": 322,
+  "shops": [
+   {
+    "shop": "ChangoMas",
+    "total": 1406627.59,
+    "pct": 0.0
+   },
+   {
+    "shop": "Dia",
+    "total": 1430811.75,
+    "pct": 1.72
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1479000.62,
+    "pct": 5.15
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1636599.29,
+    "pct": 16.35
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 73,
+   "Jumbo": 8,
+   "ChangoMas": 167,
+   "Dia": 96
+  },
+  "examples": [
+   {
+    "ean": "7460123477616",
+    "name": "Sazonador Maggi Completo Pimienta 180 G",
+    "low_shop": "Carrefour",
+    "low": 4323.0,
+    "high_shop": "Jumbo",
+    "high": 7750.0,
+    "pct": 79.3
+   },
+   {
+    "ean": "7790704167637",
+    "name": "Vino Tinto Suter Malbec 750ml",
+    "low_shop": "ChangoMas",
+    "low": 2966.39,
+    "high_shop": "Dia",
+    "high": 5259.0,
+    "pct": 77.3
+   },
+   {
+    "ean": "8445291121904",
+    "name": "Cacao en Polvo 800 Grs Nesquik",
+    "low_shop": "Carrefour",
+    "low": 8460.0,
+    "high_shop": "Jumbo",
+    "high": 14900.0,
+    "pct": 76.1
+   }
+  ]
+ }
+}

@@ -3,89 +3,99 @@
  "complete": false,
  "full_month": true,
  "method": "average",
- "inflation": 0.14,
+ "inflation": 0.19,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.03,
- "inflation_core": 1.1,
+ "inflation_other": -0.01,
+ "inflation_core": 1.14,
  "base_date": "2026-11-30",
- "end_date": "2026-12-27",
- "days_of_data": 27,
- "prices_collected": 1249098,
+ "end_date": "2026-12-28",
+ "days_of_data": 28,
+ "prices_collected": 1297815,
  "headline": {
-  "end_to_end_paid": -0.43,
-  "end_to_end_regular": 0.4,
-  "avg_paid": 0.14,
-  "avg_regular": -0.03,
-  "avg_paid_core": 1.1,
-  "avg_regular_core": 1.01
+  "end_to_end_paid": 1.02,
+  "end_to_end_regular": 0.36,
+  "avg_paid": 0.19,
+  "avg_regular": -0.01,
+  "avg_paid_core": 1.14,
+  "avg_regular_core": 1.03
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 2.7
+   "pct": 2.85
   },
   {
    "shop": "ChangoMas",
-   "pct": -6.54
+   "pct": -0.11
   },
   {
    "shop": "Dia",
-   "pct": -0.04
+   "pct": 1.05
   },
   {
    "shop": "Jumbo",
-   "pct": 0.46
+   "pct": 0.47
   },
   {
    "shop": "Cordiez",
-   "pct": 1.76
+   "pct": 0.99
   },
   {
    "shop": "Vea",
-   "pct": 0.16
+   "pct": 0.45
   }
  ],
  "groups": [
   {
-   "group": "cuidado_personal",
-   "in_headline": false,
-   "pct": 3.02
-  },
-  {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 2.79
+   "pct": 3.81
+  },
+  {
+   "group": "cuidado_personal",
+   "in_headline": false,
+   "pct": 3.59
   },
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 2.18
+   "pct": 3.49
   },
   {
    "group": "azucar",
    "in_headline": true,
-   "pct": 1.27
-  },
-  {
-   "group": "alcohol",
-   "in_headline": true,
-   "pct": 1.11
-  },
-  {
-   "group": "aceites",
-   "in_headline": true,
-   "pct": 0.81
-  },
-  {
-   "group": "lacteos",
-   "in_headline": true,
-   "pct": 0.57
+   "pct": 2.82
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 0.25
+   "pct": 2.75
+  },
+  {
+   "group": "cafe_te_yerba",
+   "in_headline": true,
+   "pct": 2.6
+  },
+  {
+   "group": "lacteos",
+   "in_headline": true,
+   "pct": 2.59
+  },
+  {
+   "group": "aceites",
+   "in_headline": true,
+   "pct": 2.01
+  },
+  {
+   "group": "alcohol",
+   "in_headline": true,
+   "pct": 0.57
+  },
+  {
+   "group": "carne_vacuna",
+   "in_headline": true,
+   "pct": 0.14
   },
   {
    "group": "carne_ave",
@@ -93,35 +103,25 @@
    "pct": -0.18
   },
   {
-   "group": "cafe_te_yerba",
-   "in_headline": true,
-   "pct": -0.8
-  },
-  {
-   "group": "carne_vacuna",
-   "in_headline": true,
-   "pct": -0.86
-  },
-  {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": -3.42
+   "pct": -0.72
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -3.68
+   "pct": -3.07
   },
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": -4.39
+   "pct": -4.4
   }
  ],
  "products_compared": 3486,
- "products_up": 1153,
- "products_down": 493,
- "products_same": 1840,
+ "products_up": 1200,
+ "products_down": 389,
+ "products_same": 1897,
  "top_up": [
   {
    "type": "morron",
@@ -173,20 +173,20 @@
   {
    "type": "uva",
    "type_en": "Grape",
-   "shop": "Vea",
+   "shop": "Jumbo",
    "name": "Uva Blanca X Kg",
-   "before": 18999.0,
-   "now": 8499.0,
-   "pct": -55.27
+   "before": 19999.0,
+   "now": 7999.0,
+   "pct": -60.0
   },
   {
    "type": "uva",
    "type_en": "Grape",
-   "shop": "Jumbo",
+   "shop": "Vea",
    "name": "Uva Blanca X Kg",
-   "before": 19999.0,
-   "now": 8999.0,
-   "pct": -55.0
+   "before": 18999.0,
+   "now": 7999.0,
+   "pct": -57.9
   },
   {
    "type": "pepino",
@@ -198,6 +198,15 @@
    "pct": -53.5
   },
   {
+   "type": "papa",
+   "type_en": "Potatoes",
+   "shop": "Dia",
+   "name": "Papa Negra x Kg.",
+   "before": 2990.0,
+   "now": 1490.0,
+   "pct": -50.17
+  },
+  {
    "type": "zapallo",
    "type_en": "Squash (zapallo, calabaza)",
    "shop": "Dia",
@@ -205,15 +214,6 @@
    "before": 3990.0,
    "now": 1990.0,
    "pct": -50.13
-  },
-  {
-   "type": "cebolla",
-   "type_en": "Onions",
-   "shop": "Carrefour",
-   "name": "Cebolla Sanes en red 4 uni",
-   "before": 4990.0,
-   "now": 2499.0,
-   "pct": -49.92
   }
  ],
  "top_kind": "paid",
@@ -413,6 +413,13 @@
    "regular": 99.904,
    "paid7": 98.974,
    "regular7": 99.849
+  },
+  {
+   "date": "2026-12-28",
+   "paid": 100.402,
+   "regular": 99.864,
+   "paid7": 99.007,
+   "regular7": 99.866
   }
  ]
 }

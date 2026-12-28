@@ -1,0 +1,80 @@
+[
+ {
+  "outlet": "Dos Anclas",
+  "to": "elconsumidor@dosanclas.com.ar",
+  "sent": true,
+  "info": "<202612281531.91948936748@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Virginia",
+  "to": "info@lavirginia.com.ar",
+  "sent": true,
+  "info": "<202612281532.67547915378@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Cabrales",
+  "to": "cafe@cabrales.com",
+  "sent": true,
+  "info": "<202612281532.94428027594@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Hileret",
+  "to": "atencionalcliente@hileret.com.ar",
+  "sent": true,
+  "info": "<202612281532.72908815044@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Morixe",
+  "to": "info@morixe.com.ar",
+  "sent": true,
+  "info": "<202612281533.43536239685@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Natura",
+  "to": "sac@agd.com.ar",
+  "sent": true,
+  "info": "<202612281533.49035118733@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Tregar",
+  "to": "rodrigo.gonnet@garciahnos.com.ar",
+  "sent": true,
+  "info": "<202612281533.76151315330@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Ilolay",
+  "to": "cmorelli@ilolay.com.ar",
+  "sent": true,
+  "info": "<202612281534.51461926955@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Paladini",
+  "to": "info@paladini.com",
+  "sent": true,
+  "info": "<202612281534.83514532114@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Cagnoli",
+  "to": "info@cagnoli.com",
+  "sent": true,
+  "info": "<202612281535.87886402292@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Milkaut",
+  "to": "Roberto.BOLATTI@savenciafd.com.ar",
+  "sent": true,
+  "info": "<202612281535.58189715012@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Cordiez",
+  "to": "mail@cordiez.com.ar",
+  "sent": true,
+  "info": "<202612281535.76560637221@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Toledo",
+  "to": "toledodigital@supertoledo.com",
+  "sent": true,
+  "info": "<202612281536.99951152297@smtp-relay.mailin.fr>"
+ }
+]

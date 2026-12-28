@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-28 14:42",
+ "when_utc": "2026-12-28 18:08",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -19,10 +19,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "272,828",
-  "views_sum_of_videos": 133053,
-  "videos": 95,
+  "views_total_text": "272,864",
+  "views_sum_of_videos": 133079,
+  "videos": 96,
   "list": [
+   {
+    "id": "ZzF3wV-vXVo",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismos 28 lácteos: $15.424 más caros en Jumbo que en Día",
+    "published": "2026-12-28",
+    "views": 27,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "GEbcPuAdJ2g",
     "debug": null,
@@ -30,7 +42,7 @@
     "player_status": null,
     "title": "Mismas 58 bebidas: $18.261 más caras en Jumbo que en Día",
     "published": "2026-12-27",
-    "views": 32,
+    "views": 28,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -90,7 +102,7 @@
     "player_status": null,
     "title": "Escaneás un producto y te dice en qué súper está más barato | App gratis",
     "published": "2026-12-24",
-    "views": 46,
+    "views": 49,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -236,7 +248,7 @@
     "published": "2026-12-14",
     "views": 40,
     "views_exact": true,
-    "likes": 0,
+    "likes": 88,
     "comments": null
    },
    {
@@ -740,7 +752,7 @@
     "published": "2026-11-17",
     "views": 160,
     "views_exact": true,
-    "likes": 1,
+    "likes": 88,
     "comments": null
    },
    {
@@ -776,7 +788,7 @@
     "published": "2026-11-16",
     "views": 50,
     "views_exact": true,
-    "likes": 389,
+    "likes": 1,
     "comments": null
    },
    {
@@ -1052,7 +1064,7 @@
     "published": "2026-10-31",
     "views": 24149,
     "views_exact": true,
-    "likes": 321,
+    "likes": 251,
     "comments": 1
    },
    {
@@ -1173,10 +1185,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 125,
-  "tweet_count": 154,
+  "media_count": 127,
+  "tweet_count": 156,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-28",
+    "text": "Del lunes 21 al lunes 28/12, precio pagado por rubro en nuestro índice: verduras +4,7% y f",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-28",
+    "text": "Los mismos 28 lácteos, mismo código de barras: $129.587 en Día y $145.011 en Jumbo. Pero 7",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-27",
     "text": "Domingo quieto en el súper: de 17.160 precios online que seguimos en 5 cadenas, hoy 27/12 ",
@@ -1192,26 +1224,6 @@
     "text": "Las mismas 58 bebidas sin alcohol, mismo código de barras: $177.269 en Día, $195.530 en Ju",
     "bookmark_count": 0,
     "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Christmas week at the supermarket: on Monday the 21st, fewer than 10 in 100 products on of",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Semana de Navidad en el súper: el lunes 21, menos de 10 de cada 100 productos en oferta en",
-    "bookmark_count": 0,
-    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

@@ -1,28 +1,40 @@
 {
- "when_utc": "2026-12-27 14:46",
+ "when_utc": "2026-12-28 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6443,
-  "/": 6066,
-  "/precios/": 47,
+  "TOTAL": 6450,
+  "/": 6068,
+  "/precios/": 50,
   "/canastas/": 33,
   "/app/": 14,
   "/informes.html": 77,
-  "/metodo.html": 46,
+  "/metodo.html": 47,
   "/articulos.html": 17,
   "/ramon-pepa.html": 36,
   "/prensa.html": 15,
-  "/precios/supermercado-mas-barato.html": 15
+  "/precios/supermercado-mas-barato.html": 16
  },
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "272,789",
-  "views_sum_of_videos": 133015,
-  "videos": 94,
+  "views_total_text": "272,828",
+  "views_sum_of_videos": 133053,
+  "videos": 95,
   "list": [
+   {
+    "id": "GEbcPuAdJ2g",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismas 58 bebidas: $18.261 más caras en Jumbo que en Día",
+    "published": "2026-12-27",
+    "views": 32,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "4gC5Mfldpf0",
     "debug": null,
@@ -42,7 +54,7 @@
     "player_status": null,
     "title": "Reporte semanal: 87 de cada 100 productos en oferta en un súper | Semana del 20 al 26 de diciembre",
     "published": "2026-12-27",
-    "views": 0,
+    "views": 2,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -54,7 +66,7 @@
     "player_status": null,
     "title": "Misma cocina: $12.449 más cara en Jumbo que en Día",
     "published": "2026-12-26",
-    "views": 37,
+    "views": 39,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -66,7 +78,7 @@
     "player_status": null,
     "title": "Scan a product, find the cheapest supermarket in Argentina | Free app",
     "published": "2026-12-24",
-    "views": 5,
+    "views": 6,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -90,7 +102,7 @@
     "player_status": null,
     "title": "Mismo café y cacao: $34.319 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-23",
-    "views": 46,
+    "views": 47,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -186,7 +198,7 @@
     "player_status": null,
     "title": "Dijimos −0,5%. El INDEC, 15 días después: −0,5%",
     "published": "2026-12-19",
-    "views": 57,
+    "views": 58,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -764,7 +776,7 @@
     "published": "2026-11-16",
     "views": 50,
     "views_exact": true,
-    "likes": 1,
+    "likes": 389,
     "comments": null
    },
    {
@@ -798,7 +810,7 @@
     "player_status": null,
     "title": "Nesquik 800 g: $8.453 o $14.900, mismo paquete 🍫",
     "published": "2026-11-15",
-    "views": 18,
+    "views": 19,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -1098,7 +1110,7 @@
     "player_status": null,
     "title": "¿Cuánto cuesta desayunar en Argentina? El mismo desayuno en 4 súper #argentina #shorts #inflación",
     "published": "2026-10-29",
-    "views": 20897,
+    "views": 20895,
     "views_exact": true,
     "likes": 14,
     "comments": null
@@ -1161,10 +1173,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 123,
-  "tweet_count": 152,
+  "media_count": 125,
+  "tweet_count": 154,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-27",
+    "text": "Domingo quieto en el súper: de 17.160 precios online que seguimos en 5 cadenas, hoy 27/12 ",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-27",
+    "text": "Las mismas 58 bebidas sin alcohol, mismo código de barras: $177.269 en Día, $195.530 en Ju",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-27",
     "text": "Christmas week at the supermarket: on Monday the 21st, fewer than 10 in 100 products on of",
@@ -1179,27 +1211,7 @@
     "date": "2026-12-27",
     "text": "Semana de Navidad en el súper: el lunes 21, menos de 10 de cada 100 productos en oferta en",
     "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Semana de Navidad (22 al 26/12): en los mismos 328 productos, ChangoMás quedó como el más ",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-26",
-    "text": "Mismos 25 productos de cocina (fideos, harina, pan rallado, aceite): $76.120 en Día, $88.5",
-    "bookmark_count": 0,
-    "impression_count": 4,
+    "impression_count": 1,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,

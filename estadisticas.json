@@ -1,12 +1,12 @@
 {
- "when_utc": "2026-12-28 18:08",
+ "when_utc": "2026-12-29 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6450,
-  "/": 6068,
-  "/precios/": 50,
+  "TOTAL": 6455,
+  "/": 6069,
+  "/precios/": 54,
   "/canastas/": 33,
   "/app/": 14,
   "/informes.html": 77,
@@ -19,8 +19,8 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "272,864",
-  "views_sum_of_videos": 133079,
+  "views_total_text": "272,910",
+  "views_sum_of_videos": 133104,
   "videos": 96,
   "list": [
    {
@@ -30,7 +30,7 @@
     "player_status": null,
     "title": "Mismos 28 lácteos: $15.424 más caros en Jumbo que en Día",
     "published": "2026-12-28",
-    "views": 27,
+    "views": 37,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -42,7 +42,7 @@
     "player_status": null,
     "title": "Mismas 58 bebidas: $18.261 más caras en Jumbo que en Día",
     "published": "2026-12-27",
-    "views": 28,
+    "views": 29,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -102,7 +102,7 @@
     "player_status": null,
     "title": "Escaneás un producto y te dice en qué súper está más barato | App gratis",
     "published": "2026-12-24",
-    "views": 49,
+    "views": 59,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -248,7 +248,7 @@
     "published": "2026-12-14",
     "views": 40,
     "views_exact": true,
-    "likes": 88,
+    "likes": 0,
     "comments": null
    },
    {
@@ -284,7 +284,7 @@
     "published": "2026-12-13",
     "views": 45,
     "views_exact": true,
-    "likes": 0,
+    "likes": 917,
     "comments": null
    },
    {
@@ -752,7 +752,7 @@
     "published": "2026-11-17",
     "views": 160,
     "views_exact": true,
-    "likes": 88,
+    "likes": 1,
     "comments": null
    },
    {
@@ -786,7 +786,7 @@
     "player_status": null,
     "title": "Carne en Jumbo: el lunes pagás $11.706 más 🥩",
     "published": "2026-11-16",
-    "views": 50,
+    "views": 53,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -1064,7 +1064,7 @@
     "published": "2026-10-31",
     "views": 24149,
     "views_exact": true,
-    "likes": 251,
+    "likes": 321,
     "comments": 1
    },
    {
@@ -1134,7 +1134,7 @@
     "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
     "published": "",
-    "views": 46,
+    "views": 47,
     "views_exact": true,
     "likes": 3,
     "comments": null

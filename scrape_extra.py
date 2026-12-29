@@ -11,7 +11,7 @@
 # Checked 4 Dec 2026 and NOT added: Hipermercado Libertad, La Anónima, Super Mami and Yaguar block automatic
 # requests (403); La Coope, Átomo, Makro, Diarco, Maxiconsumo, Vital and La Gallega have no public catalog like this.
 # From 22 Dec 2026 also Comodín (Jujuy and Salta, comodinencasa.com.ar), for the app's scanner only, not the index.
-import csv, datetime, gzip, os, time
+import csv, datetime, gzip, os, sys, time
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 import requests
@@ -30,6 +30,11 @@ TERMS = ns["SEARCHES"] + ns["EXTRA_SEARCHES"]
 COLUMNS = ["date", "shop", "search", "sku_id", "ean", "name", "brand", "category",
            "unit", "unit_multiplier", "price", "list_price", "available", "basket_type", "extra"]
 today = datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat()
+# --only Toledo: collect just that shop and ADD it to today's file, keeping every other shop's rows
+# as they are (used by toledo-reintento.yml when a shop was down at the daily run).
+ONLY = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
+if ONLY:
+    SHOPS = {ONLY: SHOPS[ONLY]}
 rows = {}
 for shop, base in SHOPS.items():
     before, fails = len(rows), 0
@@ -56,6 +61,19 @@ for shop, base in SHOPS.items():
         time.sleep(1)
     print(f"{shop}: {len(rows) - before} prices ({fails} searches failed)")
 os.makedirs("data-extra", exist_ok=True)
-with gzip.open(f"data-extra/{today}.csv.gz", "wt", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=COLUMNS); w.writeheader(); w.writerows(rows.values())
-print("saved", len(rows), "prices for", today)
+out = f"data-extra/{today}.csv.gz"
+if ONLY:
+    if not rows:
+        sys.exit(f"{ONLY}: still no prices, today's file left as it was")
+    keep = []
+    if os.path.exists(out):
+        with gzip.open(out, "rt", newline="", encoding="utf-8") as f:
+            keep = [r for r in csv.DictReader(f) if r["shop"] != ONLY]
+    with gzip.open(out + ".tmp", "wt", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=COLUMNS); w.writeheader(); w.writerows(keep); w.writerows(rows.values())
+    os.replace(out + ".tmp", out)
+    print("added", len(rows), ONLY, "prices to", out, "kept", len(keep), "rows of the other shops")
+else:
+    with gzip.open(out, "wt", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=COLUMNS); w.writeheader(); w.writerows(rows.values())
+    print("saved", len(rows), "prices for", today)

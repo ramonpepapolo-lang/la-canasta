@@ -11,3 +11,13 @@ jobs:
           for u in https://datos.produccion.gob.ar/dataset/sepa-precios https://datos.gob.ar/ https://www.argentina.gob.ar/ https://www.indec.gob.ar/ https://www.preciosclaros.gob.ar/ "https://www.toledodigital.com.ar/api/catalog_system/pub/products/search?ft=leche&_from=0&_to=1" https://www.toledodigital.com.ar/ https://www.supertoledo.com/ "https://www.supertoledo.com/api/catalog_system/pub/products/search?ft=leche&_from=0&_to=1" https://toledodigital.com.ar/; do
             echo "$u -> $(curl -s -o /dev/null -m 25 -L -A 'Mozilla/5.0' -w '%{http_code} en %{time_total}s -> %{url_effective}' "$u" || echo 'sin respuesta')"
           done
+      - name: Toledo en supertoledo.com
+        run: |
+          curl -s -m 30 -A 'Mozilla/5.0' "https://www.supertoledo.com/api/catalog_system/pub/products/search?ft=leche&_from=0&_to=9" | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin); print('productos:', len(d))
+          for p in d[:5]:
+              it=p['items'][0]; o=it['sellers'][0]['commertialOffer']
+              print(it.get('ean'), p.get('productName'), o.get('Price'), o.get('ListPrice'), o.get('IsAvailable'))
+          "
+

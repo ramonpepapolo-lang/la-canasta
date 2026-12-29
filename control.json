@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-28",
+ "check": {
+  "Día": {
+   "shared_products": 2223,
+   "median_ratio": 1.0,
+   "within_15pct": 0.979,
+   "used": true
+  },
+  "ChangoMás": {
+   "shared_products": 3012,
+   "median_ratio": 1.014,
+   "within_15pct": 0.995,
+   "used": true
+  },
+  "Toledo": {
+   "shared_products": 1067,
+   "median_ratio": 1.0,
+   "within_15pct": 0.977,
+   "used": true
+  },
+  "Vea": {
+   "shared_products": 2627,
+   "median_ratio": 1.0,
+   "within_15pct": 0.966,
+   "used": true
+  },
+  "Disco": {
+   "shared_products": 2941,
+   "median_ratio": 1.0,
+   "within_15pct": 0.999,
+   "used": true
+  },
+  "Jumbo": {
+   "shared_products": 3356,
+   "median_ratio": 1.0,
+   "within_15pct": 0.988,
+   "used": true
+  },
+  "Carrefour Express": {
+   "shared_products": 1518,
+   "median_ratio": 1.011,
+   "within_15pct": 0.974,
+   "used": true
+  },
+  "Carrefour Maxi": {
+   "shared_products": 2654,
+   "median_ratio": 0.95,
+   "within_15pct": 0.806,
+   "used": true
+  },
+  "Carrefour Hiper": {
+   "shared_products": 3589,
+   "median_ratio": 1.0,
+   "within_15pct": 0.965,
+   "used": true
+  },
+  "Carrefour Market": {
+   "shared_products": 3329,
+   "median_ratio": 1.0,
+   "within_15pct": 0.967,
+   "used": true
+  },
+  "Cordiez": {
+   "shared_products": 2374,
+   "median_ratio": 1.0,
+   "within_15pct": 1.0,
+   "used": true
+  },
+  "Josimar": {
+   "shared_products": 2027,
+   "median_ratio": 1.0,
+   "within_15pct": 1.0,
+   "used": true
+  },
+  "Modo Market": {
+   "shared_products": 1432,
+   "median_ratio": 1.0,
+   "within_15pct": 1.0,
+   "used": true
+  },
+  "Comodín": {
+   "shared_products": 2145,
+   "median_ratio": 1.0,
+   "within_15pct": 0.956,
+   "used": true
+  },
+  "Carrefour": {
+   "shared_products": 2038,
+   "median_ratio": 1.0,
+   "within_15pct": 0.997,
+   "used": true
+  }
+ },
+ "dropped": []
+}

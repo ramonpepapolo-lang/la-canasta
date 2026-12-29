@@ -1,0 +1,62 @@
+{
+ "total": 26.233,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "El mismo changuito de limpieza: $74.920 en Carrefour.",
+   "say": "El mismo changuito de limpieza: setenta y cuatro mil novecientos en Carrefour.",
+   "start": 0.12,
+   "end": 4.402,
+   "dur": 4.282,
+   "ps": "el mˈismo ʧaŋɡˈito ðe limpjˈesa: setˈɛnta i kwˈatɾo mˈil nˌoβesjˈɛntos en kˌarefˈowɾ."
+  },
+  {
+   "k": "h2",
+   "sub": "Y $93.566 en Jumbo. Mismos 20 productos.",
+   "say": "Y noventa y tres mil quinientos en Jumbo. Mismos veinte productos.",
+   "gap": 0.3,
+   "start": 4.622,
+   "end": 8.458,
+   "dur": 3.837,
+   "ps": "i noβˈɛnta i tɾˈes mˈil kinjˈɛntos en xˈumbo. mˈismos βˈAnte pɾoðˈuktos."
+  },
+  {
+   "k": "w1",
+   "sub": "Día, a solo $99. ChangoMás, $86.192.",
+   "say": "Día, a solo noventa y nueve pesos. ChangoMás, ochenta y seis mil.",
+   "start": 8.758,
+   "end": 12.495,
+   "dur": 3.737,
+   "ps": "dˈia, a sˈolo noβˈɛnta i nwˈeβe pˈesos. ʧˈaŋɡo mˈas, oʧˈɛnta i sˈAs mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: desde ayer, Carrefour tiene 6 detergentes al 35% menos.",
+   "say": "Pero ojo: desde ayer, Carrefour tiene seis detergentes al treinta y cinco por ciento menos.",
+   "gap": 0.3,
+   "start": 12.715,
+   "end": 17.769,
+   "dur": 5.053,
+   "ps": "pˌeɾo ˈoxo: dˌesðe aʃˈeɾ, kˌarefˈowɾ tjˈene sˈAs ðˌeteɾxˈɛntes al tɾˈAnta i sˈinko poɾ sjˈɛnto mˈenos."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin esa oferta, quedaría tercero.",
+   "say": "Sin esa oferta, quedaría tercero.",
+   "start": 18.069,
+   "end": 20.01,
+   "dur": 1.942,
+   "ps": "sin ˈesa ofˈeɾta, kˌeðaɾˈia teɾsˈeɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $18.646. En un año, $223.752.",
+   "say": "Por mes son dieciocho mil seiscientos pesos. En un año, doscientos veintitrés mil.",
+   "start": 20.23,
+   "end": 24.713,
+   "dur": 4.483,
+   "ps": "poɾ mˈes sˈon djesjˈoʧo mˈil sAsjˈɛntos pˈesos. en ˈun ˈaɲo, dosjˈɛntos βˌAntitɾˈes mˈil."
+  }
+ ]
+}

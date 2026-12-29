@@ -21,6 +21,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 AR = ZoneInfo("America/Argentina/Buenos_Aires")
+NOT_IN_INDEX = {"Disco", "Toledo"}  # collected but not counted (see scrape_extra.py)
 SHOPS = ["Carrefour", "Jumbo", "ChangoMas", "Dia", "Coto", "Cordiez", "Vea", "Disco", "Toledo"]  # last 4: data-extra/ (from 1 Dec 2026)
 SITE = "https://lacanastaindex.com"
 NAVY, MUTED, OK, BAD = "#2B3B5C", "#5D6A84", "#2D7A57", "#B2462B"
@@ -99,10 +100,11 @@ def daily_check():
     if last.get("date") != today:
         problems.append("El índice no se actualizó con el día de hoy.")
     for s in SHOPS:
+        note = " (no cuenta en el índice, el número de hoy no se ve afectado)" if s in NOT_IN_INDEX else ""
         if by_shop[s] == 0:
-            problems.append(f"{s} no devolvió ningún precio.")
+            problems.append(f"{s} no devolvió ningún precio{note}.")
         elif avg[s] and by_shop[s] < 0.7 * avg[s]:
-            problems.append(f"{s} devolvió {by_shop[s]} precios, bastante menos que lo normal ({avg[s]:.0f}).")
+            problems.append(f"{s} devolvió {by_shop[s]} precios, bastante menos que lo normal ({avg[s]:.0f}){note}.")
     if basket_found < 0.93 * n_basket:
         problems.append(f"Solo se encontraron {basket_found} de {n_basket} productos de la canasta.")
     if in_stock < 0.85 * n_active:

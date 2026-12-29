@@ -31,7 +31,7 @@ COLUMNS = ["date", "shop", "search", "sku_id", "ean", "name", "brand", "category
            "unit", "unit_multiplier", "price", "list_price", "available", "basket_type", "extra"]
 today = datetime.datetime.now(ZoneInfo("America/Argentina/Buenos_Aires")).date().isoformat()
 # --only Toledo: collect just that shop and ADD it to today's file, keeping every other shop's rows
-# as they are (used by toledo-reintento.yml when a shop was down at the daily run).
+# as they are (used by reintentar.yml when a shop was down or low at the daily run; only if it gets more rows than before).
 ONLY = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
 if ONLY:
     SHOPS = {ONLY: SHOPS[ONLY]}
@@ -68,7 +68,10 @@ if ONLY:
     keep = []
     if os.path.exists(out):
         with gzip.open(out, "rt", newline="", encoding="utf-8") as f:
-            keep = [r for r in csv.DictReader(f) if r["shop"] != ONLY]
+            allr = list(csv.DictReader(f))
+        keep = [r for r in allr if r["shop"] != ONLY]
+        if len(rows) <= len(allr) - len(keep):
+            sys.exit(f"{ONLY}: {len(rows)} prices now, not more than the {len(allr) - len(keep)} already saved; left as it was")
     with gzip.open(out + ".tmp", "wt", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLUMNS); w.writeheader(); w.writerows(keep); w.writerows(rows.values())
     os.replace(out + ".tmp", out)

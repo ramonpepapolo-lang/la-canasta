@@ -1,0 +1,94 @@
+name: Retry failed supermarkets
+
+# Ramon, 29 Dec 2026: "check constantly today and forever if anything like this happens ever".
+# Every 20 minutes, 9:00 to 23:59 Argentine time, after the daily run saved today's prices:
+# any supermarket with 0 prices today, or under 70% of its normal count, is tested with one cheap
+# request. If its shop answers again, it is collected again and ONLY that shop's rows are replaced
+# (only when there are more than before). If it counts in the index (Carrefour, Jumbo, ChangoMas, Dia,
+# Coto, Cordiez, Vea), the index and the pages are recalculated, so today's number is the full one.
+# Then Ramon gets an email. Nothing waits for anyone's approval.
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retry-failed
+  cancel-in-progress: false
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Anything to retry?
+        id: check
+        run: |
+          git pull --quiet origin main || true
+          D=$(TZ=America/Argentina/Buenos_Aires date +%F); H=$(TZ=America/Argentina/Buenos_Aires date +%-H)
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          if [ "$H" -lt 9 ] || [ ! -f "data/$D.csv.gz" ]; then echo "any=no" >> "$GITHUB_OUTPUT"; echo "Daily run not done yet"; exit 0; fi
+          python reintentar.py --check
+          echo "before=$(python reintentar.py --counts)" >> "$GITHUB_OUTPUT"
+      - if: steps.check.outputs.any == 'yes'
+        run: pip install requests pillow
+      - name: Collect the main shops again (only the retried shops' rows are kept)
+        if: steps.check.outputs.main != ''
+        continue-on-error: true
+        timeout-minutes: 60
+        run: |
+          F=data/${{ steps.check.outputs.date }}.csv.gz
+          cp "$F" /tmp/main-backup.csv.gz
+          python scrape_supermarkets.py || cp /tmp/main-backup.csv.gz "$F"
+          python reintentar.py --merge-main /tmp/main-backup.csv.gz ${{ steps.check.outputs.main }}
+      - name: Collect the extra shops again
+        if: steps.check.outputs.extra != ''
+        continue-on-error: true
+        run: for s in ${{ steps.check.outputs.extra }}; do python scrape_extra.py --only "$s" || true; done
+      - name: Did anything come back?
+        id: got
+        if: steps.check.outputs.any == 'yes'
+        run: |
+          if git diff --quiet -- data data-extra; then echo "yes=no" >> "$GITHUB_OUTPUT"; echo "No more prices than before"; else echo "yes=yes" >> "$GITHUB_OUTPUT"; fi
+          echo "report=$(BEFORE='${{ steps.check.outputs.before }}' python reintentar.py --report ${{ steps.check.outputs.main }} ${{ steps.check.outputs.extra }})" >> "$GITHUB_OUTPUT"
+      - name: Recalculate the index and the pages (only if a shop in the index came back)
+        if: steps.got.outputs.yes == 'yes' && steps.check.outputs.in_index == 'yes'
+        continue-on-error: true
+        run: |
+          python compute_index.py
+          python fotos_productos.py; python make_price_pages.py
+          python make_ranking_page.py
+          python make_share_cards.py && python make_404.py
+          python make_canastas.py && python make_canastas_page.py
+          python make_app_data.py
+          python make_app_precios.py
+          python verify_index.py
+      - name: Update the app's prices (extra shops only)
+        if: steps.got.outputs.yes == 'yes' && steps.check.outputs.in_index != 'yes'
+        continue-on-error: true
+        run: python make_app_precios.py
+      - name: Save
+        if: steps.got.outputs.yes == 'yes'
+        run: |
+          git config user.name la-canasta-bot; git config user.email la-canasta-bot@users.noreply.github.com
+          git add data data-extra index precios canastas app-datos sitemap.xml og 404.html index.html app/data
+          git commit -m "Reintento: precios recuperados ${{ steps.check.outputs.date }} (${{ steps.check.outputs.main }} ${{ steps.check.outputs.extra }})"
+          for i in 1 2 3 4 5; do git pull --rebase --quiet origin main && git push --quiet origin main && break; sleep 15; done
+      - name: Email Ramon
+        if: steps.got.outputs.yes == 'yes'
+        run: |
+          IDX=$(tail -1 index/daily.csv 2>/dev/null | cut -d, -f1-3)
+          NOTE="No cuenta en el índice, el número no cambia."
+          [ "${{ steps.check.outputs.in_index }}" = "yes" ] && NOTE="Cuenta en el índice: se recalculó el índice y las páginas con los precios completos. Última fila: $IDX"
+          python3 alert_email.py --msg "✅ La Canasta: precios recuperados (${{ steps.check.outputs.date }})" "Un supermercado que había fallado hoy volvió y se volvieron a tomar sus precios. ${{ steps.got.outputs.report }}. $NOTE" || true
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER: ${{ secrets.BREVO_SENDER }}
+          ALERT_EMAILS: ${{ secrets.ALERT_EMAILS }}

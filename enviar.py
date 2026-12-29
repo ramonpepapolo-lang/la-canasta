@@ -12,6 +12,8 @@ for i, m in enumerate(json.load(open(SRC, encoding="utf-8"))):
            "to": [{"email": m["to"], "name": m["outlet"]}], "subject": m["subject"], "textContent": m["text"]}
     if BCC:
         msg["bcc"] = [{"email": BCC}]
+    if m.get("cc"):  # people copied on a reply (added 29 Dec 2026)
+        msg["cc"] = [{"email": x} for x in m["cc"]]
     if m.get("headers"):
         msg["headers"] = m["headers"]
     if m.get("attachment"):  # a PDF in this branch, sent as an attachment (added 30 Nov 2026)

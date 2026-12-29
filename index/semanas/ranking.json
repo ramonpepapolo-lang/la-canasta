@@ -1,5 +1,76 @@
 [
  {
+  "id": "2026-12-29",
+  "start": "2026-12-29",
+  "end": "2026-12-31",
+  "label_es": "Semana del 29 al 31 de diciembre de 2026",
+  "label_en": "Week of 29 to 31 December 2026",
+  "complete": false,
+  "days": [
+   "2026-12-29",
+   "2026-12-29"
+  ],
+  "days_of_data": 1,
+  "n_products": 319,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1365766.0,
+    "pct": 0.0
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1403562.2,
+    "pct": 2.77
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1478639.25,
+    "pct": 8.26
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1573331.0,
+    "pct": 15.2
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 143,
+   "Jumbo": 12,
+   "ChangoMas": 92,
+   "Dia": 147
+  },
+  "examples": [
+   {
+    "ean": "7794626012846",
+    "name": "Pañales Huggies Soft Comfort G X 40 Ud.",
+    "low_shop": "Dia",
+    "low": 15200.0,
+    "high_shop": "Jumbo",
+    "high": 27750.0,
+    "pct": 82.6
+   },
+   {
+    "ean": "7790070035981",
+    "name": "Milanesa Granja del sol de soja espinaca 4 uni",
+    "low_shop": "Dia",
+    "low": 3480.0,
+    "high_shop": "Jumbo",
+    "high": 6250.0,
+    "pct": 79.6
+   },
+   {
+    "ean": "7790070035998",
+    "name": "Milanesa Granja del sol de soja y calabaza 4 uni",
+    "low_shop": "Dia",
+    "low": 3480.0,
+    "high_shop": "Jumbo",
+    "high": 6250.0,
+    "pct": 79.6
+   }
+  ]
+ },
+ {
   "id": "2026-12-22",
   "start": "2026-12-22",
   "end": "2026-12-28",

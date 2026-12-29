@@ -1,12 +1,12 @@
 {
- "date": "2026-12-28",
- "previous": "2026-12-27",
+ "date": "2026-12-29",
+ "previous": "2026-12-28",
  "index": {
-  "date": "2026-12-28",
-  "paid": 100.402,
-  "regular": 99.864,
-  "day_change": 1.45,
-  "days_of_data": 66,
+  "date": "2026-12-29",
+  "paid": 100.116,
+  "regular": 99.812,
+  "day_change": -0.28,
+  "days_of_data": 67,
   "series": [
    [
     "2026-10-24",
@@ -337,271 +337,276 @@
     "2026-12-28",
     100.402,
     99.864
+   ],
+   [
+    "2026-12-29",
+    100.116,
+    99.812
    ]
   ],
   "mode": "week",
-  "week_paid": -0.23,
-  "week_regular": 0.31,
+  "week_paid": -0.1,
+  "week_regular": 0.27,
   "now": [
-   "2026-12-22",
-   "2026-12-28"
+   "2026-12-23",
+   "2026-12-29"
   ],
   "before": [
-   "2026-12-15",
-   "2026-12-21"
+   "2026-12-16",
+   "2026-12-22"
   ]
  },
  "ranking": {
-  "label_es": "Semana del 22 al 28 de diciembre de 2026",
-  "label_en": "Week of 22 to 28 December 2026",
+  "label_es": "Semana del 29 al 31 de diciembre de 2026",
+  "label_en": "Week of 29 to 31 December 2026",
   "days": [
-   "2026-12-22",
-   "2026-12-28"
+   "2026-12-29",
+   "2026-12-29"
   ],
-  "n_products": 322,
+  "n_products": 319,
   "shops": [
    {
-    "shop": "ChangoMas",
-    "total": 1406627.59,
+    "shop": "Dia",
+    "total": 1365766.0,
     "pct": 0.0
    },
    {
-    "shop": "Dia",
-    "total": 1430811.75,
-    "pct": 1.72
+    "shop": "Carrefour",
+    "total": 1403562.2,
+    "pct": 2.77
    },
    {
-    "shop": "Carrefour",
-    "total": 1479000.62,
-    "pct": 5.15
+    "shop": "ChangoMas",
+    "total": 1478639.25,
+    "pct": 8.26
    },
    {
     "shop": "Jumbo",
-    "total": 1636599.29,
-    "pct": 16.35
+    "total": 1573331.0,
+    "pct": 15.2
    }
   ]
  },
  "down": [
   {
    "shop": "Dia",
-   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
-   "type": "papel_higienico",
-   "before": 5300.0,
-   "now": 2915.0,
-   "pct": -45.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Cerveza Schneider Rubia 710 Ml.",
+   "name": "Cerveza Amstel 710 Ml.",
    "type": "cerveza",
-   "before": 3970.0,
-   "now": 2500.0,
-   "pct": -37.0,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Yogur Natural Sin Azúcar Tregar 280 Gr.",
-   "type": "yogur",
    "before": 4200.0,
-   "now": 2660.0,
-   "pct": -36.7,
+   "now": 2490.0,
+   "pct": -40.7,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Dulce de Leche Dia 400 Gr.",
+   "type": "dulce_de_leche",
+   "before": 2900.0,
+   "now": 1800.0,
+   "pct": -37.9,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Pañales Huggies Maxi Protect Talle G 56u",
+   "type": "panales",
+   "before": 32259.0,
+   "now": 20899.0,
+   "pct": -35.2,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pollo Entero x Kg.",
+   "type": "pollo_entero",
+   "before": 4390.0,
+   "now": 2990.0,
+   "pct": -31.9,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pollo Fresco x Kg.",
+   "type": "pollo_entero",
+   "before": 4390.0,
+   "now": 2990.0,
+   "pct": -31.9,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Sal Gruesa Aliada 1 Kg",
+   "type": "sal",
+   "before": 1739.0,
+   "now": 1219.0,
+   "pct": -29.9,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Palta x uni",
+   "type": "palta",
+   "before": 1199.0,
+   "now": 849.0,
+   "pct": -29.2,
    "why": "list_down"
   },
   {
-   "shop": "Dia",
-   "name": "Queso Untable La Serenísima Cremón 280 Gr.",
-   "type": "queso_untable",
-   "before": 4320.0,
-   "now": 2800.0,
-   "pct": -35.2,
+   "shop": "ChangoMas",
+   "name": "Queso Muzzarella Mediterránea 250 G",
+   "type": "muzzarella",
+   "before": 5439.0,
+   "now": 3999.0,
+   "pct": -26.5,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Jugo Citric De Naranja 1,5 L",
+   "type": "jugo",
+   "before": 8759.0,
+   "now": 6499.0,
+   "pct": -25.8,
    "why": "promo_start"
   },
   {
    "shop": "Dia",
-   "name": "Queso Untable La Serenísima Cremón Original 280 Gr.",
-   "type": "queso_untable",
-   "before": 4320.0,
-   "now": 2800.0,
-   "pct": -35.2,
+   "name": "Leche Entera DIA Larga Vida 1 Lt.",
+   "type": "leche",
+   "before": 2390.0,
+   "now": 1790.0,
+   "pct": -25.1,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Queso Rallado La Quesera 100 G",
+   "type": "queso_rallado",
+   "before": 2449.0,
+   "now": 1899.0,
+   "pct": -22.5,
    "why": "promo_start"
   },
   {
    "shop": "Carrefour",
-   "name": "Cerveza rubia Schneider 710 ml",
-   "type": "cerveza",
-   "before": 3900.0,
-   "now": 2535.0,
-   "pct": -35.0,
-   "why": "list_up"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Detergente Cif Activegel de limón en botella 750 ml",
-   "type": "detergente",
-   "before": 8800.0,
-   "now": 5720.0,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Detergente Cif Bioactive Lima Botella 300 ml",
-   "type": "detergente",
-   "before": 3000.0,
-   "now": 1950.0,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Detergente Cif Bioactive Lima Botella 500 ml",
-   "type": "detergente",
-   "before": 4700.0,
-   "now": 3055.0,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Detergente Concentrado Cif Active Gel Limón 500 ml",
-   "type": "detergente",
-   "before": 5900.0,
-   "now": 3835.0,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Detergente Concentrado Cif Active Gel Original 400 ml",
-   "type": "detergente",
-   "before": 4600.0,
-   "now": 2990.0,
-   "pct": -35.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Detergente Concentrado Cif Active Gel Original 500 ml",
-   "type": "detergente",
-   "before": 5900.0,
-   "now": 3835.0,
-   "pct": -35.0,
+   "name": "Suprema de pollo al vacio Que Rico x kg",
+   "type": "suprema",
+   "before": 22500.0,
+   "now": 17999.0,
+   "pct": -20.0,
    "why": "promo_start"
   }
  ],
  "up": [
   {
+   "shop": "ChangoMas",
+   "name": "Ñoquis La Salteña De Papa 900g",
+   "type": "noquis",
+   "before": 4099.0,
+   "now": 7009.0,
+   "pct": 71.0,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Arroz Largo Fino Lucchetti 1 Kg",
+   "type": "arroz",
+   "before": 1459.0,
+   "now": 2439.0,
+   "pct": 67.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Suavizante Ecovita Lirios E Ylang 3l",
+   "type": "suavizante",
+   "before": 5509.0,
+   "now": 8489.0,
+   "pct": 54.1,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Vino Tinto Suter Malbec 750ml",
+   "type": "vino",
+   "before": 3138.85,
+   "now": 4829.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Ñoquis La Salteña Papa 450g",
+   "type": "noquis",
+   "before": 2499.0,
+   "now": 3719.0,
+   "pct": 48.8,
+   "why": "promo_end"
+  },
+  {
    "shop": "Carrefour",
-   "name": "Queso provoleta Vaquero fraccionado",
-   "type": "provoleta",
-   "before": 25900.0,
-   "now": 50599.0,
-   "pct": 95.4,
+   "name": "Caldo de Carne Maggi 12 uni",
+   "type": "caldo",
+   "before": 1470.0,
+   "now": 2100.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Cebolla Elegida Premium x Kg.",
-   "type": "cebolla",
-   "before": 1390.0,
-   "now": 2490.0,
-   "pct": 79.1,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Yogur Bebible Natural Milkaut 950 Gr.",
-   "type": "yogur",
-   "before": 3600.0,
-   "now": 6125.0,
-   "pct": 70.1,
-   "why": "list_up"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 360 G",
-   "type": "cacao",
-   "before": 3989.4,
-   "now": 6649.0,
-   "pct": 66.7,
+   "shop": "Carrefour",
+   "name": "Caldo de Gallina Maggi 12 uni",
+   "type": "caldo",
+   "before": 1470.0,
+   "now": 2100.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik Original 800 G",
-   "type": "cacao",
-   "before": 8453.4,
-   "now": 14089.0,
-   "pct": 66.7,
+   "shop": "Carrefour",
+   "name": "Caldo de Gallina Maggi 6 uni",
+   "type": "caldo",
+   "before": 840.0,
+   "now": 1200.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cacao En Polvo Nesquik® Original 150g",
-   "type": "cacao",
-   "before": 1739.4,
-   "now": 2899.0,
-   "pct": 66.7,
+   "shop": "Carrefour",
+   "name": "Caldo de Verdura Maggi 12 uni",
+   "type": "caldo",
+   "before": 1470.0,
+   "now": 2100.0,
+   "pct": 42.9,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Caldo de Verdura Maggi 6 uni",
+   "type": "caldo",
+   "before": 840.0,
+   "now": 1200.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
    "shop": "ChangoMas",
-   "name": "Shampoo Dove Hidratación Hialuron Vit 400ml",
-   "type": "shampoo",
-   "before": 6647.4,
-   "now": 11079.0,
-   "pct": 66.7,
+   "name": "Rollos De Cocina Felpita Infinity Doble Hoja 100 Paños 3 U",
+   "type": "rollo_cocina",
+   "before": 3884.3,
+   "now": 5549.0,
+   "pct": 42.9,
    "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Manteca La Serenísima 200 Gr.",
-   "type": "manteca",
-   "before": 3126.0,
-   "now": 5210.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pañales Babysan Pampers Talle P Pampers 52 Ud.",
-   "type": "panales",
-   "before": 13680.0,
-   "now": 22800.0,
-   "pct": 66.7,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Queso Untable Finlandia Clásico 290 Gr.",
-   "type": "queso_untable",
-   "before": 3850.0,
-   "now": 6196.0,
-   "pct": 60.9,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Ñoquis DIA 500 Gr.",
-   "type": "noquis",
-   "before": 1500.0,
-   "now": 2400.0,
-   "pct": 60.0,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Ñoquis Dia Tricolor 500 Gr.",
-   "type": "noquis",
-   "before": 1500.0,
-   "now": 2400.0,
-   "pct": 60.0,
+   "shop": "ChangoMas",
+   "name": "Limpiador Líquido Pisos Procenex Frescura De Garnia 1.8 L",
+   "type": "limpiador_piso",
+   "before": 3599.0,
+   "now": 4899.0,
+   "pct": 36.1,
    "why": "promo_end"
   }
  ],
- "n_down": 103,
- "n_up": 236
+ "n_down": 17,
+ "n_up": 28
 }

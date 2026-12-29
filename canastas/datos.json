@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,13 +93,13 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 16661.22,
+     "total": 17060.34,
      "complete": false,
      "missing": [
       "pan",
-      "carbon"
+      "tomate"
      ],
-     "kcal": 2696,
+     "kcal": 2674,
      "items": [
       {
        "ing": "asado_tira",
@@ -151,7 +151,11 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "missing": true
+       "unit_price": 1725.0,
+       "cost": 1035.0,
+       "name": "Carbon vegetal asados x 4 kg",
+       "sku_id": "123760",
+       "promo": false
       },
       {
        "ing": "provoleta",
@@ -167,11 +171,7 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 5299.0,
-       "cost": 635.88,
-       "name": "Tomate x kg.",
-       "sku_id": "8051",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "cebolla",
@@ -181,7 +181,7 @@
        "cost": 119.12,
        "name": "Cebolla x kg.",
        "sku_id": "7968",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "lechuga",
@@ -246,12 +246,12 @@
      ],
      "lacks": [
       "pan",
-      "carbon"
+      "tomate"
      ],
      "fixed_total": 3065.0
     },
     "Jumbo": {
-     "total": 18964.73,
+     "total": 19130.75,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -411,22 +411,23 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 18366.83,
+     "total": 20071.08,
      "complete": false,
      "missing": [
       "pan",
+      "tomate",
       "lechuga"
      ],
-     "kcal": 2683,
+     "kcal": 2662,
      "items": [
       {
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 12799.0,
-       "cost": 3839.7,
-       "name": "Asado Carnicero De Novillito 1kg",
-       "sku_id": "38221",
+       "unit_price": 17299.0,
+       "cost": 5189.7,
+       "name": "Asado De Tira De Novillito 1 Kg",
+       "sku_id": "112394",
        "promo": false
       },
       {
@@ -453,10 +454,10 @@
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "unit_price": 11089.0,
-       "cost": 665.34,
-       "name": "Morcilla Tradicional Campo Austral Al Vacío 400 Gr",
-       "sku_id": "161131",
+       "unit_price": 11590.0,
+       "cost": 695.4,
+       "name": "Morcilla Atada Al Vacio Santa Rita 400 Gr",
+       "sku_id": "111624",
        "promo": false
       },
       {
@@ -471,8 +472,8 @@
        "fixed": false,
        "unit_price": 1724.75,
        "cost": 1034.85,
-       "name": "Carbón Vegetal Camet Patagonia Sunrise 4kg",
-       "sku_id": "169821",
+       "name": "Carbón La Taba 4 Kg",
+       "sku_id": "185957",
        "promo": false
       },
       {
@@ -489,11 +490,7 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 4124.25,
-       "cost": 494.91,
-       "name": "Tomate Redondo 500 G",
-       "sku_id": "206060",
-       "promo": true
+       "missing": true
       },
       {
        "ing": "cebolla",
@@ -515,11 +512,11 @@
        "ing": "vino",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 6172.0,
-       "cost": 1543.0,
-       "name": "Vino Tinto Nampe Malbec 750 Ml",
-       "sku_id": "23050",
-       "promo": false
+       "unit_price": 5309.0,
+       "cost": 1327.25,
+       "name": "Vino Tinto Chacabuco Malbec 750 Ml",
+       "sku_id": "222192",
+       "promo": true
       },
       {
        "ing": "cerveza",
@@ -555,21 +552,22 @@
        "ing": "sal_gruesa",
        "qty": 1,
        "fixed": true,
-       "unit_price": 1489.0,
-       "cost": 1489.0,
-       "name": "Sal Gruesa Dos Anclas 500g",
-       "sku_id": "250393",
-       "promo": false
+       "unit_price": 1219.0,
+       "cost": 1219.0,
+       "name": "Sal Gruesa Aliada 1 Kg",
+       "sku_id": "144846",
+       "promo": true
       }
      ],
      "lacks": [
       "pan",
+      "tomate",
       "lechuga"
      ],
-     "fixed_total": 3028.0
+     "fixed_total": 2758.0
     },
     "Dia": {
-     "total": 16985.16,
+     "total": 17577.69,
      "complete": false,
      "missing": [
       "pan"
@@ -676,11 +674,11 @@
        "ing": "vino",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 4200.0,
-       "cost": 1050.0,
-       "name": "Vino Tinto Selección Toro Clásico 750 Ml.",
-       "sku_id": "267847",
-       "promo": false
+       "unit_price": 4653.33,
+       "cost": 1163.33,
+       "name": "Vino Tinto Vasco Viejo 750 Ml.",
+       "sku_id": "180719",
+       "promo": true
       },
       {
        "ing": "cerveza",
@@ -732,8 +730,8 @@
    "ranking": [
     "Carrefour",
     "Dia",
-    "ChangoMas",
-    "Jumbo"
+    "Jumbo",
+    "ChangoMas"
    ],
    "cheapest": "Carrefour",
    "common": [
@@ -741,8 +739,8 @@
     "vacio",
     "chorizo",
     "morcilla",
+    "carbon",
     "provoleta",
-    "tomate",
     "cebolla",
     "vino",
     "cerveza",
@@ -859,13 +857,14 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 34344.11,
+     "total": 30679.81,
      "complete": false,
      "missing": [
       "pollo",
-      "naranja"
+      "naranja",
+      "tomate"
      ],
-     "kcal": 16087,
+     "kcal": 15961,
      "items": [
       {
        "ing": "avena",
@@ -983,18 +982,14 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 5299.0,
-       "cost": 3709.3,
-       "name": "Tomate x kg.",
-       "sku_id": "8051",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1399.0,
-       "cost": 699.5,
+       "unit_price": 1489.0,
+       "cost": 744.5,
        "name": "Zanahoria x kg.",
        "sku_id": "50067",
        "promo": false
@@ -1007,7 +1002,7 @@
        "cost": 744.5,
        "name": "Cebolla x kg.",
        "sku_id": "7968",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "papa",
@@ -1052,12 +1047,13 @@
      ],
      "lacks": [
       "pollo",
-      "naranja"
+      "naranja",
+      "tomate"
      ],
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 42176.94,
+     "total": 37187.64,
      "complete": false,
      "missing": [
       "leche"
@@ -1154,8 +1150,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 3599.0,
-       "cost": 3599.0,
+       "unit_price": 3299.0,
+       "cost": 3299.0,
        "name": "Banana Ecuador X Kg",
        "sku_id": "10198",
        "promo": false
@@ -1257,13 +1253,14 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 44706.6,
+     "total": 41964.63,
      "complete": false,
      "missing": [
       "naranja",
+      "tomate",
       "queso"
      ],
-     "kcal": 17812,
+     "kcal": 17686,
      "items": [
       {
        "ing": "avena",
@@ -1339,11 +1336,11 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1459.0,
-       "cost": 729.5,
-       "name": "Arroz Largo Fino Lucchetti 1 Kg",
-       "sku_id": "213741",
-       "promo": true
+       "unit_price": 1749.0,
+       "cost": 874.5,
+       "name": "Arroz Check Largo Fino 1 Kg",
+       "sku_id": "16210",
+       "promo": false
       },
       {
        "ing": "pan_lactal",
@@ -1385,11 +1382,7 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 4124.25,
-       "cost": 2886.97,
-       "name": "Tomate Redondo 500 G",
-       "sku_id": "206060",
-       "promo": true
+       "missing": true
       },
       {
        "ing": "zanahoria",
@@ -1450,12 +1443,13 @@
      ],
      "lacks": [
       "naranja",
+      "tomate",
       "queso"
      ],
      "fixed_total": 0
     },
     "Dia": {
-     "total": 36823.99,
+     "total": 32630.99,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1474,11 +1468,11 @@
        "ing": "leche",
        "qty": 3.5,
        "fixed": false,
-       "unit_price": 1965.0,
-       "cost": 6877.5,
-       "name": "Leche Entera DIA Sachet 1 Lt.",
-       "sku_id": "30111",
-       "promo": false
+       "unit_price": 1790.0,
+       "cost": 6265.0,
+       "name": "Leche Entera DIA Larga Vida 1 Lt.",
+       "sku_id": "608",
+       "promo": true
       },
       {
        "ing": "yogur",
@@ -1504,11 +1498,11 @@
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 4390.0,
-       "cost": 6585.0,
+       "unit_price": 2990.0,
+       "cost": 4485.0,
        "name": "Pollo Fresco x Kg.",
        "sku_id": "90150",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "atun",
@@ -1672,7 +1666,6 @@
     "pan_lactal",
     "banana",
     "manzana",
-    "tomate",
     "zanahoria",
     "cebolla",
     "papa",
@@ -1783,7 +1776,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 44211.65,
+     "total": 37716.65,
      "complete": false,
      "missing": [
       "pollo"
@@ -1904,7 +1897,7 @@
        "cost": 744.5,
        "name": "Cebolla x kg.",
        "sku_id": "7968",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "banana",
@@ -1973,7 +1966,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 42788.29,
+     "total": 37871.79,
      "complete": false,
      "missing": [
       "leche"
@@ -2004,8 +1997,8 @@
        "ing": "pure_tomate",
        "qty": 2,
        "fixed": false,
-       "unit_price": 866.0,
-       "cost": 1732.0,
+       "unit_price": 850.0,
+       "cost": 1700.0,
        "name": "Puré de Tomate 520 Grs Cuisine y Co Pure De Tomate 520 Gr Cuisine & Co",
        "sku_id": "336191",
        "promo": false
@@ -2100,8 +2093,8 @@
        "ing": "banana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 3599.0,
-       "cost": 3599.0,
+       "unit_price": 3299.0,
+       "cost": 3299.0,
        "name": "Banana Ecuador X Kg",
        "sku_id": "10198",
        "promo": false
@@ -2163,12 +2156,13 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 47165.08,
+     "total": 39110.58,
      "complete": false,
      "missing": [
+      "carne_picada",
       "queso"
      ],
-     "kcal": 27906,
+     "kcal": 26656,
      "items": [
       {
        "ing": "fideos",
@@ -2184,11 +2178,11 @@
        "ing": "arroz",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1459.0,
-       "cost": 729.5,
-       "name": "Arroz Largo Fino Lucchetti 1 Kg",
-       "sku_id": "213741",
-       "promo": true
+       "unit_price": 1749.0,
+       "cost": 874.5,
+       "name": "Arroz Check Largo Fino 1 Kg",
+       "sku_id": "16210",
+       "promo": false
       },
       {
        "ing": "pure_tomate",
@@ -2254,11 +2248,7 @@
        "ing": "carne_picada",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 16399.0,
-       "cost": 8199.5,
-       "name": "Carne Picada Magra 800g",
-       "sku_id": "38299",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "pollo",
@@ -2348,12 +2338,13 @@
       }
      ],
      "lacks": [
+      "carne_picada",
       "queso"
      ],
      "fixed_total": 0
     },
     "Dia": {
-     "total": 43678.3,
+     "total": 33247.3,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2412,11 +2403,11 @@
        "ing": "leche",
        "qty": 2,
        "fixed": false,
-       "unit_price": 1965.0,
-       "cost": 3930.0,
-       "name": "Leche Entera DIA Sachet 1 Lt.",
-       "sku_id": "30111",
-       "promo": false
+       "unit_price": 1790.0,
+       "cost": 3580.0,
+       "name": "Leche Entera DIA Larga Vida 1 Lt.",
+       "sku_id": "608",
+       "promo": true
       },
       {
        "ing": "yerba",
@@ -2452,11 +2443,11 @@
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 4390.0,
-       "cost": 6585.0,
+       "unit_price": 2990.0,
+       "cost": 4485.0,
        "name": "Pollo Fresco x Kg.",
        "sku_id": "90150",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "papa",
@@ -2492,11 +2483,11 @@
        "ing": "galletitas",
        "qty": 3,
        "fixed": false,
-       "unit_price": 1117.0,
-       "cost": 3351.0,
-       "name": "Galletitas Vainilla Kukinas 180 Gr.",
-       "sku_id": "305318",
-       "promo": false
+       "unit_price": 970.0,
+       "cost": 2910.0,
+       "name": "Galletitas Crackers Clásicas Cuquets 330 Gr.",
+       "sku_id": "133971",
+       "promo": true
       },
       {
        "ing": "aceite",
@@ -2544,12 +2535,12 @@
     }
    },
    "ranking": [
-    "Jumbo",
     "Dia",
     "Carrefour",
+    "Jumbo",
     "ChangoMas"
    ],
-   "cheapest": "Jumbo",
+   "cheapest": "Dia",
    "common": [
     "fideos",
     "arroz",
@@ -2558,7 +2549,6 @@
     "pan_lactal",
     "yerba",
     "azucar",
-    "carne_picada",
     "papa",
     "cebolla",
     "banana",

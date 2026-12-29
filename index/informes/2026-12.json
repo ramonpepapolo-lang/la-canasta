@@ -3,125 +3,125 @@
  "complete": false,
  "full_month": true,
  "method": "average",
- "inflation": 0.19,
+ "inflation": 0.22,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": -0.01,
- "inflation_core": 1.14,
+ "inflation_other": 0.0,
+ "inflation_core": 1.17,
  "base_date": "2026-11-30",
- "end_date": "2026-12-28",
- "days_of_data": 28,
- "prices_collected": 1297815,
+ "end_date": "2026-12-29",
+ "days_of_data": 29,
+ "prices_collected": 1344513,
  "headline": {
-  "end_to_end_paid": 1.02,
-  "end_to_end_regular": 0.36,
-  "avg_paid": 0.19,
-  "avg_regular": -0.01,
-  "avg_paid_core": 1.14,
-  "avg_regular_core": 1.03
+  "end_to_end_paid": 0.73,
+  "end_to_end_regular": 0.31,
+  "avg_paid": 0.22,
+  "avg_regular": 0.0,
+  "avg_paid_core": 1.17,
+  "avg_regular_core": 1.04
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 2.85
-  },
-  {
-   "shop": "ChangoMas",
-   "pct": -0.11
-  },
-  {
-   "shop": "Dia",
    "pct": 1.05
   },
   {
+   "shop": "ChangoMas",
+   "pct": 0.58
+  },
+  {
+   "shop": "Dia",
+   "pct": -0.05
+  },
+  {
    "shop": "Jumbo",
-   "pct": 0.47
+   "pct": 0.29
   },
   {
    "shop": "Cordiez",
-   "pct": 0.99
+   "pct": 1.15
   },
   {
    "shop": "Vea",
-   "pct": 0.45
+   "pct": 0.55
   }
  ],
  "groups": [
   {
-   "group": "aguas_gaseosas",
-   "in_headline": true,
-   "pct": 3.81
-  },
-  {
-   "group": "cuidado_personal",
-   "in_headline": false,
-   "pct": 3.59
-  },
-  {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 3.49
+   "pct": 4.2
   },
   {
-   "group": "azucar",
+   "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 2.82
+   "pct": 3.85
   },
   {
    "group": "pan_cereales",
    "in_headline": true,
-   "pct": 2.75
+   "pct": 3.31
+  },
+  {
+   "group": "cuidado_personal",
+   "in_headline": false,
+   "pct": 3.18
   },
   {
    "group": "cafe_te_yerba",
    "in_headline": true,
-   "pct": 2.6
+   "pct": 2.8
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 2.73
   },
   {
    "group": "lacteos",
    "in_headline": true,
-   "pct": 2.59
+   "pct": 2.34
   },
   {
    "group": "aceites",
    "in_headline": true,
-   "pct": 2.01
+   "pct": 2.08
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 0.57
+   "pct": 0.53
   },
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.14
-  },
-  {
-   "group": "carne_ave",
-   "in_headline": true,
-   "pct": -0.18
+   "pct": 0.16
   },
   {
    "group": "otros_alimentos",
    "in_headline": true,
-   "pct": -0.72
+   "pct": -0.03
   },
   {
    "group": "verduras",
    "in_headline": true,
-   "pct": -3.07
+   "pct": -3.03
+  },
+  {
+   "group": "carne_ave",
+   "in_headline": true,
+   "pct": -5.1
   },
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": -4.4
+   "pct": -6.02
   }
  ],
- "products_compared": 3486,
- "products_up": 1200,
- "products_down": 389,
- "products_same": 1897,
+ "products_compared": 3487,
+ "products_up": 1219,
+ "products_down": 392,
+ "products_same": 1876,
  "top_up": [
   {
    "type": "morron",
@@ -138,8 +138,8 @@
    "shop": "Cordiez",
    "name": "Detergente Gel Original Cif 500 Cc",
    "before": 2534.95,
-   "now": 4749.0,
-   "pct": 87.34
+   "now": 4819.0,
+   "pct": 90.1
   },
   {
    "type": "shampoo",
@@ -420,6 +420,13 @@
    "regular": 99.864,
    "paid7": 99.007,
    "regular7": 99.866
+  },
+  {
+   "date": "2026-12-29",
+   "paid": 100.116,
+   "regular": 99.812,
+   "paid7": 99.066,
+   "regular7": 99.865
   }
  ]
 }

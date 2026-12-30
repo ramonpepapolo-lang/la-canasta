@@ -1,0 +1,56 @@
+[
+ {
+  "outlet": "Hidalgo & Asociados",
+  "to": "info_ar@bhidalgo.com.ar",
+  "sent": true,
+  "info": "<202612302052.56382095261@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Fundacion Contactos Energeticos",
+  "to": "info@contactosenergeticos.org",
+  "sent": true,
+  "info": "<202612302052.19923919058@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Invecq",
+  "to": "info@invecq.com",
+  "sent": true,
+  "info": "<202612302053.95825573588@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "SHR Search & Human Resources",
+  "to": "contacto@searchhr.com.ar",
+  "sent": true,
+  "info": "<202612302053.19808760214@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "FECENE",
+  "to": "secretaria@fecene.org.ar",
+  "sent": true,
+  "info": "<202612302053.36440263012@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "CAPESPE",
+  "to": "info@capespe.org.ar",
+  "sent": true,
+  "info": "<202612302054.72741693925@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "ACIPAN",
+  "to": "acipan@acipan.org.ar",
+  "sent": true,
+  "info": "<202612302054.35468603739@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "IAPG Seccional Comahue",
+  "to": "seccionalcomahue@iapg.org.ar",
+  "sent": true,
+  "info": "<202612302054.61705947638@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Centro PyME-ADENEU",
+  "to": "energiaymineria@adeneu.com.ar",
+  "sent": true,
+  "info": "<202612302055.37029679991@smtp-relay.mailin.fr>"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "outlet": "Ecolatina",
+  "to": "info@ecolatina.com",
+  "sent": true,
+  "info": "<202612302203.17255883013@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Focus Market",
+  "to": "contacto@focusmarket.com.ar",
+  "sent": true,
+  "info": "<202612302203.96955180907@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Fundacion Capital",
+  "to": "info@fundacioncapital.org.ar",
+  "sent": true,
+  "info": "<202612302204.92689988690@smtp-relay.mailin.fr>"
+ }
+]

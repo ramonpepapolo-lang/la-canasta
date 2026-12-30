@@ -3,125 +3,125 @@
  "complete": false,
  "full_month": true,
  "method": "average",
- "inflation": 0.22,
+ "inflation": 0.23,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": 0.0,
- "inflation_core": 1.17,
+ "inflation_other": 0.01,
+ "inflation_core": 1.18,
  "base_date": "2026-11-30",
- "end_date": "2026-12-29",
- "days_of_data": 29,
- "prices_collected": 1344513,
+ "end_date": "2026-12-30",
+ "days_of_data": 30,
+ "prices_collected": 1391097,
  "headline": {
-  "end_to_end_paid": 0.73,
-  "end_to_end_regular": 0.31,
-  "avg_paid": 0.22,
-  "avg_regular": 0.0,
-  "avg_paid_core": 1.17,
-  "avg_regular_core": 1.04
+  "end_to_end_paid": 0.21,
+  "end_to_end_regular": 0.28,
+  "avg_paid": 0.23,
+  "avg_regular": 0.01,
+  "avg_paid_core": 1.18,
+  "avg_regular_core": 1.06
  },
  "shops": [
   {
    "shop": "Carrefour",
-   "pct": 1.05
+   "pct": 1.29
   },
   {
    "shop": "ChangoMas",
-   "pct": 0.58
+   "pct": -4.81
   },
   {
    "shop": "Dia",
-   "pct": -0.05
+   "pct": 1.22
   },
   {
    "shop": "Jumbo",
-   "pct": 0.29
+   "pct": 0.24
   },
   {
    "shop": "Cordiez",
-   "pct": 1.15
+   "pct": 1.44
   },
   {
    "shop": "Vea",
-   "pct": 0.55
+   "pct": 0.42
   }
  ],
  "groups": [
   {
    "group": "limpieza",
    "in_headline": true,
-   "pct": 4.2
+   "pct": 4.46
   },
   {
    "group": "aguas_gaseosas",
    "in_headline": true,
-   "pct": 3.85
-  },
-  {
-   "group": "pan_cereales",
-   "in_headline": true,
-   "pct": 3.31
+   "pct": 3.97
   },
   {
    "group": "cuidado_personal",
    "in_headline": false,
-   "pct": 3.18
+   "pct": 3.55
   },
   {
-   "group": "cafe_te_yerba",
-   "in_headline": true,
-   "pct": 2.8
-  },
-  {
-   "group": "azucar",
-   "in_headline": true,
-   "pct": 2.73
-  },
-  {
-   "group": "lacteos",
+   "group": "pan_cereales",
    "in_headline": true,
    "pct": 2.34
   },
   {
-   "group": "aceites",
+   "group": "lacteos",
    "in_headline": true,
-   "pct": 2.08
+   "pct": 1.95
+  },
+  {
+   "group": "cafe_te_yerba",
+   "in_headline": true,
+   "pct": 1.61
   },
   {
    "group": "alcohol",
    "in_headline": true,
-   "pct": 0.53
+   "pct": 0.99
+  },
+  {
+   "group": "azucar",
+   "in_headline": true,
+   "pct": 0.94
+  },
+  {
+   "group": "aceites",
+   "in_headline": true,
+   "pct": 0.78
   },
   {
    "group": "carne_vacuna",
    "in_headline": true,
-   "pct": 0.16
-  },
-  {
-   "group": "otros_alimentos",
-   "in_headline": true,
-   "pct": -0.03
-  },
-  {
-   "group": "verduras",
-   "in_headline": true,
-   "pct": -3.03
-  },
-  {
-   "group": "carne_ave",
-   "in_headline": true,
-   "pct": -5.1
+   "pct": -0.71
   },
   {
    "group": "frutas",
    "in_headline": true,
-   "pct": -6.02
+   "pct": -1.33
+  },
+  {
+   "group": "otros_alimentos",
+   "in_headline": true,
+   "pct": -2.08
+  },
+  {
+   "group": "carne_ave",
+   "in_headline": true,
+   "pct": -3.93
+  },
+  {
+   "group": "verduras",
+   "in_headline": true,
+   "pct": -4.86
   }
  ],
- "products_compared": 3487,
- "products_up": 1219,
- "products_down": 392,
- "products_same": 1876,
+ "products_compared": 3489,
+ "products_up": 1249,
+ "products_down": 484,
+ "products_same": 1756,
  "top_up": [
   {
    "type": "morron",
@@ -171,13 +171,22 @@
  ],
  "top_down": [
   {
+   "type": "pepino",
+   "type_en": "Cucumber",
+   "shop": "Carrefour",
+   "name": "Pepino x kg.",
+   "before": 4299.0,
+   "now": 1699.0,
+   "pct": -60.48
+  },
+  {
    "type": "uva",
    "type_en": "Grape",
    "shop": "Jumbo",
    "name": "Uva Blanca X Kg",
    "before": 19999.0,
-   "now": 7999.0,
-   "pct": -60.0
+   "now": 7990.0,
+   "pct": -60.05
   },
   {
    "type": "uva",
@@ -185,17 +194,17 @@
    "shop": "Vea",
    "name": "Uva Blanca X Kg",
    "before": 18999.0,
-   "now": 7999.0,
-   "pct": -57.9
+   "now": 7990.0,
+   "pct": -57.95
   },
   {
-   "type": "pepino",
-   "type_en": "Cucumber",
-   "shop": "Carrefour",
-   "name": "Pepino x kg.",
-   "before": 4299.0,
-   "now": 1999.0,
-   "pct": -53.5
+   "type": "zapallo",
+   "type_en": "Squash (zapallo, calabaza)",
+   "shop": "Dia",
+   "name": "Anco x Kg.",
+   "before": 3990.0,
+   "now": 1690.0,
+   "pct": -57.64
   },
   {
    "type": "papa",
@@ -205,15 +214,6 @@
    "before": 2990.0,
    "now": 1490.0,
    "pct": -50.17
-  },
-  {
-   "type": "zapallo",
-   "type_en": "Squash (zapallo, calabaza)",
-   "shop": "Dia",
-   "name": "Anco x Kg.",
-   "before": 3990.0,
-   "now": 1990.0,
-   "pct": -50.13
   }
  ],
  "top_kind": "paid",
@@ -427,6 +427,13 @@
    "regular": 99.812,
    "paid7": 99.066,
    "regular7": 99.866
+  },
+  {
+   "date": "2026-12-30",
+   "paid": 99.597,
+   "regular": 99.788,
+   "paid7": 99.158,
+   "regular7": 99.862
   }
  ]
 }

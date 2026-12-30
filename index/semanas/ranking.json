@@ -8,48 +8,39 @@
   "complete": false,
   "days": [
    "2026-12-29",
-   "2026-12-29"
+   "2026-12-30"
   ],
-  "days_of_data": 1,
-  "n_products": 319,
+  "days_of_data": 2,
+  "n_products": 341,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1365766.0,
+    "total": 1465496.5,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1403562.2,
-    "pct": 2.77
+    "total": 1504291.37,
+    "pct": 2.65
    },
    {
     "shop": "ChangoMas",
-    "total": 1478639.25,
-    "pct": 8.26
+    "total": 1524896.35,
+    "pct": 4.05
    },
    {
     "shop": "Jumbo",
-    "total": 1573331.0,
-    "pct": 15.2
+    "total": 1679305.5,
+    "pct": 14.59
    }
   ],
   "cheapest_count": {
-   "Carrefour": 143,
+   "Carrefour": 126,
    "Jumbo": 12,
-   "ChangoMas": 92,
-   "Dia": 147
+   "ChangoMas": 131,
+   "Dia": 139
   },
   "examples": [
-   {
-    "ean": "7794626012846",
-    "name": "Pañales Huggies Soft Comfort G X 40 Ud.",
-    "low_shop": "Dia",
-    "low": 15200.0,
-    "high_shop": "Jumbo",
-    "high": 27750.0,
-    "pct": 82.6
-   },
    {
     "ean": "7790070035981",
     "name": "Milanesa Granja del sol de soja espinaca 4 uni",
@@ -67,6 +58,15 @@
     "high_shop": "Jumbo",
     "high": 6250.0,
     "pct": 79.6
+   },
+   {
+    "ean": "7790895006036",
+    "name": "Bebida Isotónica Powerade Manzana 995 Ml",
+    "low_shop": "ChangoMas",
+    "low": 1599.0,
+    "high_shop": "Jumbo",
+    "high": 2850.0,
+    "pct": 78.2
    }
   ]
  },

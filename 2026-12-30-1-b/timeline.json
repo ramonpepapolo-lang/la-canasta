@@ -1,0 +1,62 @@
+{
+ "total": 28.213,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 11 congelados: $67.664 en ChangoMás.",
+   "say": "Los mismos once congelados: sesenta y siete mil seiscientos en ChangoMás.",
+   "start": 0.12,
+   "end": 4.473,
+   "dur": 4.353,
+   "ps": "los mˈismos ˈonse kˌoŋxelˈaðos: sesˈɛnta i sjˈete mˈil sAsjˈɛntos en ʧˈaŋɡo mˈas."
+  },
+  {
+   "k": "h2",
+   "sub": "Y $86.400 en Jumbo. Mismos códigos.",
+   "say": "Y ochenta y seis mil cuatrocientos en Jumbo. Mismos códigos.",
+   "gap": 0.3,
+   "start": 4.693,
+   "end": 8.151,
+   "dur": 3.458,
+   "ps": "i oʧˈɛnta i sˈAs mˈil kwˌatɾosjˈɛntos en xˈumbo. mˈismos kˈoðiɣos."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour, $72.391. Día, $78.019.",
+   "say": "Carrefour, setenta y dos mil cuatrocientos. Día, setenta y ocho mil.",
+   "start": 8.451,
+   "end": 12.513,
+   "dur": 4.062,
+   "ps": "kˌarefˈowɾ, setˈɛnta i ðˈos mˈil kwˌatɾosjˈɛntos. dˈia, setˈɛnta i ˈoʧo mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: ayer ChangoMás era el tercero, con $82.719.",
+   "say": "Pero ojo: ayer ChangoMás era el tercero, con ochenta y dos mil setecientos.",
+   "gap": 0.3,
+   "start": 12.733,
+   "end": 16.937,
+   "dur": 4.204,
+   "ps": "pˌeɾo ˈoxo: aʃˈeɾ ʧˈaŋɡo mˈas ˈeɾa el teɾsˈeɾo, kon oʧˈɛnta i ðˈos mˈil sˌetesjˈɛntos."
+  },
+  {
+   "k": "b2",
+   "sub": "Hoy puso 6 en oferta, hasta 40% menos. Pueden terminar.",
+   "say": "Hoy puso seis en oferta, hasta cuarenta por ciento menos. Pueden terminar.",
+   "start": 17.237,
+   "end": 21.346,
+   "dur": 4.109,
+   "ps": "ˈoɪ pˈuso sˈAs en ofˈeɾta, ˌasta kwaɾˈɛnta poɾ sjˈɛnto mˈenos. pwˈeðen tˌeɾminˈaɾ."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $18.736. ¡$224.830 en un año!",
+   "say": "Por mes son dieciocho mil setecientos pesos. ¡Más de doscientos veinticuatro mil en un año!",
+   "start": 21.566,
+   "end": 26.693,
+   "dur": 5.127,
+   "ps": "poɾ mˈes sˈon djesjˈoʧo mˈil sˌetesjˈɛntos pˈesos. ¡mˈas ðe ðosjˈɛntos βˌAntikwˈatɾo mˈil en ˈun ˈaɲo!"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "outlet": "La Paulina (Saputo)",
+  "to": "david.nahum@saputo.com",
+  "sent": true,
+  "info": "<202612302152.28249790867@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Las Tres Ninas (Adecoagro)",
+  "to": "atorres@adecoagro.com",
+  "sent": true,
+  "info": "<202612302153.10167278456@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "San Ignacio",
+  "to": "janderson@sanignacio.com.ar",
+  "sent": true,
+  "info": "<202612302153.19988769368@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Vacalin",
+  "to": "acagnoli@vacalin.com",
+  "sent": true,
+  "info": "<202612302153.61770650615@smtp-relay.mailin.fr>"
+ }
+]

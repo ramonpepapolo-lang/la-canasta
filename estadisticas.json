@@ -1,17 +1,17 @@
 {
- "when_utc": "2026-12-29 15:56",
+ "when_utc": "2026-12-30 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6455,
-  "/": 6069,
-  "/precios/": 54,
+  "TOTAL": 6461,
+  "/": 6072,
+  "/precios/": 56,
   "/canastas/": 33,
   "/app/": 14,
   "/informes.html": 77,
   "/metodo.html": 47,
-  "/articulos.html": 17,
+  "/articulos.html": 18,
   "/ramon-pepa.html": 36,
   "/prensa.html": 15,
   "/precios/supermercado-mas-barato.html": 16
@@ -19,10 +19,22 @@
  "youtube": {
   "source": "public pages",
   "subscribers_text": "912",
-  "views_total_text": "272,915",
-  "views_sum_of_videos": 133104,
-  "videos": 96,
+  "views_total_text": "272,970",
+  "views_sum_of_videos": 133172,
+  "videos": 97,
   "list": [
+   {
+    "id": "sSKY_lhPMlI",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Mismo changuito de limpieza: $18.646 más caro en Jumbo que Carrefour",
+    "published": "2026-12-29",
+    "views": 52,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
    {
     "id": "ZzF3wV-vXVo",
     "debug": null,
@@ -30,7 +42,7 @@
     "player_status": null,
     "title": "Mismos 28 lácteos: $15.424 más caros en Jumbo que en Día",
     "published": "2026-12-28",
-    "views": 37,
+    "views": 40,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -42,7 +54,7 @@
     "player_status": null,
     "title": "Mismas 58 bebidas: $18.261 más caras en Jumbo que en Día",
     "published": "2026-12-27",
-    "views": 29,
+    "views": 31,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -66,7 +78,7 @@
     "player_status": null,
     "title": "Reporte semanal: 87 de cada 100 productos en oferta en un súper | Semana del 20 al 26 de diciembre",
     "published": "2026-12-27",
-    "views": 2,
+    "views": 3,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -78,7 +90,7 @@
     "player_status": null,
     "title": "Misma cocina: $12.449 más cara en Jumbo que en Día",
     "published": "2026-12-26",
-    "views": 39,
+    "views": 40,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -102,7 +114,7 @@
     "player_status": null,
     "title": "Escaneás un producto y te dice en qué súper está más barato | App gratis",
     "published": "2026-12-24",
-    "views": 59,
+    "views": 60,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -114,7 +126,7 @@
     "player_status": null,
     "title": "Mismo café y cacao: $34.319 más caro en Jumbo que en ChangoMás",
     "published": "2026-12-23",
-    "views": 47,
+    "views": 48,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -138,7 +150,7 @@
     "player_status": null,
     "title": "Misma mesa de Nochebuena: $23.895 más cara en Jumbo que en Carrefour",
     "published": "2026-12-21",
-    "views": 23,
+    "views": 24,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -174,7 +186,7 @@
     "player_status": null,
     "title": "Mismos 12 fiambres: $12.617 más caros en Jumbo que en Carrefour",
     "published": "2026-12-20",
-    "views": 46,
+    "views": 48,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -210,7 +222,7 @@
     "player_status": null,
     "title": "Dijimos −0,5%. El INDEC, 15 días después: −0,5%",
     "published": "2026-12-19",
-    "views": 58,
+    "views": 61,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -1014,7 +1026,7 @@
     "player_status": null,
     "title": "El mismo detergente tuvo 3 precios en 3 días 🎢 #argentina #supermercado #precios #inflacion",
     "published": "2026-11-02",
-    "views": 2577,
+    "views": 2578,
     "views_exact": true,
     "likes": 212,
     "comments": 1
@@ -1185,10 +1197,30 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 127,
-  "tweet_count": 156,
+  "media_count": 129,
+  "tweet_count": 158,
   "tweets_status": 200,
   "last_posts": [
+   {
+    "date": "2026-12-29",
+    "text": "Pasó la Navidad y cambió el podio. Del 23 al 27/12 ChangoMás fue el más barato en los mism",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2026-12-29",
+    "text": "Los mismos 20 productos de limpieza, mismo código de barras: $74.920 en Carrefour y $93.56",
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
    {
     "date": "2026-12-28",
     "text": "Del lunes 21 al lunes 28/12, precio pagado por rubro en nuestro índice: verduras +4,7% y f",
@@ -1202,26 +1234,6 @@
    {
     "date": "2026-12-28",
     "text": "Los mismos 28 lácteos, mismo código de barras: $129.587 en Día y $145.011 en Jumbo. Pero 7",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Domingo quieto en el súper: de 17.160 precios online que seguimos en 5 cadenas, hoy 27/12 ",
-    "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-27",
-    "text": "Las mismas 58 bebidas sin alcohol, mismo código de barras: $177.269 en Día, $195.530 en Ju",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,

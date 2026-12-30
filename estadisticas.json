@@ -1,5 +1,5 @@
 {
- "when_utc": "2026-12-30 14:42",
+ "when_utc": "2026-12-30 15:32",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -20,7 +20,7 @@
   "source": "public pages",
   "subscribers_text": "912",
   "views_total_text": "272,970",
-  "views_sum_of_videos": 133172,
+  "views_sum_of_videos": 133174,
   "videos": 97,
   "list": [
    {
@@ -690,7 +690,7 @@
     "player_status": null,
     "title": "Cerveza Brahma 710 ml: $2.080 en Día, $4.200 en Jumbo",
     "published": "2026-11-19",
-    "views": 64,
+    "views": 66,
     "views_exact": true,
     "likes": 0,
     "comments": null

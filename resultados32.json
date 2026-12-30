@@ -1,0 +1,26 @@
+[
+ {
+  "outlet": "CAEM",
+  "to": "info@caem.com.ar",
+  "sent": true,
+  "info": "<202612302122.68216408794@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Camara Minera de San Juan",
+  "to": "administracion@camaraminerasj.com.ar",
+  "sent": true,
+  "info": "<202612302123.77953601017@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "EcoGo",
+  "to": "infoestudio@ecogo.com.ar",
+  "sent": true,
+  "info": "<202612302123.10966756531@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Econometrica",
+  "to": "informes@econometrica.com.ar",
+  "sent": true,
+  "info": "<202612302123.83798146099@smtp-relay.mailin.fr>"
+ }
+]

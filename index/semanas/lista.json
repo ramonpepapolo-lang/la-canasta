@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-29",
+  "start": "2026-12-29",
+  "end": "2026-12-31",
+  "label_es": "Semana del 29 al 31 de diciembre de 2026",
+  "label_en": "Week of 29 to 31 December 2026",
+  "paid": 0.45,
+  "regular": -0.03
+ },
+ {
   "id": "2026-12-22",
   "start": "2026-12-22",
   "end": "2026-12-28",

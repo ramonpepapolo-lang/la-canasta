@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,7 +93,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17877.36,
+     "total": 17616.16,
      "complete": false,
      "missing": [
       "pan"
@@ -200,11 +200,11 @@
        "ing": "vino",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 6172.0,
-       "cost": 1543.0,
-       "name": "Vino tinto Malbec Nampe 750 ml",
-       "sku_id": "5954",
-       "promo": false
+       "unit_price": 5127.2,
+       "cost": 1281.8,
+       "name": "Vino tinto Malbec Cafayate 750 ml",
+       "sku_id": "28061",
+       "promo": true
       },
       {
        "ing": "cerveza",
@@ -253,7 +253,7 @@
      "fixed_total": 3065.0
     },
     "Jumbo": {
-     "total": 19782.63,
+     "total": 19794.63,
      "complete": true,
      "missing": [],
      "kcal": 2961,
@@ -332,8 +332,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 5499.0,
-       "cost": 659.88,
+       "unit_price": 5599.0,
+       "cost": 671.88,
        "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
        "sku_id": "167769",
        "promo": false
@@ -413,7 +413,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 19185.51,
+     "total": 19646.76,
      "complete": false,
      "missing": [
       "pan",
@@ -445,10 +445,10 @@
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 12589.0,
-       "cost": 1510.68,
-       "name": "Chorizo Tradicional Campo Austral Tradicional Al Vacio 400 Gr",
-       "sku_id": "161138",
+       "unit_price": 16600.0,
+       "cost": 1992.0,
+       "name": "Chorizo Al Vacio Santa Rita 400g",
+       "sku_id": "141115",
        "promo": false
       },
       {
@@ -481,28 +481,28 @@
        "ing": "provoleta",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 32996.59,
-       "cost": 2639.73,
-       "name": "Queso Provoleta Formagge Patagónica 220 G",
-       "sku_id": "221642",
+       "unit_price": 32807.81,
+       "cost": 2624.62,
+       "name": "Queso Provoleta La Paulina Parrillera 160g",
+       "sku_id": "250800",
        "promo": true
       },
       {
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 5499.0,
-       "cost": 659.88,
+       "unit_price": 4124.25,
+       "cost": 494.91,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
        "qty": 0.08,
        "fixed": false,
-       "unit_price": 1299.0,
-       "cost": 103.92,
+       "unit_price": 1124.25,
+       "cost": 89.94,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": true
@@ -527,10 +527,10 @@
        "ing": "cerveza",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 3565.12,
-       "cost": 1782.56,
-       "name": "Cerveza Rubia Quilmes 1890 473 Cc",
-       "sku_id": "224844",
+       "unit_price": 3913.1,
+       "cost": 1956.55,
+       "name": "Cerveza Rubia Schneider 710 Ml",
+       "sku_id": "127778",
        "promo": true
       },
       {
@@ -571,7 +571,7 @@
      "fixed_total": 2758.0
     },
     "Dia": {
-     "total": 18213.83,
+     "total": 18273.83,
      "complete": false,
      "missing": [
       "pan"
@@ -648,8 +648,8 @@
        "ing": "tomate",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 5290.0,
-       "cost": 634.8,
+       "unit_price": 5790.0,
+       "cost": 694.8,
        "name": "Tomate Redondo x Kg.",
        "sku_id": "90127",
        "promo": false
@@ -862,7 +862,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 37210.11,
+     "total": 37220.11,
      "complete": false,
      "missing": [
       "pollo",
@@ -951,11 +951,11 @@
        "ing": "pan_lactal",
        "qty": 1,
        "fixed": false,
-       "unit_price": 3590.0,
-       "cost": 3590.0,
-       "name": "Pan Blanco Briosh 315 grs",
-       "sku_id": "155322",
-       "promo": true
+       "unit_price": 3600.0,
+       "cost": 3600.0,
+       "name": "Pan Blanco Lactal 315 grs",
+       "sku_id": "126927",
+       "promo": false
       },
       {
        "ing": "banana",
@@ -1058,7 +1058,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 43329.1,
+     "total": 43399.1,
      "complete": false,
      "missing": [
       "leche"
@@ -1185,8 +1185,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 5499.0,
-       "cost": 3849.3,
+       "unit_price": 5599.0,
+       "cost": 3919.3,
        "name": "Tomate Redondo Grande Por Kg Tomate Redondo x Kg",
        "sku_id": "167769",
        "promo": false
@@ -1258,10 +1258,12 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 42987.82,
-     "complete": true,
-     "missing": [],
-     "kcal": 19267,
+     "total": 41129.11,
+     "complete": false,
+     "missing": [
+      "naranja"
+     ],
+     "kcal": 18562,
      "items": [
       {
        "ing": "avena",
@@ -1317,11 +1319,11 @@
        "ing": "atun",
        "qty": 2,
        "fixed": false,
-       "unit_price": 1599.0,
-       "cost": 3198.0,
-       "name": "Atún Aliada Desmenuzado Al Natural 170g",
-       "sku_id": "171968",
-       "promo": false
+       "unit_price": 1469.25,
+       "cost": 2938.5,
+       "name": "Atún Desmenuzado Morixe Al Natural 170g",
+       "sku_id": "253067",
+       "promo": true
       },
       {
        "ing": "lentejas",
@@ -1367,38 +1369,34 @@
        "ing": "manzana",
        "qty": 1,
        "fixed": false,
-       "unit_price": 2999.0,
-       "cost": 2999.0,
-       "name": "Manzana En Bolsa 1,5 Kg",
-       "sku_id": "223081",
-       "promo": false
+       "unit_price": 2924.25,
+       "cost": 2924.25,
+       "name": "Manzana Roja 1 Kg",
+       "sku_id": "209772",
+       "promo": true
       },
       {
        "ing": "naranja",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 1099.0,
-       "cost": 1648.5,
-       "name": "Naranja Valencia 1 Kg",
-       "sku_id": "209771",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 5499.0,
-       "cost": 3849.3,
+       "unit_price": 4124.25,
+       "cost": 2886.97,
        "name": "Tomate Redondo 500 G",
        "sku_id": "206060",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1299.0,
-       "cost": 649.5,
+       "unit_price": 1124.25,
+       "cost": 562.12,
        "name": "Zanahoria 250 G",
        "sku_id": "204533",
        "promo": true
@@ -1407,8 +1405,8 @@
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1299.0,
-       "cost": 649.5,
+       "unit_price": 1124.25,
+       "cost": 562.12,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": true
@@ -1417,11 +1415,11 @@
        "ing": "papa",
        "qty": 1,
        "fixed": false,
-       "unit_price": 1899.0,
-       "cost": 1899.0,
+       "unit_price": 1424.25,
+       "cost": 1424.25,
        "name": "Papa 500 G",
        "sku_id": "203532",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "queso",
@@ -1454,11 +1452,13 @@
        "promo": true
       }
      ],
-     "lacks": [],
+     "lacks": [
+      "naranja"
+     ],
      "fixed_total": 0
     },
     "Dia": {
-     "total": 39500.49,
+     "total": 39850.49,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1587,8 +1587,8 @@
        "ing": "tomate",
        "qty": 0.7,
        "fixed": false,
-       "unit_price": 5290.0,
-       "cost": 3703.0,
+       "unit_price": 5790.0,
+       "cost": 4053.0,
        "name": "Tomate Redondo x Kg.",
        "sku_id": "90127",
        "promo": false
@@ -1786,7 +1786,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 41202.15,
+     "total": 47707.15,
      "complete": false,
      "missing": [
       "pollo"
@@ -1837,11 +1837,11 @@
        "ing": "pan_lactal",
        "qty": 1,
        "fixed": false,
-       "unit_price": 3590.0,
-       "cost": 3590.0,
-       "name": "Pan Blanco Briosh 315 grs",
-       "sku_id": "155322",
-       "promo": true
+       "unit_price": 3600.0,
+       "cost": 3600.0,
+       "name": "Pan Blanco Lactal 315 grs",
+       "sku_id": "126927",
+       "promo": false
       },
       {
        "ing": "leche",
@@ -1976,7 +1976,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 40963.11,
+     "total": 44462.61,
      "complete": false,
      "missing": [
       "leche"
@@ -2063,10 +2063,10 @@
        "ing": "carne_picada",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 10999.0,
-       "cost": 5499.5,
-       "name": "Picada Especial",
-       "sku_id": "322126",
+       "unit_price": 6999.0,
+       "cost": 3499.5,
+       "name": "Picada Comun Novillito",
+       "sku_id": "346994",
        "promo": false
       },
       {
@@ -2166,12 +2166,10 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 40675.26,
-     "complete": false,
-     "missing": [
-      "carne_picada"
-     ],
-     "kcal": 27406,
+     "total": 47837.88,
+     "complete": true,
+     "missing": [],
+     "kcal": 28656,
      "items": [
       {
        "ing": "fideos",
@@ -2257,7 +2255,11 @@
        "ing": "carne_picada",
        "qty": 0.5,
        "fixed": false,
-       "missing": true
+       "unit_price": 16399.0,
+       "cost": 8199.5,
+       "name": "Carne Picada Magra 800g",
+       "sku_id": "38299",
+       "promo": false
       },
       {
        "ing": "pollo",
@@ -2273,18 +2275,18 @@
        "ing": "papa",
        "qty": 2,
        "fixed": false,
-       "unit_price": 1899.0,
-       "cost": 3798.0,
+       "unit_price": 1424.25,
+       "cost": 2848.5,
        "name": "Papa 500 G",
        "sku_id": "203532",
-       "promo": false
+       "promo": true
       },
       {
        "ing": "cebolla",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 1299.0,
-       "cost": 649.5,
+       "unit_price": 1124.25,
+       "cost": 562.12,
        "name": "Cebolla 350 G Cebolla 350g",
        "sku_id": "203195",
        "promo": true
@@ -2350,13 +2352,11 @@
        "promo": false
       }
      ],
-     "lacks": [
-      "carne_picada"
-     ],
+     "lacks": [],
      "fixed_total": 0
     },
     "Dia": {
-     "total": 37549.8,
+     "total": 47539.8,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2547,12 +2547,12 @@
     }
    },
    "ranking": [
-    "Dia",
-    "ChangoMas",
     "Jumbo",
-    "Carrefour"
+    "Dia",
+    "Carrefour",
+    "ChangoMas"
    ],
-   "cheapest": "Dia",
+   "cheapest": "Jumbo",
    "common": [
     "fideos",
     "arroz",
@@ -2561,6 +2561,7 @@
     "pan_lactal",
     "yerba",
     "azucar",
+    "carne_picada",
     "papa",
     "cebolla",
     "banana",

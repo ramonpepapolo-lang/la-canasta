@@ -5,40 +5,40 @@
   "end": "2026-12-31",
   "label_es": "Semana del 29 al 31 de diciembre de 2026",
   "label_en": "Week of 29 to 31 December 2026",
-  "complete": false,
+  "complete": true,
   "days": [
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-31"
   ],
-  "days_of_data": 2,
-  "n_products": 341,
+  "days_of_data": 3,
+  "n_products": 325,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1465496.5,
+    "total": 1399993.67,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1504291.37,
-    "pct": 2.65
+    "total": 1428243.2,
+    "pct": 2.02
    },
    {
     "shop": "ChangoMas",
-    "total": 1524896.35,
-    "pct": 4.05
+    "total": 1436159.1,
+    "pct": 2.58
    },
    {
     "shop": "Jumbo",
-    "total": 1679305.5,
-    "pct": 14.59
+    "total": 1599030.67,
+    "pct": 14.22
    }
   ],
   "cheapest_count": {
-   "Carrefour": 126,
+   "Carrefour": 125,
    "Jumbo": 12,
-   "ChangoMas": 131,
-   "Dia": 139
+   "ChangoMas": 125,
+   "Dia": 127
   },
   "examples": [
    {

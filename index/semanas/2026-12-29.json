@@ -1,0 +1,391 @@
+{
+ "id": "2026-12-29",
+ "start": "2026-12-29",
+ "end": "2026-12-31",
+ "label_es": "Semana del 29 al 31 de diciembre de 2026",
+ "label_en": "Week of 29 to 31 December 2026",
+ "before_start": "2026-12-22",
+ "before_end": "2026-12-24",
+ "days_now": [
+  "2026-12-29",
+  "2026-12-30",
+  "2026-12-31"
+ ],
+ "days_before": [
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24"
+ ],
+ "min_in_stock": 2,
+ "paid": 0.45,
+ "regular": -0.03,
+ "shops": [
+  {
+   "shop": "Carrefour",
+   "pct": -0.38
+  },
+  {
+   "shop": "Jumbo",
+   "pct": -0.07
+  },
+  {
+   "shop": "ChangoMas",
+   "pct": 0.3
+  },
+  {
+   "shop": "Dia",
+   "pct": 0.81
+  },
+  {
+   "shop": "Cordiez",
+   "pct": 0.11
+  },
+  {
+   "shop": "Vea",
+   "pct": 0.09
+  }
+ ],
+ "groups": [
+  {
+   "group": "pan_cereales",
+   "name_es": "Pan y cereales",
+   "name_en": "Bread and cereals",
+   "in_headline": true,
+   "pct": 1.79
+  },
+  {
+   "group": "cafe_te_yerba",
+   "name_es": "Café, té y yerba",
+   "name_en": "Coffee, tea and yerba",
+   "in_headline": true,
+   "pct": 1.54
+  },
+  {
+   "group": "limpieza",
+   "name_es": "Limpieza",
+   "name_en": "Cleaning products",
+   "in_headline": true,
+   "pct": 1.13
+  },
+  {
+   "group": "aguas_gaseosas",
+   "name_es": "Aguas y gaseosas",
+   "name_en": "Water and soft drinks",
+   "in_headline": true,
+   "pct": 1.1
+  },
+  {
+   "group": "lacteos",
+   "name_es": "Lácteos y huevos",
+   "name_en": "Dairy and eggs",
+   "in_headline": true,
+   "pct": 1.09
+  },
+  {
+   "group": "otros_alimentos",
+   "name_es": "Otros alimentos",
+   "name_en": "Other food",
+   "in_headline": true,
+   "pct": 0.62
+  },
+  {
+   "group": "aceites",
+   "name_es": "Aceites",
+   "name_en": "Oils",
+   "in_headline": true,
+   "pct": 0.43
+  },
+  {
+   "group": "carne_vacuna",
+   "name_es": "Carne vacuna",
+   "name_en": "Beef",
+   "in_headline": true,
+   "pct": 0.38
+  },
+  {
+   "group": "azucar",
+   "name_es": "Azúcar y dulces",
+   "name_en": "Sugar and sweets",
+   "in_headline": true,
+   "pct": -0.13
+  },
+  {
+   "group": "cuidado_personal",
+   "name_es": "Cuidado personal",
+   "name_en": "Personal care",
+   "in_headline": false,
+   "pct": -0.2
+  },
+  {
+   "group": "verduras",
+   "name_es": "Verduras",
+   "name_en": "Vegetables",
+   "in_headline": true,
+   "pct": -0.57
+  },
+  {
+   "group": "alcohol",
+   "name_es": "Bebidas alcohólicas",
+   "name_en": "Alcoholic drinks",
+   "in_headline": true,
+   "pct": -1.23
+  },
+  {
+   "group": "frutas",
+   "name_es": "Frutas",
+   "name_en": "Fruit",
+   "in_headline": true,
+   "pct": -1.36
+  },
+  {
+   "group": "carne_ave",
+   "name_es": "Pollo",
+   "name_en": "Chicken",
+   "in_headline": true,
+   "pct": -1.91
+  }
+ ],
+ "products_compared": 3138,
+ "products_up": 435,
+ "products_down": 334,
+ "products_same": 2369,
+ "top_up": [
+  {
+   "type": "provoleta",
+   "type_en": "Provoleta cheese",
+   "shop": "Carrefour",
+   "sku_id": "219783",
+   "name": "Queso provoleta Vaquero fraccionado",
+   "before": 25900.0,
+   "now": 50599.0,
+   "pct": 95.36,
+   "regular_pct": 0.0,
+   "regular_before": 50599.0,
+   "regular_now": 50599.0
+  },
+  {
+   "type": "agua_saborizada",
+   "type_en": "Flavoured water",
+   "shop": "Cordiez",
+   "sku_id": "1379",
+   "name": "Agua Saborizada Pomelo Sin Gas Aquarius 1.5 Lt",
+   "before": 1999.0,
+   "now": 3549.0,
+   "pct": 77.54,
+   "regular_pct": 0.0,
+   "regular_before": 3549.0,
+   "regular_now": 3549.0
+  },
+  {
+   "type": "agua_saborizada",
+   "type_en": "Flavoured water",
+   "shop": "Cordiez",
+   "sku_id": "13285",
+   "name": "Agua Saborizada Naranja Aquarius 1500 Cc",
+   "before": 1999.0,
+   "now": 3549.0,
+   "pct": 77.54,
+   "regular_pct": 0.0,
+   "regular_before": 3549.0,
+   "regular_now": 3549.0
+  },
+  {
+   "type": "yogur",
+   "type_en": "Yoghurt",
+   "shop": "Dia",
+   "sku_id": "310303",
+   "name": "Yogur Bebible Natural Milkaut 950 Gr.",
+   "before": 3600.0,
+   "now": 6125.0,
+   "pct": 70.14,
+   "regular_pct": 44.29,
+   "regular_before": 4245.0,
+   "regular_now": 6125.0
+  },
+  {
+   "type": "arroz",
+   "type_en": "Rice",
+   "shop": "ChangoMas",
+   "sku_id": "213741",
+   "name": "Arroz Largo Fino Lucchetti 1 Kg",
+   "before": 1459.0,
+   "now": 2439.0,
+   "pct": 67.17,
+   "regular_pct": 0.0,
+   "regular_before": 2439.0,
+   "regular_now": 2439.0
+  }
+ ],
+ "top_down": [
+  {
+   "type": "papel_higienico",
+   "type_en": "Toilet paper",
+   "shop": "Dia",
+   "sku_id": "15425",
+   "name": "Papel Higienico Simple Hoja 80mts 4 Ud.",
+   "before": 5300.0,
+   "now": 2915.0,
+   "pct": -45.0,
+   "regular_pct": 0.0,
+   "regular_before": 5300.0,
+   "regular_now": 5300.0
+  },
+  {
+   "type": "cerveza",
+   "type_en": "Beer",
+   "shop": "Dia",
+   "sku_id": "259728",
+   "name": "Cerveza Schneider Rubia 710 Ml.",
+   "before": 3970.0,
+   "now": 2500.0,
+   "pct": -37.03,
+   "regular_pct": -0.25,
+   "regular_before": 3970.0,
+   "regular_now": 3960.0
+  },
+  {
+   "type": "uva",
+   "type_en": "Grape",
+   "shop": "Jumbo",
+   "sku_id": "240199",
+   "name": "Uva Blanca X Kg",
+   "before": 12665.67,
+   "now": 7993.0,
+   "pct": -36.89,
+   "regular_pct": null
+  },
+  {
+   "type": "yogur",
+   "type_en": "Yoghurt",
+   "shop": "Dia",
+   "sku_id": "303884",
+   "name": "Yogur Natural Sin Azúcar Tregar 280 Gr.",
+   "before": 4200.0,
+   "now": 2660.0,
+   "pct": -36.67,
+   "regular_pct": 0.0,
+   "regular_before": 4200.0,
+   "regular_now": 4200.0
+  },
+  {
+   "type": "suavizante",
+   "type_en": "Fabric softener",
+   "shop": "Dia",
+   "sku_id": "309891",
+   "name": "Suavizante Brisa De Verano Downy 350 Ml.",
+   "before": 6390.0,
+   "now": 4127.5,
+   "pct": -35.41,
+   "regular_pct": 10.8,
+   "regular_before": 6390.0,
+   "regular_now": 7080.0
+  }
+ ],
+ "promos_now": {
+  "Carrefour": 102.0,
+  "ChangoMas": 95.0,
+  "Dia": 128.0
+ },
+ "promos_before": {
+  "Carrefour": 95.0,
+  "ChangoMas": 129.0,
+  "Dia": 124.7
+ },
+ "series": [
+  {
+   "date": "2026-12-22",
+   "paid": 99.701,
+   "regular": 99.815
+  },
+  {
+   "date": "2026-12-23",
+   "paid": 98.951,
+   "regular": 99.817
+  },
+  {
+   "date": "2026-12-24",
+   "paid": 98.756,
+   "regular": 99.865
+  },
+  {
+   "date": "2026-12-29",
+   "paid": 100.116,
+   "regular": 99.912
+  },
+  {
+   "date": "2026-12-30",
+   "paid": 99.597,
+   "regular": 99.788
+  },
+  {
+   "date": "2026-12-31",
+   "paid": 99.388,
+   "regular": 99.839
+  }
+ ],
+ "ranking": {
+  "days": [
+   "2026-12-29",
+   "2026-12-31"
+  ],
+  "days_of_data": 3,
+  "n_products": 325,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1399993.67,
+    "pct": 0.0
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1428243.2,
+    "pct": 2.02
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1436159.1,
+    "pct": 2.58
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1599030.67,
+    "pct": 14.22
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 125,
+   "Jumbo": 12,
+   "ChangoMas": 125,
+   "Dia": 127
+  },
+  "examples": [
+   {
+    "ean": "7790070035981",
+    "name": "Milanesa Granja del sol de soja espinaca 4 uni",
+    "low_shop": "Dia",
+    "low": 3480.0,
+    "high_shop": "Jumbo",
+    "high": 6250.0,
+    "pct": 79.6
+   },
+   {
+    "ean": "7790070035998",
+    "name": "Milanesa Granja del sol de soja y calabaza 4 uni",
+    "low_shop": "Dia",
+    "low": 3480.0,
+    "high_shop": "Jumbo",
+    "high": 6250.0,
+    "pct": 79.6
+   },
+   {
+    "ean": "7790895006036",
+    "name": "Bebida Isotónica Powerade Manzana 995 Ml",
+    "low_shop": "ChangoMas",
+    "low": 1599.0,
+    "high_shop": "Jumbo",
+    "high": 2850.0,
+    "pct": 78.2
+   }
+  ]
+ }
+}

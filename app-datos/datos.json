@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30",
- "previous": "2026-12-29",
+ "date": "2026-12-31",
+ "previous": "2026-12-30",
  "index": {
-  "date": "2026-12-30",
-  "paid": 99.597,
-  "regular": 99.788,
-  "day_change": -0.52,
-  "days_of_data": 68,
+  "date": "2026-12-31",
+  "paid": 99.388,
+  "regular": 99.839,
+  "day_change": -0.21,
+  "days_of_data": 69,
   "series": [
    [
     "2026-10-24",
@@ -341,24 +341,29 @@
    [
     "2026-12-29",
     100.116,
-    99.812
+    99.912
    ],
    [
     "2026-12-30",
     99.597,
     99.788
+   ],
+   [
+    "2026-12-31",
+    99.388,
+    99.839
    ]
   ],
   "mode": "week",
-  "week_paid": -0.04,
-  "week_regular": 0.19,
+  "week_paid": 0.12,
+  "week_regular": 0.11,
   "now": [
-   "2026-12-24",
-   "2026-12-30"
+   "2026-12-25",
+   "2026-12-31"
   ],
   "before": [
-   "2026-12-17",
-   "2026-12-23"
+   "2026-12-18",
+   "2026-12-24"
   ]
  },
  "ranking": {
@@ -366,252 +371,207 @@
   "label_en": "Week of 29 to 31 December 2026",
   "days": [
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-31"
   ],
-  "n_products": 341,
+  "n_products": 325,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1465496.5,
+    "total": 1399993.67,
     "pct": 0.0
    },
    {
     "shop": "Carrefour",
-    "total": 1504291.37,
-    "pct": 2.65
+    "total": 1428243.2,
+    "pct": 2.02
    },
    {
     "shop": "ChangoMas",
-    "total": 1524896.35,
-    "pct": 4.05
+    "total": 1436159.1,
+    "pct": 2.58
    },
    {
     "shop": "Jumbo",
-    "total": 1679305.5,
-    "pct": 14.59
+    "total": 1599030.67,
+    "pct": 14.22
    }
   ]
  },
  "down": [
   {
-   "shop": "Dia",
-   "name": "Cebolla Comercial en bolsa malla x Kg.",
+   "shop": "ChangoMas",
+   "name": "Manzana Roja 1 Kg",
+   "type": "manzana",
+   "before": 3899.0,
+   "now": 2924.25,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Naranja Valencia 1 Kg",
+   "type": "naranja",
+   "before": 1099.0,
+   "now": 824.25,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Papa 500 G",
+   "type": "papa",
+   "before": 1899.0,
+   "now": 1424.25,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Tomate Redondo 500 G",
+   "type": "tomate",
+   "before": 5499.0,
+   "now": 4124.25,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Jumbo",
+   "name": "Choclo X Unidad",
+   "type": "choclo",
+   "before": 1399.0,
+   "now": 1199.0,
+   "pct": -14.3,
+   "why": "price"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Cebolla 350 G Cebolla 350g",
    "type": "cebolla",
-   "before": 2190.0,
-   "now": 1290.0,
-   "pct": -41.1,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Cebolla Elegida Premium x Kg.",
-   "type": "cebolla",
-   "before": 2490.0,
-   "now": 1490.0,
-   "pct": -40.2,
-   "why": "list_down"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Yerba Mate Mañanita 1 Kg",
-   "type": "yerba",
-   "before": 6149.0,
-   "now": 3699.0,
-   "pct": -39.8,
+   "before": 1299.0,
+   "now": 1124.25,
+   "pct": -13.5,
    "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Pan Lactal De Mesa 315 G",
-   "type": "pan_lactal",
-   "before": 3612.0,
-   "now": 2347.8,
-   "pct": -35.0,
+   "name": "Zanahoria 250 G",
+   "type": "zanahoria",
+   "before": 1299.0,
+   "now": 1124.25,
+   "pct": -13.5,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cerveza Rubia Schneider 473 Ml",
-   "type": "cerveza",
-   "before": 2799.0,
-   "now": 1959.3,
-   "pct": -30.0,
-   "why": "promo_start"
+   "shop": "Jumbo",
+   "name": "Berenjena Violeta Por Kg",
+   "type": "berenjena",
+   "before": 3999.0,
+   "now": 3599.0,
+   "pct": -10.0,
+   "why": "price"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Cerveza Rubia Schneider 710 Ml",
-   "type": "cerveza",
-   "before": 3969.0,
-   "now": 2778.3,
-   "pct": -30.0,
-   "why": "promo_start"
+   "shop": "Jumbo",
+   "name": "Zapallito Redondo Por Kg",
+   "type": "zapallito",
+   "before": 1599.0,
+   "now": 1499.0,
+   "pct": -6.3,
+   "why": "price"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Rollo De Cocina Felpita Maxi 150 Paños 1 U",
-   "type": "rollo_cocina",
-   "before": 3299.0,
-   "now": 2309.3,
-   "pct": -30.0,
-   "why": "promo_start"
+   "shop": "Jumbo",
+   "name": "Berenjena Negra Por Kg",
+   "type": "berenjena",
+   "before": 3799.0,
+   "now": 3599.0,
+   "pct": -5.3,
+   "why": "price"
   },
   {
    "shop": "Carrefour",
-   "name": "Espinaca x atado",
-   "type": "espinaca",
-   "before": 3290.0,
-   "now": 2459.0,
-   "pct": -25.3,
-   "why": "list_down"
+   "name": "Huevos blancos Avicoper 30 uni",
+   "type": "huevos",
+   "before": 9499.0,
+   "now": 9990.0,
+   "pct": 5.2,
+   "why": "list_up"
   },
   {
    "shop": "ChangoMas",
-   "name": "Aceite De Girasol Legítimo 1.5 L",
-   "type": "aceite_girasol",
-   "before": 6819.0,
-   "now": 5114.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Aceite De Girasol Legítimo 900 Ml",
-   "type": "aceite_girasol",
-   "before": 4239.0,
-   "now": 3179.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Aceite De Girasol Natural 900 Ml",
-   "type": "aceite_girasol",
-   "before": 4719.0,
-   "now": 3539.25,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Aceite De Girasol Pureza 1.5 L",
-   "type": "aceite_girasol",
-   "before": 7469.0,
-   "now": 5601.75,
-   "pct": -25.0,
-   "why": "promo_start"
+   "name": "Ketchup Hellmanns 500 G",
+   "type": "ketchup",
+   "before": 4699.0,
+   "now": 4979.0,
+   "pct": 6.0,
+   "why": "list_up"
   }
  ],
  "up": [
   {
    "shop": "Dia",
-   "name": "Cerveza Amstel 710 Ml.",
-   "type": "cerveza",
-   "before": 2490.0,
-   "now": 4200.0,
-   "pct": 68.7,
+   "name": "Caldo De Verdura Maggi X 12 Ud.",
+   "type": "caldo",
+   "before": 1570.0,
+   "now": 2094.0,
+   "pct": 33.4,
    "why": "promo_end"
   },
   {
    "shop": "Dia",
-   "name": "Dulce de Leche Dia 400 Gr.",
-   "type": "dulce_de_leche",
-   "before": 1800.0,
-   "now": 2900.0,
-   "pct": 61.1,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Banana selección x kg.",
-   "type": "banana",
-   "before": 1999.0,
-   "now": 2999.0,
-   "pct": 50.0,
+   "name": "Tomate Redondo x Kg.",
+   "type": "tomate",
+   "before": 5290.0,
+   "now": 5790.0,
+   "pct": 9.5,
    "why": "list_up"
   },
   {
-   "shop": "Dia",
-   "name": "Pollo Entero x Kg.",
-   "type": "pollo_entero",
-   "before": 2990.0,
-   "now": 4390.0,
-   "pct": 46.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pollo Fresco x Kg.",
-   "type": "pollo_entero",
-   "before": 2990.0,
-   "now": 4390.0,
-   "pct": 46.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Suavizante Brisa De Verano Downy 350 Ml.",
-   "type": "suavizante",
-   "before": 3178.5,
-   "now": 4602.0,
-   "pct": 44.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Papas Fritas Lays Clásicas 85 Gr.",
-   "type": "papas_fritas",
-   "before": 2352.0,
-   "now": 3360.0,
-   "pct": 42.9,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Vino Tinto Alamos Malbec 750 Ml.",
-   "type": "vino",
-   "before": 7990.0,
-   "now": 11265.0,
-   "pct": 41.0,
-   "why": "promo_end"
+   "shop": "ChangoMas",
+   "name": "Ketchup Hellmanns 250 G",
+   "type": "ketchup",
+   "before": 2799.0,
+   "now": 2999.0,
+   "pct": 7.1,
+   "why": "list_up"
   },
   {
    "shop": "ChangoMas",
-   "name": "Jugo Citric De Naranja 1,5 L",
-   "type": "jugo",
-   "before": 6499.0,
-   "now": 8759.0,
-   "pct": 34.8,
-   "why": "promo_end"
+   "name": "Caldo Knorr De Gallina En Caja 6 U",
+   "type": "caldo",
+   "before": 1869.0,
+   "now": 1999.0,
+   "pct": 7.0,
+   "why": "list_up"
   },
   {
-   "shop": "Dia",
-   "name": "Limpiador Líquido Pisos Procenex Lavanda 900 Ml.",
-   "type": "limpiador_piso",
-   "before": 1950.0,
-   "now": 2610.0,
-   "pct": 33.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Limpiador Líquido para Pisos Procenex Marina 900 Ml.",
-   "type": "limpiador_piso",
-   "before": 1950.0,
-   "now": 2610.0,
-   "pct": 33.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Sal Fina en Paquete Celusal 500 Gr.",
+   "shop": "ChangoMas",
+   "name": "Sal Fina Salero Dos Anclas X 500gr",
    "type": "sal",
-   "before": 1340.0,
-   "now": 1790.0,
-   "pct": 33.6,
-   "why": "promo_end"
+   "before": 3789.0,
+   "now": 4019.0,
+   "pct": 6.1,
+   "why": "list_up"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Ketchup Hellmanns 500 G",
+   "type": "ketchup",
+   "before": 4699.0,
+   "now": 4979.0,
+   "pct": 6.0,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Huevos blancos Avicoper 30 uni",
+   "type": "huevos",
+   "before": 9499.0,
+   "now": 9990.0,
+   "pct": 5.2,
+   "why": "list_up"
   }
  ],
- "n_down": 129,
- "n_up": 52
+ "n_down": 10,
+ "n_up": 7
 }

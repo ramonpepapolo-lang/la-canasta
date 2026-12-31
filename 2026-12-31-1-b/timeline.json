@@ -1,0 +1,71 @@
+{
+ "total": 26.446,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Fernet, vino y cerveza para esta noche.",
+   "say": "Fernet, vino y cerveza para esta noche.",
+   "start": 0.12,
+   "end": 2.285,
+   "dur": 2.165,
+   "ps": "feɾnˈet, bˈino i seɾβˈesa pˌaɾa ˈesta nˈoʧe."
+  },
+  {
+   "k": "h2",
+   "sub": "$91.670 en Día. Casi $100.000 en Jumbo.",
+   "say": "Noventa y un mil seiscientos setenta en Día. Casi cien mil en Jumbo.",
+   "gap": 0.3,
+   "start": 2.505,
+   "end": 6.268,
+   "dur": 3.764,
+   "ps": "noβˈɛnta i ˈun mˈil sAsjˈɛntos setˈɛnta en dˈia. kˈasi sjˈen mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour, $92.629.",
+   "say": "Carrefour, noventa y dos mil seiscientos.",
+   "start": 6.568,
+   "end": 9.002,
+   "dur": 2.434,
+   "ps": "kˌarefˈowɾ, noβˈɛnta i ðˈos mˈil sAsjˈɛntos."
+  },
+  {
+   "k": "w2",
+   "sub": "ChangoMás, $97.038. Jumbo, $99.744.",
+   "say": "ChangoMás, noventa y siete mil. Jumbo, noventa y nueve mil setecientos.",
+   "start": 9.222,
+   "end": 13.377,
+   "dur": 4.155,
+   "ps": "ʧˈaŋɡo mˈas, noβˈɛnta i sjˈete mˈil. xˈumbo, noβˈɛnta i nwˈeβe mˈil sˌetesjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: Día gana por 4 ofertas, desde el lunes 28.",
+   "say": "Pero ojo: Día gana por cuatro ofertas, desde el lunes veintiocho.",
+   "gap": 0.3,
+   "start": 13.597,
+   "end": 16.967,
+   "dur": 3.37,
+   "ps": "pˌeɾo ˈoxo: dˈia ɣˈana poɾ kwˈatɾo ofˈeɾtas, dˌesðe el lˈunes βAntjˈoʧo."
+  },
+  {
+   "k": "b2",
+   "sub": "3 cervezas y un fernet. Sin ellas, Día queda 3º.",
+   "say": "Tres cervezas y un fernet. Sin ellas, Día queda tercero.",
+   "start": 17.267,
+   "end": 20.404,
+   "dur": 3.137,
+   "ps": "tɾˈes seɾβˈesas i ˈun feɾnˈet. sin ˈeʃas, dˈia kˈeða teɾsˈeɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $8.074. Casi $97.000 al año.",
+   "say": "Por mes son ocho mil setenta y cuatro pesos. Casi noventa y siete mil al año.",
+   "start": 20.624,
+   "end": 24.926,
+   "dur": 4.302,
+   "ps": "poɾ mˈes sˈon ˈoʧo mˈil setˈɛnta i kwˈatɾo pˈesos. kˈasi noβˈɛnta i sjˈete mˈil al ˈaɲo."
+  }
+ ]
+}

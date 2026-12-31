@@ -6,7 +6,7 @@
  "inflation": 0.23,
  "main_kind": "paid",
  "other_kind": "regular",
- "inflation_other": 0.01,
+ "inflation_other": 0.02,
  "inflation_core": 1.18,
  "base_date": "2026-11-30",
  "end_date": "2026-12-30",
@@ -16,7 +16,7 @@
   "end_to_end_paid": 0.21,
   "end_to_end_regular": 0.28,
   "avg_paid": 0.23,
-  "avg_regular": 0.01,
+  "avg_regular": 0.02,
   "avg_paid_core": 1.18,
   "avg_regular_core": 1.06
  },
@@ -424,16 +424,16 @@
   {
    "date": "2026-12-29",
    "paid": 100.116,
-   "regular": 99.812,
+   "regular": 99.912,
    "paid7": 99.066,
-   "regular7": 99.866
+   "regular7": 99.881
   },
   {
    "date": "2026-12-30",
    "paid": 99.597,
    "regular": 99.788,
    "paid7": 99.158,
-   "regular7": 99.862
+   "regular7": 99.876
   }
  ]
 }

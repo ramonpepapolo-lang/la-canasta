@@ -1,0 +1,71 @@
+{
+ "total": 28.238,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Fernet, vino y cerveza para esta noche.",
+   "say": "Fernet, vino y cerveza para esta noche.",
+   "start": 0.12,
+   "end": 2.284,
+   "dur": 2.164,
+   "ps": "feɾnˈet, bˈino i seɾβˈesa pˌaɾa ˈesta nˈoʧe."
+  },
+  {
+   "k": "h2",
+   "sub": "$91.670 en Día. Casi $100.000 en Jumbo.",
+   "say": "Noventa y un mil seiscientos setenta en Día. Casi cien mil en Jumbo.",
+   "gap": 0.3,
+   "start": 2.504,
+   "end": 6.268,
+   "dur": 3.764,
+   "ps": "noβˈɛnta i ˈun mˈil sAsjˈɛntos setˈɛnta en dˈia. kˈasi sjˈen mˈil en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Los mismos 12, en los 4 súper: Carrefour, $92.629.",
+   "say": "Los mismos doce, en los cuatro súper: Carrefour, noventa y dos mil seiscientos.",
+   "start": 6.568,
+   "end": 10.802,
+   "dur": 4.234,
+   "ps": "los mˈismos ðˈose, en los kwˈatɾo sˈupeɾ: kˌarefˈowɾ, noβˈɛnta i ðˈos mˈil sAsjˈɛntos."
+  },
+  {
+   "k": "w2",
+   "sub": "ChangoMás, $97.038. Jumbo, $99.744.",
+   "say": "ChangoMás, noventa y siete mil. Jumbo, noventa y nueve mil setecientos.",
+   "start": 11.022,
+   "end": 15.177,
+   "dur": 4.155,
+   "ps": "ʧˈaŋɡo mˈas, noβˈɛnta i sjˈete mˈil. xˈumbo, noβˈɛnta i nwˈeβe mˈil sˌetesjˈɛntos."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: Día gana por 4 ofertas, desde el lunes 28.",
+   "say": "Pero ojo: Día gana por cuatro ofertas, desde el lunes veintiocho.",
+   "gap": 0.3,
+   "start": 15.397,
+   "end": 18.766,
+   "dur": 3.37,
+   "ps": "pˌeɾo ˈoxo: dˈia ɣˈana poɾ kwˈatɾo ofˈeɾtas, dˌesðe el lˈunes βAntjˈoʧo."
+  },
+  {
+   "k": "b2",
+   "sub": "3 cervezas y un fernet. Sin ellas, Día queda 3º.",
+   "say": "Tres cervezas y un fernet. Sin ellas, Día queda tercero.",
+   "start": 19.066,
+   "end": 22.203,
+   "dur": 3.137,
+   "ps": "tɾˈes seɾβˈesas i ˈun feɾnˈet. sin ˈeʃas, dˈia kˈeða teɾsˈeɾo."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $8.074. Casi $97.000 al año.",
+   "say": "Por mes son ocho mil setenta y cuatro pesos. Casi noventa y siete mil al año.",
+   "start": 22.423,
+   "end": 26.718,
+   "dur": 4.295,
+   "ps": "poɾ mˈes sˈon ˈoʧo mˈil setˈɛnta i kwˈatɾo pˈesos. kˈasi noβˈɛnta i sjˈete mˈil al ˈaɲo."
+  }
+ ]
+}

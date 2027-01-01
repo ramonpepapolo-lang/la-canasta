@@ -1,0 +1,72 @@
+{
+ "total": 27.154,
+ "voice": "af_heart",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Argentina's supermarket prices: +0.2% in December.",
+   "say": "Argentina's supermarket prices: plus zero point two percent in December.",
+   "start": 0.12,
+   "end": 4.354,
+   "dur": 4.234,
+   "ps": "ˌɑɹʤəntˈinəz sˈupəɹmˌɑɹkət pɹˈIsᵻz: plˈʌs zˈɪɹO pˈYnt tˈu pəɹsˈɛnt ɪn disˈɛmbəɹ."
+  },
+  {
+   "k": "h2",
+   "sub": "In the United States: +0.6%.",
+   "say": "In the United States: plus zero point six.",
+   "gap": 0.35,
+   "start": 4.574,
+   "end": 7.007,
+   "dur": 2.433,
+   "ps": "ɪn ðə junˈITᵻd stˈAts: plˈʌs zˈɪɹO pˈYnt sˈɪks."
+  },
+  {
+   "k": "w1",
+   "sub": "Is inflation over in Argentina?",
+   "say": "Is inflation over in Argentina?",
+   "gap": 0.3,
+   "start": 7.357,
+   "end": 9.235,
+   "dur": 1.878,
+   "ps": "ˌɪz ɪnflˈAʃən ˈOvəɹ ɪn ˌɑɹʤəntˈinə?"
+  },
+  {
+   "k": "w2",
+   "sub": "In November, prices fell 0.5%. In December, list prices stayed the same.",
+   "say": "In November, prices fell zero point five percent. In December, list prices stayed the same.",
+   "start": 9.535,
+   "end": 15.042,
+   "dur": 5.507,
+   "ps": "ɪn nOvˈɛmbəɹ, pɹˈIsᵻz fˈɛl zˈɪɹO pˈYnt fˈIv pəɹsˈɛnt. ɪn disˈɛmbəɹ, lˈɪst pɹˈIsᵻz stˈAd ðə sˈAm."
+  },
+  {
+   "k": "b1",
+   "sub": "But careful: without fruit and vegetables, they rose 1.2%.",
+   "say": "But careful: without fruit and vegetables, they rose one point two percent.",
+   "gap": 0.3,
+   "start": 15.262,
+   "end": 19.155,
+   "dur": 3.893,
+   "ps": "bˌʌt kˈɛɹfᵊl: wɪðˈWt fɹˈut ænd vˈɛʤtəbəlz, ðA ɹˈOz wˈʌn pˈYnt tˈu pəɹsˈɛnt."
+  },
+  {
+   "k": "p1",
+   "sub": "Vegetables fell 7% and pulled everything down.",
+   "say": "Vegetables fell seven percent, and pulled everything down.",
+   "start": 19.455,
+   "end": 22.499,
+   "dur": 3.044,
+   "ps": "vˈɛʤtəbəlz fˈɛl sˈɛvən pəɹsˈɛnt, ænd pˈʊld ˈɛvəɹiθˌɪŋ dˌWn."
+  },
+  {
+   "k": "e1",
+   "sub": "All the data, free, at lacanastaindex.com.",
+   "say": "All the data, free, at la canasta index dot com.",
+   "start": 22.719,
+   "end": 25.634,
+   "dur": 2.915,
+   "ps": "ˈɔl ðə dˈATə, fɹˈi, æt lˌɑ kənˈæstə ˈɪndˌɛks dˈɑt kˈɑm."
+  }
+ ]
+}

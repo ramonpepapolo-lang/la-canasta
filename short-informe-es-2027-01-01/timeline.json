@@ -1,0 +1,72 @@
+{
+ "total": 26.66,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "El súper en Argentina: +0,2% en diciembre.",
+   "say": "El súper en Argentina: más cero coma dos por ciento en diciembre.",
+   "start": 0.12,
+   "end": 3.659,
+   "dur": 3.539,
+   "ps": "el sˈupeɾ en ˌaɾxentˈina: mˈas sˈeɾo kˈoma ðˈos poɾ sjˈɛnto en disjˈembɾe."
+  },
+  {
+   "k": "h2",
+   "sub": "En Estados Unidos: +0,6%.",
+   "say": "En Estados Unidos: más cero coma seis.",
+   "gap": 0.35,
+   "start": 3.879,
+   "end": 6.13,
+   "dur": 2.251,
+   "ps": "en estˈaðos unˈiðos: mˈas sˈeɾo kˈoma sˈAs."
+  },
+  {
+   "k": "w1",
+   "sub": "¿Se terminó la inflación en Argentina?",
+   "say": "¿Se terminó la inflación en Argentina?",
+   "gap": 0.3,
+   "start": 6.48,
+   "end": 8.618,
+   "dur": 2.138,
+   "ps": "¿se tˌeɾminˈo la ˌimflasjˈon en ˌaɾxentˈina?"
+  },
+  {
+   "k": "w2",
+   "sub": "En noviembre, el súper bajó 0,5%. En diciembre, con precios de lista, quedó igual.",
+   "say": "En noviembre, el súper bajó cero coma cinco por ciento. En diciembre, con precios de lista, quedó igual.",
+   "start": 8.918,
+   "end": 14.521,
+   "dur": 5.603,
+   "ps": "en noβjˈembɾe, el sˈupeɾ βaxˈo sˈeɾo kˈoma sˈinko poɾ sjˈɛnto. en disjˈembɾe, kom pɾˈesjos ðe lˈista, keðˈo iɣwˈal."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: sin frutas ni verduras, subió 1,2%.",
+   "say": "Pero ojo: sin frutas ni verduras, subió uno coma dos por ciento.",
+   "gap": 0.3,
+   "start": 14.741,
+   "end": 18.186,
+   "dur": 3.445,
+   "ps": "pˌeɾo ˈoxo: sim fɾˈutas nˈi βeɾðˈuɾas, suβjˈo ˈuno kˈoma ðˈos poɾ sjˈɛnto."
+  },
+  {
+   "k": "p1",
+   "sub": "Las verduras bajaron 7% y tiraron todo para abajo.",
+   "say": "Las verduras bajaron siete por ciento, y tiraron todo para abajo.",
+   "start": 18.486,
+   "end": 22.081,
+   "dur": 3.596,
+   "ps": "las βeɾðˈuɾas βaxˈaɾon sjˈete poɾ sjˈɛnto, i tiɾˈaɾon tˈoðo pˌaɾa aβˈaxo."
+  },
+  {
+   "k": "e1",
+   "sub": "Los datos, gratis, en lacanastaindex.com.",
+   "say": "Los datos, gratis, en la canasta index punto com.",
+   "start": 22.301,
+   "end": 25.14,
+   "dur": 2.838,
+   "ps": "los ðˈatos, ɡɾˈatis, en la kanˈasta indˈeks pˈunto kˈom."
+  }
+ ]
+}

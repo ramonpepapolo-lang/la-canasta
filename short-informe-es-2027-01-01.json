@@ -1,0 +1,47 @@
+{
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.3,
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "El súper en Argentina: +0,2% en diciembre.",
+   "say": "El súper en Argentina: más cero coma dos por ciento en diciembre."
+  },
+  {
+   "k": "h2",
+   "sub": "En Estados Unidos: +0,6%.",
+   "say": "En Estados Unidos: más cero coma seis.",
+   "gap": 0.35
+  },
+  {
+   "k": "w1",
+   "sub": "¿Se terminó la inflación en Argentina?",
+   "say": "¿Se terminó la inflación en Argentina?",
+   "gap": 0.3
+  },
+  {
+   "k": "w2",
+   "sub": "En noviembre, el súper bajó 0,5%. En diciembre, con precios de lista, quedó igual.",
+   "say": "En noviembre, el súper bajó cero coma cinco por ciento. En diciembre, con precios de lista, quedó igual."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: sin frutas ni verduras, subió 1,2%.",
+   "say": "Pero ojo: sin frutas ni verduras, subió uno coma dos por ciento.",
+   "gap": 0.3
+  },
+  {
+   "k": "p1",
+   "sub": "Las verduras bajaron 7% y tiraron todo para abajo.",
+   "say": "Las verduras bajaron siete por ciento, y tiraron todo para abajo."
+  },
+  {
+   "k": "e1",
+   "sub": "Los datos, gratis, en lacanastaindex.com.",
+   "say": "Los datos, gratis, en la canasta index punto com."
+  }
+ ]
+}

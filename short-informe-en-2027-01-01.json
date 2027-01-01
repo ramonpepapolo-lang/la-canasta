@@ -1,0 +1,48 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "pre": 0.12,
+ "gap": 0.22,
+ "tail": 1.3,
+ "lang": "en",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Argentina's supermarket prices: +0.2% in December.",
+   "say": "Argentina's supermarket prices: plus zero point two percent in December."
+  },
+  {
+   "k": "h2",
+   "sub": "In the United States: +0.6%.",
+   "say": "In the United States: plus zero point six.",
+   "gap": 0.35
+  },
+  {
+   "k": "w1",
+   "sub": "Is inflation over in Argentina?",
+   "say": "Is inflation over in Argentina?",
+   "gap": 0.3
+  },
+  {
+   "k": "w2",
+   "sub": "In November, prices fell 0.5%. In December, list prices stayed the same.",
+   "say": "In November, prices fell zero point five percent. In December, list prices stayed the same."
+  },
+  {
+   "k": "b1",
+   "sub": "But careful: without fruit and vegetables, they rose 1.2%.",
+   "say": "But careful: without fruit and vegetables, they rose one point two percent.",
+   "gap": 0.3
+  },
+  {
+   "k": "p1",
+   "sub": "Vegetables fell 7% and pulled everything down.",
+   "say": "Vegetables fell seven percent, and pulled everything down."
+  },
+  {
+   "k": "e1",
+   "sub": "All the data, free, at lacanastaindex.com.",
+   "say": "All the data, free, at la canasta index dot com."
+  }
+ ]
+}

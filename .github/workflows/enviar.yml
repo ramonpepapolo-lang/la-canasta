@@ -2,7 +2,7 @@ name: Enviar emails a medios
 on:
   push:
     branches: [envios]
-    paths: [emails39.json]
+    paths: [emails40.json]
 permissions:
   contents: write
 jobs:
@@ -14,9 +14,9 @@ jobs:
       - name: Send
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-        run: python3 enviar.py emails39.json resultados39.json hola@lacanastaindex.com
+        run: python3 enviar.py emails40.json resultados40.json hola@lacanastaindex.com
       - name: Save the result
         if: always()
         run: |
           git config user.name "la-canasta-bot" && git config user.email "actions@users.noreply.github.com"
-          git add resultados39.json && git commit -q -m "Resultado del envío" && git push -q
+          git add resultados40.json && git commit -q -m "Resultado del envío" && git push -q

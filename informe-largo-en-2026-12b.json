@@ -1,0 +1,215 @@
+{
+ "voice": "af_heart",
+ "lang": "en",
+ "speed": 1.0,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "Is Argentina's inflation problem over?",
+   "say": "Is Argentina's inflation problem over?",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "In December, Argentina's supermarket prices rose just 0.2%. Less than in the United States, where they rose 0.6%.",
+   "say": "In December, Argentina's supermarket prices rose just zero point two percent. Less than in the United States, where they rose zero point six."
+  },
+  {
+   "k": "i3",
+   "sub": "Very little supermarket inflation. Why?",
+   "say": "Very little supermarket inflation. Why?",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "Let's go step by step: La Canasta's December report, with 3,489 products and more than 1.4 million prices.",
+   "say": "Let's go step by step: La Canasta's December report, with three thousand four hundred eighty-nine products, and more than one point four million prices.",
+   "gap": 0.6
+  },
+  {
+   "k": "n1",
+   "sub": "Each product, at the same store: the December average against the November average, like INDEC.",
+   "say": "We compare each product, at the same store: the December average against the November average, like INDEC."
+  },
+  {
+   "k": "n2",
+   "sub": "3,489 products, with the same barcode.",
+   "say": "Three thousand four hundred eighty-nine products, with the same barcode."
+  },
+  {
+   "k": "n3",
+   "sub": "Result: what people paid rose just 0.2%.",
+   "say": "Result: what people paid rose just zero point two percent."
+  },
+  {
+   "k": "n4",
+   "sub": "And list prices, without deals, stayed the same: 0.0%.",
+   "say": "And list prices, without deals, stayed the same: zero percent."
+  },
+  {
+   "k": "n5",
+   "sub": "1,258 went up, 492 went down and 1,739 stayed the same.",
+   "say": "One thousand two hundred fifty-eight went up, four hundred ninety-two went down, and one thousand seven hundred thirty-nine stayed the same."
+  },
+  {
+   "k": "n6",
+   "sub": "Day by day: the same shopping cart ended December almost where it started.",
+   "say": "Day by day: the same shopping cart ended December almost where it started."
+  },
+  {
+   "k": "n7",
+   "sub": "And it comes out two weeks before the official figure: INDEC publishes December on January 14.",
+   "say": "And it comes out two weeks before the official figure: INDEC publishes December on January fourteenth.",
+   "gap": 0.6
+  },
+  {
+   "k": "v1",
+   "sub": "If we split the supermarket into groups, like INDEC does, the answer jumps out.",
+   "say": "If we split the supermarket into groups, like INDEC does, the answer jumps out."
+  },
+  {
+   "k": "v2",
+   "sub": "Almost everything went up. But vegetables fell 7%.",
+   "say": "Almost everything went up. But vegetables fell seven percent."
+  },
+  {
+   "k": "v3",
+   "sub": "Black potatoes, at Día: from $2,990 to $1,490 a kilo. Half.",
+   "say": "Black potatoes, at Dee-ah: from two thousand nine hundred ninety, to one thousand four hundred ninety pesos a kilo. Half."
+  },
+  {
+   "k": "v4",
+   "sub": "Cucumbers, at Carrefour: from $4,299 to $1,699.",
+   "say": "Cucumbers, at Carrefour: from four thousand two hundred ninety-nine, to one thousand six hundred ninety-nine."
+  },
+  {
+   "k": "v5",
+   "sub": "Fruit fell too, 3.2%, and chicken, 3.9%.",
+   "say": "Fruit fell too, three point two percent, and chicken, three point nine.",
+   "gap": 0.6
+  },
+  {
+   "k": "c1",
+   "sub": "Now, what if we take out fruit and vegetables?",
+   "say": "Now, what if we take out fruit and vegetables?"
+  },
+  {
+   "k": "c2",
+   "sub": "The supermarket would have gone up 1.2% in the month.",
+   "say": "The supermarket would have gone up one point two percent in the month."
+  },
+  {
+   "k": "c3",
+   "sub": "Repeated for a year, that would be 15.3% a year.",
+   "say": "Repeated for a year, that would be fifteen point three percent a year."
+  },
+  {
+   "k": "c4",
+   "sub": "But vegetables can't be taken out: people eat them every day. Asado comes with salad, potatoes with eggs.",
+   "say": "But vegetables can't be taken out: people eat them every day. Asado comes with salad, potatoes with eggs."
+  },
+  {
+   "k": "c5",
+   "sub": "A supermarket index has to include them. And once again, thanks to them, the supermarket barely went up.",
+   "say": "A supermarket index has to include them. And once again, thanks to them, the supermarket barely went up.",
+   "gap": 0.6
+  },
+  {
+   "k": "u1",
+   "sub": "But not everything fell. Red peppers, at Día: from $4,690 to $8,990 a kilo. Almost double.",
+   "say": "But not everything fell. Red peppers, at Dee-ah: from four thousand six hundred ninety, to eight thousand nine hundred ninety pesos a kilo. Almost double."
+  },
+  {
+   "k": "u2",
+   "sub": "Round tomatoes, also at Día: +29%.",
+   "say": "Round tomatoes, also at Dee-ah: plus twenty-nine percent."
+  },
+  {
+   "k": "u3",
+   "sub": "And Heinz ketchup, 397 grams, at Carrefour: from $5,300 to $7,000. +32%.",
+   "say": "And Heinz ketchup, three hundred ninety-seven grams, at Carrefour: from five thousand three hundred, to seven thousand pesos. Plus thirty-two percent.",
+   "gap": 0.6
+  },
+  {
+   "k": "s1",
+   "sub": "By chain, with what people paid, deals included:",
+   "say": "By chain, with what people paid, deals included:"
+  },
+  {
+   "k": "s2",
+   "sub": "ChangoMás was the only one that went down: −6%.",
+   "say": "Chango Mas was the only one that went down: minus six percent."
+  },
+  {
+   "k": "s3",
+   "sub": "Cordiez, Carrefour and Día went up about 1.3%. Jumbo and Vea, almost nothing.",
+   "say": "Cordiez, Carrefour and Dee-ah went up about one point three percent. Jumbo and Vea, almost nothing.",
+   "gap": 0.6
+  },
+  {
+   "k": "w1",
+   "sub": "Why does the supermarket matter?",
+   "say": "Why does the supermarket matter?"
+  },
+  {
+   "k": "w2",
+   "sub": "Food is a much bigger share of spending for families with lower incomes.",
+   "say": "Food is a much bigger share of spending for families with lower incomes."
+  },
+  {
+   "k": "w3",
+   "sub": "Those without a car, private school or private health insurance spend a much larger part of their money at the supermarket.",
+   "say": "Those without a car, private school or private health insurance spend a much larger part of their money at the supermarket."
+  },
+  {
+   "k": "w4",
+   "sub": "For them, the shopping cart is everyday inflation. Not overall inflation: supermarket inflation.",
+   "say": "For them, the shopping cart is everyday inflation. Not overall inflation: supermarket inflation.",
+   "gap": 0.6
+  },
+  {
+   "k": "d1",
+   "sub": "Will it last? We'll see in January.",
+   "say": "Will it last? We'll see in January."
+  },
+  {
+   "k": "d2",
+   "sub": "In November, La Canasta said −0.5%. Two weeks later, INDEC got the same for the basic food basket.",
+   "say": "In November, La Canasta said minus zero point five percent. Two weeks later, INDEC got the same for the basic food basket."
+  },
+  {
+   "k": "d3",
+   "sub": "All with prices straight from the supermarkets' websites, with no government data.",
+   "say": "All with prices straight from the supermarkets' websites, with no government data."
+  },
+  {
+   "k": "d4",
+   "sub": "And there's a free app, no sign-up: scan a product and it tells you which supermarket has it cheapest.",
+   "say": "And there's a free app, no sign-up: scan a product and it tells you which supermarket has it cheapest."
+  },
+  {
+   "k": "d5",
+   "sub": "The January report comes out on February 1.",
+   "say": "The January report comes out on February first.",
+   "gap": 0.6
+  },
+  {
+   "k": "e1",
+   "sub": "In short: in December, very little supermarket inflation: +0.2%, less than in the United States. Vegetables fell 7%. Without them, +1.2%.",
+   "say": "In short: in December, very little supermarket inflation: plus zero point two percent, less than in the United States. Vegetables fell seven percent. Without them, plus one point two."
+  },
+  {
+   "k": "e2",
+   "sub": "All the data, free, at lacanastaindex.com.",
+   "say": "All the data, free, at la canasta index dot com."
+  },
+  {
+   "k": "e3",
+   "sub": "Subscribe, and thanks for watching.",
+   "say": "Subscribe, and thanks for watching."
+  }
+ ]
+}

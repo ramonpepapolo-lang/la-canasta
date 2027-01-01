@@ -1,0 +1,214 @@
+{
+ "voice": "em_alex",
+ "speed": 1.02,
+ "pre": 3.2,
+ "gap": 0.3,
+ "tail": 2.6,
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "¿Se terminó el problema de la inflación en Argentina?",
+   "say": "¿Se terminó el problema de la inflación en Argentina?",
+   "gap": 0.6
+  },
+  {
+   "k": "i2",
+   "sub": "En diciembre, el súper argentino subió solo 0,2%. Menos que el de Estados Unidos, que subió 0,6%.",
+   "say": "En diciembre, el súper argentino subió solo cero coma dos por ciento. Menos que el de Estados Unidos, que subió cero coma seis."
+  },
+  {
+   "k": "i3",
+   "sub": "Muy poca inflación en el súper. ¿Por qué?",
+   "say": "Muy poca inflación en el súper. ¿Por qué?",
+   "gap": 0.5
+  },
+  {
+   "k": "i4",
+   "sub": "Vamos por partes: el informe de diciembre de La Canasta, con 3.489 productos y más de 1,4 millones de precios.",
+   "say": "Vamos por partes: el informe de diciembre de La Canasta, con tres mil cuatrocientos ochenta y nueve productos, y más de un millón cuatrocientos mil precios.",
+   "gap": 0.6
+  },
+  {
+   "k": "n1",
+   "sub": "Cada producto, en el mismo súper: el promedio de diciembre contra el promedio de noviembre, como el INDEC.",
+   "say": "Comparamos cada producto, en el mismo súper: el promedio de diciembre contra el promedio de noviembre, como el INDEC."
+  },
+  {
+   "k": "n2",
+   "sub": "3.489 productos, con el mismo código de barras.",
+   "say": "Tres mil cuatrocientos ochenta y nueve productos, con el mismo código de barras."
+  },
+  {
+   "k": "n3",
+   "sub": "Resultado: lo que se pagó subió apenas 0,2%.",
+   "say": "Resultado: lo que se pagó subió apenas cero coma dos por ciento."
+  },
+  {
+   "k": "n4",
+   "sub": "Y los precios de lista, sin promociones, quedaron igual: 0,0%.",
+   "say": "Y los precios de lista, sin promociones, quedaron igual: cero por ciento."
+  },
+  {
+   "k": "n5",
+   "sub": "1.258 subieron, 492 bajaron y 1.739 quedaron igual.",
+   "say": "Mil doscientos cincuenta y ocho subieron, cuatrocientos noventa y dos bajaron, y mil setecientos treinta y nueve quedaron igual."
+  },
+  {
+   "k": "n6",
+   "sub": "Día a día se ve: el mismo changuito terminó diciembre casi donde empezó.",
+   "say": "Día a día se ve: el mismo changuito terminó diciembre casi donde empezó."
+  },
+  {
+   "k": "n7",
+   "sub": "Y sale dos semanas antes que el dato oficial: el INDEC publica diciembre el 14 de enero.",
+   "say": "Y sale dos semanas antes que el dato oficial: el INDEC publica diciembre el catorce de enero.",
+   "gap": 0.6
+  },
+  {
+   "k": "v1",
+   "sub": "Si separamos el súper en grupos, como hace el INDEC, la respuesta salta a la vista.",
+   "say": "Si separamos el súper en grupos, como hace el INDEC, la respuesta salta a la vista."
+  },
+  {
+   "k": "v2",
+   "sub": "Casi todo subió. Pero las verduras bajaron 7%.",
+   "say": "Casi todo subió. Pero las verduras bajaron siete por ciento."
+  },
+  {
+   "k": "v3",
+   "sub": "La papa negra, en Día: de $2.990 a $1.490 el kilo. La mitad.",
+   "say": "La papa negra, en Día: de dos mil novecientos noventa, a mil cuatrocientos noventa pesos el kilo. La mitad."
+  },
+  {
+   "k": "v4",
+   "sub": "El pepino, en Carrefour: de $4.299 a $1.699.",
+   "say": "El pepino, en Carrefour: de cuatro mil doscientos noventa y nueve, a mil seiscientos noventa y nueve."
+  },
+  {
+   "k": "v5",
+   "sub": "Y también bajaron las frutas, 3,2%, y el pollo, 3,9%.",
+   "say": "Y también bajaron las frutas, tres coma dos por ciento, y el pollo, tres coma nueve.",
+   "gap": 0.6
+  },
+  {
+   "k": "c1",
+   "sub": "Ahora, ¿qué pasa si sacamos las frutas y las verduras?",
+   "say": "Ahora, ¿qué pasa si sacamos las frutas y las verduras?"
+  },
+  {
+   "k": "c2",
+   "sub": "El súper habría subido 1,2% en el mes.",
+   "say": "El súper habría subido uno coma dos por ciento en el mes."
+  },
+  {
+   "k": "c3",
+   "sub": "Repetido durante un año, eso daría 15,3% anual.",
+   "say": "Repetido durante un año, eso daría quince coma tres por ciento anual."
+  },
+  {
+   "k": "c4",
+   "sub": "Pero las verduras no se pueden sacar: se comen todos los días. El asado va con ensalada, la papa con huevo.",
+   "say": "Pero las verduras no se pueden sacar: se comen todos los días. El asado va con ensalada, la papa con huevo."
+  },
+  {
+   "k": "c5",
+   "sub": "Un índice del súper tiene que incluirlas. Y otra vez, gracias a ellas, el súper casi no subió.",
+   "say": "Un índice del súper tiene que incluirlas. Y otra vez, gracias a ellas, el súper casi no subió.",
+   "gap": 0.6
+  },
+  {
+   "k": "u1",
+   "sub": "Pero no todo bajó. El morrón rojo, en Día: de $4.690 a $8.990 el kilo. Casi el doble.",
+   "say": "Pero no todo bajó. El morrón rojo, en Día: de cuatro mil seiscientos noventa, a ocho mil novecientos noventa pesos el kilo. Casi el doble."
+  },
+  {
+   "k": "u2",
+   "sub": "El tomate redondo, también en Día: +29%.",
+   "say": "El tomate redondo, también en Día: más veintinueve por ciento."
+  },
+  {
+   "k": "u3",
+   "sub": "Y el ketchup Heinz de 397 gramos, en Carrefour: de $5.300 a $7.000. +32%.",
+   "say": "Y el ketchup Heinz de trescientos noventa y siete gramos, en Carrefour: de cinco mil trescientos, a siete mil pesos. Más treinta y dos por ciento.",
+   "gap": 0.6
+  },
+  {
+   "k": "s1",
+   "sub": "Por cadena, con lo que se pagó y las promociones:",
+   "say": "Por cadena, con lo que se pagó y las promociones:"
+  },
+  {
+   "k": "s2",
+   "sub": "ChangoMás fue la única que bajó: −6%.",
+   "say": "ChangoMás fue la única que bajó: menos seis por ciento."
+  },
+  {
+   "k": "s3",
+   "sub": "Cordiez, Carrefour y Día subieron alrededor de 1,3%. Jumbo y Vea, casi nada.",
+   "say": "Cordiez, Carrefour y Día subieron alrededor de uno coma tres por ciento. Jumbo y Vea, casi nada.",
+   "gap": 0.6
+  },
+  {
+   "k": "w1",
+   "sub": "¿Por qué importa el súper?",
+   "say": "¿Por qué importa el súper?"
+  },
+  {
+   "k": "w2",
+   "sub": "La comida pesa mucho más en el gasto de las familias con menos ingresos.",
+   "say": "La comida pesa mucho más en el gasto de las familias con menos ingresos."
+  },
+  {
+   "k": "w3",
+   "sub": "Las que no tienen auto, ni colegio privado, ni prepaga, gastan una parte mucho mayor de su plata en el súper.",
+   "say": "Las que no tienen auto, ni colegio privado, ni prepaga, gastan una parte mucho mayor de su plata en el súper."
+  },
+  {
+   "k": "w4",
+   "sub": "Para ellas, el changuito es la inflación de todos los días. No es la inflación general: es la del súper.",
+   "say": "Para ellas, el changuito es la inflación de todos los días. No es la inflación general: es la del súper.",
+   "gap": 0.6
+  },
+  {
+   "k": "d1",
+   "sub": "¿Se va a mantener? Lo vamos a ver en enero.",
+   "say": "¿Se va a mantener? Lo vamos a ver en enero."
+  },
+  {
+   "k": "d2",
+   "sub": "En noviembre, La Canasta dio −0,5%. Dos semanas después, el INDEC dio lo mismo para la canasta básica alimentaria.",
+   "say": "En noviembre, La Canasta dio menos cero coma cinco por ciento. Dos semanas después, el INDEC dio lo mismo para la canasta básica alimentaria."
+  },
+  {
+   "k": "d3",
+   "sub": "Todo con precios directo de las webs de los supermercados, sin datos del gobierno.",
+   "say": "Todo con precios directo de las webs de los supermercados, sin datos del gobierno."
+  },
+  {
+   "k": "d4",
+   "sub": "Y hay una app gratis, sin registrarse: escaneás un producto y te dice en qué súper está más barato.",
+   "say": "Y hay una app gratis, sin registrarse: escaneás un producto y te dice en qué súper está más barato."
+  },
+  {
+   "k": "d5",
+   "sub": "El informe de enero sale el 1 de febrero.",
+   "say": "El informe de enero sale el uno de febrero.",
+   "gap": 0.6
+  },
+  {
+   "k": "e1",
+   "sub": "En resumen: en diciembre, muy poca inflación en el súper: +0,2%, menos que en Estados Unidos. Las verduras bajaron 7%. Sin ellas, +1,2%.",
+   "say": "En resumen: en diciembre, muy poca inflación en el súper: más cero coma dos por ciento, menos que en Estados Unidos. Las verduras bajaron siete por ciento. Sin ellas, más uno coma dos."
+  },
+  {
+   "k": "e2",
+   "sub": "Todos los datos, gratis, en lacanastaindex.com.",
+   "say": "Todos los datos, gratis, en la canasta index punto com."
+  },
+  {
+   "k": "e3",
+   "sub": "Suscribite, y gracias por mirar.",
+   "say": "Suscribite, y gracias por mirar."
+  }
+ ]
+}

@@ -1,0 +1,884 @@
+[
+ {
+  "outlet": "InfoBAN (zona norte, Vicente López)",
+  "to": "redaccion@infoban.com.ar",
+  "sent": true,
+  "info": "<202701011829.61130793169@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "DataConurbano",
+  "to": "info@dataconurbano.net",
+  "sent": true,
+  "info": "<202701011830.14576705079@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario La Ciudad",
+  "to": "info@laciudadweb.com.ar",
+  "sent": true,
+  "info": "<202701011830.80158306324@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Brújula 24 (Bahía Blanca)",
+  "to": "info@labrujula24.com",
+  "sent": true,
+  "info": "<202701011830.51194515996@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infoeme (Olavarría)",
+  "to": "diarioinfoeme@gmail.com",
+  "sent": true,
+  "info": "<202701011831.72629200556@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Qué Digital (Mar del Plata)",
+  "to": "redaccion@quedigital.com.ar",
+  "sent": true,
+  "info": "<202701011831.30457181046@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Capital (Mar del Plata)",
+  "to": "contacto@lacapitalmdq.com.ar",
+  "sent": true,
+  "info": "<202701011831.38811181605@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Chubut",
+  "to": "info@elchubut.com.ar",
+  "sent": true,
+  "info": "<202701011832.18604927016@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Cordillerano (Bariloche)",
+  "to": "noticias@elcordillerano.com.ar",
+  "sent": true,
+  "info": "<202701011832.21570338582@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Sol (Mendoza)",
+  "to": "redaccion@elsol.com.ar",
+  "sent": true,
+  "info": "<202701011833.30286140214@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "617 News (Mendoza)",
+  "to": "info@617.news",
+  "sent": true,
+  "info": "<202701011833.60830520388@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Unidiversidad (UNCuyo, Mendoza)",
+  "to": "edicionuncuyo@uncuyo.edu.ar",
+  "sent": true,
+  "info": "<202701011833.46504851642@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "San Juan 8",
+  "to": "sanjuan8@grupoamerica.com.ar",
+  "sent": true,
+  "info": "<202701011834.94976872730@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario La Provincia (San Juan)",
+  "to": "info@diariolaprovinciasj.com",
+  "sent": true,
+  "info": "<202701011834.53312760579@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Ciudadano (Rosario)",
+  "to": "elciudadano@mail.com",
+  "sent": true,
+  "info": "<202701011834.23958946839@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Conclusión (Rosario)",
+  "to": "info@conclusion.com.ar",
+  "sent": true,
+  "info": "<202701011835.25610637699@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Capital (Rosario)",
+  "to": "editores@lacapital.com.ar",
+  "sent": true,
+  "info": "<202701011835.39803563594@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Sin Mordaza (Santa Fe)",
+  "to": "info@sinmordaza.com",
+  "sent": true,
+  "info": "<202701011835.13983140572@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Litoral (Santa Fe)",
+  "to": "contenidos@ellitoral.com",
+  "sent": true,
+  "info": "<202701011836.87327854945@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Sur24 (Venado Tuerto)",
+  "to": "redaccion@sur24.com.ar",
+  "sent": true,
+  "info": "<202701011836.70601548973@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Uno (Entre Ríos y Santa Fe)",
+  "to": "uno@uno.com.ar",
+  "sent": true,
+  "info": "<202701011836.78383653375@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "APF Digital (Entre Ríos)",
+  "to": "direccion@apfdigital.com.ar",
+  "sent": true,
+  "info": "<202701011837.29709877291@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Junio (Entre Ríos)",
+  "to": "rsdiariojunio@gmail.com",
+  "sent": true,
+  "info": "<202701011837.84993730998@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Chaco Día por Día",
+  "to": "redaccionchacodiapordia@gmail.com",
+  "sent": true,
+  "info": "<202701011837.43681330943@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Noticias del 6 (Chaco)",
+  "to": "info@noticiasdel6.com",
+  "sent": true,
+  "info": "<202701011838.71093204550@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Formosa",
+  "to": "diarioformosa@gmail.com",
+  "sent": true,
+  "info": "<202701011838.23150820803@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Misiones Cuatro",
+  "to": "contacto@misionescuatro.com",
+  "sent": true,
+  "info": "<202701011838.16555578866@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Primera Edición (Misiones)",
+  "to": "diarioprimera@gmail.com",
+  "sent": true,
+  "info": "<202701011839.28362790219@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Misiones Opina",
+  "to": "redaccion@misionesopina.com.ar",
+  "sent": true,
+  "info": "<202701011839.72796373327@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Voz de Misiones",
+  "to": "redaccion@lavozdemisiones.com",
+  "sent": true,
+  "info": "<202701011839.81821395305@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Tucumano",
+  "to": "contacto@eltucumano.com",
+  "sent": true,
+  "info": "<202701011840.56956248675@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Primera Fuente (Tucumán)",
+  "to": "redaccion@primerafuente.com.ar",
+  "sent": true,
+  "info": "<202701011840.80706100892@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Gaceta (Tucumán)",
+  "to": "contacto@lagaceta.com.ar",
+  "sent": true,
+  "info": "<202701011841.62072994359@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Qué Pasa Salta",
+  "to": "contacto@quepasasalta.com.ar",
+  "sent": true,
+  "info": "<202701011841.30080789842@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Intransigente (Salta)",
+  "to": "redaccion@elintransigente.com",
+  "sent": true,
+  "info": "<202701011841.97461125660@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Jujuy Dice",
+  "to": "jujuydicediario@gmail.com",
+  "sent": true,
+  "info": "<202701011842.59167450327@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Somos Jujuy",
+  "to": "somosjujuyok@gmail.com",
+  "sent": true,
+  "info": "<202701011842.83135462141@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Nueva Rioja",
+  "to": "contacto@nuevarioja.com.ar",
+  "sent": true,
+  "info": "<202701011842.76031364640@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Rioja Virtual",
+  "to": "info@riojavirtual.com.ar",
+  "sent": true,
+  "info": "<202701011843.92582616566@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Medios Rioja",
+  "to": "info@mediosrioja.com",
+  "sent": true,
+  "info": "<202701011843.31313414424@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Plan B Noticias (La Pampa)",
+  "to": "planbnoticias@gmail.com",
+  "sent": true,
+  "info": "<202701011843.77829512406@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Andino (Villa La Angostura)",
+  "to": "redaccion@diarioandino.com.ar",
+  "sent": true,
+  "info": "<202701011844.24109035305@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Provincia 23 (Río Grande)",
+  "to": "info@provincia23.com.ar",
+  "sent": true,
+  "info": "<202701011844.74963802377@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Villa María Vivo (Córdoba)",
+  "to": "villamariavivo@gmail.com",
+  "sent": true,
+  "info": "<202701011844.16845188149@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Voz de San Justo (Córdoba)",
+  "to": "redaccion@lavozdesanjusto.com.ar",
+  "sent": true,
+  "info": "<202701011845.12723299130@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Primera Piedra (Bahía Blanca)",
+  "to": "contacto@laprimerapiedra.com.ar",
+  "sent": true,
+  "info": "<202701011845.68640608508@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Pergamino Verdad",
+  "to": "pergaminoverdad@yahoo.com.ar",
+  "sent": true,
+  "info": "<202701011845.14519615381@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Noticias Urbanas (CABA)",
+  "to": "info@noticiasurbanas.com.ar",
+  "sent": true,
+  "info": "<202701011846.91652514742@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Canal 26",
+  "to": "redaccion@canal26.com",
+  "sent": true,
+  "info": "<202701011846.44760648143@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Crónica",
+  "to": "cronicaweb@grupocronica.com.ar",
+  "sent": true,
+  "info": "<202701011846.68984520645@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Bichos de Campo (agro)",
+  "to": "info@bichosdecampo.com.ar",
+  "sent": true,
+  "info": "<202701011847.55867578928@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infocampo (agro)",
+  "to": "info@infocampo.com.ar",
+  "sent": true,
+  "info": "<202701011847.53324631750@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Agroverdad (agro)",
+  "to": "agroverdad@agroverdad.com.ar",
+  "sent": true,
+  "info": "<202701011847.38435958255@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae, Sebastián Catalano (economía)",
+  "to": "scatalano@infobae.com",
+  "sent": true,
+  "info": "<202701011848.40565251747@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae, Mariano Boettner (economía y finanzas)",
+  "to": "mboettner@infobae.com",
+  "sent": true,
+  "info": "<202701011848.68519802061@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae, Ludmila Di Grande (economía)",
+  "to": "ldigrande@infobae.com",
+  "sent": true,
+  "info": "<202701011848.60358354904@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae, Matías Barbería (mercados e inflación)",
+  "to": "mbarberia@infobae.com",
+  "sent": true,
+  "info": "<202701011849.22035517128@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae, Martín Fernández Nadale (economía e inflación)",
+  "to": "mrfernandez@infobae.com",
+  "sent": true,
+  "info": "<202701011849.85605005770@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Latin America Reports / Argentina Reports (EN)",
+  "to": "tips@latinamericareports.com",
+  "sent": true,
+  "info": "<202701011849.19129276442@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Mendoza Post",
+  "to": "redaccion@mendozapost.com",
+  "sent": true,
+  "info": "<202701011850.29383701947@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Realpolitik",
+  "to": "contacto@realpolitik.com.ar",
+  "sent": true,
+  "info": "<202701011850.48647034641@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Chaco",
+  "to": "redaccion@diariochaco.com",
+  "sent": true,
+  "info": "<202701011851.69986625453@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Arena (La Pampa)",
+  "to": "info@laarena.com.ar",
+  "sent": true,
+  "info": "<202701011851.38528208455@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Democracia (Junín)",
+  "to": "redaccion@diariodemocracia.net",
+  "sent": true,
+  "info": "<202701011851.77433920870@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Diario de Carlos Paz",
+  "to": "eldiariodecarlospaz@yahoo.com.ar",
+  "sent": true,
+  "info": "<202701011852.32665846184@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Litoral (Corrientes)",
+  "to": "redaccion@ellitoral.com.ar",
+  "sent": true,
+  "info": "<202701011852.72097349688@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Voz del Pueblo (Tres Arroyos)",
+  "to": "locales@lavozdelpueblo.com.ar",
+  "sent": true,
+  "info": "<202701011852.17308056753@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Zona Norte Diario",
+  "to": "contacto@zonanortediario.com.ar",
+  "sent": true,
+  "info": "<202701011853.97069657052@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Revista Mercado (gacetillas)",
+  "to": "gacetillas@mercado.com.ar",
+  "sent": true,
+  "info": "<202701011853.61493501337@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Aire de Santa Fe",
+  "to": "redaccion@airedesantafe.com.ar",
+  "sent": true,
+  "info": "<202701011853.77702755173@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario La Verdad",
+  "to": "nora.toia@gmail.com",
+  "sent": true,
+  "info": "<202701011854.60767943567@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Prensa (Ushuaia)",
+  "to": "info@diarioprensa.com.ar",
+  "sent": true,
+  "info": "<202701011854.23014644749@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Territorio (Misiones)",
+  "to": "redaccion@elterritorio.com.ar",
+  "sent": true,
+  "info": "<202701011854.70535103428@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario San Rafael",
+  "to": "direccion@diariosanrafael.com.ar",
+  "sent": true,
+  "info": "<202701011855.80401427358@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "ADN Río Negro (recibe gacetillas)",
+  "to": "info@adnrionegro.com.ar",
+  "sent": true,
+  "info": "<202701011855.65247454569@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "En Estos Días",
+  "to": "contacto@enestosdias.com.ar",
+  "sent": true,
+  "info": "<202701011855.38650539100@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Nuevo Diario de Salta",
+  "to": "prensa@nuevodiariodesalta.com.ar",
+  "sent": true,
+  "info": "<202701011856.78867690386@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Telégrafo (Paysandú, Uruguay)",
+  "to": "redaccion@eltelegrafo.com",
+  "sent": true,
+  "info": "<202701011856.30658583536@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Cambio (Salto, Uruguay)",
+  "to": "diariocambio.adm@gmail.com",
+  "sent": true,
+  "info": "<202701011856.94265113719@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Pueblo (Salto, Uruguay)",
+  "to": "redaccion@elpueblodigital.com.uy",
+  "sent": true,
+  "info": "<202701011857.93092128010@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Nación (Negocios)",
+  "to": "lponasso@lanacion.com.ar",
+  "sent": true,
+  "info": "<202701011857.55166430062@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Nación (finanzas personales)",
+  "to": "mreinhold@lanacion.com.ar",
+  "sent": true,
+  "info": "<202701011857.69764478058@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae (Economía)",
+  "to": "pwende@infobae.com",
+  "sent": true,
+  "info": "<202701011858.89224627118@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae (Economía)",
+  "to": "leterovich@infobae.com",
+  "sent": true,
+  "info": "<202701011858.26323242151@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae (Economía)",
+  "to": "bbujakiewicz@infobae.com",
+  "sent": true,
+  "info": "<202701011858.61093407161@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Pilar a Diario",
+  "to": "info@pilaradiario.com",
+  "sent": true,
+  "info": "<202701011859.13571008453@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Agencia Comunas",
+  "to": "agenciacomunas9@gmail.com",
+  "sent": true,
+  "info": "<202701011859.82245051315@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Auditor",
+  "to": "info@elauditor.info",
+  "sent": true,
+  "info": "<202701011900.90305310040@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Norte",
+  "to": "redaccion@diarioelnorte.com.ar",
+  "sent": true,
+  "info": "<202701011900.67897907641@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Núcleo",
+  "to": "redaccion@diarionucleo.com",
+  "sent": true,
+  "info": "<202701011900.46905705149@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Puntal",
+  "to": "puntalweb@puntal.com.ar",
+  "sent": true,
+  "info": "<202701011901.47877489015@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Diario",
+  "to": "coordinacion@eldiario.com.ar",
+  "sent": true,
+  "info": "<202701011901.42600247477@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario UNO",
+  "to": "contacto@diariouno.com.ar",
+  "sent": true,
+  "info": "<202701011901.52509402278@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Región",
+  "to": "info@region.com.ar",
+  "sent": true,
+  "info": "<202701011902.24436620212@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Norte",
+  "to": "webchaco@diarionorte.com",
+  "sent": true,
+  "info": "<202701011902.65401179747@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Contexto",
+  "to": "revista@contextotucuman.com",
+  "sent": true,
+  "info": "<202701011902.34028215612@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Panorama",
+  "to": "diariopanoramacom@gmail.com",
+  "sent": true,
+  "info": "<202701011903.97187818759@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "ADNSUR",
+  "to": "nrivera@adnsur.com.ar",
+  "sent": true,
+  "info": "<202701011903.21619863913@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Diario de Madryn",
+  "to": "redaccion@eldiarioweb.com",
+  "sent": true,
+  "info": "<202701011903.24354768031@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Cholila Online",
+  "to": "cholilaonline@gmail.com",
+  "sent": true,
+  "info": "<202701011904.14913612371@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Tiempo Fueguino",
+  "to": "tiempo.fueguino@tiempofueguino.com",
+  "sent": true,
+  "info": "<202701011904.38701080998@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Destape",
+  "to": "redaccion@eldestapeweb.com",
+  "sent": true,
+  "info": "<202701011904.34591598178@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Letra P",
+  "to": "redaccion@letrap.com.ar",
+  "sent": true,
+  "info": "<202701011905.62169137164@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "0221",
+  "to": "redaccion@0221.com.ar",
+  "sent": true,
+  "info": "<202701011905.28044764499@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Noticias Argentinas (agencia)",
+  "to": "jorge.garcia@alphamedia.com.ar",
+  "sent": true,
+  "info": "<202701011905.87770215199@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Río Negro",
+  "to": "diegopenizzotto@rionegro.com.ar",
+  "sent": true,
+  "info": "<202701011906.19555617351@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Tribuno",
+  "to": "pjuarez@eltribuno.com.ar",
+  "sent": true,
+  "info": "<202701011906.83784814988@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Rosario3",
+  "to": "editor@rosario3.com",
+  "sent": true,
+  "info": "<202701011906.44739768946@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario de Cuyo",
+  "to": "web@diariodecuyo.com.ar",
+  "sent": true,
+  "info": "<202701011907.81743910648@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Jornada",
+  "to": "info@diariojornada.com.ar",
+  "sent": true,
+  "info": "<202701011907.27383685577@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Hoy Día Córdoba",
+  "to": "redaccion@hoydiacordoba.info",
+  "sent": true,
+  "info": "<202701011907.29176081014@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Fortuna",
+  "to": "contacto@fortunaweb.com.ar",
+  "sent": true,
+  "info": "<202701011908.94397631633@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Infobae",
+  "to": "redaccion@infobae.com",
+  "sent": true,
+  "info": "<202701011908.33441071832@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Nación",
+  "to": "elafuente@lanacion.com.ar",
+  "sent": true,
+  "info": "<202701011909.73664907399@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Cronista",
+  "to": "pvalli@cronista.com",
+  "sent": true,
+  "info": "<202701011909.37033175668@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "iProfesional",
+  "to": "contacto@iprofesional.com",
+  "sent": true,
+  "info": "<202701011909.36228486292@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Página/12",
+  "to": "redactor@pagina12.com.ar",
+  "sent": true,
+  "info": "<202701011910.92798961188@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "elDiarioAR",
+  "to": "comunidad@eldiarioar.com",
+  "sent": true,
+  "info": "<202701011910.47809154213@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Chequeado",
+  "to": "info@chequeado.com",
+  "sent": true,
+  "info": "<202701011910.99031392443@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Bloomberg News",
+  "to": "tips2@bloomberg.net",
+  "sent": true,
+  "info": "<202701011911.58468752368@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Rest of World",
+  "to": "hello@restofworld.org",
+  "sent": true,
+  "info": "<202701011911.86846689239@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "TechCrunch",
+  "to": "tips@techcrunch.com",
+  "sent": true,
+  "info": "<202701011911.13168943430@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Americas Quarterly",
+  "to": "aqeditors@as-coa.org",
+  "sent": true,
+  "info": "<202701011912.62603715765@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Buenos Aires Herald",
+  "to": "newsroom@buenosairesherald.com",
+  "sent": true,
+  "info": "<202701011912.72289275486@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "InfoRegión",
+  "to": "redaccion@inforegion.com.ar",
+  "sent": true,
+  "info": "<202701011912.70233543478@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Zonales",
+  "to": "redaccion@zonales.com",
+  "sent": true,
+  "info": "<202701011913.19751808307@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Anticipos",
+  "to": "anticiposentrevistas@gmail.com",
+  "sent": true,
+  "info": "<202701011913.70407670919@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Norte en Línea",
+  "to": "contacto@norteenlinea.com",
+  "sent": true,
+  "info": "<202701011913.87029715347@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "ImpulsoBaires",
+  "to": "envios@impulsobaires.com.ar",
+  "sent": true,
+  "info": "<202701011914.55166449767@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Conurbano",
+  "to": "info@diarioconurbano.com.ar",
+  "sent": true,
+  "info": "<202701011914.48103358368@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Informe 365",
+  "to": "redaccion@informe365.com",
+  "sent": true,
+  "info": "<202701011914.90263270068@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Rosario Finanzas",
+  "to": "administracion@rosariofinanzas.ar",
+  "sent": true,
+  "info": "<202701011915.34273607792@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Diario Nuevo Día",
+  "to": "eldiarionuevodia@hotmail.com",
+  "sent": true,
+  "info": "<202701011915.96460054674@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Argentino Diario",
+  "to": "elargentinoweb.com@gmail.com",
+  "sent": true,
+  "info": "<202701011915.13302958498@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Prensa Libre Online",
+  "to": "contacto@prensalibreonline.com.ar",
+  "sent": true,
+  "info": "<202701011916.72293505131@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Opinión",
+  "to": "redaccion@laopinionline.ar",
+  "sent": true,
+  "info": "<202701011916.64281977267@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Nueva",
+  "to": "contenidos@lanueva.com",
+  "sent": true,
+  "info": "<202701011916.49550427094@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario de Rivera",
+  "to": "info@diarioderivera.com",
+  "sent": true,
+  "info": "<202701011917.18420772267@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "0223",
+  "to": "info@0223.com.ar",
+  "sent": true,
+  "info": "<202701011917.95664141337@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Noticias NQN",
+  "to": "redaccion@noticiasnqn.com.ar",
+  "sent": true,
+  "info": "<202701011918.60266851249@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Huarpe",
+  "to": "prensa@diariohuarpe.com",
+  "sent": true,
+  "info": "<202701011918.74303477682@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Canal C",
+  "to": "contenidos@canalc.com.ar",
+  "sent": true,
+  "info": "<202701011918.65209528750@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "El Diario de la República",
+  "to": "redaccion@eldiariodelarepublica.com",
+  "sent": true,
+  "info": "<202701011919.31244084323@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Economis",
+  "to": "redaccion@economis.com.ar",
+  "sent": true,
+  "info": "<202701011919.25847548426@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario Mendoza Today",
+  "to": "info@mendozatoday.com.ar",
+  "sent": true,
+  "info": "<202701011919.81476117817@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Radio Cataratas",
+  "to": "fabio_pereyra@yahoo.com.ar",
+  "sent": true,
+  "info": "<202701011920.18311035170@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "La Nación (María Julieta Rumi)",
+  "to": "mrumi@lanacion.com.ar",
+  "sent": true,
+  "info": "<202701011920.79216536517@smtp-relay.mailin.fr>"
+ }
+]

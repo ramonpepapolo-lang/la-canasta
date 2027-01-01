@@ -1,0 +1,20 @@
+[
+ {
+  "outlet": "InfoBAN (zona norte, Vicente López)",
+  "to": "redaccion@infoban.com.ar",
+  "sent": true,
+  "info": "<202701010814.19635981567@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "DataConurbano",
+  "to": "info@dataconurbano.net",
+  "sent": true,
+  "info": "<202701010814.77033813583@smtp-relay.mailin.fr>"
+ },
+ {
+  "outlet": "Diario La Ciudad",
+  "to": "info@laciudadweb.com.ar",
+  "sent": true,
+  "info": "<202701010814.72256229524@smtp-relay.mailin.fr>"
+ }
+]

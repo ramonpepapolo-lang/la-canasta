@@ -1,5 +1,76 @@
 [
  {
+  "id": "2027-01-01",
+  "start": "2027-01-01",
+  "end": "2027-01-07",
+  "label_es": "Semana del 1 al 7 de enero de 2027",
+  "label_en": "Week of 1 to 7 January 2027",
+  "complete": false,
+  "days": [
+   "2027-01-01",
+   "2027-01-01"
+  ],
+  "days_of_data": 1,
+  "n_products": 323,
+  "shops": [
+   {
+    "shop": "Dia",
+    "total": 1416285.0,
+    "pct": 0.0
+   },
+   {
+    "shop": "ChangoMas",
+    "total": 1439691.4,
+    "pct": 1.65
+   },
+   {
+    "shop": "Carrefour",
+    "total": 1464012.17,
+    "pct": 3.37
+   },
+   {
+    "shop": "Jumbo",
+    "total": 1636533.0,
+    "pct": 15.55
+   }
+  ],
+  "cheapest_count": {
+   "Carrefour": 129,
+   "Jumbo": 10,
+   "ChangoMas": 129,
+   "Dia": 122
+  },
+  "examples": [
+   {
+    "ean": "8445291121881",
+    "name": "Cacao en Polvo 360 Grs Nesquik",
+    "low_shop": "Dia",
+    "low": 3570.0,
+    "high_shop": "ChangoMas",
+    "high": 6649.0,
+    "pct": 86.2
+   },
+   {
+    "ean": "7790070035967",
+    "name": "Milanesas De Soja Granja De Sol 4u 330g",
+    "low_shop": "ChangoMas",
+    "low": 3467.4,
+    "high_shop": "Jumbo",
+    "high": 6250.0,
+    "pct": 80.3
+   },
+   {
+    "ean": "7790070035981",
+    "name": "Milanesa Granja del sol de soja espinaca 4 uni",
+    "low_shop": "Dia",
+    "low": 3480.0,
+    "high_shop": "Jumbo",
+    "high": 6250.0,
+    "pct": 79.6
+   }
+  ]
+ },
+ {
   "id": "2026-12-29",
   "start": "2026-12-29",
   "end": "2026-12-31",

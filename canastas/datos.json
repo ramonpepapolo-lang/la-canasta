@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -93,12 +93,13 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 17616.16,
+     "total": 17499.1,
      "complete": false,
      "missing": [
-      "pan"
+      "pan",
+      "lechuga"
      ],
-     "kcal": 2696,
+     "kcal": 2683,
      "items": [
       {
        "ing": "asado_tira",
@@ -134,10 +135,10 @@
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "unit_price": 13490.0,
-       "cost": 809.4,
-       "name": "Morcilla rosca en gancho x kg",
-       "sku_id": "155285",
+       "unit_price": 8039.0,
+       "cost": 482.34,
+       "name": "Morcilla fresca en gancho x kg",
+       "sku_id": "249993",
        "promo": false
       },
       {
@@ -150,10 +151,10 @@
        "ing": "carbon",
        "qty": 0.6,
        "fixed": false,
-       "unit_price": 1375.0,
-       "cost": 825.0,
-       "name": "Carbón vegetal 4 kg.",
-       "sku_id": "19873",
+       "unit_price": 1725.0,
+       "cost": 1035.0,
+       "name": "Carbon vegetal asados x 4 kg",
+       "sku_id": "123760",
        "promo": false
       },
       {
@@ -190,11 +191,7 @@
        "ing": "lechuga",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 6199.0,
-       "cost": 1549.75,
-       "name": "Lechuga mantecosa Buy & Eat 400 grs",
-       "sku_id": "8244",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "vino",
@@ -248,7 +245,8 @@
       }
      ],
      "lacks": [
-      "pan"
+      "pan",
+      "lechuga"
      ],
      "fixed_total": 3065.0
     },
@@ -413,7 +411,7 @@
      "fixed_total": 3250.0
     },
     "ChangoMas": {
-     "total": 19646.76,
+     "total": 20257.62,
      "complete": false,
      "missing": [
       "pan",
@@ -425,11 +423,11 @@
        "ing": "asado_tira",
        "qty": 0.3,
        "fixed": false,
-       "unit_price": 13999.0,
-       "cost": 4199.7,
+       "unit_price": 17299.0,
+       "cost": 5189.7,
        "name": "Asado De Tira De Novillito 1 Kg",
        "sku_id": "112394",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "vacio",
@@ -445,20 +443,20 @@
        "ing": "chorizo",
        "qty": 0.12,
        "fixed": false,
-       "unit_price": 16600.0,
-       "cost": 1992.0,
-       "name": "Chorizo Al Vacio Santa Rita 400g",
-       "sku_id": "141115",
+       "unit_price": 13190.0,
+       "cost": 1582.8,
+       "name": "Chorizo En Gancho Alma Criolla 1kg",
+       "sku_id": "216353",
        "promo": false
       },
       {
        "ing": "morcilla",
        "qty": 0.06,
        "fixed": false,
-       "unit_price": 11089.0,
-       "cost": 665.34,
-       "name": "Morcilla Rosca Campo Austral Al Vacío 400 Gr",
-       "sku_id": "161135",
+       "unit_price": 11590.0,
+       "cost": 695.4,
+       "name": "Morcilla Atada Al Vacio Santa Rita 400 Gr",
+       "sku_id": "111624",
        "promo": false
       },
       {
@@ -571,7 +569,7 @@
      "fixed_total": 2758.0
     },
     "Dia": {
-     "total": 18273.83,
+     "total": 18220.49,
      "complete": false,
      "missing": [
       "pan"
@@ -678,10 +676,10 @@
        "ing": "vino",
        "qty": 0.25,
        "fixed": false,
-       "unit_price": 4946.67,
-       "cost": 1236.67,
-       "name": "Vino Tinto Cabernet Dilema 750 Ml.",
-       "sku_id": "20353",
+       "unit_price": 4733.33,
+       "cost": 1183.33,
+       "name": "Vino Tinto Vasco Viejo 750 Ml.",
+       "sku_id": "180719",
        "promo": true
       },
       {
@@ -862,14 +860,13 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 37220.11,
+     "total": 37964.61,
      "complete": false,
      "missing": [
       "pollo",
-      "naranja",
-      "zanahoria"
+      "naranja"
      ],
-     "kcal": 15882,
+     "kcal": 16087,
      "items": [
       {
        "ing": "avena",
@@ -997,7 +994,11 @@
        "ing": "zanahoria",
        "qty": 0.5,
        "fixed": false,
-       "missing": true
+       "unit_price": 1489.0,
+       "cost": 744.5,
+       "name": "Zanahoria x kg.",
+       "sku_id": "50067",
+       "promo": false
       },
       {
        "ing": "cebolla",
@@ -1052,13 +1053,12 @@
      ],
      "lacks": [
       "pollo",
-      "naranja",
-      "zanahoria"
+      "naranja"
      ],
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 43399.1,
+     "total": 44248.6,
      "complete": false,
      "missing": [
       "leche"
@@ -1258,7 +1258,7 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 41129.11,
+     "total": 41691.23,
      "complete": false,
      "missing": [
       "naranja"
@@ -1309,11 +1309,11 @@
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 2989.0,
-       "cost": 4483.5,
+       "unit_price": 3789.0,
+       "cost": 5683.5,
        "name": "Pollo Entero Fresco 2.700kg",
        "sku_id": "17013",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "atun",
@@ -1458,7 +1458,7 @@
      "fixed_total": 0
     },
     "Dia": {
-     "total": 39850.49,
+     "total": 40191.49,
      "complete": true,
      "missing": [],
      "kcal": 19267,
@@ -1647,11 +1647,11 @@
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4188.0,
-       "cost": 2094.0,
-       "name": "Yerba Mate Chamigo 500 Gr.",
-       "sku_id": "53413",
-       "promo": false
+       "unit_price": 3480.0,
+       "cost": 1740.0,
+       "name": "Yerba Mate Amanda Tradicional 500 Gr.",
+       "sku_id": "164681",
+       "promo": true
       }
      ],
      "lacks": [],
@@ -1676,6 +1676,7 @@
     "banana",
     "manzana",
     "tomate",
+    "zanahoria",
     "cebolla",
     "papa",
     "queso",
@@ -1786,7 +1787,7 @@
    },
    "shops": {
     "Carrefour": {
-     "total": 47707.15,
+     "total": 41212.15,
      "complete": false,
      "missing": [
       "pollo"
@@ -1976,7 +1977,7 @@
      "fixed_total": 0
     },
     "Jumbo": {
-     "total": 44462.61,
+     "total": 40963.11,
      "complete": false,
      "missing": [
       "leche"
@@ -2063,10 +2064,10 @@
        "ing": "carne_picada",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 6999.0,
-       "cost": 3499.5,
-       "name": "Picada Comun Novillito",
-       "sku_id": "346994",
+       "unit_price": 10999.0,
+       "cost": 5499.5,
+       "name": "Picada Especial",
+       "sku_id": "322126",
        "promo": false
       },
       {
@@ -2166,10 +2167,12 @@
      "fixed_total": 0
     },
     "ChangoMas": {
-     "total": 47837.88,
-     "complete": true,
-     "missing": [],
-     "kcal": 28656,
+     "total": 39638.38,
+     "complete": false,
+     "missing": [
+      "carne_picada"
+     ],
+     "kcal": 27406,
      "items": [
       {
        "ing": "fideos",
@@ -2255,21 +2258,17 @@
        "ing": "carne_picada",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 16399.0,
-       "cost": 8199.5,
-       "name": "Carne Picada Magra 800g",
-       "sku_id": "38299",
-       "promo": false
+       "missing": true
       },
       {
        "ing": "pollo",
        "qty": 1.5,
        "fixed": false,
-       "unit_price": 2989.0,
-       "cost": 4483.5,
+       "unit_price": 3789.0,
+       "cost": 5683.5,
        "name": "Pollo Entero Fresco 2.700kg",
        "sku_id": "17013",
-       "promo": true
+       "promo": false
       },
       {
        "ing": "papa",
@@ -2352,11 +2351,13 @@
        "promo": false
       }
      ],
-     "lacks": [],
+     "lacks": [
+      "carne_picada"
+     ],
      "fixed_total": 0
     },
     "Dia": {
-     "total": 47539.8,
+     "total": 37195.8,
      "complete": true,
      "missing": [],
      "kcal": 28656,
@@ -2425,11 +2426,11 @@
        "ing": "yerba",
        "qty": 0.5,
        "fixed": false,
-       "unit_price": 4188.0,
-       "cost": 2094.0,
-       "name": "Yerba Mate Chamigo 500 Gr.",
-       "sku_id": "53413",
-       "promo": false
+       "unit_price": 3480.0,
+       "cost": 1740.0,
+       "name": "Yerba Mate Amanda Tradicional 500 Gr.",
+       "sku_id": "164681",
+       "promo": true
       },
       {
        "ing": "azucar",
@@ -2547,12 +2548,12 @@
     }
    },
    "ranking": [
-    "Jumbo",
     "Dia",
-    "Carrefour",
-    "ChangoMas"
+    "ChangoMas",
+    "Jumbo",
+    "Carrefour"
    ],
-   "cheapest": "Jumbo",
+   "cheapest": "Dia",
    "common": [
     "fideos",
     "arroz",
@@ -2561,7 +2562,6 @@
     "pan_lactal",
     "yerba",
     "azucar",
-    "carne_picada",
     "papa",
     "cebolla",
     "banana",

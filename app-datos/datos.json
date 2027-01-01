@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31",
- "previous": "2026-12-30",
+ "date": "2027-01-01",
+ "previous": "2026-12-31",
  "index": {
-  "date": "2026-12-31",
-  "paid": 99.388,
-  "regular": 99.839,
-  "day_change": -0.21,
-  "days_of_data": 69,
+  "date": "2027-01-01",
+  "paid": 99.958,
+  "regular": 99.814,
+  "day_change": 0.57,
+  "days_of_data": 70,
   "series": [
    [
     "2026-10-24",
@@ -352,226 +352,276 @@
     "2026-12-31",
     99.388,
     99.839
+   ],
+   [
+    "2027-01-01",
+    99.958,
+    99.814
    ]
   ],
   "mode": "week",
-  "week_paid": 0.12,
-  "week_regular": 0.11,
+  "week_paid": 0.61,
+  "week_regular": 0.04,
   "now": [
-   "2026-12-25",
-   "2026-12-31"
+   "2026-12-26",
+   "2027-01-01"
   ],
   "before": [
-   "2026-12-18",
-   "2026-12-24"
+   "2026-12-19",
+   "2026-12-25"
   ]
  },
  "ranking": {
-  "label_es": "Semana del 29 al 31 de diciembre de 2026",
-  "label_en": "Week of 29 to 31 December 2026",
+  "label_es": "Semana del 1 al 7 de enero de 2027",
+  "label_en": "Week of 1 to 7 January 2027",
   "days": [
-   "2026-12-29",
-   "2026-12-31"
+   "2027-01-01",
+   "2027-01-01"
   ],
-  "n_products": 325,
+  "n_products": 323,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1399993.67,
+    "total": 1416285.0,
     "pct": 0.0
    },
    {
-    "shop": "Carrefour",
-    "total": 1428243.2,
-    "pct": 2.02
+    "shop": "ChangoMas",
+    "total": 1439691.4,
+    "pct": 1.65
    },
    {
-    "shop": "ChangoMas",
-    "total": 1436159.1,
-    "pct": 2.58
+    "shop": "Carrefour",
+    "total": 1464012.17,
+    "pct": 3.37
    },
    {
     "shop": "Jumbo",
-    "total": 1599030.67,
-    "pct": 14.22
+    "total": 1636533.0,
+    "pct": 15.55
    }
   ]
  },
  "down": [
   {
-   "shop": "ChangoMas",
-   "name": "Manzana Roja 1 Kg",
-   "type": "manzana",
-   "before": 3899.0,
-   "now": 2924.25,
-   "pct": -25.0,
+   "shop": "Dia",
+   "name": "Suavizante Downy Brisa Intenso Rinde 2L Perfume Intenso de Larga Duracion 500 Ml.",
+   "type": "suavizante",
+   "before": 10250.0,
+   "now": 6590.0,
+   "pct": -35.7,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Naranja Valencia 1 Kg",
-   "type": "naranja",
-   "before": 1099.0,
-   "now": 824.25,
-   "pct": -25.0,
+   "shop": "Dia",
+   "name": "Papas Fritas Lays Clásicas 134 Gr.",
+   "type": "papas_fritas",
+   "before": 5698.0,
+   "now": 3989.0,
+   "pct": -30.0,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Papa 500 G",
-   "type": "papa",
-   "before": 1899.0,
-   "now": 1424.25,
-   "pct": -25.0,
+   "shop": "Dia",
+   "name": "Pan de Hamburguesa Bimbo Artesano 4 Ud.",
+   "type": "pan_hamburguesa",
+   "before": 4925.0,
+   "now": 3450.0,
+   "pct": -29.9,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Tomate Redondo 500 G",
-   "type": "tomate",
-   "before": 5499.0,
-   "now": 4124.25,
-   "pct": -25.0,
+   "shop": "Dia",
+   "name": "Pan de Pancho Bimbo Artesano 6 Ud.",
+   "type": "pan_pancho",
+   "before": 4925.0,
+   "now": 3450.0,
+   "pct": -29.9,
    "why": "promo_start"
   },
   {
-   "shop": "Jumbo",
-   "name": "Choclo X Unidad",
-   "type": "choclo",
-   "before": 1399.0,
-   "now": 1199.0,
-   "pct": -14.3,
-   "why": "price"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Cebolla 350 G Cebolla 350g",
-   "type": "cebolla",
-   "before": 1299.0,
-   "now": 1124.25,
-   "pct": -13.5,
+   "shop": "Dia",
+   "name": "Vino Tinto Alamos Malbec 750 Ml.",
+   "type": "vino",
+   "before": 11265.0,
+   "now": 8290.0,
+   "pct": -26.4,
    "why": "promo_start"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Zanahoria 250 G",
-   "type": "zanahoria",
-   "before": 1299.0,
-   "now": 1124.25,
-   "pct": -13.5,
+   "shop": "Dia",
+   "name": "Sal Fina en Paquete Celusal 500 Gr.",
+   "type": "sal",
+   "before": 1790.0,
+   "now": 1340.0,
+   "pct": -25.1,
    "why": "promo_start"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Berenjena Violeta Por Kg",
-   "type": "berenjena",
-   "before": 3999.0,
-   "now": 3599.0,
-   "pct": -10.0,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Zapallito Redondo Por Kg",
-   "type": "zapallito",
-   "before": 1599.0,
-   "now": 1499.0,
-   "pct": -6.3,
-   "why": "price"
-  },
-  {
-   "shop": "Jumbo",
-   "name": "Berenjena Negra Por Kg",
-   "type": "berenjena",
-   "before": 3799.0,
-   "now": 3599.0,
-   "pct": -5.3,
-   "why": "price"
   },
   {
    "shop": "Carrefour",
-   "name": "Huevos blancos Avicoper 30 uni",
-   "type": "huevos",
-   "before": 9499.0,
-   "now": 9990.0,
-   "pct": 5.2,
-   "why": "list_up"
+   "name": "Suavizante para ropa Vivere Plancha Fácil 900 ml",
+   "type": "suavizante",
+   "before": 3500.0,
+   "now": 2625.0,
+   "pct": -25.0,
+   "why": "promo_start"
   },
   {
    "shop": "ChangoMas",
-   "name": "Ketchup Hellmanns 500 G",
-   "type": "ketchup",
-   "before": 4699.0,
-   "now": 4979.0,
-   "pct": 6.0,
+   "name": "Agua Mineral De Manantial Sin Gas Eco De Los Andes 2 Lt",
+   "type": "agua",
+   "before": 3349.0,
+   "now": 2511.75,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Agua Mineral Eco De Los Andes Origen Pet 850 Cc",
+   "type": "agua",
+   "before": 2609.0,
+   "now": 1956.75,
+   "pct": -25.0,
+   "why": "promo_start"
+  },
+  {
+   "shop": "Dia",
+   "name": "Sh Oil Control Fruct 350 Ml.",
+   "type": "shampoo",
+   "before": 8990.0,
+   "now": 6780.0,
+   "pct": -24.6,
    "why": "list_up"
+  },
+  {
+   "shop": "Dia",
+   "name": "Desodorante Aerosol AXE Peach Infusion 150 Ml.",
+   "type": "desodorante",
+   "before": 4721.25,
+   "now": 3645.0,
+   "pct": -22.8,
+   "why": "list_down"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pan Rallado Morixe 500 Gr.",
+   "type": "pan_rallado",
+   "before": 1830.0,
+   "now": 1460.0,
+   "pct": -20.2,
+   "why": "promo_start"
   }
  ],
  "up": [
   {
-   "shop": "Dia",
-   "name": "Caldo De Verdura Maggi X 12 Ud.",
-   "type": "caldo",
-   "before": 1570.0,
-   "now": 2094.0,
-   "pct": 33.4,
+   "shop": "Carrefour",
+   "name": "Rollo de cocina Sussex clásico 50 paños 3 uni",
+   "type": "rollo_cocina",
+   "before": 2015.0,
+   "now": 3100.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Clásico 1 Kg",
+   "type": "dulce_de_leche",
+   "before": 6375.85,
+   "now": 9809.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Clásico 400 G",
+   "type": "dulce_de_leche",
+   "before": 2716.35,
+   "now": 4179.0,
+   "pct": 53.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "ChangoMas",
+   "name": "Dulce De Leche La Serenísima Colonial 400 G",
+   "type": "dulce_de_leche",
+   "before": 3249.35,
+   "now": 4999.0,
+   "pct": 53.8,
    "why": "promo_end"
   },
   {
    "shop": "Dia",
-   "name": "Tomate Redondo x Kg.",
-   "type": "tomate",
-   "before": 5290.0,
-   "now": 5790.0,
-   "pct": 9.5,
-   "why": "list_up"
+   "name": "Pan de Pancho Lactal 6 Ud.",
+   "type": "pan_pancho",
+   "before": 1890.0,
+   "now": 2710.0,
+   "pct": 43.4,
+   "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Ketchup Hellmanns 250 G",
-   "type": "ketchup",
-   "before": 2799.0,
-   "now": 2999.0,
-   "pct": 7.1,
-   "why": "list_up"
+   "shop": "Dia",
+   "name": "Pan para Hamburguesa Lactal 4 Ud.",
+   "type": "pan_hamburguesa",
+   "before": 1890.0,
+   "now": 2710.0,
+   "pct": 43.4,
+   "why": "promo_end"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Caldo Knorr De Gallina En Caja 6 U",
-   "type": "caldo",
-   "before": 1869.0,
-   "now": 1999.0,
-   "pct": 7.0,
-   "why": "list_up"
+   "shop": "Dia",
+   "name": "Agua Mineral sin Gas Sierra de los Padres 2 Lts.",
+   "type": "agua",
+   "before": 1400.0,
+   "now": 2000.0,
+   "pct": 42.9,
+   "why": "list_down"
   },
   {
-   "shop": "ChangoMas",
-   "name": "Sal Fina Salero Dos Anclas X 500gr",
-   "type": "sal",
-   "before": 3789.0,
-   "now": 4019.0,
-   "pct": 6.1,
-   "why": "list_up"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Ketchup Hellmanns 500 G",
-   "type": "ketchup",
-   "before": 4699.0,
-   "now": 4979.0,
-   "pct": 6.0,
-   "why": "list_up"
+   "shop": "Dia",
+   "name": "Mayonesa Pouch Danica 500 Gr.",
+   "type": "mayonesa",
+   "before": 1590.0,
+   "now": 2265.0,
+   "pct": 42.5,
+   "why": "promo_end"
   },
   {
    "shop": "Carrefour",
-   "name": "Huevos blancos Avicoper 30 uni",
-   "type": "huevos",
-   "before": 9499.0,
-   "now": 9990.0,
-   "pct": 5.2,
-   "why": "list_up"
+   "name": "Palta x uni",
+   "type": "palta",
+   "before": 849.0,
+   "now": 1199.0,
+   "pct": 41.2,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Mermelada BC Durazno 390 Gr.",
+   "type": "mermelada",
+   "before": 3330.0,
+   "now": 4455.0,
+   "pct": 33.8,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Aperitivo Fernet Vittone Speciale 750 Ml.",
+   "type": "fernet",
+   "before": 5390.0,
+   "now": 7200.0,
+   "pct": 33.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Dia",
+   "name": "Pasta Dental Colgate Luminous White Color Correct 70 Gr.",
+   "type": "pasta_dental",
+   "before": 5620.0,
+   "now": 7495.0,
+   "pct": 33.4,
+   "why": "promo_end"
   }
  ],
- "n_down": 10,
- "n_up": 7
+ "n_down": 28,
+ "n_up": 53
 }

@@ -1,26 +1,26 @@
 {
- "when_utc": "2026-12-31 15:42",
+ "when_utc": "2027-01-01 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6470,
-  "/": 6078,
-  "/precios/": 57,
+  "TOTAL": 6483,
+  "/": 6083,
+  "/precios/": 58,
   "/canastas/": 33,
-  "/app/": 14,
-  "/informes.html": 77,
+  "/app/": 16,
+  "/informes.html": 79,
   "/metodo.html": 48,
   "/articulos.html": 18,
   "/ramon-pepa.html": 36,
-  "/prensa.html": 15,
+  "/prensa.html": 16,
   "/precios/supermercado-mas-barato.html": 16
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "911",
-  "views_total_text": "273,040",
-  "views_sum_of_videos": 133229,
+  "subscribers_text": "910",
+  "views_total_text": "273,045",
+  "views_sum_of_videos": 133240,
   "videos": 98,
   "list": [
    {
@@ -30,7 +30,7 @@
     "player_status": null,
     "title": "Mismos 11 congelados: $18.736 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-30",
-    "views": 48,
+    "views": 54,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -42,7 +42,7 @@
     "player_status": null,
     "title": "Mismo changuito de limpieza: $18.646 más caro en Jumbo que Carrefour",
     "published": "2026-12-29",
-    "views": 53,
+    "views": 54,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -126,7 +126,7 @@
     "player_status": null,
     "title": "Escaneás un producto y te dice en qué súper está más barato | App gratis",
     "published": "2026-12-24",
-    "views": 60,
+    "views": 62,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -246,7 +246,7 @@
     "player_status": null,
     "title": "Misma alacena: $13.085 más cara en Jumbo que en ChangoMás",
     "published": "2026-12-18",
-    "views": 22,
+    "views": 23,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -279,7 +279,7 @@
     "id": "7FAoRANXzhI",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same dish soap, +18% and −18% | Week of Dec 6 to 12",
     "published": "",
     "views": 5,
@@ -291,7 +291,7 @@
     "id": "rvB5vMnpmhA",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: el mismo detergente, +18% y −18% | Semana del 6 al 12 de diciembre",
     "published": "",
     "views": 0,
@@ -380,14 +380,14 @@
     "published": "2026-12-06",
     "views": 56,
     "views_exact": true,
-    "likes": 515,
+    "likes": 0,
     "comments": null
    },
    {
     "id": "TnPE2MWF80U",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: 374 rises, yet groceries flat | Week of Nov 29 to Dec 5",
     "published": "",
     "views": 2,
@@ -399,7 +399,7 @@
     "id": "GuTBz9qPZ30",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: 374 subas y el súper no subió | Semana del 29 de noviembre al 5 de diciembre",
     "published": "",
     "views": 4,
@@ -416,7 +416,7 @@
     "published": "2026-12-05",
     "views": 37,
     "views_exact": true,
-    "likes": 515,
+    "likes": 0,
     "comments": null
    },
    {
@@ -483,19 +483,19 @@
     "id": "kU5ELMZyEKw",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Deflation at Argentina's supermarkets: −0.5% in November. What happened? | Monthly report",
     "published": "",
     "views": 415,
     "views_exact": true,
     "likes": 3,
-    "comments": null
+    "comments": 7
    },
    {
     "id": "Fb0hBLEmMkc",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Hay deflación en el súper argentino: −0,5% en noviembre. ¿Qué pasó? | Informe mensual",
     "published": "",
     "views": 12,
@@ -536,14 +536,14 @@
     "published": "2026-11-30",
     "views": 42,
     "views_exact": true,
-    "likes": 0,
+    "likes": 106,
     "comments": null
    },
    {
     "id": "5eCrrPv6Gbg",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: Día lost first place because of one Tuesday | Week of Nov 22 to 28",
     "published": "",
     "views": 25,
@@ -555,7 +555,7 @@
     "id": "hV9sRcc0Gq8",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: Día perdió el primer puesto por un martes | Semana del 22 al 28 de noviembre",
     "published": "",
     "views": 14,
@@ -572,7 +572,7 @@
     "published": "2026-11-28",
     "views": 49,
     "views_exact": true,
-    "likes": 516,
+    "likes": 1,
     "comments": null
    },
    {
@@ -651,7 +651,7 @@
     "id": "2wkxKbiHD8Q",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same bread, +23% at one store and −14% at another | Week of Nov 15 to 21",
     "published": "",
     "views": 25,
@@ -663,7 +663,7 @@
     "id": "J8cL6VaFq00",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: mismo pan, +23% en un súper y −14% en otro | Semana del 15 al 21 de noviembre",
     "published": "",
     "views": 20,
@@ -704,7 +704,7 @@
     "published": "2026-11-19",
     "views": 66,
     "views_exact": true,
-    "likes": 0,
+    "likes": 121,
     "comments": null
    },
    {
@@ -723,7 +723,7 @@
     "id": "jIYG_hhlfwA",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same beer, +43% at one supermarket, −21% at another | Week of Nov 8 to 14",
     "published": "",
     "views": 23,
@@ -735,7 +735,7 @@
     "id": "LQS8enkY2BA",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: misma cerveza, +43% en un súper y −21% en otro | Semana del 8 al 14 de noviembre",
     "published": "",
     "views": 20,
@@ -747,7 +747,7 @@
     "id": "fAwE77ipmCM",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "One person, 7 AI agents, 20,000 prices: tracking Argentina's grocery inflation every day",
     "published": "",
     "views": 19,
@@ -759,7 +759,7 @@
     "id": "cSz2RWeW-xM",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "Una persona, 7 agentes de IA y 20.000 precios: así medimos el súper antes que el INDEC",
     "published": "",
     "views": 6,
@@ -788,7 +788,7 @@
     "published": "2026-11-17",
     "views": 47,
     "views_exact": true,
-    "likes": 1,
+    "likes": 547,
     "comments": null
    },
    {
@@ -800,7 +800,7 @@
     "published": "2026-11-16",
     "views": 32,
     "views_exact": true,
-    "likes": 1,
+    "likes": 547,
     "comments": null
    },
    {
@@ -908,7 +908,7 @@
     "published": "2026-11-06",
     "views": 42,
     "views_exact": true,
-    "likes": 1,
+    "likes": 668,
     "comments": null
    },
    {
@@ -966,7 +966,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40858,
+    "views": 40859,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -975,7 +975,7 @@
     "id": "Y9JkCvIlXLk",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "What is La Canasta? Argentina's supermarket price index, measured every day",
     "published": "",
     "views": 58,
@@ -987,7 +987,7 @@
     "id": "JjtoCbpvaQg",
     "debug": " - YouTube",
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "¿Qué es La Canasta? El índice de precios del súper que se mide todos los días",
     "published": "",
     "views": null,
@@ -1004,7 +1004,7 @@
     "published": "2026-11-04",
     "views": 15,
     "views_exact": true,
-    "likes": 1,
+    "likes": 106,
     "comments": null
    },
    {
@@ -1041,7 +1041,7 @@
     "views": 2579,
     "views_exact": true,
     "likes": 211,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "uYOS0ICnMvA",
@@ -1077,7 +1077,7 @@
     "views": 22,
     "views_exact": true,
     "likes": 2,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "XoBQeQhf8Aw",
@@ -1089,7 +1089,7 @@
     "views": 24149,
     "views_exact": true,
     "likes": 321,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "L1E_gsxHEb8",
@@ -1101,7 +1101,7 @@
     "views": 30,
     "views_exact": true,
     "likes": 2,
-    "comments": null
+    "comments": 3
    },
    {
     "id": "sq4QiYlzBHI",
@@ -1125,7 +1125,7 @@
     "views": 11369,
     "views_exact": true,
     "likes": 740,
-    "comments": null
+    "comments": 2
    },
    {
     "id": "EimZGNWwnkQ",
@@ -1155,7 +1155,7 @@
     "id": "Sg7xwPm2cvA",
     "debug": null,
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: tracking Argentina’s supermarket prices every day - (Supermarket Inflation)",
     "published": "",
     "views": 47,
@@ -1167,13 +1167,13 @@
     "id": "fKmu-LsOw64",
     "debug": " - YouTube",
     "views_text": null,
-    "player_status": "error Expecting value: line 1 column 1 (char 0)",
+    "player_status": "LOGIN_REQUIRED",
     "title": "La Canasta: medimos los precios del súper en Argentina todos los días - (Supermarket Inflation)",
     "published": "",
     "views": null,
     "views_exact": false,
     "likes": 8,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "tlgFxGkcb_Y",
@@ -1185,7 +1185,7 @@
     "views": 275,
     "views_exact": true,
     "likes": 4,
-    "comments": null
+    "comments": 1
    },
    {
     "id": "EyudS8G5EmA",
@@ -1197,7 +1197,7 @@
     "views": 29615,
     "views_exact": true,
     "likes": 8,
-    "comments": null
+    "comments": 2
    }
   ]
  },
@@ -1259,6 +1259,6 @@
   "status": 200,
   "list_name": "Informe mensual",
   "subscribers": 12,
-  "blacklisted": 0
+  "blacklisted": 1
  }
 }

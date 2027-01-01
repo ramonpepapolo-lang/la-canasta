@@ -1,0 +1,62 @@
+{
+ "total": 27.289,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "Los mismos 8 panes de paquete.",
+   "say": "Los mismos ocho panes de paquete.",
+   "start": 0.12,
+   "end": 2.059,
+   "dur": 1.939,
+   "ps": "los mˈismos ˈoʧo pˈanes ðe pakˈete."
+  },
+  {
+   "k": "h2",
+   "sub": "$28.534 en Día. $40.900 en Jumbo.",
+   "say": "Veintiocho mil quinientos treinta y cuatro en Día. Cuarenta mil novecientos en Jumbo.",
+   "gap": 0.3,
+   "start": 2.279,
+   "end": 6.918,
+   "dur": 4.639,
+   "ps": "bAntjˈoʧo mˈil kinjˈɛntos tɾˈAnta i kwˈatɾo en dˈia. kwaɾˈɛnta mˈil nˌoβesjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "ChangoMás $31.191. Carrefour, casi $38.000.",
+   "say": "ChangoMás, treinta y un mil. Carrefour, casi treinta y ocho mil.",
+   "start": 7.218,
+   "end": 10.795,
+   "dur": 3.577,
+   "ps": "ʧˈaŋɡo mˈas, tɾˈAnta i ˈun mˈil. kˌarefˈowɾ, kˈasi tɾˈAnta i ˈoʧo mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: en Día, 6 de los 8 están en oferta, hasta −35%.",
+   "say": "Pero ojo: en Día, seis de los ocho están en oferta, hasta treinta y cinco por ciento menos.",
+   "gap": 0.3,
+   "start": 11.015,
+   "end": 15.894,
+   "dur": 4.879,
+   "ps": "pˌeɾo ˈoxo: en dˈia, sˈAs ðe los ˈoʧo estˈan en ofˈeɾta, ˌasta tɾˈAnta i sˈinko poɾ sjˈɛnto mˈenos."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin ofertas, los tres cuestan casi igual. Y pueden terminar.",
+   "say": "Sin ofertas, los tres cuestan casi igual. Y pueden terminar cualquier día.",
+   "start": 16.194,
+   "end": 20.258,
+   "dur": 4.063,
+   "ps": "sin ofˈeɾtas, los tɾˈes kwˈestan kˈasi iɣwˈal. i pwˈeðen tˌeɾminˈaɾ kwalkjˈeɾ ðˈia."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $12.366. En un año, casi $150.000.",
+   "say": "Por mes son doce mil trescientos sesenta y seis pesos. En un año, casi ciento cincuenta mil.",
+   "start": 20.478,
+   "end": 25.769,
+   "dur": 5.291,
+   "ps": "poɾ mˈes sˈon dˈose mˈil tɾesjˈɛntos sesˈɛnta i sˈAs pˈesos. en ˈun ˈaɲo, kˈasi sjˈɛnto sinkwˈɛnta mˈil."
+  }
+ ]
+}

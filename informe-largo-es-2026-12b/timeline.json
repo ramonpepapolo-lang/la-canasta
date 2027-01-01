@@ -1,0 +1,367 @@
+{
+ "total": 208.937,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "i1",
+   "sub": "¿Se terminó el problema de la inflación en Argentina?",
+   "say": "¿Se terminó el problema de la inflación en Argentina?",
+   "gap": 0.6,
+   "start": 3.2,
+   "end": 6.177,
+   "dur": 2.977,
+   "ps": "¿se tˌeɾminˈo el pɾoβlˈema ðe la ˌimflasjˈon en ˌaɾxentˈina?"
+  },
+  {
+   "k": "i2",
+   "sub": "En diciembre, el súper argentino subió solo 0,2%. Menos que el de Estados Unidos, que subió 0,6%.",
+   "say": "En diciembre, el súper argentino subió solo cero coma dos por ciento. Menos que el de Estados Unidos, que subió cero coma seis.",
+   "start": 6.777,
+   "end": 13.979,
+   "dur": 7.202,
+   "ps": "en disjˈembɾe, el sˈupeɾ ˌaɾxentˈino suβjˈo sˈolo sˈeɾo kˈoma ðˈos poɾ sjˈɛnto. mˈenos ke el ðe estˈaðos unˈiðos, ke suβjˈo sˈeɾo kˈoma sˈAs."
+  },
+  {
+   "k": "i3",
+   "sub": "Muy poca inflación en el súper. ¿Por qué?",
+   "say": "Muy poca inflación en el súper. ¿Por qué?",
+   "gap": 0.5,
+   "start": 14.279,
+   "end": 16.488,
+   "dur": 2.21,
+   "ps": "mˈuj pˈoka ˌimflasjˈon en el sˈupeɾ. ¿poɾ kˈe?"
+  },
+  {
+   "k": "i4",
+   "sub": "Vamos por partes: el informe de diciembre de La Canasta, con 3.489 productos y más de 1,4 millones de precios.",
+   "say": "Vamos por partes: el informe de diciembre de La Canasta, con tres mil cuatrocientos ochenta y nueve productos, y más de un millón cuatrocientos mil precios.",
+   "gap": 0.6,
+   "start": 16.988,
+   "end": 25.767,
+   "dur": 8.779,
+   "ps": "bˈamos poɾ pˈaɾtes: el infˈoɾme ðe ðisjˈembɾe ðe la kanˈasta, kon tɾˈes mˈil kwˌatɾosjˈɛntos oʧˈɛnta i nwˈeβe pɾoðˈuktos, i mˈas ðe ˈun miʃˈon kwˌatɾosjˈɛntos mˈil pɾˈesjos."
+  },
+  {
+   "k": "n1",
+   "sub": "Cada producto, en el mismo súper: el promedio de diciembre contra el promedio de noviembre, como el INDEC.",
+   "say": "Comparamos cada producto, en el mismo súper: el promedio de diciembre contra el promedio de noviembre, como el INDEC.",
+   "start": 26.367,
+   "end": 32.73,
+   "dur": 6.363,
+   "ps": "kˌompaɾˈamos kˈaða pɾoðˈukto, en el mˈismo sˈupeɾ: el pɾomˈeðjo ðe ðisjˈembɾe kˈontɾa el pɾomˈeðjo ðe noβjˈembɾe, kˌomo el indˈek."
+  },
+  {
+   "k": "n2",
+   "sub": "3.489 productos, con el mismo código de barras.",
+   "say": "Tres mil cuatrocientos ochenta y nueve productos, con el mismo código de barras.",
+   "start": 33.03,
+   "end": 37.503,
+   "dur": 4.473,
+   "ps": "tɾˈes mˈil kwˌatɾosjˈɛntos oʧˈɛnta i nwˈeβe pɾoðˈuktos, kon el mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "n3",
+   "sub": "Resultado: lo que se pagó subió apenas 0,2%.",
+   "say": "Resultado: lo que se pagó subió apenas cero coma dos por ciento.",
+   "start": 37.803,
+   "end": 41.348,
+   "dur": 3.545,
+   "ps": "rˌesultˈaðo: lo ke se paɣˈo suβjˈo apˈenas sˈeɾo kˈoma ðˈos poɾ sjˈɛnto."
+  },
+  {
+   "k": "n4",
+   "sub": "Y los precios de lista, sin promociones, quedaron igual: 0,0%.",
+   "say": "Y los precios de lista, sin promociones, quedaron igual: cero por ciento.",
+   "start": 41.648,
+   "end": 45.65,
+   "dur": 4.002,
+   "ps": "i los pɾˈesjos ðe lˈista, sim pɾˌomosjˈones, keðˈaɾon iɣwˈal: sˈeɾo poɾ sjˈɛnto."
+  },
+  {
+   "k": "n5",
+   "sub": "1.258 subieron, 492 bajaron y 1.739 quedaron igual.",
+   "say": "Mil doscientos cincuenta y ocho subieron, cuatrocientos noventa y dos bajaron, y mil setecientos treinta y nueve quedaron igual.",
+   "start": 45.95,
+   "end": 53.044,
+   "dur": 7.094,
+   "ps": "mˈil ðosjˈɛntos sinkwˈɛnta i ˈoʧo suβjˈeɾon, kwˌatɾosjˈɛntos noβˈɛnta i ðˈos βaxˈaɾon, i mˈil sˌetesjˈɛntos tɾˈAnta i nwˈeβe keðˈaɾon iɣwˈal."
+  },
+  {
+   "k": "n6",
+   "sub": "Día a día se ve: el mismo changuito terminó diciembre casi donde empezó.",
+   "say": "Día a día se ve: el mismo changuito terminó diciembre casi donde empezó.",
+   "start": 53.344,
+   "end": 57.484,
+   "dur": 4.14,
+   "ps": "dˈia a ðˈia se βˈe: el mˈismo ʧaŋɡˈito tˌeɾminˈo ðisjˈembɾe kˈasi ðˌonde ˌempesˈo."
+  },
+  {
+   "k": "n7",
+   "sub": "Y sale dos semanas antes que el dato oficial: el INDEC publica diciembre el 14 de enero.",
+   "say": "Y sale dos semanas antes que el dato oficial: el INDEC publica diciembre el catorce de enero.",
+   "gap": 0.6,
+   "start": 57.784,
+   "end": 63.084,
+   "dur": 5.3,
+   "ps": "i sˈale ðˈos semˈanas ˈantes ke el ðˈato ˌofisjˈal: el indˈek puβlˈika ðisjˈembɾe el katˈoɾse ðe enˈeɾo."
+  },
+  {
+   "k": "v1",
+   "sub": "Si separamos el súper en grupos, como hace el INDEC, la respuesta salta a la vista.",
+   "say": "Si separamos el súper en grupos, como hace el INDEC, la respuesta salta a la vista.",
+   "start": 63.684,
+   "end": 68.147,
+   "dur": 4.463,
+   "ps": "si sˌepaɾˈamos el sˈupeɾ eŋ ɡɾˈupos, kˌomo ˈase el indˈek, la respwˈesta sˈalta a la βˈista."
+  },
+  {
+   "k": "v2",
+   "sub": "Casi todo subió. Pero las verduras bajaron 7%.",
+   "say": "Casi todo subió. Pero las verduras bajaron siete por ciento.",
+   "start": 68.447,
+   "end": 72.065,
+   "dur": 3.618,
+   "ps": "kˈasi tˈoðo suβjˈo. pˌeɾo las βeɾðˈuɾas βaxˈaɾon sjˈete poɾ sjˈɛnto."
+  },
+  {
+   "k": "v3",
+   "sub": "La papa negra, en Día: de $2.990 a $1.490 el kilo. La mitad.",
+   "say": "La papa negra, en Día: de dos mil novecientos noventa, a mil cuatrocientos noventa pesos el kilo. La mitad.",
+   "start": 72.365,
+   "end": 78.545,
+   "dur": 6.179,
+   "ps": "la pˈapa nˈeɣɾa, en dˈia: de ðˈos mˈil nˌoβesjˈɛntos noβˈɛnta, a mˈil kwˌatɾosjˈɛntos noβˈɛnta pˈesos el kˈilo. la mitˈad."
+  },
+  {
+   "k": "v4",
+   "sub": "El pepino, en Carrefour: de $4.299 a $1.699.",
+   "say": "El pepino, en Carrefour: de cuatro mil doscientos noventa y nueve, a mil seiscientos noventa y nueve.",
+   "start": 78.845,
+   "end": 84.296,
+   "dur": 5.452,
+   "ps": "el pepˈino, en kˌarefˈowɾ: de kwˈatɾo mˈil ðosjˈɛntos noβˈɛnta i nwˈeβe, a mˈil sAsjˈɛntos noβˈɛnta i nwˈeβe."
+  },
+  {
+   "k": "v5",
+   "sub": "Y también bajaron las frutas, 3,2%, y el pollo, 3,9%.",
+   "say": "Y también bajaron las frutas, tres coma dos por ciento, y el pollo, tres coma nueve.",
+   "gap": 0.6,
+   "start": 84.596,
+   "end": 89.223,
+   "dur": 4.627,
+   "ps": "i tambjˈem baxˈaɾon las fɾˈutas, tɾˈes kˈoma ðˈos poɾ sjˈɛnto, i el pˈoʃo, tɾˈes kˈoma nwˈeβe."
+  },
+  {
+   "k": "c1",
+   "sub": "Ahora, ¿qué pasa si sacamos las frutas y las verduras?",
+   "say": "Ahora, ¿qué pasa si sacamos las frutas y las verduras?",
+   "start": 89.823,
+   "end": 92.851,
+   "dur": 3.028,
+   "ps": "aˈoɾa, ¿kˈe pˈasa si sakˈamos las fɾˈutas i las βeɾðˈuɾas?"
+  },
+  {
+   "k": "c2",
+   "sub": "El súper habría subido 1,2% en el mes.",
+   "say": "El súper habría subido uno coma dos por ciento en el mes.",
+   "start": 93.151,
+   "end": 96.23,
+   "dur": 3.079,
+   "ps": "el sˈupeɾ aβɾˈia suβˈiðo ˈuno kˈoma ðˈos poɾ sjˈɛnto en el mˈes."
+  },
+  {
+   "k": "c3",
+   "sub": "Repetido durante un año, eso daría 15,3% anual.",
+   "say": "Repetido durante un año, eso daría quince coma tres por ciento anual.",
+   "start": 96.53,
+   "end": 100.622,
+   "dur": 4.092,
+   "ps": "rˌepetˈiðo ðuɾˈante ˈun ˈaɲo, ˈeso ðaɾˈia kˈinse kˈoma tɾˈes poɾ sjˈɛnto anwˈal."
+  },
+  {
+   "k": "c4",
+   "sub": "Pero las verduras no se pueden sacar: se comen todos los días. El asado va con ensalada, la papa con huevo.",
+   "say": "Pero las verduras no se pueden sacar: se comen todos los días. El asado va con ensalada, la papa con huevo.",
+   "start": 100.922,
+   "end": 107.055,
+   "dur": 6.133,
+   "ps": "pˌeɾo las βeɾðˈuɾas nˈo se pwˈeðen sakˈaɾ: se kˈomen tˈoðos los ðˈias. el asˈaðo βˈa kon ˌensalˈaða, la pˈapa kon wˈeβo."
+  },
+  {
+   "k": "c5",
+   "sub": "Un índice del súper tiene que incluirlas. Y otra vez, gracias a ellas, el súper casi no subió.",
+   "say": "Un índice del súper tiene que incluirlas. Y otra vez, gracias a ellas, el súper casi no subió.",
+   "gap": 0.6,
+   "start": 107.355,
+   "end": 112.805,
+   "dur": 5.451,
+   "ps": "ˈun ˈindise ðel sˈupeɾ tjˈene ke ˌinkluˈiɾlas. i ˈotɾa βˈes, ɡɾˈasjas a ˈeʃas, el sˈupeɾ kˈasi nˈo suβjˈo."
+  },
+  {
+   "k": "u1",
+   "sub": "Pero no todo bajó. El morrón rojo, en Día: de $4.690 a $8.990 el kilo. Casi el doble.",
+   "say": "Pero no todo bajó. El morrón rojo, en Día: de cuatro mil seiscientos noventa, a ocho mil novecientos noventa pesos el kilo. Casi el doble.",
+   "start": 113.405,
+   "end": 121.432,
+   "dur": 8.027,
+   "ps": "pˌeɾo nˈo tˈoðo βaxˈo. el morˈon rˈoxo, en dˈia: de kwˈatɾo mˈil sAsjˈɛntos noβˈɛnta, a ˈoʧo mˈil nˌoβesjˈɛntos noβˈɛnta pˈesos el kˈilo. kˈasi el ðˈoβle."
+  },
+  {
+   "k": "u2",
+   "sub": "El tomate redondo, también en Día: +29%.",
+   "say": "El tomate redondo, también en Día: más veintinueve por ciento.",
+   "start": 121.732,
+   "end": 125.377,
+   "dur": 3.645,
+   "ps": "el tomˈate reðˈondo, tambjˈen en dˈia: mˈas βˌAntinwˈeβe poɾ sjˈɛnto."
+  },
+  {
+   "k": "u3",
+   "sub": "Y el ketchup Heinz de 397 gramos, en Carrefour: de $5.300 a $7.000. +32%.",
+   "say": "Y el ketchup Heinz de trescientos noventa y siete gramos, en Carrefour: de cinco mil trescientos, a siete mil pesos. Más treinta y dos por ciento.",
+   "gap": 0.6,
+   "start": 125.677,
+   "end": 133.712,
+   "dur": 8.035,
+   "ps": "i el ketʧˈup ˈAns ðe tɾesjˈɛntos noβˈɛnta i sjˈete ɣɾˈamos, en kˌarefˈowɾ: de sˈinko mˈil tɾesjˈɛntos, a sjˈete mˈil pˈesos. mˈas tɾˈAnta i ðˈos poɾ sjˈɛnto."
+  },
+  {
+   "k": "s1",
+   "sub": "Por cadena, con lo que se pagó y las promociones:",
+   "say": "Por cadena, con lo que se pagó y las promociones:",
+   "start": 134.312,
+   "end": 136.97,
+   "dur": 2.659,
+   "ps": "poɾ kaðˈena, kon lo ke se paɣˈo i las pɾˌomosjˈones:"
+  },
+  {
+   "k": "s2",
+   "sub": "ChangoMás fue la única que bajó: −6%.",
+   "say": "ChangoMás fue la única que bajó: menos seis por ciento.",
+   "start": 137.27,
+   "end": 140.342,
+   "dur": 3.072,
+   "ps": "ʧˈaŋɡo mˈas fwˈe la ˈunika ke βaxˈo: mˈenos sˈAs poɾ sjˈɛnto."
+  },
+  {
+   "k": "s3",
+   "sub": "Cordiez, Carrefour y Día subieron alrededor de 1,3%. Jumbo y Vea, casi nada.",
+   "say": "Cordiez, Carrefour y Día subieron alrededor de uno coma tres por ciento. Jumbo y Vea, casi nada.",
+   "gap": 0.6,
+   "start": 140.642,
+   "end": 146.167,
+   "dur": 5.525,
+   "ps": "koɾðjˈes, kˌarefˈowɾ i ðˈia suβjˈeɾon ˌalreðeðˈoɾ ðe ˈuno kˈoma tɾˈes poɾ sjˈɛnto. xˈumbo i βˈea, kˈasi nˈaða."
+  },
+  {
+   "k": "w1",
+   "sub": "¿Por qué importa el súper?",
+   "say": "¿Por qué importa el súper?",
+   "start": 146.767,
+   "end": 148.196,
+   "dur": 1.429,
+   "ps": "¿poɾ kˈe impˈoɾta el sˈupeɾ?"
+  },
+  {
+   "k": "w2",
+   "sub": "La comida pesa mucho más en el gasto de las familias con menos ingresos.",
+   "say": "La comida pesa mucho más en el gasto de las familias con menos ingresos.",
+   "start": 148.496,
+   "end": 152.573,
+   "dur": 4.078,
+   "ps": "la komˈiða pˈesa mˈuʧo mˈas en el ɣˈasto ðe las famˈiljas kon mˈenos iŋɡɾˈesos."
+  },
+  {
+   "k": "w3",
+   "sub": "Las que no tienen auto, ni colegio privado, ni prepaga, gastan una parte mucho mayor de su plata en el súper.",
+   "say": "Las que no tienen auto, ni colegio privado, ni prepaga, gastan una parte mucho mayor de su plata en el súper.",
+   "start": 152.873,
+   "end": 158.882,
+   "dur": 6.008,
+   "ps": "las ke nˈo tjˈenen ˈWto, nˈi kolˈexjo pɾiβˈaðo, nˈi pɾepˈaɣa, ɡˈastan ˈuna pˈaɾte mˈuʧo maʃˈoɾ ðe su plˈata en el sˈupeɾ."
+  },
+  {
+   "k": "w4",
+   "sub": "Para ellas, el changuito es la inflación de todos los días. No es la inflación general: es la del súper.",
+   "say": "Para ellas, el changuito es la inflación de todos los días. No es la inflación general: es la del súper.",
+   "gap": 0.6,
+   "start": 159.182,
+   "end": 164.777,
+   "dur": 5.595,
+   "ps": "pˌaɾa ˈeʃas, el ʧaŋɡˈito ˈes la ˌimflasjˈon de tˈoðos los ðˈias. nˈo ˈes la ˌimflasjˈoŋ xˌeneɾˈal: ˈes la ðel sˈupeɾ."
+  },
+  {
+   "k": "d1",
+   "sub": "¿Se va a mantener? Lo vamos a ver en enero.",
+   "say": "¿Se va a mantener? Lo vamos a ver en enero.",
+   "start": 165.377,
+   "end": 167.719,
+   "dur": 2.342,
+   "ps": "¿se βˈa a mˌantenˈeɾ? lo βˈamos a βˈeɾ en enˈeɾo."
+  },
+  {
+   "k": "d2",
+   "sub": "En noviembre, La Canasta dio −0,5%. Dos semanas después, el INDEC dio lo mismo para la canasta básica alimentaria.",
+   "say": "En noviembre, La Canasta dio menos cero coma cinco por ciento. Dos semanas después, el INDEC dio lo mismo para la canasta básica alimentaria.",
+   "start": 168.019,
+   "end": 176.078,
+   "dur": 8.058,
+   "ps": "en noβjˈembɾe, la kanˈasta ðjˈo mˈenos sˈeɾo kˈoma sˈinko poɾ sjˈɛnto. dˈos semˈanas ðespwˈes, el indˈek ðjˈo lo mˈismo pˌaɾa la kanˈasta βˈasika ˌalimentˈaɾja."
+  },
+  {
+   "k": "d3",
+   "sub": "Todo con precios directo de las webs de los supermercados, sin datos del gobierno.",
+   "say": "Todo con precios directo de las webs de los supermercados, sin datos del gobierno.",
+   "start": 176.378,
+   "end": 180.663,
+   "dur": 4.286,
+   "ps": "tˈoðo kom pɾˈesjos ðiɾˈekto ðe las wˈebs ðe los sˌupeɾmeɾkˈaðos, sin dˈatos ðel ɣoβjˈeɾno."
+  },
+  {
+   "k": "d4",
+   "sub": "Y hay una app gratis, sin registrarse: escaneás un producto y te dice en qué súper está más barato.",
+   "say": "Y hay una app gratis, sin registrarse: escaneás un producto y te dice en qué súper está más barato.",
+   "start": 180.963,
+   "end": 186.488,
+   "dur": 5.524,
+   "ps": "i ˈI ˈuna ˈapp ɣɾˈatis, sin rˌexistɾˈaɾse: ˌeskaneˈas ˈum pɾoðˈukto i te ðˈise en kˈe sˈupeɾ estˈa mˈas βaɾˈato."
+  },
+  {
+   "k": "d5",
+   "sub": "El informe de enero sale el 1 de febrero.",
+   "say": "El informe de enero sale el uno de febrero.",
+   "gap": 0.6,
+   "start": 186.788,
+   "end": 189.139,
+   "dur": 2.352,
+   "ps": "el infˈoɾme ðe enˈeɾo sˈale el ˈuno ðe feβɾˈeɾo."
+  },
+  {
+   "k": "e1",
+   "sub": "En resumen: en diciembre, muy poca inflación en el súper: +0,2%, menos que en Estados Unidos. Las verduras bajaron 7%. Sin ellas, +1,2%.",
+   "say": "En resumen: en diciembre, muy poca inflación en el súper: más cero coma dos por ciento, menos que en Estados Unidos. Las verduras bajaron siete por ciento. Sin ellas, más uno coma dos.",
+   "start": 189.739,
+   "end": 200.243,
+   "dur": 10.504,
+   "ps": "en resˈumen: en disjˈembɾe, mˈuj pˈoka ˌimflasjˈon en el sˈupeɾ: mˈas sˈeɾo kˈoma ðˈos poɾ sjˈɛnto, mˈenos ke en estˈaðos unˈiðos. las βeɾðˈuɾas βaxˈaɾon sjˈete poɾ sjˈɛnto. sin ˈeʃas, mˈas ˈuno kˈoma ðˈos."
+  },
+  {
+   "k": "e2",
+   "sub": "Todos los datos, gratis, en lacanastaindex.com.",
+   "say": "Todos los datos, gratis, en la canasta index punto com.",
+   "start": 200.543,
+   "end": 203.823,
+   "dur": 3.28,
+   "ps": "tˈoðos los ðˈatos, ɡɾˈatis, en la kanˈasta indˈeks pˈunto kˈom."
+  },
+  {
+   "k": "e3",
+   "sub": "Suscribite, y gracias por mirar.",
+   "say": "Suscribite, y gracias por mirar.",
+   "start": 204.123,
+   "end": 206.037,
+   "dur": 1.914,
+   "ps": "sˌuskɾiβˈite, i ɣɾˈasjas poɾ miɾˈaɾ."
+  }
+ ]
+}

@@ -35,12 +35,12 @@
  {
   "month": "2027-01",
   "complete": false,
-  "days_of_data": 1,
+  "days_of_data": 2,
   "publishable": false,
-  "inflation": 0.57,
+  "inflation": 0.52,
   "method": "end_to_end",
   "main_kind": "paid",
-  "inflation_other": -0.03,
+  "inflation_other": -0.1,
   "inflation_core": null
  }
 ]

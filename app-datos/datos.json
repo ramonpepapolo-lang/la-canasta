@@ -1,12 +1,12 @@
 {
- "date": "2027-01-01",
- "previous": "2026-12-31",
+ "date": "2027-01-02",
+ "previous": "2027-01-01",
  "index": {
-  "date": "2027-01-01",
-  "paid": 99.958,
-  "regular": 99.814,
-  "day_change": 0.57,
-  "days_of_data": 70,
+  "date": "2027-01-02",
+  "paid": 99.908,
+  "regular": 99.744,
+  "day_change": -0.05,
+  "days_of_data": 71,
   "series": [
    [
     "2026-10-24",
@@ -357,18 +357,23 @@
     "2027-01-01",
     99.958,
     99.814
+   ],
+   [
+    "2027-01-02",
+    99.908,
+    99.744
    ]
   ],
   "mode": "week",
-  "week_paid": 0.61,
-  "week_regular": 0.04,
+  "week_paid": 0.71,
+  "week_regular": -0.01,
   "now": [
-   "2026-12-26",
-   "2027-01-01"
+   "2026-12-27",
+   "2027-01-02"
   ],
   "before": [
-   "2026-12-19",
-   "2026-12-25"
+   "2026-12-20",
+   "2026-12-26"
   ]
  },
  "ranking": {
@@ -376,252 +381,153 @@
   "label_en": "Week of 1 to 7 January 2027",
   "days": [
    "2027-01-01",
-   "2027-01-01"
+   "2027-01-02"
   ],
-  "n_products": 323,
+  "n_products": 331,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1416285.0,
+    "total": 1446560.0,
     "pct": 0.0
    },
    {
     "shop": "ChangoMas",
-    "total": 1439691.4,
-    "pct": 1.65
+    "total": 1471003.4,
+    "pct": 1.69
    },
    {
     "shop": "Carrefour",
-    "total": 1464012.17,
-    "pct": 3.37
+    "total": 1494668.17,
+    "pct": 3.33
    },
    {
     "shop": "Jumbo",
-    "total": 1636533.0,
-    "pct": 15.55
+    "total": 1669517.0,
+    "pct": 15.41
    }
   ]
  },
  "down": [
   {
    "shop": "Dia",
-   "name": "Suavizante Downy Brisa Intenso Rinde 2L Perfume Intenso de Larga Duracion 500 Ml.",
-   "type": "suavizante",
-   "before": 10250.0,
-   "now": 6590.0,
-   "pct": -35.7,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Papas Fritas Lays Clásicas 134 Gr.",
-   "type": "papas_fritas",
-   "before": 5698.0,
-   "now": 3989.0,
-   "pct": -30.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pan de Hamburguesa Bimbo Artesano 4 Ud.",
-   "type": "pan_hamburguesa",
-   "before": 4925.0,
-   "now": 3450.0,
-   "pct": -29.9,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pan de Pancho Bimbo Artesano 6 Ud.",
-   "type": "pan_pancho",
-   "before": 4925.0,
-   "now": 3450.0,
-   "pct": -29.9,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Vino Tinto Alamos Malbec 750 Ml.",
-   "type": "vino",
-   "before": 11265.0,
-   "now": 8290.0,
-   "pct": -26.4,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Sal Fina en Paquete Celusal 500 Gr.",
-   "type": "sal",
-   "before": 1790.0,
-   "now": 1340.0,
-   "pct": -25.1,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Carrefour",
-   "name": "Suavizante para ropa Vivere Plancha Fácil 900 ml",
-   "type": "suavizante",
-   "before": 3500.0,
-   "now": 2625.0,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Agua Mineral De Manantial Sin Gas Eco De Los Andes 2 Lt",
-   "type": "agua",
-   "before": 3349.0,
-   "now": 2511.75,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Agua Mineral Eco De Los Andes Origen Pet 850 Cc",
-   "type": "agua",
-   "before": 2609.0,
-   "now": 1956.75,
-   "pct": -25.0,
-   "why": "promo_start"
-  },
-  {
-   "shop": "Dia",
-   "name": "Sh Oil Control Fruct 350 Ml.",
-   "type": "shampoo",
-   "before": 8990.0,
-   "now": 6780.0,
-   "pct": -24.6,
-   "why": "list_up"
-  },
-  {
-   "shop": "Dia",
-   "name": "Desodorante Aerosol AXE Peach Infusion 150 Ml.",
-   "type": "desodorante",
-   "before": 4721.25,
-   "now": 3645.0,
-   "pct": -22.8,
+   "name": "Paleta en Churrasco Envasado al Vacío x Kg.",
+   "type": "roast_paleta",
+   "before": 18990.0,
+   "now": 14990.0,
+   "pct": -21.1,
    "why": "list_down"
   },
   {
-   "shop": "Dia",
-   "name": "Pan Rallado Morixe 500 Gr.",
-   "type": "pan_rallado",
-   "before": 1830.0,
-   "now": 1460.0,
-   "pct": -20.2,
-   "why": "promo_start"
+   "shop": "Carrefour",
+   "name": "Manteca Classic calidad extra 200 g.",
+   "type": "manteca",
+   "before": 3551.1,
+   "now": 3750.6,
+   "pct": 5.6,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Dulce de leche Poncho Negro 450 g.",
+   "type": "dulce_de_leche",
+   "before": 7309.0,
+   "now": 7800.0,
+   "pct": 6.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Leche en polvo entera Carrefour classic pouch 250 g.",
+   "type": "leche_polvo",
+   "before": 3297.3,
+   "now": 3562.6,
+   "pct": 8.0,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Tostadas Carrefour clásicas 140 g.",
+   "type": "tostadas",
+   "before": 2269.5,
+   "now": 2550.0,
+   "pct": 12.4,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Té clásico en saquitos Carrefour Classic sin TACC 50 uni",
+   "type": "te",
+   "before": 1646.5,
+   "now": 1850.0,
+   "pct": 12.4,
+   "why": "promo_end"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Leche en polvo entera Carrefour classic pouch 400 g.",
+   "type": "leche_polvo",
+   "before": 4831.2,
+   "now": 5490.0,
+   "pct": 13.6,
+   "why": "promo_end"
   }
  ],
  "up": [
   {
    "shop": "Carrefour",
-   "name": "Rollo de cocina Sussex clásico 50 paños 3 uni",
-   "type": "rollo_cocina",
-   "before": 2015.0,
-   "now": 3100.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Dulce De Leche La Serenísima Clásico 1 Kg",
-   "type": "dulce_de_leche",
-   "before": 6375.85,
-   "now": 9809.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Dulce De Leche La Serenísima Clásico 400 G",
-   "type": "dulce_de_leche",
-   "before": 2716.35,
-   "now": 4179.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "ChangoMas",
-   "name": "Dulce De Leche La Serenísima Colonial 400 G",
-   "type": "dulce_de_leche",
-   "before": 3249.35,
-   "now": 4999.0,
-   "pct": 53.8,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pan de Pancho Lactal 6 Ud.",
-   "type": "pan_pancho",
-   "before": 1890.0,
-   "now": 2710.0,
-   "pct": 43.4,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Pan para Hamburguesa Lactal 4 Ud.",
-   "type": "pan_hamburguesa",
-   "before": 1890.0,
-   "now": 2710.0,
-   "pct": 43.4,
-   "why": "promo_end"
-  },
-  {
-   "shop": "Dia",
-   "name": "Agua Mineral sin Gas Sierra de los Padres 2 Lts.",
-   "type": "agua",
-   "before": 1400.0,
-   "now": 2000.0,
-   "pct": 42.9,
-   "why": "list_down"
-  },
-  {
-   "shop": "Dia",
-   "name": "Mayonesa Pouch Danica 500 Gr.",
-   "type": "mayonesa",
-   "before": 1590.0,
-   "now": 2265.0,
-   "pct": 42.5,
+   "name": "Leche en polvo entera Carrefour classic pouch 400 g.",
+   "type": "leche_polvo",
+   "before": 4831.2,
+   "now": 5490.0,
+   "pct": 13.6,
    "why": "promo_end"
   },
   {
    "shop": "Carrefour",
-   "name": "Palta x uni",
-   "type": "palta",
-   "before": 849.0,
-   "now": 1199.0,
-   "pct": 41.2,
+   "name": "Tostadas Carrefour clásicas 140 g.",
+   "type": "tostadas",
+   "before": 2269.5,
+   "now": 2550.0,
+   "pct": 12.4,
    "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Mermelada BC Durazno 390 Gr.",
-   "type": "mermelada",
-   "before": 3330.0,
-   "now": 4455.0,
-   "pct": 33.8,
+   "shop": "Carrefour",
+   "name": "Té clásico en saquitos Carrefour Classic sin TACC 50 uni",
+   "type": "te",
+   "before": 1646.5,
+   "now": 1850.0,
+   "pct": 12.4,
    "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Aperitivo Fernet Vittone Speciale 750 Ml.",
-   "type": "fernet",
-   "before": 5390.0,
-   "now": 7200.0,
-   "pct": 33.6,
+   "shop": "Carrefour",
+   "name": "Leche en polvo entera Carrefour classic pouch 250 g.",
+   "type": "leche_polvo",
+   "before": 3297.3,
+   "now": 3562.6,
+   "pct": 8.0,
    "why": "promo_end"
   },
   {
-   "shop": "Dia",
-   "name": "Pasta Dental Colgate Luminous White Color Correct 70 Gr.",
-   "type": "pasta_dental",
-   "before": 5620.0,
-   "now": 7495.0,
-   "pct": 33.4,
+   "shop": "Carrefour",
+   "name": "Dulce de leche Poncho Negro 450 g.",
+   "type": "dulce_de_leche",
+   "before": 7309.0,
+   "now": 7800.0,
+   "pct": 6.7,
+   "why": "list_up"
+  },
+  {
+   "shop": "Carrefour",
+   "name": "Manteca Classic calidad extra 200 g.",
+   "type": "manteca",
+   "before": 3551.1,
+   "now": 3750.6,
+   "pct": 5.6,
    "why": "promo_end"
   }
  ],
- "n_down": 28,
- "n_up": 53
+ "n_down": 1,
+ "n_up": 6
 }

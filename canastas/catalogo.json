@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "shops": [
   "Carrefour",
   "Jumbo",
@@ -342,7 +342,11 @@
       "unit_price": 33690.0,
       "promo": false
      },
-     "quality": null
+     "quality": {
+      "name": "Queso Provolone La Serenisima Queso Provolone x 1 Kg La Serenisima",
+      "unit_price": 50890.0,
+      "promo": false
+     }
     },
     "ChangoMas": {
      "cheap": {
@@ -1051,8 +1055,8 @@
       "promo": false
      },
      "quality": {
-      "name": "Arroz parboil Lucchetti 1 kg.",
-      "unit_price": 2489.0,
+      "name": "Arroz parboil Lucchetti 500 g.",
+      "unit_price": 2800.0,
       "promo": false
      }
     },
@@ -1109,8 +1113,8 @@
       "promo": true
      },
      "quality": {
-      "name": "Avena extra fina Quaker en caja 473 grs",
-      "unit_price": 7188.16,
+      "name": "Avena tradicional Quaker en caja 280 grs",
+      "unit_price": 8071.43,
       "promo": false
      }
     },
@@ -2010,8 +2014,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Te Negro En Saquitos Dia 25 Ud.",
-      "unit_price": 750.0,
+      "name": "Té en saquitos DIA 50 Ud.",
+      "unit_price": 1490.0,
       "promo": false
      },
      "quality": {
@@ -2091,7 +2095,7 @@
     "Carrefour": {
      "cheap": {
       "name": "Manteca Classic calidad extra 200 g.",
-      "unit_price": 17755.5,
+      "unit_price": 18753.0,
       "promo": true
      },
      "quality": {
@@ -2958,8 +2962,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Paleta en Churrasco Envasado al Vacío x Kg.",
-      "unit_price": 18990.0,
+      "name": "Paleta de Novillo En Churrasco X Kg.",
+      "unit_price": 14990.0,
       "promo": false
      },
      "quality": null
@@ -3113,7 +3117,16 @@
    "cat": "carnes",
    "q": 1,
    "has_quality": false,
-   "shops": {}
+   "shops": {
+    "Carrefour": {
+     "cheap": {
+      "name": "Pechito de cerdo x kg",
+      "unit_price": 6990.0,
+      "promo": true
+     },
+     "quality": null
+    }
+   }
   },
   "bondiola": {
    "es": "Bondiola de cerdo",
@@ -3125,8 +3138,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Bondiola de cerdo Huella Natural x kg",
-      "unit_price": 17500.0,
+      "name": "Bondiola al vacio El Bierzo x kg",
+      "unit_price": 41020.0,
       "promo": false
      },
      "quality": null
@@ -3202,8 +3215,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Supremas de pollo x kg",
-      "unit_price": 11200.0,
+      "name": "Suprema de pollo al vacio Que Rico x kg",
+      "unit_price": 22500.0,
       "promo": false
      },
      "quality": null
@@ -3653,8 +3666,8 @@
       "promo": false
      },
      "quality": {
-      "name": "Queso Muzzarella Fresco 0.5 Kg La Serenisima",
-      "unit_price": 28580.0,
+      "name": "Queso Mozzarella La Paulina Horma 1 Kg",
+      "unit_price": 21490.0,
       "promo": false
      }
     },
@@ -3687,8 +3700,8 @@
     "Carrefour": {
      "cheap": {
       "name": "Queso rallado Carrefour Classic 120 grs",
-      "unit_price": 35525.83,
-      "promo": true
+      "unit_price": 39916.67,
+      "promo": false
      },
      "quality": {
       "name": "Queso rallado La Serenísima reggianito flow pack 175 g.",
@@ -4008,14 +4021,6 @@
      "cheap": {
       "name": "Prepizza Bulnez de tomate 250 g.",
       "unit_price": 7960.0,
-      "promo": false
-     },
-     "quality": null
-    },
-    "ChangoMas": {
-     "cheap": {
-      "name": "Prepizza De Tomate Panificadora 505 Por 250 Gr",
-      "unit_price": 10796.0,
       "promo": false
      },
      "quality": null
@@ -4353,7 +4358,7 @@
     "Carrefour": {
      "cheap": {
       "name": "Espinaca Lucchetti en bolsa 400 g.",
-      "unit_price": 9500.0,
+      "unit_price": 10000.0,
       "promo": false
      },
      "quality": null
@@ -4387,7 +4392,7 @@
     "Carrefour": {
      "cheap": {
       "name": "Acelga Lucchetti en bolsa 450 g.",
-      "unit_price": 9100.0,
+      "unit_price": 9555.56,
       "promo": false
      },
      "quality": null
@@ -4781,8 +4786,8 @@
     "Carrefour": {
      "cheap": {
       "name": "Garbanzos secos remojados Carrefour classic en lata 300 g.",
-      "unit_price": 2688.67,
-      "promo": true
+      "unit_price": 3633.33,
+      "promo": false
      },
      "quality": null
     },
@@ -5594,8 +5599,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Copos de Maíz DIA 400 Gr.",
-      "unit_price": 7425.0,
+      "name": "Cereales Copos de Maíz DIA Azucarados 200 Gr.",
+      "unit_price": 8000.0,
       "promo": false
      },
      "quality": {
@@ -5616,12 +5621,12 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Alfajor triple Guaymallén chocolate 70 grs",
+      "name": "Alfajor triple Guaymallén dulce de leche 70 g.",
       "unit_price": 785.0,
       "promo": false
      },
      "quality": {
-      "name": "Alfajor triple Guaymallén chocolate 70 grs",
+      "name": "Alfajor triple Guaymallén dulce de leche 70 g.",
       "unit_price": 785.0,
       "promo": false
      }
@@ -5791,7 +5796,7 @@
     "Carrefour": {
      "cheap": {
       "name": "Leche en polvo entera Carrefour classic pouch 400 g.",
-      "unit_price": 12078.0,
+      "unit_price": 13725.0,
       "promo": true
      },
      "quality": {
@@ -5880,8 +5885,8 @@
     },
     "Dia": {
      "cheap": {
-      "name": "Galletitas Crackers Salvado Cuquets 360 Gr.",
-      "unit_price": 6111.11,
+      "name": "Galletitas Crackers Dia 303 Gr.",
+      "unit_price": 6452.15,
       "promo": false
      },
      "quality": {
@@ -6072,14 +6077,14 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Pan para Hamburguesa Lactal 4 uni",
-      "unit_price": 2025.0,
+      "name": "Pan para hamburguesas Bulnez 210 grs",
+      "unit_price": 1990.0,
       "promo": true
      },
      "quality": {
-      "name": "Pan para Hamburguesa Lactal 4 uni",
-      "unit_price": 2025.0,
-      "promo": true
+      "name": "Pan para hamburguesas Veneziana 4 u.",
+      "unit_price": 2300.0,
+      "promo": false
      }
     },
     "Jumbo": {
@@ -6130,8 +6135,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Pan para panchos Mimago 240 grs",
-      "unit_price": 2200.0,
+      "name": "Pan para panchos Bulnez 230 grs",
+      "unit_price": 1990.0,
       "promo": false
      },
      "quality": {
@@ -6305,8 +6310,8 @@
     "Carrefour": {
      "cheap": {
       "name": "Jugo en polvo Carrefour classic sabor manzana 18 g.",
-      "unit_price": 283.91,
-      "promo": true
+      "unit_price": 319.0,
+      "promo": false
      },
      "quality": {
       "name": "Jugo en polvo Arcor de ananá 15 grs",
@@ -6328,7 +6333,7 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Jugo En Polvo Rinde 1 Naranja 5g",
+      "name": "Jugo En Polvo Rinde 1 Mix Frutal 5g",
       "unit_price": 399.0,
       "promo": false
      },
@@ -6466,8 +6471,8 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Agua saborizada citrus Carrefour Classic con gas pet 2 lts",
-      "unit_price": 990.0,
+      "name": "Agua saborizada de manzana Carrefour Classic sin gas pet 2 lts",
+      "unit_price": 1035.0,
       "promo": true
      },
      "quality": {
@@ -6682,7 +6687,7 @@
    "shops": {
     "Carrefour": {
      "cheap": {
-      "name": "Suavizante para ropa Querubín flores silvestres 900 cc.",
+      "name": "Suavizante para ropa Querubín flores cítricas 900 cc.",
       "unit_price": 4554.44,
       "promo": false
      },
@@ -6706,8 +6711,8 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Suavizante Oriental Zorro Dp 900 Ml",
-      "unit_price": 4376.67,
+      "name": "Suavizante Vivere Explosión Floral 3l",
+      "unit_price": 4383.0,
       "promo": false
      },
      "quality": {
@@ -6976,13 +6981,13 @@
     },
     "ChangoMas": {
      "cheap": {
-      "name": "Desodorante Antit Flowers Hinds 60gr",
-      "unit_price": 2669.0,
+      "name": "Desodorante Sport Etiquet 60 Gr",
+      "unit_price": 2659.0,
       "promo": false
      },
      "quality": {
-      "name": "Desodorante Rexona Active Emotion 50ml",
-      "unit_price": 3189.0,
+      "name": "Desodorante Sport Etiquet 60 Gr",
+      "unit_price": 2659.0,
       "promo": false
      }
     },

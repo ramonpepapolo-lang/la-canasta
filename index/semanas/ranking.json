@@ -8,37 +8,37 @@
   "complete": false,
   "days": [
    "2027-01-01",
-   "2027-01-01"
+   "2027-01-02"
   ],
-  "days_of_data": 1,
-  "n_products": 323,
+  "days_of_data": 2,
+  "n_products": 331,
   "shops": [
    {
     "shop": "Dia",
-    "total": 1416285.0,
+    "total": 1446560.0,
     "pct": 0.0
    },
    {
     "shop": "ChangoMas",
-    "total": 1439691.4,
-    "pct": 1.65
+    "total": 1471003.4,
+    "pct": 1.69
    },
    {
     "shop": "Carrefour",
-    "total": 1464012.17,
-    "pct": 3.37
+    "total": 1494668.17,
+    "pct": 3.33
    },
    {
     "shop": "Jumbo",
-    "total": 1636533.0,
-    "pct": 15.55
+    "total": 1669517.0,
+    "pct": 15.41
    }
   ],
   "cheapest_count": {
-   "Carrefour": 129,
+   "Carrefour": 133,
    "Jumbo": 10,
-   "ChangoMas": 129,
-   "Dia": 122
+   "ChangoMas": 133,
+   "Dia": 124
   },
   "examples": [
    {

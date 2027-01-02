@@ -1,0 +1,62 @@
+{
+ "total": 27.912,
+ "voice": "em_alex",
+ "lines": [
+  {
+   "k": "h1",
+   "sub": "La misma higiene personal. 16 productos, mismo código de barras.",
+   "say": "La misma higiene personal. Dieciséis productos, mismo código de barras.",
+   "start": 0.12,
+   "end": 4.104,
+   "dur": 3.984,
+   "ps": "la mˈisma ixjˈene pˌeɾsonˈal. djˌesisˈeis pɾoðˈuktos, mˈismo kˈoðiɣo ðe βˈaras."
+  },
+  {
+   "k": "h2",
+   "sub": "$119.289 en Día… o $136.900 en Jumbo.",
+   "say": "Ciento diecinueve mil en Día, o ciento treinta y seis mil novecientos en Jumbo.",
+   "gap": 0.3,
+   "start": 4.324,
+   "end": 8.619,
+   "dur": 4.295,
+   "ps": "sjˈɛnto ðjˌesinwˈeβe mˈil en dˈia, o sjˈɛnto tɾˈAnta i sˈAs mˈil nˌoβesjˈɛntos en xˈumbo."
+  },
+  {
+   "k": "w1",
+   "sub": "Carrefour, $122.929. ChangoMás, $131.254.",
+   "say": "Carrefour, ciento veintidós mil. ChangoMás, ciento treinta y un mil.",
+   "start": 8.919,
+   "end": 12.631,
+   "dur": 3.712,
+   "ps": "kˌarefˈowɾ, sjˈɛnto βˌAntiðˈos mˈil. ʧˈaŋɡo mˈas, sjˈɛnto tɾˈAnta i ˈun mˈil."
+  },
+  {
+   "k": "b1",
+   "sub": "Pero ojo: 6 son ofertas de Día. Te ahorran $11.509.",
+   "say": "Pero ojo: seis son ofertas de Día. Te ahorran once mil quinientos.",
+   "gap": 0.3,
+   "start": 12.851,
+   "end": 16.481,
+   "dur": 3.63,
+   "ps": "pˌeɾo ˈoxo: sˈAs sˈon ofˈeɾtas ðe ðˈia. te aˈoran ˈonse mˈil kinjˈɛntos."
+  },
+  {
+   "k": "b2",
+   "sub": "Sin ofertas, Carrefour, Día y ChangoMás quedan a solo $693.",
+   "say": "Sin ofertas, Carrefour, Día y ChangoMás quedan a solo seiscientos noventa y tres pesos.",
+   "start": 16.781,
+   "end": 21.489,
+   "dur": 4.708,
+   "ps": "sin ofˈeɾtas, kˌarefˈowɾ, dˈia i ʧˈaŋɡo mˈas kˈeðan a sˈolo sAsjˈɛntos noβˈɛnta i tɾˈes pˈesos."
+  },
+  {
+   "k": "p1",
+   "sub": "Por mes son $17.611. En un año, $211.335.",
+   "say": "Por mes son diecisiete mil seiscientos once pesos. En un año, doscientos once mil.",
+   "start": 21.709,
+   "end": 26.392,
+   "dur": 4.683,
+   "ps": "poɾ mˈes sˈon djˌesisjˈete mˈil sAsjˈɛntos ˈonse pˈesos. en ˈun ˈaɲo, dosjˈɛntos ˈonse mˈil."
+  }
+ ]
+}

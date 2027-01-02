@@ -1,5 +1,5 @@
 {
- "when_utc": "2027-01-02 14:42",
+ "when_utc": "2027-01-02 14:47",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
@@ -20,7 +20,7 @@
   "source": "public pages",
   "subscribers_text": "909",
   "views_total_text": "273,163",
-  "views_sum_of_videos": 103487,
+  "views_sum_of_videos": 103488,
   "videos": 100,
   "list": [
    {
@@ -66,7 +66,7 @@
     "player_status": null,
     "title": "¿Se terminó la inflación en Argentina? Súper +0,2%, Estados Unidos +0,6%",
     "published": "2027-01-01",
-    "views": 95,
+    "views": 96,
     "views_exact": true,
     "likes": 2,
     "comments": null
@@ -284,7 +284,7 @@
     "published": "2026-12-19",
     "views": 61,
     "views_exact": true,
-    "likes": 0,
+    "likes": 174,
     "comments": null
    },
    {
@@ -368,7 +368,7 @@
     "published": "2026-12-12",
     "views": 40,
     "views_exact": true,
-    "likes": 167,
+    "likes": 0,
     "comments": null
    },
    {
@@ -896,7 +896,7 @@
     "published": "2026-11-15",
     "views": 19,
     "views_exact": true,
-    "likes": 1,
+    "likes": 929,
     "comments": null
    },
    {

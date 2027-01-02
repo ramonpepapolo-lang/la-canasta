@@ -1,28 +1,76 @@
 {
- "when_utc": "2027-01-01 16:00",
+ "when_utc": "2027-01-02 14:42",
  "errors": [
   "youtube api: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics%2CcontentDetails%2Csnippet&mine=true&alt=json returned \"Request had insufficient authentication scopes"
  ],
  "website": {
-  "TOTAL": 6483,
-  "/": 6083,
+  "TOTAL": 6494,
+  "/": 6087,
   "/precios/": 58,
   "/canastas/": 33,
-  "/app/": 16,
+  "/app/": 19,
   "/informes.html": 79,
-  "/metodo.html": 48,
+  "/metodo.html": 49,
   "/articulos.html": 18,
   "/ramon-pepa.html": 36,
   "/prensa.html": 16,
-  "/precios/supermercado-mas-barato.html": 16
+  "/precios/supermercado-mas-barato.html": 17
  },
  "youtube": {
   "source": "public pages",
-  "subscribers_text": "910",
-  "views_total_text": "273,052",
-  "views_sum_of_videos": 133242,
-  "videos": 98,
+  "subscribers_text": "909",
+  "views_total_text": "273,163",
+  "views_sum_of_videos": 103487,
+  "videos": 100,
   "list": [
+   {
+    "id": "np2NPLcwD3k",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Is inflation over in Argentina? Groceries +0.2%, United States +0.6%",
+    "published": "2027-01-01",
+    "views": 29,
+    "views_exact": true,
+    "likes": 1,
+    "comments": null
+   },
+   {
+    "id": "FtJwwdf0j0c",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "¿Se terminó la inflación en Argentina? El súper subió 0,2%, menos que en EE.UU. | La Canasta",
+    "published": "2027-01-01",
+    "views": 5,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "Jfj23QIRLs0",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "Is Argentina's inflation problem over? Supermarket prices rose 0.2%, less than the US",
+    "published": "2027-01-01",
+    "views": 1,
+    "views_exact": true,
+    "likes": 0,
+    "comments": null
+   },
+   {
+    "id": "Rh7PL0GdjGM",
+    "debug": null,
+    "views_text": null,
+    "player_status": null,
+    "title": "¿Se terminó la inflación en Argentina? Súper +0,2%, Estados Unidos +0,6%",
+    "published": "2027-01-01",
+    "views": 95,
+    "views_exact": true,
+    "likes": 2,
+    "comments": null
+   },
    {
     "id": "mqSwCuCIJGg",
     "debug": null,
@@ -30,7 +78,7 @@
     "player_status": null,
     "title": "Mismos 11 congelados: $18.736 más caros en Jumbo que en ChangoMás",
     "published": "2026-12-30",
-    "views": 55,
+    "views": 56,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -66,7 +114,7 @@
     "player_status": null,
     "title": "Mismas 58 bebidas: $18.261 más caras en Jumbo que en Día",
     "published": "2026-12-27",
-    "views": 32,
+    "views": 33,
     "views_exact": true,
     "likes": 0,
     "comments": null
@@ -171,24 +219,24 @@
     "id": "zI-x5sI70SY",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Weekly report: same toothpaste, $11,900 or $7,735 | Week of Dec 13 to 19",
-    "published": "2026-12-21",
+    "published": "",
     "views": 1,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
     "id": "AD42h0vXFY8",
     "debug": null,
     "views_text": null,
-    "player_status": null,
+    "player_status": "LOGIN_REQUIRED",
     "title": "Reporte semanal: misma pasta dental, $11.900 o $7.735 | Semana del 13 al 19 de diciembre",
-    "published": "2026-12-21",
+    "published": "",
     "views": 2,
     "views_exact": true,
-    "likes": 0,
+    "likes": null,
     "comments": null
    },
    {
@@ -320,7 +368,7 @@
     "published": "2026-12-12",
     "views": 40,
     "views_exact": true,
-    "likes": 0,
+    "likes": 167,
     "comments": null
    },
    {
@@ -786,7 +834,7 @@
     "player_status": null,
     "title": "55 bebidas iguales en 4 súper: $19.333 de diferencia 🥤",
     "published": "2026-11-17",
-    "views": 47,
+    "views": 48,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -930,7 +978,7 @@
     "player_status": null,
     "title": "4 yerbas subieron en un día en Carrefour: el caso 🔎 #argentina #supermercado #inflación #finanzas",
     "published": "2026-11-05",
-    "views": 62,
+    "views": 63,
     "views_exact": true,
     "likes": 1,
     "comments": null
@@ -966,7 +1014,7 @@
     "player_status": null,
     "title": "¿Qué es La Canasta? Los precios del súper, todos los días 🛒 #argentina #finanzas #supermercado",
     "published": "2026-11-05",
-    "views": 40859,
+    "views": 40860,
     "views_exact": true,
     "likes": 6,
     "comments": null
@@ -1040,7 +1088,7 @@
     "published": "2026-11-02",
     "views": 2579,
     "views_exact": true,
-    "likes": 426,
+    "likes": 211,
     "comments": 1
    },
    {
@@ -1174,30 +1222,6 @@
     "views_exact": false,
     "likes": 8,
     "comments": 1
-   },
-   {
-    "id": "tlgFxGkcb_Y",
-    "debug": null,
-    "views_text": null,
-    "player_status": null,
-    "title": "La misma manteca: $2.199 - $4.650 ‼️⚠️ ¿Dónde está más barata? #argentina #supermercado #inflacion",
-    "published": "2026-10-28",
-    "views": 275,
-    "views_exact": true,
-    "likes": 42,
-    "comments": 1
-   },
-   {
-    "id": "EyudS8G5EmA",
-    "debug": null,
-    "views_text": null,
-    "player_status": null,
-    "title": "¿Cuánto suben los precios del súper en Argentina? Lo medimos todos los días #inflacion #argentina",
-    "published": "2026-10-28",
-    "views": 29615,
-    "views_exact": true,
-    "likes": 126,
-    "comments": 2
    }
   ]
  },
@@ -1209,13 +1233,13 @@
   "following_count": 3,
   "like_count": 39,
   "listed_count": 0,
-  "media_count": 131,
-  "tweet_count": 160,
+  "media_count": 135,
+  "tweet_count": 164,
   "tweets_status": 200,
   "last_posts": [
    {
-    "date": "2026-12-30",
-    "text": "Diciembre en el súper: en Coto, 3 de cada 4 precios del 1/12 siguen iguales el 30/12. En C",
+    "date": "2027-01-01",
+    "text": "Is inflation over in Argentina? In December, Argentina's supermarket prices rose 0.2%. In ",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,
@@ -1224,8 +1248,18 @@
     "retweet_count": 0
    },
    {
-    "date": "2026-12-30",
-    "text": "Los mismos 11 congelados, mismo código de barras: $67.664 en ChangoMás y $86.400 en Jumbo.",
+    "date": "2027-01-01",
+    "text": "¿Se terminó la inflación en Argentina? En diciembre el súper argentino subió 0,2%. En EE.U",
+    "bookmark_count": 0,
+    "impression_count": 4,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   {
+    "date": "2027-01-01",
+    "text": "Is Argentina's inflation problem over? In December, Argentina's supermarket prices rose ju",
     "bookmark_count": 0,
     "impression_count": 0,
     "like_count": 0,
@@ -1234,20 +1268,10 @@
     "retweet_count": 0
    },
    {
-    "date": "2026-12-29",
-    "text": "Pasó la Navidad y cambió el podio. Del 23 al 27/12 ChangoMás fue el más barato en los mism",
+    "date": "2027-01-01",
+    "text": "¿Se terminó el problema de la inflación en Argentina? En diciembre el súper argentino subi",
     "bookmark_count": 0,
-    "impression_count": 0,
-    "like_count": 0,
-    "quote_count": 0,
-    "reply_count": 0,
-    "retweet_count": 0
-   },
-   {
-    "date": "2026-12-29",
-    "text": "Los mismos 20 productos de limpieza, mismo código de barras: $74.920 en Carrefour y $93.56",
-    "bookmark_count": 0,
-    "impression_count": 1,
+    "impression_count": 4,
     "like_count": 0,
     "quote_count": 0,
     "reply_count": 0,
